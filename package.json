@@ -3,7 +3,7 @@
   "private": true,
   "description": "Static job board served by GitHub Pages. CSS is built with Tailwind CSS v4, see themes/README.md.",
   "scripts": {
-    "build:css": "tailwindcss -i src/tailwind.css -o assets/tailwind.css --minify",
+    "build:css": "node scripts/build-css.mjs",
     "watch:css": "tailwindcss -i src/tailwind.css -o assets/tailwind.css --watch"
   },
   "devDependencies": {

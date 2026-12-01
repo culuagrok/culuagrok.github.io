@@ -8,17 +8,12 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities) source(none);
 
-/* Theme tokens (@theme) and the default palette, then the shared portal
-   layout, then per-theme overrides. Order matches the old <link> order. */
+/* Theme tokens (@theme) and the default Yahoo! JAPAN palette, then the shared
+   portal layout. Non-default portal themes (dark, steam, shadcn, dracula,
+   catppuccin, nord, cupcake) are compiled into assets/themes/<id>.css and
+   loaded on demand so the default render-blocking stylesheet stays small. */
 @import "../themes/yahoojp/theme.css";
 @import "./portal.css";
-@import "../themes/dark/theme.css";
-@import "../themes/steam/theme.css";
-@import "../themes/shadcn/theme.css";
-@import "../themes/dracula/theme.css";
-@import "../themes/catppuccin/theme.css";
-@import "../themes/nord/theme.css";
-@import "../themes/cupcake/theme.css";
 
 /* Scan only the pages and the picker script for utility classes. Job data
    (new-jobs.json) is rendered with the semantic classes in portal.css. */

@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="../assets/article-modes.css">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../../assets/tailwind.css">
-<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(yahoojp|classic|dark|steam|shadcn|dracula|catppuccin|nord|cupcake)$/.test(t||""))t="yahoojp";d.setAttribute("data-theme",t);var s=document.getElementById("theme-classic");if(t!=="classic"){d.setAttribute("data-layout","portal");if(s)s.media="not all"}else if(s){s.media="all"}})()</script>
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(yahoojp|classic|dark|steam|shadcn|dracula|catppuccin|nord|cupcake)$/.test(t||""))t="yahoojp";d.setAttribute("data-theme",t);var s=document.getElementById("theme-classic");if(t!=="classic"){d.setAttribute("data-layout","portal");if(s)s.media="not all";if(t!=="yahoojp"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}}else if(s){s.media="all"}})()</script>
 </head>
 <body class="pg-blog">
 <div class="yj yj-page yj-mast"><div class="yj-util"><span class="yj-tick"><b>Blog</b><a href="../index.html">Bài dịch kỹ thuật</a></span><span class="yj-ulinks"><a href="../../index.html">Trang chủ</a><i>|</i><a href="../../viec-moi.html">Việc mới</a><i>|</i><a href="../index.html">Blog</a><i>|</i><button type="button" class="yj-linkbtn" data-theme-open>Giao diện (<span data-kbd>Ctrl+K</span>)</button></span></div>

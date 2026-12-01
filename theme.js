@@ -24,12 +24,33 @@
   function find(id) { for (var i = 0; i < THEMES.length; i++) if (THEMES[i].id === id) return THEMES[i]; return null; }
   function current() { return find(root.getAttribute('data-theme')) ? root.getAttribute('data-theme') : DEFAULT; }
 
+  function syncThemeLink(id) {
+    var cur = document.getElementById('theme-extra');
+    if (id === 'yahoojp' || id === 'classic') {
+      if (cur) cur.remove();
+      return;
+    }
+    var base = document.querySelector('link[href$="assets/tailwind.css"]');
+    if (!base) return;
+    var href = base.getAttribute('href').replace('tailwind.css', 'themes/' + id + '.css');
+    if (cur) {
+      if (cur.getAttribute('href') !== href) cur.setAttribute('href', href);
+    } else {
+      var l = document.createElement('link');
+      l.id = 'theme-extra';
+      l.rel = 'stylesheet';
+      l.href = href;
+      base.after(l);
+    }
+  }
+
   function apply(id) {
     var t = find(id) || find(DEFAULT);
     root.setAttribute('data-theme', t.id);
     if (t.id === 'classic') root.removeAttribute('data-layout'); else root.setAttribute('data-layout', 'portal');
     var s = document.getElementById('theme-classic');
     if (s) s.media = t.id === 'classic' ? 'all' : 'not all';
+    syncThemeLink(t.id);
     try { localStorage.setItem(KEY, t.id); } catch (e) { /* storage may be blocked */ }
     updateLabels();
   }
@@ -210,6 +231,7 @@
     }).catch(function () { $('.yj-topics', latest).innerHTML = '<li>Không tải được dữ liệu.</li>'; });
   }
 
+  syncThemeLink(current());
   updateLabels();
   window.siteTheme = { list: THEMES, apply: apply, open: open, close: close, current: current };
 })();
