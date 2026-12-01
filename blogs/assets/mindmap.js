@@ -68,8 +68,25 @@ function wrapScroll(el) {
   return wrap;
 }
 
+let peleModPromise = null;
+let mermaidModPromise = null;
+
+function loadPele() {
+  if (!peleModPromise) {
+    peleModPromise = import(PELE_CDN);
+  }
+  return peleModPromise;
+}
+
+function loadMermaid() {
+  if (!mermaidModPromise) {
+    mermaidModPromise = import(MERMAID_FALLBACK_CDN).then((m) => m.default);
+  }
+  return mermaidModPromise;
+}
+
 async function renderWithPele(blocks) {
-  const { mount, render, supports } = await import(PELE_CDN);
+  const { mount, render, supports } = await loadPele();
   const results = [];
   for (const el of blocks) {
     const source = (el.textContent || '').trim();
@@ -126,7 +143,7 @@ async function renderWithPele(blocks) {
 }
 
 async function renderWithMermaidFallback(blocks) {
-  const mermaid = (await import(MERMAID_FALLBACK_CDN)).default;
+  const mermaid = await loadMermaid();
   const theme = isDarkTheme(currentTheme()) ? 'dark' : 'neutral';
   mermaid.initialize({ startOnLoad: false, theme, securityLevel: 'strict' });
   const results = [];
@@ -168,17 +185,66 @@ function observeTheme() {
   });
 }
 
-async function boot() {
+let renderQueue = Promise.resolve();
+
+function renderBlocks(blocks) {
+  const todo = blocks.filter((el) => el.dataset.mindmapRendered !== '1' && el.dataset.mindmapPending !== '1');
+  if (!todo.length) return renderQueue;
+  todo.forEach((el) => { el.dataset.mindmapPending = '1'; });
+  renderQueue = renderQueue.then(async () => {
+    try {
+      await renderWithPele(todo);
+    } catch (err) {
+      console.warn('[mindmap] Pele failed; falling back to Mermaid.js', err);
+      const pending = todo.filter((el) => el.dataset.mindmapRendered !== '1');
+      await renderWithMermaidFallback(pending.length ? pending : todo);
+    } finally {
+      todo.forEach((el) => { delete el.dataset.mindmapPending; });
+    }
+  });
+  return renderQueue;
+}
+
+function boot() {
   observeTheme();
   const blocks = collectBlocks();
   if (!blocks.length) return;
-  try {
-    await renderWithPele(blocks);
-  } catch (err) {
-    console.warn('[mindmap] Pele failed; falling back to Mermaid.js', err);
-    const pending = collectBlocks();
-    await renderWithMermaidFallback(pending.length ? pending : blocks);
+
+  // Defer CDN import and SVG layout until a mindmap scrolls near the viewport.
+  if (typeof IntersectionObserver !== 'function') {
+    renderBlocks(blocks);
+    return;
   }
+
+  const targetToBlock = new Map();
+  const io = new IntersectionObserver(
+    (entries) => {
+      const visible = [];
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        io.unobserve(entry.target);
+        const blk = targetToBlock.get(entry.target);
+        if (blk) visible.push(blk);
+      }
+      if (visible.length) renderBlocks(visible);
+    },
+    { rootMargin: '400px 0px' }
+  );
+
+  for (const el of blocks) {
+    const target = el.closest('.blog-mindmap, .mindmap') || el;
+    targetToBlock.set(target, el);
+    io.observe(target);
+  }
+
+  window.addEventListener(
+    'beforeprint',
+    () => {
+      io.disconnect();
+      renderBlocks(blocks);
+    },
+    { once: true }
+  );
 }
 
 if (document.readyState === 'loading') {
