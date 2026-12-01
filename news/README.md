@@ -1,4 +1,4 @@
-# Tin ngắn
+# Tin Đơ
 
 Trang đọc tin tại [https://culuagrok.github.io/news/](https://culuagrok.github.io/news/).
 
@@ -80,7 +80,7 @@ python3 - <<'PY'
 import json, os, urllib.request
 msg = open("/tmp/news-digest.txt", encoding="utf-8").read()
 url = os.environ["DISCORD_WEBHOOK_URL"]
-body = json.dumps({"username": "Tin ngắn", "content": msg}).encode()
+body = json.dumps({"username": "Tin Đơ", "content": msg}).encode()
 req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "news-digest"})
 urllib.request.urlopen(req, timeout=30)
 PY
