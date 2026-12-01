@@ -12,21 +12,24 @@ html[data-art-mode="chunk"] .art-modes p,html[data-art-mode="chunk"] .art-modes 
 html:not([data-art-mode]) .m-vi,html:not([data-art-mode]) .m-en,
 html[data-art-mode="chunk"] .m-vi,html[data-art-mode="chunk"] .m-en,
 html[data-art-mode="en"] .m-vi,html[data-art-mode="en"] .m-chunk,
-html[data-art-mode="vi"] .m-en,html[data-art-mode="vi"] .m-chunk{display:none}
+html[data-art-mode="vi"] .m-en,html[data-art-mode="vi"] .m-chunk,
+html[data-art-mode="vi"] .m-en-chunk{display:none}
 html[data-art-mode="en"] .ph-bar,html[data-art-mode="vi"] .ph-bar{display:none}
-.m-vi,.m-en,.m-chunk{margin:0}
-li>.m-vi,li>.m-en,li>.m-chunk,
-summary>.m-vi,summary>.m-en,summary>.m-chunk{display:inline}
+.m-vi,.m-en,.m-chunk,.m-en-chunk{margin:0}
+li>.m-vi,li>.m-en,li>.m-chunk,li>.m-en-chunk,
+summary>.m-vi,summary>.m-en,summary>.m-chunk,summary>.m-en-chunk{display:inline}
 html[data-art-mode="chunk"] li>.m-vi,html[data-art-mode="chunk"] li>.m-en,
 html[data-art-mode="en"] li>.m-vi,html[data-art-mode="en"] li>.m-chunk,
-html[data-art-mode="vi"] li>.m-en,html[data-art-mode="vi"] li>.m-chunk,
+html[data-art-mode="vi"] li>.m-en,html[data-art-mode="vi"] li>.m-chunk,html[data-art-mode="vi"] li>.m-en-chunk,
 html:not([data-art-mode]) li>.m-vi,html:not([data-art-mode]) li>.m-en,
 html[data-art-mode="chunk"] summary>.m-vi,html[data-art-mode="chunk"] summary>.m-en,
 html[data-art-mode="en"] summary>.m-vi,html[data-art-mode="en"] summary>.m-chunk,
-html[data-art-mode="vi"] summary>.m-en,html[data-art-mode="vi"] summary>.m-chunk,
+html[data-art-mode="vi"] summary>.m-en,html[data-art-mode="vi"] summary>.m-chunk,html[data-art-mode="vi"] summary>.m-en-chunk,
 html:not([data-art-mode]) summary>.m-vi,html:not([data-art-mode]) summary>.m-en{display:none}
 .ph{border-radius:3px;cursor:help;text-decoration:underline dotted rgba(100,116,139,.55);text-decoration-thickness:1px;text-underline-offset:3px;transition:background .12s}
 .ph:hover,.ph.on{background:rgba(250,204,21,.34);text-decoration-color:#b45309}
+html[data-art-mode="en"] .m-en-chunk .ph{cursor:auto;text-decoration:none;background:none}
+html[data-art-mode="en"] .m-en-chunk .ph:hover::after{display:none}
 .art-modes.hints-off .ph{text-decoration:none}
 html:not(.ph-js) .ph{position:relative}
 html:not(.ph-js) .ph:hover::after{content:attr(data-vi);position:absolute;left:0;bottom:100%;z-index:50;width:max-content;max-width:min(300px,80vw);white-space:normal;background:#0f172a;color:#f8fafc;font-size:14px;line-height:1.45;padding:6px 10px;border-radius:6px;box-shadow:0 4px 14px #0004;text-decoration:none;font-style:normal;font-weight:400}
@@ -46,4 +49,4 @@ body:has(.mode-fab){padding-bottom:170px}
   .mode-fab button{width:42px;height:42px;box-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){.mode-fab button,.ph{transition:none}}
-@media print{.mode-fab,#ph-tip,.ph-bar{display:none!important}.m-vi,.m-en,.m-chunk,li>.m-vi,li>.m-en,li>.m-chunk,summary>.m-vi,summary>.m-en,summary>.m-chunk{display:block!important}body{padding-bottom:0}}
+@media print{.mode-fab,#ph-tip,.ph-bar{display:none!important}.m-vi,.m-en,.m-chunk,.m-en-chunk,li>.m-vi,li>.m-en,li>.m-chunk,li>.m-en-chunk,summary>.m-vi,summary>.m-en,summary>.m-chunk,summary>.m-en-chunk{display:block!important}body{padding-bottom:0}}

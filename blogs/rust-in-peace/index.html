@@ -78,43 +78,36 @@ Thẻ: rust · memory-safety</p>
 <div class="art-modes" aria-describedby="how-to">
 
 <p class="m-vi" lang="vi"><em>Thay thế các thành phần C++ dễ bị tổn thương bằng Rust, từng binding một.</em></p>
-<p class="m-en" lang="en"><em>Replacing vulnerable C++ components with Rust, one binding at a time.</em></p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Thay thế các thành phần C++ dễ bị tổn thương bằng Rust, từng binding một."><em>Replacing vulnerable C++ components with Rust, one binding at a time.</em></span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Thay thế các thành phần C++ dễ bị tổn thương bằng Rust, từng binding một."><em>Replacing vulnerable C++ components with Rust, one binding at a time.</em></span></p>
 
 <p class="m-vi" lang="vi">Tại Calif, chúng tôi dành nhiều thời gian nghiên cứu bảo mật tấn công trên phần mềm và phần cứng. Nếu đã theo dõi các bài gần đây, bạn đã thấy công việc đó trong thực tế. Điều chúng tôi ít nói hơn là cách hoạt động khai thác (exploitation) giúp hiểu sâu hơn nguyên nhân tấn công thành công và biện pháp phòng thủ nào hiệu quả. Từ đó, chúng tôi xây dựng chiến lược ngăn ngừa và giảm thiểu lỗi bảo mật trong các mảng như:</p>
-<p class="m-en" lang="en">At Calif, we spend a lot of time researching offensive security across software and hardware. What we talk about less is how exploitation work deepens our understanding of what makes attacks succeed and which defenses actually stop them—shaping defensive work across:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Tại Calif, nghiên cứu tấn công giúp chúng tôi hiểu điều gì khiến khai thác thành công và cách phòng thủ hiệu quả, từ đó xây dựng chiến lược bảo mật trên các mảng:">At Calif, we spend a lot of time researching offensive security across software and hardware. What we talk about less is how exploitation work deepens our understanding of what makes attacks succeed and which defenses actually stop them—shaping defensive work across:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Tại Calif, nghiên cứu tấn công giúp chúng tôi hiểu điều gì khiến khai thác thành công và cách phòng thủ hiệu quả, từ đó xây dựng chiến lược bảo mật trên các mảng:">At Calif, we spend a lot of time researching offensive security across software and hardware. What we talk about less is how exploitation work deepens our understanding of what makes attacks succeed and which defenses actually stop them—shaping defensive work across:</span></p>
 
 <ul>
-<li><span class="m-vi" lang="vi">Binding an toàn bộ nhớ (memory-safe bindings)</span><span class="m-en" lang="en">Memory-safe bindings</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Binding an toàn bộ nhớ">Memory-safe bindings</span></span></li>
-<li><span class="m-vi" lang="vi">Các biện pháp giảm thiểu (mitigations)</span><span class="m-en" lang="en">Mitigations</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Các biện pháp giảm thiểu (mitigations)">Mitigations</span></span></li>
-<li><span class="m-vi" lang="vi">Sandboxing</span><span class="m-en" lang="en">Sandboxing</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Sandboxing">Sandboxing</span></span></li>
-<li><span class="m-vi" lang="vi">Củng cố chuỗi cung ứng bên thứ ba (third-party supply chain hardening)</span><span class="m-en" lang="en">Third-party supply chain hardening</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Củng cố chuỗi cung ứng bên thứ ba">Third-party supply chain hardening</span></span></li>
+<li><span class="m-vi" lang="vi">Binding an toàn bộ nhớ (memory-safe bindings)</span><span class="m-en-chunk" lang="en"><span class="ph" data-vi="Binding an toàn bộ nhớ">Memory-safe bindings</span></span></li>
+<li><span class="m-vi" lang="vi">Các biện pháp giảm thiểu (mitigations)</span><span class="m-en-chunk" lang="en"><span class="ph" data-vi="Các biện pháp giảm thiểu (mitigations)">Mitigations</span></span></li>
+<li><span class="m-vi" lang="vi">Sandboxing</span><span class="m-en-chunk" lang="en"><span class="ph" data-vi="Sandboxing">Sandboxing</span></span></li>
+<li><span class="m-vi" lang="vi">Củng cố chuỗi cung ứng bên thứ ba (third-party supply chain hardening)</span><span class="m-en-chunk" lang="en"><span class="ph" data-vi="Củng cố chuỗi cung ứng bên thứ ba">Third-party supply chain hardening</span></span></li>
 </ul>
 
 <p class="m-vi" lang="vi">Bài viết này mở đầu chuỗi chia sẻ những gì chúng tôi học được, bắt đầu từ memory-safe bindings: cách dùng công cụ interop để hỗ trợ đưa Rust vào mã C++.</p>
-<p class="m-en" lang="en">This post kicks off a series sharing those lessons, starting with memory-safe bindings: using interop tooling to migrate vulnerable C++ to Rust.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Bài viết mở đầu chuỗi chia sẻ từ memory-safe bindings: dùng công cụ interop để thay thế dần C++ bằng Rust.">This post kicks off a series sharing those lessons, starting with memory-safe bindings: using interop tooling to migrate vulnerable C++ to Rust.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Bài viết mở đầu chuỗi chia sẻ từ memory-safe bindings: dùng công cụ interop để thay thế dần C++ bằng Rust.">This post kicks off a series sharing those lessons, starting with memory-safe bindings: using interop tooling to migrate vulnerable C++ to Rust.</span></p>
 
-<div class="hd" id="boi-canh"><h2 class="m-vi" lang="vi">Bối cảnh</h2><h2 class="m-en" lang="en">Background</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Bối cảnh">Background</span></h2></div>
+<div class="hd" id="boi-canh"><h2 class="m-vi" lang="vi">Bối cảnh</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Bối cảnh">Background</span></h2></div>
 
 <p class="m-vi" lang="vi">Do các vấn đề an toàn bộ nhớ trong C/C++, nhiều công ty nghĩ tới viết lại toàn bộ codebase bằng Rust — nhưng điều đó thường bất khả thi với hệ thống production đang thay đổi liên tục. Cách dễ quản lý hơn là viết lại có chọn lọc các thành phần rủi ro cao bằng Rust và giữ phần còn lại bằng C/C++, thông qua cầu nối interop.</p>
-<p class="m-en" lang="en">Because of memory-safety bugs in C/C++, full Rust rewrites are tempting yet rarely practical for fast-moving production systems. A manageable path is selectively rewriting critical, vulnerable components in Rust while keeping the rest in C/C++ via interop.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Viết lại toàn bộ bằng Rust hiếm khi khả thi với hệ thống production đang chạy; hướng thực tế hơn là thay có chọn lọc các phần rủi ro cao và nối với C/C++ qua interop.">Because of memory-safety bugs in C/C++, full Rust rewrites are tempting yet rarely practical for fast-moving production systems. A manageable path is selectively rewriting critical, vulnerable components in Rust while keeping the rest in C/C++ via interop.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Viết lại toàn bộ bằng Rust hiếm khi khả thi với hệ thống production đang chạy; hướng thực tế hơn là thay có chọn lọc các phần rủi ro cao và nối với C/C++ qua interop.">Because of memory-safety bugs in C/C++, full Rust rewrites are tempting yet rarely practical for fast-moving production systems. A manageable path is selectively rewriting critical, vulnerable components in Rust while keeping the rest in C/C++ via interop.</span></p>
 
 <p class="m-vi" lang="vi">Binding viết tay nhanh chóng rối khi ranh giới mở rộng vì C++ và Rust quản lý ownership khác nhau. Các công cụ như <a href="https://github.com/dtolnay/cxx" target="_blank" rel="noopener">cxx</a>, <a href="https://github.com/rust-lang/rust-bindgen" target="_blank" rel="noopener">bindgen</a>, <a href="https://github.com/rust-diplomat/diplomat" target="_blank" rel="noopener">Diplomat</a> và <a href="https://github.com/google/crubit" target="_blank" rel="noopener">Crubit</a> tự động hóa phần lớn việc sinh cầu nối; trong bài này chúng tôi minh họa bằng Crubit.</p>
-<p class="m-en" lang="en">Handwritten bindings quickly become brittle as ownership models diverge. Interop tools like <a href="https://github.com/dtolnay/cxx" target="_blank" rel="noopener">cxx</a>, <a href="https://github.com/rust-lang/rust-bindgen" target="_blank" rel="noopener">bindgen</a>, <a href="https://github.com/rust-diplomat/diplomat" target="_blank" rel="noopener">Diplomat</a>, and <a href="https://github.com/google/crubit" target="_blank" rel="noopener">Crubit</a> automate the bridge; here we demonstrate Crubit.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Binding viết tay nhanh rối vì khác mô hình ownership, nên các công cụ như cxx, bindgen, Diplomat và Crubit tự động hóa cầu nối; bài này minh họa bằng Crubit.">Handwritten bindings quickly become brittle as ownership models diverge. Interop tools like <a href="https://github.com/dtolnay/cxx" target="_blank" rel="noopener">cxx</a>, <a href="https://github.com/rust-lang/rust-bindgen" target="_blank" rel="noopener">bindgen</a>, <a href="https://github.com/rust-diplomat/diplomat" target="_blank" rel="noopener">Diplomat</a>, and <a href="https://github.com/google/crubit" target="_blank" rel="noopener">Crubit</a> automate the bridge; here we demonstrate Crubit.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Binding viết tay nhanh rối vì khác mô hình ownership, nên các công cụ như cxx, bindgen, Diplomat và Crubit tự động hóa cầu nối; bài này minh họa bằng Crubit.">Handwritten bindings quickly become brittle as ownership models diverge. Interop tools like <a href="https://github.com/dtolnay/cxx" target="_blank" rel="noopener">cxx</a>, <a href="https://github.com/rust-lang/rust-bindgen" target="_blank" rel="noopener">bindgen</a>, <a href="https://github.com/rust-diplomat/diplomat" target="_blank" rel="noopener">Diplomat</a>, and <a href="https://github.com/google/crubit" target="_blank" rel="noopener">Crubit</a> automate the bridge; here we demonstrate Crubit.</span></p>
 
 <p class="m-vi" lang="vi">Crubit sinh header C++ và mã cầu nối cho các hàm public của thư viện Rust; với kiểu Rust chưa được hỗ trợ thẳng, một lớp bọc mỏng sẽ phơi bày API qua các chữ ký mà Crubit hiểu.</p>
-<p class="m-en" lang="en">Crubit generates C++ headers and glue code for public Rust APIs; when a Rust type lacks direct mapping, a thin wrapper exposes Crubit-friendly signatures.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Crubit sinh header C++ và mã cầu nối từ API Rust; nếu gặp kiểu chưa hỗ trợ thẳng thì dùng một lớp bọc mỏng.">Crubit generates C++ headers and glue code for public Rust APIs; when a Rust type lacks direct mapping, a thin wrapper exposes Crubit-friendly signatures.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Crubit sinh header C++ và mã cầu nối từ API Rust; nếu gặp kiểu chưa hỗ trợ thẳng thì dùng một lớp bọc mỏng.">Crubit generates C++ headers and glue code for public Rust APIs; when a Rust type lacks direct mapping, a thin wrapper exposes Crubit-friendly signatures.</span></p>
 
-<div class="hd" id="cpp-goi-rust-nhu-the-nao"><h2 class="m-vi" lang="vi">C++ gọi Rust như thế nào</h2><h2 class="m-en" lang="en">How C++ calls Rust</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="C++ gọi Rust như thế nào">How C++ calls Rust</span></h2></div>
+<div class="hd" id="cpp-goi-rust-nhu-the-nao"><h2 class="m-vi" lang="vi">C++ gọi Rust như thế nào</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="C++ gọi Rust như thế nào">How C++ calls Rust</span></h2></div>
 
 <p class="m-vi" lang="vi">Ví dụ cơ bản: một crate Rust <code>foo</code> phơi bày hàm <code>add</code> qua giao diện tương thích C, khai báo trong header rồi liên kết vào ứng dụng C++.</p>
-<p class="m-en" lang="en">Take a simple example: a Rust crate <code>foo</code> exposes <code>add</code> over a C-compatible interface, declared in a header and linked into a C++ app.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Ví dụ đơn giản: crate Rust foo phơi bày hàm add qua giao diện tương thích C để C++ gọi vào.">Take a simple example: a Rust crate <code>foo</code> exposes <code>add</code> over a C-compatible interface, declared in a header and linked into a C++ app.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Ví dụ đơn giản: crate Rust foo phơi bày hàm add qua giao diện tương thích C để C++ gọi vào.">Take a simple example: a Rust crate <code>foo</code> exposes <code>add</code> over a C-compatible interface, declared in a header and linked into a C++ app.</span></p>
 
 <pre><code>/// binding.rs
 #[unsafe(no_mangle)]
@@ -123,8 +116,7 @@ pub extern &quot;C&quot; fn add(a: i32, b: i32) -&gt; i32 {
 }</code></pre>
 
 <p class="m-vi" lang="vi"><code>extern "C"</code> chỉ định quy ước gọi C và <code>#[unsafe(no_mangle)]</code> giữ nguyên tên symbol <code>add</code> cho linker, kèm khai báo trong header C++:</p>
-<p class="m-en" lang="en"><code>extern "C"</code> sets the C calling convention and <code>#[unsafe(no_mangle)]</code> preserves the <code>add</code> symbol for the linker, paired with a C++ header:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="extern &quot;C&quot; đặt quy ước gọi C và #[unsafe(no_mangle)] giữ nguyên tên symbol add cho linker, kèm header C++:"><code>extern "C"</code> sets the C calling convention and <code>#[unsafe(no_mangle)]</code> preserves the <code>add</code> symbol for the linker, paired with a C++ header:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="extern &quot;C&quot; đặt quy ước gọi C và #[unsafe(no_mangle)] giữ nguyên tên symbol add cho linker, kèm header C++:"><code>extern "C"</code> sets the C calling convention and <code>#[unsafe(no_mangle)]</code> preserves the <code>add</code> symbol for the linker, paired with a C++ header:</span></p>
 
 <pre><code>// binding.h
 #include &lt;stdint.h&gt;
@@ -132,8 +124,7 @@ pub extern &quot;C&quot; fn add(a: i32, b: i32) -&gt; i32 {
 extern &quot;C&quot; int32_t add(int32_t a, int32_t b);</code></pre>
 
 <p class="m-vi" lang="vi">Cuối cùng, mã C++ gọi hàm qua header đó:</p>
-<p class="m-en" lang="en">Finally, application code calls it via that header:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Cuối cùng, mã C++ gọi hàm qua header đó:">Finally, application code calls it via that header:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Cuối cùng, mã C++ gọi hàm qua header đó:">Finally, application code calls it via that header:</span></p>
 
 <pre><code>// main.cpp
 #include &quot;binding.h&quot;
@@ -143,20 +134,17 @@ int main(void) {
 }</code></pre>
 
 <p class="m-vi" lang="vi">Trình biên dịch C++ kiểm tra chữ ký từ <code>binding.h</code>, rồi linker ghép object file C++ với thư viện Rust thành một file thực thi duy nhất.</p>
-<p class="m-en" lang="en">The C++ compiler checks the signature from <code>binding.h</code>, and the linker combines the C++ object file with the compiled Rust library into one executable.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Trình biên dịch C++ kiểm tra chữ ký qua binding.h rồi linker ghép object C++ và thư viện Rust thành file chạy.">The C++ compiler checks the signature from <code>binding.h</code>, and the linker combines the C++ object file with the compiled Rust library into one executable.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Trình biên dịch C++ kiểm tra chữ ký qua binding.h rồi linker ghép object C++ và thư viện Rust thành file chạy.">The C++ compiler checks the signature from <code>binding.h</code>, and the linker combines the C++ object file with the compiled Rust library into one executable.</span></p>
 
 <img src="img/p1.webp" alt="Rust and C++ compilation pipelines meet at the linker to produce an executable." loading="lazy" width="1400" height="933" decoding="async">
 
-<div class="hd" id="vi-du-voi-icu4c"><h2 class="m-vi" lang="vi">Ví dụ với ICU4C</h2><h2 class="m-en" lang="en">Example with ICU4C</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Ví dụ với ICU4C">Example with ICU4C</span></h2></div>
+<div class="hd" id="vi-du-voi-icu4c"><h2 class="m-vi" lang="vi">Ví dụ với ICU4C</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Ví dụ với ICU4C">Example with ICU4C</span></h2></div>
 
 <p class="m-vi" lang="vi">Chúng tôi dựng ứng dụng C++ nhỏ sắp xếp tên theo locale (<a href="https://github.com/califio/icu4x-crubit-demo" target="_blank" rel="noopener">mã nguồn demo</a>) với hai bản: một bản dùng ICU4C cũ dính lỗi use-after-free (<a href="https://nvd.nist.gov/vuln/detail/cve-2021-30535" target="_blank" rel="noopener">CVE-2021-30535</a>), bản kia dùng ICU4X bằng Rust qua Crubit.</p>
-<p class="m-en" lang="en">We built a small locale-collation C++ demo (<a href="https://github.com/califio/icu4x-crubit-demo" target="_blank" rel="noopener">source</a>) in two versions: one on a vulnerable ICU4C with use-after-free (<a href="https://nvd.nist.gov/vuln/detail/cve-2021-30535" target="_blank" rel="noopener">CVE-2021-30535</a>), and one on Rust's ICU4X via Crubit.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Demo sắp xếp tên theo locale có hai bản: bản ICU4C cũ bị use-after-free (CVE-2021-30535) và bản dùng ICU4X Rust qua Crubit.">We built a small locale-collation C++ demo (<a href="https://github.com/califio/icu4x-crubit-demo" target="_blank" rel="noopener">source</a>) in two versions: one on a vulnerable ICU4C with use-after-free (<a href="https://nvd.nist.gov/vuln/detail/cve-2021-30535" target="_blank" rel="noopener">CVE-2021-30535</a>), and one on Rust's ICU4X via Crubit.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Demo sắp xếp tên theo locale có hai bản: bản ICU4C cũ bị use-after-free (CVE-2021-30535) và bản dùng ICU4X Rust qua Crubit.">We built a small locale-collation C++ demo (<a href="https://github.com/califio/icu4x-crubit-demo" target="_blank" rel="noopener">source</a>) in two versions: one on a vulnerable ICU4C with use-after-free (<a href="https://nvd.nist.gov/vuln/detail/cve-2021-30535" target="_blank" rel="noopener">CVE-2021-30535</a>), and one on Rust's ICU4X via Crubit.</span></p>
 
 <p class="m-vi" lang="vi">Khi chạy bản ICU4C, AddressSanitizer lập tức bắt được lỗi đọc bộ nhớ đã giải phóng (UAF):</p>
-<p class="m-en" lang="en">Running the ICU4C build triggers AddressSanitizer with a heap-use-after-free:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Chạy bản ICU4C thì AddressSanitizer báo ngay lỗi heap-use-after-free:">Running the ICU4C build triggers AddressSanitizer with a heap-use-after-free:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Chạy bản ICU4C thì AddressSanitizer báo ngay lỗi heap-use-after-free:">Running the ICU4C build triggers AddressSanitizer with a heap-use-after-free:</span></p>
 
 <pre><code>% ./build/icu4c-demo --cve
 =================================================================
@@ -174,8 +162,7 @@ READ of size 2 at 0x60f000000220 thread T0
     #9 0x0001849cc4e0 in start+0x1b4c (dyld:arm64e+0x204e0)</code></pre>
 
 <p class="m-vi" lang="vi">ICU4X tránh được lỗi ownership này nhờ lưu language identifier và extension trong cấu trúc sở hữu rõ ràng thay vì giữ cặp con trỏ đồng bộ thủ công — nên bản thứ hai chạy bình thường:</p>
-<p class="m-en" lang="en">ICU4X avoids this ownership bug by storing language identifiers and extensions as owned structured fields rather than manually synced pointers, so the second build runs cleanly:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="ICU4X lưu locale bằng các trường có cấu trúc và quyền sở hữu rõ ràng thay vì hai con trỏ đồng bộ tay nên bản thứ hai chạy êm:">ICU4X avoids this ownership bug by storing language identifiers and extensions as owned structured fields rather than manually synced pointers, so the second build runs cleanly:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="ICU4X lưu locale bằng các trường có cấu trúc và quyền sở hữu rõ ràng thay vì hai con trỏ đồng bộ tay nên bản thứ hai chạy êm:">ICU4X avoids this ownership bug by storing language identifiers and extensions as owned structured fields rather than manually synced pointers, so the second build runs cleanly:</span></p>
 
 <pre><code>% ./build/icu4x-demo --cve
 Andersson
@@ -185,11 +172,10 @@ Müller
 Özil
 Zimmermann</code></pre>
 
-<div class="hd" id="dung-crubit-de-dung-cau-noi"><h2 class="m-vi" lang="vi">Dùng Crubit để dựng cầu nối</h2><h2 class="m-en" lang="en">Building the bridge with Crubit</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Dùng Crubit để dựng cầu nối">Building the bridge with Crubit</span></h2></div>
+<div class="hd" id="dung-crubit-de-dung-cau-noi"><h2 class="m-vi" lang="vi">Dùng Crubit để dựng cầu nối</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Dùng Crubit để dựng cầu nối">Building the bridge with Crubit</span></h2></div>
 
 <p class="m-vi" lang="vi">Nếu viết tay giao diện C (<a href="https://github.com/califio/icu4x-crubit-demo/tree/main/manual" target="_blank" rel="noopener">ví dụ thủ công</a>), chỉ riêng ba hàm create/compare/destroy đã tốn rất nhiều mã bọc con trỏ, slice và quản lý vòng đời phía C++:</p>
-<p class="m-en" lang="en">Writing a C ABI bridge by hand (<a href="https://github.com/califio/icu4x-crubit-demo/tree/main/manual" target="_blank" rel="noopener">manual example</a>) already demands heavy pointer, slice, and C++ RAII boilerplate for just three functions:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Viết tay cầu nối C chỉ cho ba hàm create/compare/destroy đã tốn nhiều mã bọc con trỏ, slice và quản lý vòng đời phía C++:">Writing a C ABI bridge by hand (<a href="https://github.com/califio/icu4x-crubit-demo/tree/main/manual" target="_blank" rel="noopener">manual example</a>) already demands heavy pointer, slice, and C++ RAII boilerplate for just three functions:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Viết tay cầu nối C chỉ cho ba hàm create/compare/destroy đã tốn nhiều mã bọc con trỏ, slice và quản lý vòng đời phía C++:">Writing a C ABI bridge by hand (<a href="https://github.com/califio/icu4x-crubit-demo/tree/main/manual" target="_blank" rel="noopener">manual example</a>) already demands heavy pointer, slice, and C++ RAII boilerplate for just three functions:</span></p>
 
 <pre><code>typedef struct ManualCollatorHandle ManualCollatorHandle;
 
@@ -205,8 +191,7 @@ int32_t manual_collator_compare(
 void manual_collator_destroy(ManualCollatorHandle* collator);</code></pre>
 
 <p class="m-vi" lang="vi">Với Crubit, vì API gốc của ICU4X dùng alias trait <code>ZeroFrom</code> chưa được hỗ trợ, ta chỉ cần bọc một struct <code>Collator</code> mỏng phơi bày đúng hai thao tác cần dùng:</p>
-<p class="m-en" lang="en">With Crubit, because ICU4X's raw API uses an unsupported <code>ZeroFrom</code> trait alias, wrapping it in a tiny <code>Collator</code> struct exposing just the needed methods makes binding generation work cleanly:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Với Crubit, chỉ cần bọc ICU4X trong struct Collator mỏng phơi bày đúng hai hàm cần thiết là sinh được binding:">With Crubit, because ICU4X's raw API uses an unsupported <code>ZeroFrom</code> trait alias, wrapping it in a tiny <code>Collator</code> struct exposing just the needed methods makes binding generation work cleanly:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Với Crubit, chỉ cần bọc ICU4X trong struct Collator mỏng phơi bày đúng hai hàm cần thiết là sinh được binding:">With Crubit, because ICU4X's raw API uses an unsupported <code>ZeroFrom</code> trait alias, wrapping it in a tiny <code>Collator</code> struct exposing just the needed methods makes binding generation work cleanly:</span></p>
 
 <pre><code>pub struct Collator {
     inner: CollatorBorrowed&lt;&#x27;static&gt;,
@@ -230,8 +215,7 @@ impl Collator {
 }</code></pre>
 
 <p class="m-vi" lang="vi">Sau đó nối vào CMake qua <a href="https://github.com/corrosion-rs/corrosion" target="_blank" rel="noopener">Corrosion</a> bằng <code>corrosion_experimental_crubit()</code> và <code>corrosion_import_crate()</code> để sinh header C++ <code>collation.h</code> và build tự động:</p>
-<p class="m-en" lang="en">Next, hook it into CMake via <a href="https://github.com/corrosion-rs/corrosion" target="_blank" rel="noopener">Corrosion</a> using <code>corrosion_experimental_crubit()</code> and <code>corrosion_import_crate()</code> to generate <code>collation.h</code> and build automatically:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Sau đó nối vào CMake qua Corrosion để tự động sinh collation.h và build thư viện Rust:">Next, hook it into CMake via <a href="https://github.com/corrosion-rs/corrosion" target="_blank" rel="noopener">Corrosion</a> using <code>corrosion_experimental_crubit()</code> and <code>corrosion_import_crate()</code> to generate <code>collation.h</code> and build automatically:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Sau đó nối vào CMake qua Corrosion để tự động sinh collation.h và build thư viện Rust:">Next, hook it into CMake via <a href="https://github.com/corrosion-rs/corrosion" target="_blank" rel="noopener">Corrosion</a> using <code>corrosion_experimental_crubit()</code> and <code>corrosion_import_crate()</code> to generate <code>collation.h</code> and build automatically:</span></p>
 
 <pre><code>include(FetchContent)
 FetchContent_Declare(Crubit SOURCE_DIR &quot;${CRUBIT_SOURCE}&quot;)
@@ -258,8 +242,7 @@ add_executable(icu4x-demo main.cc contacts.cc)
 target_link_libraries(icu4x-demo PRIVATE collation)</code></pre>
 
 <p class="m-vi" lang="vi">Ứng dụng C++ chỉ việc gọi <code>collation::Collator::new_(locale)</code> và <code>collator.compare_utf8(...)</code> như một API C++ tự nhiên:</p>
-<p class="m-en" lang="en">The C++ app then calls <code>collation::Collator::new_(locale)</code> and <code>collator.compare_utf8(...)</code> naturally:</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Phía C++ chỉ việc gọi trực tiếp collation::Collator::new_ và compare_utf8:">The C++ app then calls <code>collation::Collator::new_(locale)</code> and <code>collator.compare_utf8(...)</code> naturally:</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Phía C++ chỉ việc gọi trực tiếp collation::Collator::new_ và compare_utf8:">The C++ app then calls <code>collation::Collator::new_(locale)</code> and <code>collator.compare_utf8(...)</code> naturally:</span></p>
 
 <pre><code>#include &quot;collation.h&quot;
 #include &quot;contacts.h&quot;
@@ -294,35 +277,30 @@ int main(int argc, char** argv) {
     }
 }</code></pre>
 
-<div class="hd" id="hieu-ranh-gioi-an-toan"><h2 class="m-vi" lang="vi">Hiểu ranh giới an toàn</h2><h2 class="m-en" lang="en">Understanding the safety boundary</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Hiểu ranh giới an toàn">Understanding the safety boundary</span></h2></div>
+<div class="hd" id="hieu-ranh-gioi-an-toan"><h2 class="m-vi" lang="vi">Hiểu ranh giới an toàn</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Hiểu ranh giới an toàn">Understanding the safety boundary</span></h2></div>
 
 <p class="m-vi" lang="vi">Mã cầu nối do Crubit sinh ra vẫn dùng Rust <code>unsafe</code> ở ranh giới, nên C++ vẫn phải giữ vùng nhớ mượn hợp lệ khi Rust dùng; bản thân mã hỗ trợ của Crubit (như giao diện vector) cũng từng có lỗi OOB/UAF nên vẫn cần review và test kỹ.</p>
-<p class="m-en" lang="en">Generated Crubit glue uses Rust <code>unsafe</code> at the boundary, meaning C++ must still uphold lifetime invariants—and Crubit's own support code has had vector OOB/UAF bugs, so generated bindings still need review and testing.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Cầu nối Crubit vẫn dùng unsafe ở ranh giới và chính mã hỗ trợ của nó từng có lỗi OOB/UAF, nên binding sinh ra vẫn phải được review và test kỹ.">Generated Crubit glue uses Rust <code>unsafe</code> at the boundary, meaning C++ must still uphold lifetime invariants—and Crubit's own support code has had vector OOB/UAF bugs, so generated bindings still need review and testing.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Cầu nối Crubit vẫn dùng unsafe ở ranh giới và chính mã hỗ trợ của nó từng có lỗi OOB/UAF, nên binding sinh ra vẫn phải được review và test kỹ.">Generated Crubit glue uses Rust <code>unsafe</code> at the boundary, meaning C++ must still uphold lifetime invariants—and Crubit's own support code has had vector OOB/UAF bugs, so generated bindings still need review and testing.</span></p>
 
 <p class="m-vi" lang="vi">Dù vậy, thay thế mã ICU4C dễ lỗi bằng API Rust nhỏ không chứa <code>unsafe</code> và không giữ tham chiếu sau khi trả về vẫn mang lại lợi ích bảo mật rõ rệt (hoặc dùng C FFI sẵn có như <a href="https://github.com/dropbox/rust-brotli/#using-the-c-interface" target="_blank" rel="noopener">rust-brotli</a> khi muốn thay drop-in).</p>
-<p class="m-en" lang="en">Still, swapping vulnerable ICU4C code for a small <code>unsafe</code>-free Rust API that retains no input references yields clear security wins (and drop-in C FFIs like <a href="https://github.com/dropbox/rust-brotli/#using-the-c-interface" target="_blank" rel="noopener">rust-brotli</a> can reduce integration work even further).</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Tuy nhiên thay phần C++ rủi ro cao bằng API Rust nhỏ không unsafe vẫn tăng an toàn rõ rệt (hoặc dùng C FFI drop-in như rust-brotli).">Still, swapping vulnerable ICU4C code for a small <code>unsafe</code>-free Rust API that retains no input references yields clear security wins (and drop-in C FFIs like <a href="https://github.com/dropbox/rust-brotli/#using-the-c-interface" target="_blank" rel="noopener">rust-brotli</a> can reduce integration work even further).</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Tuy nhiên thay phần C++ rủi ro cao bằng API Rust nhỏ không unsafe vẫn tăng an toàn rõ rệt (hoặc dùng C FFI drop-in như rust-brotli).">Still, swapping vulnerable ICU4C code for a small <code>unsafe</code>-free Rust API that retains no input references yields clear security wins (and drop-in C FFIs like <a href="https://github.com/dropbox/rust-brotli/#using-the-c-interface" target="_blank" rel="noopener">rust-brotli</a> can reduce integration work even further).</span></p>
 
-<div class="hd" id="chi-phi-hieu-nang"><h2 class="m-vi" lang="vi">Chi phí hiệu năng</h2><h2 class="m-en" lang="en">Performance cost</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Chi phí hiệu năng">Performance cost</span></h2></div>
+<div class="hd" id="chi-phi-hieu-nang"><h2 class="m-vi" lang="vi">Chi phí hiệu năng</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Chi phí hiệu năng">Performance cost</span></h2></div>
 
 <p class="m-vi" lang="vi">Khi đo so sánh gọi trực tiếp từ Rust với gọi từ C++ qua Crubit trên cùng adapter ICU4X, <a href="https://github.com/califio/icu4x-crubit-demo/blob/main/benchmark/README.md" target="_blank" rel="noopener">đường Crubit chỉ chậm hơn khoảng 1,0–2,4% (thêm 0,5–1,3 ns mỗi lần so sánh)</a> — mức đánh đổi rất nhỏ cho lợi ích an toàn bộ nhớ.</p>
-<p class="m-en" lang="en">Comparing direct Rust calls against C++-through-Crubit on the same ICU4X adapter, <a href="https://github.com/califio/icu4x-crubit-demo/blob/main/benchmark/README.md" target="_blank" rel="noopener">Crubit adds only ~1.0–2.4% overhead (0.5–1.3 ns per comparison)</a>—a modest trade-off for memory safety.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Đo benchmark cho thấy gọi qua Crubit chỉ chậm hơn Rust trực tiếp khoảng 1,0–2,4% (0,5–1,3 ns mỗi lần so sánh) — chi phí rất nhỏ để đổi lấy an toàn.">Comparing direct Rust calls against C++-through-Crubit on the same ICU4X adapter, <a href="https://github.com/califio/icu4x-crubit-demo/blob/main/benchmark/README.md" target="_blank" rel="noopener">Crubit adds only ~1.0–2.4% overhead (0.5–1.3 ns per comparison)</a>—a modest trade-off for memory safety.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Đo benchmark cho thấy gọi qua Crubit chỉ chậm hơn Rust trực tiếp khoảng 1,0–2,4% (0,5–1,3 ns mỗi lần so sánh) — chi phí rất nhỏ để đổi lấy an toàn.">Comparing direct Rust calls against C++-through-Crubit on the same ICU4X adapter, <a href="https://github.com/califio/icu4x-crubit-demo/blob/main/benchmark/README.md" target="_blank" rel="noopener">Crubit adds only ~1.0–2.4% overhead (0.5–1.3 ns per comparison)</a>—a modest trade-off for memory safety.</span></p>
 
-<div class="hd" id="ket-luan"><h2 class="m-vi" lang="vi">Kết luận</h2><h2 class="m-en" lang="en">Conclusion</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Kết luận">Conclusion</span></h2></div>
+<div class="hd" id="ket-luan"><h2 class="m-vi" lang="vi">Kết luận</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Kết luận">Conclusion</span></h2></div>
 
 <p class="m-vi" lang="vi">Làm ứng dụng C++ an toàn hơn không đòi hỏi viết lại toàn bộ sang Rust: thay thế từng thành phần dễ tổn thương qua các công cụ như Crubit giúp hưởng lợi từ hệ thống kiểu và ownership của Rust với chi phí hiệu năng rất nhỏ, như một lớp trong chiến lược phòng thủ nhiều tầng.</p>
-<p class="m-en" lang="en">Making a C++ app safer does not require a full Rust rewrite: incrementally replacing vulnerable components via tools like Crubit brings Rust's type system and ownership guarantees at minimal overhead as part of defense-in-depth.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Không cần viết lại toàn bộ C++: thay dần các phần dễ tổn thương bằng Rust qua Crubit giúp tăng phòng thủ với chi phí hiệu năng nhỏ.">Making a C++ app safer does not require a full Rust rewrite: incrementally replacing vulnerable components via tools like Crubit brings Rust's type system and ownership guarantees at minimal overhead as part of defense-in-depth.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Không cần viết lại toàn bộ C++: thay dần các phần dễ tổn thương bằng Rust qua Crubit giúp tăng phòng thủ với chi phí hiệu năng nhỏ.">Making a C++ app safer does not require a full Rust rewrite: incrementally replacing vulnerable components via tools like Crubit brings Rust's type system and ownership guarantees at minimal overhead as part of defense-in-depth.</span></p>
 
-<div class="hd" id="phu-luc"><h2 class="m-vi" lang="vi">Phụ lục</h2><h2 class="m-en" lang="en">Appendix</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Phụ lục">Appendix</span></h2></div>
+<div class="hd" id="phu-luc"><h2 class="m-vi" lang="vi">Phụ lục</h2><h2 class="m-en-chunk" lang="en"><span class="ph" data-vi="Phụ lục">Appendix</span></h2></div>
 
-<div class="hd" id="explanation-of-cve-2021-30535"><h3 class="m-vi" lang="vi">Giải thích CVE-2021-30535</h3><h3 class="m-en" lang="en">Explaining CVE-2021-30535</h3><h3 class="m-chunk" lang="en"><span class="ph" data-vi="Giải thích CVE-2021-30535">Explaining CVE-2021-30535</span></h3></div>
+<div class="hd" id="explanation-of-cve-2021-30535"><h3 class="m-vi" lang="vi">Giải thích CVE-2021-30535</h3><h3 class="m-en-chunk" lang="en"><span class="ph" data-vi="Giải thích CVE-2021-30535">Explaining CVE-2021-30535</span></h3></div>
 
 <p class="m-vi" lang="vi">Trong ICU4C cũ, khi không có keyword, hai con trỏ <code>fullName</code> và <code>baseName</code> trỏ chung một heap buffer (Hình 1). Khi <code>Locale::setKeywordValue()</code> thêm keyword dài hơn khiến buffer bị cấp phát lại, <a href="https://github.com/unicode-org/icu/blob/5f681ecbc75898a6484217b322f3883b6d1b2049/icu4c/source/common/locid.cpp#L1350-L1371" target="_blank" rel="noopener">dòng 1360 giải phóng buffer cũ và dòng 1362 chỉ cập nhật <code>fullName</code></a>, bỏ lại <code>baseName</code> trỏ vào vùng nhớ đã giải phóng (Hình 2) — gây đọc use-after-free và double-free lúc hủy.</p>
-<p class="m-en" lang="en">In vulnerable ICU4C, <code>fullName</code> and <code>baseName</code> share one heap buffer when no keywords exist (Fig. 1). When <code>Locale::setKeywordValue()</code> reallocates for a longer keyword, <a href="https://github.com/unicode-org/icu/blob/5f681ecbc75898a6484217b322f3883b6d1b2049/icu4c/source/common/locid.cpp#L1350-L1371" target="_blank" rel="noopener">line 1360 frees the old buffer and line 1362 updates only <code>fullName</code></a>, leaving <code>baseName</code> dangling (Fig. 2) and causing UAF/double-free on copy or destruction.</p>
-<p class="m-chunk" lang="en"><span class="ph" data-vi="Trong ICU4C cũ, fullName và baseName dùng chung buffer; khi tái cấp phát để thêm keyword dài, chỉ fullName được cập nhật còn baseName thành dangling pointer gây UAF và double-free.">In vulnerable ICU4C, <code>fullName</code> and <code>baseName</code> share one heap buffer when no keywords exist (Fig. 1). When <code>Locale::setKeywordValue()</code> reallocates for a longer keyword, <a href="https://github.com/unicode-org/icu/blob/5f681ecbc75898a6484217b322f3883b6d1b2049/icu4c/source/common/locid.cpp#L1350-L1371" target="_blank" rel="noopener">line 1360 frees the old buffer and line 1362 updates only <code>fullName</code></a>, leaving <code>baseName</code> dangling (Fig. 2) and causing UAF/double-free on copy or destruction.</span></p>
+<p class="m-en-chunk" lang="en"><span class="ph" data-vi="Trong ICU4C cũ, fullName và baseName dùng chung buffer; khi tái cấp phát để thêm keyword dài, chỉ fullName được cập nhật còn baseName thành dangling pointer gây UAF và double-free.">In vulnerable ICU4C, <code>fullName</code> and <code>baseName</code> share one heap buffer when no keywords exist (Fig. 1). When <code>Locale::setKeywordValue()</code> reallocates for a longer keyword, <a href="https://github.com/unicode-org/icu/blob/5f681ecbc75898a6484217b322f3883b6d1b2049/icu4c/source/common/locid.cpp#L1350-L1371" target="_blank" rel="noopener">line 1360 frees the old buffer and line 1362 updates only <code>fullName</code></a>, leaving <code>baseName</code> dangling (Fig. 2) and causing UAF/double-free on copy or destruction.</span></p>
 
 <img src="img/p2.webp" alt="The Locale fullName and baseName pointers share the same heap buffer." loading="lazy" width="1400" height="700" decoding="async">
 <p class="cap">Hai con trỏ chuỗi chia sẻ cùng một heap buffer</p>
