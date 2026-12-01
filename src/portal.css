@@ -289,7 +289,7 @@ html:not([data-layout="portal"]) .pg-chinh .card{overflow-x:auto}
 .blog-toc ol{margin:0;padding-left:1.2em;font-size:14px}
 .blog-toc li{margin:3px 0}
 .blog-list{list-style:none;margin:0;padding:0}
-.blog-list li{background:var(--color-panel,#f1f5ff);border:1px solid var(--color-bd2,#cedaf3);border-radius:10px;padding:16px 18px;margin:0 0 14px}
+.blog-list li{background:var(--color-panel,#f1f5ff);border:1px solid var(--color-bd2,#cedaf3);border-radius:10px;padding:16px 18px;margin:0 0 14px;content-visibility:auto;contain-intrinsic-size:auto 130px}
 .blog-list h2{margin:0 0 6px;font-size:1.2rem;border:0;padding:0}
 .blog-list .d{font-size:13px;color:var(--color-muted,#666);margin:0 0 8px}
 .blog-list p{margin:0;font-size:15px;line-height:1.55}

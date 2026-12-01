@@ -31,7 +31,7 @@ header.bh a{color:#fde68a}
 .blog-toc h2{font-size:14px;margin:0 0 8px;border:0;padding:0;color:#0f3d75}
 .blog-toc ol{margin:0 0 0 1.2em;padding:0;font-size:14px;line-height:1.6}
 .blog-list{list-style:none;margin:0;padding:0}
-.blog-list li{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:16px 18px;margin:0 0 14px;box-shadow:0 2px 8px #0001}
+.blog-list li{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:16px 18px;margin:0 0 14px;box-shadow:0 2px 8px #0001;content-visibility:auto;contain-intrinsic-size:auto 130px}
 .blog-list h2{margin:0 0 6px;font-size:1.2rem;border:0}
 .blog-list .d{font-size:13px;color:#64748b;margin:0 0 8px}
 .blog-tldr{background:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #2563eb;padding:14px 16px;margin:0 0 1.4em;border-radius:8px}

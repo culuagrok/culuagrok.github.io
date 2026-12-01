@@ -1,5 +1,7 @@
 /* Shared styles for 3-mode blog articles (vi / en / chunk), hover tooltips, and mode FAB. */
 .blog-prose figure{margin:1.2em 0}
+.blog-prose figure:has(img[loading="lazy"]){content-visibility:auto;contain-intrinsic-size:auto 280px}
+.blog-insight,.blog-mindmap{content-visibility:auto;contain-intrinsic-size:auto 320px}
 .blog-prose figure img{margin:0 auto .5em}
 .blog-prose table{border-collapse:collapse}
 .credits{font-size:13px;color:#64748b;margin:1.6em 0 0;padding-top:12px;border-top:1px solid #e2e8f0}
@@ -49,4 +51,4 @@ body:has(.mode-fab){padding-bottom:170px}
   .mode-fab button{width:42px;height:42px;box-shadow:none}
 }
 @media(prefers-reduced-motion:reduce){.mode-fab button,.ph{transition:none}}
-@media print{.mode-fab,#ph-tip,.ph-bar{display:none!important}.m-vi,.m-en,.m-chunk,.m-en-chunk,li>.m-vi,li>.m-en,li>.m-chunk,li>.m-en-chunk,summary>.m-vi,summary>.m-en,summary>.m-chunk,summary>.m-en-chunk{display:block!important}body{padding-bottom:0}}
+@media print{.mode-fab,#ph-tip,.ph-bar{display:none!important}.blog-prose figure,.blog-insight,.blog-mindmap{content-visibility:visible!important}.m-vi,.m-en,.m-chunk,.m-en-chunk,li>.m-vi,li>.m-en,li>.m-chunk,li>.m-en-chunk,summary>.m-vi,summary>.m-en,summary>.m-chunk,summary>.m-en-chunk{display:block!important}body{padding-bottom:0}}
