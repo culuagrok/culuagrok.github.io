@@ -149,7 +149,7 @@ Thẻ: rust · memory-safety</p>
 <li><a href="#ket-luan">Kết luận</a></li>
 <li><a href="#explanation-of-cve-2021-30535">Phụ lục: Giải thích CVE-2021-30535</a></li>
 </ol></nav>
-<img src="img/poster.jpeg" alt="Rust in Peace: orange Rust crabs in a moonlit Halloween landscape." loading="lazy">
+<img src="img/poster.jpeg" alt="Rust in Peace: orange Rust crabs in a moonlit Halloween landscape." width="1024" height="1536" fetchpriority="high">
 
 <p class="blog-note" id="how-to"><strong>Ba chế độ đọc:</strong> dùng 3 nút tròn ở góc dưới bên phải để chuyển nhanh (trên điện thoại, ba nút nằm thành một thanh ở cuối màn hình để không đè chữ bên phải). <strong>VI</strong> — bản dịch tiếng Việt đầy đủ, theo từng đoạn. <strong>EN</strong> — bản gốc tiếng Anh, không tách cụm. <strong>Cụm</strong> (mặc định, biểu tượng A gạch dưới) — tiếng Anh tách thành các cụm theo mệnh đề; <strong>rê chuột hoặc chạm vào một cụm để xem nghĩa tiếng Việt</strong>. Chạm lần nữa hoặc chạm ra ngoài để đóng; với cụm chứa liên kết, trên điện thoại chạm lần đầu để xem nghĩa, chạm lần hai để mở liên kết. Chế độ được ghi nhớ trên máy này; có thể mở thẳng bằng <code>?mode=vi</code>, <code>?mode=en</code> hoặc <code>?mode=chunk</code>.</p>
 <div class="ph-bar"><label><input type="checkbox" id="ph-hints" checked> Gạch chân nhẹ các cụm (bỏ chọn để đọc sạch hơn)</label><span>· 46 cụm · 40 đoạn &amp; mục</span></div>
@@ -224,7 +224,7 @@ int main(void) {
 <p class="m-en" lang="en">The C++ compiler checks the signature from <code>binding.h</code>, and the linker combines the C++ object file with the compiled Rust library into one executable.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Trình biên dịch C++ kiểm tra chữ ký qua binding.h rồi linker ghép object C++ và thư viện Rust thành file chạy.">The C++ compiler checks the signature from <code>binding.h</code>, and the linker combines the C++ object file with the compiled Rust library into one executable.</span></p>
 
-<img src="img/p1.png" alt="Rust and C++ compilation pipelines meet at the linker to produce an executable." loading="lazy">
+<img src="img/p1.png" alt="Rust and C++ compilation pipelines meet at the linker to produce an executable." loading="lazy" width="1536" height="1024" decoding="async">
 
 <div class="hd" id="vi-du-voi-icu4c"><h2 class="m-vi" lang="vi">Ví dụ với ICU4C</h2><h2 class="m-en" lang="en">Example with ICU4C</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Ví dụ với ICU4C">Example with ICU4C</span></h2></div>
 
@@ -402,9 +402,9 @@ int main(int argc, char** argv) {
 <p class="m-en" lang="en">In vulnerable ICU4C, <code>fullName</code> and <code>baseName</code> share one heap buffer when no keywords exist (Fig. 1). When <code>Locale::setKeywordValue()</code> reallocates for a longer keyword, <a href="https://github.com/unicode-org/icu/blob/5f681ecbc75898a6484217b322f3883b6d1b2049/icu4c/source/common/locid.cpp#L1350-L1371" target="_blank" rel="noopener">line 1360 frees the old buffer and line 1362 updates only <code>fullName</code></a>, leaving <code>baseName</code> dangling (Fig. 2) and causing UAF/double-free on copy or destruction.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Trong ICU4C cũ, fullName và baseName dùng chung buffer; khi tái cấp phát để thêm keyword dài, chỉ fullName được cập nhật còn baseName thành dangling pointer gây UAF và double-free.">In vulnerable ICU4C, <code>fullName</code> and <code>baseName</code> share one heap buffer when no keywords exist (Fig. 1). When <code>Locale::setKeywordValue()</code> reallocates for a longer keyword, <a href="https://github.com/unicode-org/icu/blob/5f681ecbc75898a6484217b322f3883b6d1b2049/icu4c/source/common/locid.cpp#L1350-L1371" target="_blank" rel="noopener">line 1360 frees the old buffer and line 1362 updates only <code>fullName</code></a>, leaving <code>baseName</code> dangling (Fig. 2) and causing UAF/double-free on copy or destruction.</span></p>
 
-<img src="img/p2.png" alt="The Locale fullName and baseName pointers share the same heap buffer." loading="lazy">
+<img src="img/p2.png" alt="The Locale fullName and baseName pointers share the same heap buffer." loading="lazy" width="1774" height="887" decoding="async">
 <p class="cap">Hai con trỏ chuỗi chia sẻ cùng một heap buffer</p>
-<img src="img/p3.png" alt="After reallocation, fullName points to a new buffer while baseName points to freed memory." loading="lazy">
+<img src="img/p3.png" alt="After reallocation, fullName points to a new buffer while baseName points to freed memory." loading="lazy" width="1774" height="887" decoding="async">
 <p class="cap">Con trỏ baseName bị dangling sau khi tái cấp phát</p>
 
 </div>
