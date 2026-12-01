@@ -461,59 +461,13 @@ mindmap
 </div>
 <footer class="yj yj-page yj-foot"><nav><a href="../../index.html">Trang chủ</a><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc làm chính</a><a href="../../viec-lam-phu.html">Việc làm phụ</a><a href="../index.html">Blog</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM · Giao diện lấy cảm hứng từ Yahoo! JAPAN, không liên kết với Yahoo! JAPAN hay LY Corporation.</p></footer>
 <script type="module" src="../assets/mindmap.js"></script>
-<script src="../../theme.js"></script>
+<script defer src="../../theme.js"></script>
 <div id="ph-tip" role="tooltip"></div>
 <nav class="mode-fab" aria-label="Chế độ đọc">
 <button type="button" data-mode="vi" title="Toàn bộ tiếng Việt" aria-label="Chế độ toàn bộ tiếng Việt">VI</button>
 <button type="button" data-mode="en" title="Bản gốc tiếng Anh" aria-label="Chế độ bản gốc tiếng Anh">EN</button>
 <button type="button" data-mode="chunk" title="Tiếng Anh tách cụm, rê chuột hoặc chạm để xem nghĩa" aria-label="Chế độ tiếng Anh tách cụm, rê chuột hoặc chạm để xem nghĩa"><span class="fab-aa">Aa</span></button>
 </nav>
-<script>
-(function(){
-  var d=document,root=d.documentElement,tip=d.getElementById("ph-tip"),cur=null,lastType="mouse";
-  var VALID={vi:1,en:1,chunk:1};
-  function current(){ return root.getAttribute('data-art-mode')||'chunk'; }
-  function apply(m, updateUrl){
-    if(!VALID[m]) m='chunk';
-    root.setAttribute('data-art-mode', m);
-    d.querySelectorAll('.mode-fab [data-mode]').forEach(function(btn){
-      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-mode')===m));
-    });
-    try{ localStorage.setItem('blog-art-mode', m); }catch(e){}
-    if(updateUrl){
-      try{
-        var url=new URL(location.href);
-        url.searchParams.set('mode', m);
-        history.replaceState(null,'',url);
-      }catch(e){}
-    }
-    hide();
-  }
-  d.querySelectorAll('.mode-fab [data-mode]').forEach(function(btn){
-    btn.addEventListener('click', function(){ apply(btn.getAttribute('data-mode'), true); });
-  });
-  apply(current(), false);
-
-  function rectFor(el,x,y){var rs=el.getClientRects(),i;if(x==null)return rs[0]||el.getBoundingClientRect();for(i=0;i<rs.length;i++){if(y>=rs[i].top-3&&y<=rs[i].bottom+3)return rs[i];}return rs[0]||el.getBoundingClientRect();}
-  function place(el,x,y){var r=rectFor(el,x,y),vw=root.clientWidth,tw,th,px,py;tip.style.left="0px";tip.style.top="0px";tw=tip.offsetWidth;th=tip.offsetHeight;
-    px=r.left+r.width/2-tw/2;px=Math.max(8,Math.min(px,vw-tw-8));py=r.top-th-8;if(py<8)py=r.bottom+8;tip.style.left=px+"px";tip.style.top=py+"px";}
-  function show(el,x,y){if(cur&&cur!==el)cur.classList.remove("on");cur=el;tip.textContent=el.getAttribute("data-vi");tip.style.display="block";el.classList.add("on");place(el,x,y);}
-  function hide(){if(cur){cur.classList.remove("on");cur=null;}tip.style.display="none";}
-  d.addEventListener("pointerdown",function(e){lastType=e.pointerType||"mouse";},true);
-  d.addEventListener("pointerover",function(e){if(current()!=='chunk')return;if(e.pointerType&&e.pointerType!=="mouse")return;var el=e.target.closest&&e.target.closest(".ph");if(el)show(el,e.clientX,e.clientY);});
-  d.addEventListener("pointermove",function(e){if(current()!=='chunk')return;if(e.pointerType&&e.pointerType!=="mouse")return;var el=e.target.closest&&e.target.closest(".ph");if(el&&el===cur)place(el,e.clientX,e.clientY);});
-  d.addEventListener("pointerout",function(e){if(e.pointerType&&e.pointerType!=="mouse")return;var el=e.target.closest&&e.target.closest(".ph");if(el&&!(e.relatedTarget&&el.contains(e.relatedTarget)))hide();});
-  d.addEventListener("click",function(e){if(e.target.closest&&e.target.closest('.mode-fab'))return;
-    if(current()!=='chunk')return;
-    if(lastType==="mouse")return;var el=e.target.closest&&e.target.closest(".ph");
-    if(!el){hide();return;}
-    if(cur===el){hide();return;}
-    show(el,e.clientX,e.clientY);if(e.target.closest("a"))e.preventDefault();});
-  window.addEventListener("scroll",function(){if(lastType!=="mouse")hide();else if(cur)hide();},{passive:true});
-  d.addEventListener("keydown",function(e){if(e.key==="Escape")hide();});
-  var cb=d.getElementById("ph-hints"),art=d.querySelector(".art-modes");
-  if(cb&&art)cb.addEventListener("change",function(){art.classList.toggle("hints-off",!cb.checked);});
-})();
-</script>
+<script defer src="../assets/article-modes.js"></script>
 </body>
 </html>
