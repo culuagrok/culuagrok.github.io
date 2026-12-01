@@ -2,38 +2,124 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tin ngắn</title>
-<meta name="description" content="Tin ngắn từ VnExpress, X và các nguồn khác.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tin Đơ</title>
+<meta name="description" content="Tin Đơ từ VnExpress, X và các nguồn khác. Quẹt phải để lưu, quẹt trái để bỏ qua.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../assets/tailwind.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(light|dark|paper|slate)$/.test(t||""))t=/^(steam|dracula|catppuccin)$/.test(t||"")?"dark":"light";d.setAttribute("data-theme",t);if(t!=="light"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}})()</script>
+<style>
+html,body{height:100%}
+body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:column}
+.pg-news .site-main{flex:1;display:flex;flex-direction:column;min-height:0;max-width:680px;padding:20px 16px 8px}
+.news-app{flex:1;display:flex;flex-direction:column;min-height:0;width:100%}
+.news-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0 0 12px}
+.news-head h1{margin:0;font-size:1.5rem;font-weight:750;letter-spacing:-.025em;color:var(--color-fg)}
+.news-head p{margin:0;color:var(--color-muted);font-size:13.5px}
+.news-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 10px}
+.news-chips{display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0}
+.news-chips button{font:500 13px/1 var(--font-portal);cursor:pointer;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg2);border-radius:999px;padding:7px 13px;transition:all .15s}
+.news-chips button[aria-pressed="true"]{background:var(--color-fg);border-color:var(--color-fg);color:var(--color-bg);font-weight:600}
+.news-progress{font-variant-numeric:tabular-nums;font-weight:650;font-size:13.5px;color:var(--color-muted);white-space:nowrap}
+.news-saved-link{font-size:13px;font-weight:600;margin-left:auto;white-space:nowrap;color:var(--color-accent)}
+
+.news-stage{flex:1;display:flex;flex-direction:column;min-height:0;position:relative}
+.news-stack{position:relative;flex:1;width:100%;max-width:28rem;min-height:300px;margin:0 auto;touch-action:none;user-select:none}
+.swipe-card{position:absolute;inset:0;display:flex;flex-direction:column;background:var(--color-surface);color:var(--color-fg);border:1px solid var(--color-bd);border-radius:20px;padding:22px 22px 18px;box-shadow:var(--shadow-card-hover);box-sizing:border-box;overflow:hidden;will-change:transform}
+.swipe-card.is-top{z-index:3;cursor:grab;touch-action:none}
+.swipe-card.is-top:active{cursor:grabbing}
+.swipe-card.is-peek1{z-index:2;transform:translateY(12px) scale(.96);pointer-events:none}
+.swipe-card.is-peek2{z-index:1;transform:translateY(22px) scale(.92);pointer-events:none;opacity:.92}
+.swipe-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.news-src{display:inline-block;border-radius:999px;padding:3px 9px;font-weight:700;font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.news-src[data-source="vnexpress"]{background:#9f224e;color:#fff}
+.news-src[data-source="x"]{background:#18181b;color:#fff}
+.swipe-time{font-size:12.5px;color:var(--color-muted)}
+.swipe-title{margin:0 0 10px;font-size:clamp(1.2rem,4.4vw,1.65rem);line-height:1.28;font-weight:750;letter-spacing:-.022em;color:var(--color-fg)}
+.swipe-title a{color:inherit;text-decoration:none}
+.swipe-title a:hover{text-decoration:underline}
+.swipe-sum{margin:0;flex:1;min-height:0;font-size:15.5px;line-height:1.62;color:var(--color-fg2);overflow:hidden}
+.swipe-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.swipe-tags span{font-size:11.5px;border:1px solid var(--color-bd);background:var(--color-panel2);border-radius:999px;padding:3px 9px;color:var(--color-muted)}
+.swipe-open{display:inline-flex;align-items:center;gap:4px;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--color-accent)}
+.stamp{position:absolute;top:18px;padding:6px 10px;border:3px solid;border-radius:8px;font-weight:900;font-size:22px;letter-spacing:.08em;pointer-events:none;opacity:0;line-height:1}
+.stamp-like{left:16px;color:#16a34a;border-color:#16a34a;transform:rotate(-18deg)}
+.stamp-nope{right:16px;color:#e11d48;border-color:#e11d48;transform:rotate(18deg)}
+
+.news-actions{display:flex;justify-content:center;align-items:center;gap:14px;padding:16px 8px calc(14px + env(safe-area-inset-bottom,0px));flex-shrink:0}
+.news-actions button{width:50px;height:50px;border-radius:50%;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg);font-size:21px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:var(--shadow-card);line-height:1;transition:transform .12s,border-color .15s}
+.news-actions button:hover:not(:disabled){transform:translateY(-2px);border-color:var(--color-input-bd)}
+.news-actions button:disabled{opacity:.35;cursor:default;box-shadow:none}
+.news-actions .act-skip{color:#e11d48;border-color:color-mix(in srgb,#e11d48 35%,var(--color-bd));width:58px;height:58px}
+.news-actions .act-like{color:#16a34a;border-color:color-mix(in srgb,#16a34a 35%,var(--color-bd));width:58px;height:58px;font-size:23px}
+.news-actions .act-undo{font-size:19px}
+.news-actions .act-open{font-size:18px;font-weight:700}
+
+.news-hint{text-align:center;font-size:12.5px;color:var(--color-muted);margin:0 0 10px}
+
+.news-empty,.news-end,.news-saved{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 16px;gap:8px}
+.news-empty h2,.news-end h2,.news-saved h2{margin:0;font-size:1.3rem;color:var(--color-fg)}
+.news-empty p,.news-end p{margin:0 0 8px;color:var(--color-muted);line-height:1.55;max-width:28rem}
+.news-end-actions,.news-saved-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.news-end-actions button,.news-end-actions a,.news-saved-bar button,.unsave-btn{
+  font:600 13.5px/1 var(--font-portal);cursor:pointer;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg);border-radius:999px;padding:9px 15px;text-decoration:none
+}
+.news-end-actions button:hover,.news-end-actions a:hover,.news-saved-bar button:hover,.unsave-btn:hover{border-color:var(--color-accent);color:var(--color-accent)}
+.news-saved{justify-content:flex-start;align-items:stretch;text-align:left;overflow:auto;padding:8px 0 20px}
+.news-saved h2{text-align:left}
+.saved-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.saved-item{border:1px solid var(--color-bd);border-radius:14px;padding:14px 16px;background:var(--color-surface)}
+.saved-item h3{margin:0 0 6px;font-size:1rem;line-height:1.38}
+.saved-item h3 a{color:var(--color-fg);text-decoration:none}
+.saved-item h3 a:hover{color:var(--color-accent)}
+.saved-item p{margin:0 0 8px;font-size:13.5px;line-height:1.55;color:var(--color-fg2)}
+.saved-item .saved-foot{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--color-muted)}
+
+@media (max-width:700px){
+  .pg-news .site-foot{display:none}
+  .pg-news .site-main{padding:12px 12px 4px}
+  .news-head{margin:0 0 6px}
+  .news-head p{display:none}
+  .news-head h1{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .swipe-card{transition:none!important}
+}
+</style>
 </head>
 <body class="pg-news">
-<header class="site-nav"><div class="site-nav-in"><a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true"></span><span>Việc làm · Blog</span></a><nav class="site-links" aria-label="Điều hướng chính"><a href="../index.html">Trang chủ</a><a href="../viec-moi.html">Việc mới</a><a href="../viec-lam-chinh.html">Việc chính</a><a href="../viec-lam-phu.html">Việc phụ</a><a href="../blogs/">Blog</a><a href="index.html" class="on" aria-current="page">Tin ngắn</a></nav><div class="site-actions"><button type="button" class="nav-icon-btn" data-theme-quick aria-label="Đổi sáng/tối"></button><button type="button" class="nav-theme-btn" data-theme-open><span class="nav-theme-label">Giao diện</span><kbd data-kbd>Ctrl+K</kbd></button></div></div></header>
-<main class="site-main news-app">
-  <header class="page-hero">
-    <h1>Tin ngắn</h1>
-    <p>Tin mới gom về một chỗ. Bấm tiêu đề hoặc “Đọc gốc” để mở bài gốc.</p>
-  </header>
-  <div class="news-toolbar">
-    <div class="news-search">
-      <input id="news-q" type="search" placeholder="Tìm theo tiêu đề, tóm tắt, thẻ…" aria-label="Tìm tin ngắn" autocomplete="off">
-    </div>
+<header class="site-nav"><div class="site-nav-in"><a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true"></span><span>Việc làm · Blog</span></a><nav class="site-links" aria-label="Điều hướng chính"><a href="../index.html">Trang chủ</a><a href="../viec-moi.html">Việc mới</a><a href="../viec-lam-chinh.html">Việc chính</a><a href="../viec-lam-phu.html">Việc phụ</a><a href="../blogs/">Blog</a><a href="index.html" class="on" aria-current="page">Tin Đơ</a></nav><div class="site-actions"><button type="button" class="nav-icon-btn" data-theme-quick aria-label="Đổi sáng/tối"></button><button type="button" class="nav-theme-btn" data-theme-open><span class="nav-theme-label">Giao diện</span><kbd data-kbd>Ctrl+K</kbd></button></div></div></header>
+<div class="site-main">
+<main class="news-app">
+  <div class="news-head">
+    <h1>Tin Đơ</h1>
+    <p>Quẹt phải để lưu · Quẹt trái để bỏ qua</p>
   </div>
-  <div class="news-chips" id="news-chips" role="group" aria-label="Lọc theo nguồn"></div>
-  <p class="news-meta" id="news-status" aria-live="polite">Đang tải…</p>
-  <div id="news-root"></div>
+  <div class="news-toolbar">
+    <div class="news-chips" id="news-chips" role="group" aria-label="Lọc theo nguồn"></div>
+    <div class="news-progress" id="news-progress" aria-live="polite"></div>
+    <a class="news-saved-link" href="#saved" id="news-saved-link">Đã lưu</a>
+  </div>
+  <p class="news-hint" id="news-hint">Quẹt phải để lưu · Quẹt trái để bỏ qua</p>
+  <div class="news-stage" id="news-stage"></div>
+  <div class="news-actions" id="news-actions" hidden>
+    <button type="button" class="act-skip" data-act="skip" aria-label="Bỏ qua" title="Bỏ qua (←)">✕</button>
+    <button type="button" class="act-undo" data-act="undo" aria-label="Hoàn tác" title="Hoàn tác (Backspace)">↶</button>
+    <button type="button" class="act-open" data-act="open" aria-label="Mở bài gốc" title="Mở bài gốc (Enter)">↗</button>
+    <button type="button" class="act-like" data-act="like" aria-label="Lưu tin" title="Lưu (→)">♥</button>
+  </div>
 </main>
-<footer class="site-foot"><div class="site-foot-in"><nav aria-label="Chân trang"><a href="../index.html">Trang chủ</a><a href="../viec-moi.html">Việc mới</a><a href="../viec-lam-chinh.html">Việc chính</a><a href="../viec-lam-phu.html">Việc phụ</a><a href="../blogs/">Blog</a><a href="index.html">Tin ngắn</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM &amp; Blog kỹ thuật · Không bao giờ đóng tiền cọc hay phí khi ứng tuyển.</p></div></footer>
+</div>
+<footer class="site-foot"><div class="site-foot-in"><nav aria-label="Chân trang"><a href="../index.html">Trang chủ</a><a href="../viec-moi.html">Việc mới</a><a href="../viec-lam-chinh.html">Việc chính</a><a href="../viec-lam-phu.html">Việc phụ</a><a href="../blogs/">Blog</a><a href="index.html">Tin Đơ</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM &amp; Blog kỹ thuật · Không bao giờ đóng tiền cọc hay phí khi ứng tuyển.</p></div></footer>
 <script defer src="../theme.js"></script>
 <script>
 (function () {
   'use strict';
   var TZ = 'Asia/Bangkok';
   var SOURCE_LABEL = { vnexpress: 'VnExpress', x: 'X' };
-  var WEEKDAYS = ['Chủ nhật', 'Thứ hai', 'Thứ ba', 'Thứ tư', 'Thứ năm', 'Thứ sáu', 'Thứ bảy'];
-  var state = { items: [], source: 'all', q: '' };
+  var LS_SEEN = 'news-swipe-seen';
+  var LS_SAVED = 'news-swipe-saved';
+  var state = { items: [], source: 'all', view: 'deck', seen: [], saved: [], undo: [], busy: false, drag: null };
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -41,11 +127,8 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function fold(s) {
-    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
-  }
   function label(src) { return SOURCE_LABEL[src] || src; }
-
+  function itemKey(it) { return String((it && (it.id || it.url)) || ''); }
   function parseTs(iso) {
     var d = new Date(iso);
     return isNaN(d.getTime()) ? null : d;
@@ -53,15 +136,11 @@
   function inTzParts(date) {
     var fmt = new Intl.DateTimeFormat('en-GB', {
       timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit',
-      hour: '2-digit', minute: '2-digit', weekday: 'short', hour12: false
+      hour: '2-digit', minute: '2-digit', hour12: false
     });
     var out = { year: 0, month: 0, day: 0, hour: 0, minute: 0 };
     fmt.formatToParts(date).forEach(function (p) {
-      if (p.type === 'year') out.year = +p.value;
-      if (p.type === 'month') out.month = +p.value;
-      if (p.type === 'day') out.day = +p.value;
-      if (p.type === 'hour') out.hour = +p.value;
-      if (p.type === 'minute') out.minute = +p.value;
+      if (p.type in out) out[p.type] = +p.value;
     });
     return out;
   }
@@ -69,131 +148,365 @@
     var p = inTzParts(date);
     return p.year + '-' + String(p.month).padStart(2, '0') + '-' + String(p.day).padStart(2, '0');
   }
-  function weekdayIndex(date) {
-    // Map the +07 calendar date to a Date at noon UTC to get the correct weekday.
-    var p = inTzParts(date);
-    return new Date(Date.UTC(p.year, p.month - 1, p.day, 12)).getUTCDay();
-  }
   function relTime(date, now) {
     var sec = Math.round((now.getTime() - date.getTime()) / 1000);
     if (sec < 45) return 'vừa xong';
     if (sec < 3600) return Math.max(1, Math.round(sec / 60)) + ' phút trước';
     if (sec < 22 * 3600) return Math.max(1, Math.round(sec / 3600)) + ' giờ trước';
-    var days = Math.round(sec / 86400);
     if (dayKey(date) === dayKey(new Date(now.getTime() - 86400000))) return 'hôm qua';
+    var days = Math.round(sec / 86400);
     if (days < 7) return days + ' ngày trước';
     var p = inTzParts(date);
     return String(p.day).padStart(2, '0') + '/' + String(p.month).padStart(2, '0') + '/' + p.year;
   }
-  function dayHeading(date, now) {
-    var key = dayKey(date);
-    if (key === dayKey(now)) return 'Hôm nay';
-    if (key === dayKey(new Date(now.getTime() - 86400000))) return 'Hôm qua';
-    var p = inTzParts(date);
-    return WEEKDAYS[weekdayIndex(date)] + ', ' + String(p.day).padStart(2, '0') + '/' + String(p.month).padStart(2, '0') + '/' + p.year;
+  function lsGet(key, fallback) {
+    try {
+      var raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      var val = JSON.parse(raw);
+      return val == null ? fallback : val;
+    } catch (e) { return fallback; }
   }
-  function absTime(date) {
-    var p = inTzParts(date);
-    return String(p.day).padStart(2, '0') + '/' + String(p.month).padStart(2, '0') + ' ' + String(p.hour).padStart(2, '0') + ':' + String(p.minute).padStart(2, '0');
+  function lsSet(key, val) {
+    try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) { /* ignore quota / private mode */ }
   }
+  function persist() {
+    lsSet(LS_SEEN, state.seen);
+    lsSet(LS_SAVED, state.saved);
+  }
+  function isSeen(it) { return state.seen.indexOf(itemKey(it)) !== -1; }
+  function filteredAll() {
+    return state.items.filter(function (it) {
+      return state.source === 'all' || it.source === state.source;
+    }).sort(function (a, b) {
+      return (parseTs(b.published) || 0) - (parseTs(a.published) || 0);
+    });
+  }
+  function deck() {
+    return filteredAll().filter(function (it) { return !isSeen(it); });
+  }
+  function topItem() { return deck()[0] || null; }
 
   function readQuery() {
     var usp = new URLSearchParams(location.search);
-    var q = usp.get('q') || '';
-    var source = usp.get('source') || (location.hash || '').replace(/^#/, '') || 'all';
-    if (source === '') source = 'all';
-    state.q = q;
-    state.source = source;
-    var box = $('news-q');
-    if (box && q) box.value = q;
-    var nav = document.querySelector('#news-nav-search input[name="q"]');
-    if (nav && q) nav.value = q;
+    var hash = (location.hash || '').replace(/^#/, '');
+    state.view = (usp.get('view') === 'saved' || hash === 'saved') ? 'saved' : 'deck';
+    var source = usp.get('source') || (hash && hash !== 'saved' ? hash : '') || 'all';
+    state.source = source || 'all';
   }
   function writeQuery() {
     var usp = new URLSearchParams();
-    if (state.q) usp.set('q', state.q);
     if (state.source && state.source !== 'all') usp.set('source', state.source);
+    if (state.view === 'saved') usp.set('view', 'saved');
     var qs = usp.toString();
-    var url = location.pathname + (qs ? '?' + qs : '') + (state.source && state.source !== 'all' ? '#' + state.source : '');
-    history.replaceState(null, '', url);
-  }
-
-  function sourcesIn(items) {
-    var map = {}, order = [];
-    items.forEach(function (it) {
-      var s = it.source || 'khac';
-      if (!map[s]) { map[s] = 0; order.push(s); }
-      map[s]++;
-    });
-    return order.sort().map(function (s) { return { id: s, n: map[s] }; });
-  }
-
-  function filtered() {
-    var q = fold(state.q);
-    return state.items.filter(function (it) {
-      if (state.source !== 'all' && it.source !== state.source) return false;
-      if (!q) return true;
-      var blob = fold([it.title, it.summary, (it.tags || []).join(' '), it.source].join(' '));
-      return blob.indexOf(q) !== -1;
-    });
+    var hash = state.view === 'saved' ? '#saved' : (state.source !== 'all' ? '#' + state.source : '');
+    var url = location.pathname + (qs ? '?' + qs : '') + hash;
+    if (url !== location.pathname + location.search + location.hash) history.replaceState(null, '', url);
   }
 
   function renderChips() {
     var box = $('news-chips');
-    var srcs = sourcesIn(state.items);
+    var counts = {}, order = [];
+    state.items.forEach(function (it) {
+      var s = it.source || 'khac';
+      if (!counts[s]) { counts[s] = 0; order.push(s); }
+      counts[s]++;
+    });
+    order.sort();
     var html = '<button type="button" data-source="all" aria-pressed="' + (state.source === 'all' ? 'true' : 'false') + '">Tất cả (' + state.items.length + ')</button>';
-    srcs.forEach(function (s) {
-      html += '<button type="button" data-source="' + esc(s.id) + '" aria-pressed="' + (state.source === s.id ? 'true' : 'false') + '">' + esc(label(s.id)) + ' (' + s.n + ')</button>';
+    order.forEach(function (s) {
+      html += '<button type="button" data-source="' + esc(s) + '" aria-pressed="' + (state.source === s ? 'true' : 'false') + '">' + esc(label(s)) + ' (' + counts[s] + ')</button>';
     });
     box.innerHTML = html;
   }
 
-  function render() {
-    var root = $('news-root');
-    var status = $('news-status');
+  function updateProgress() {
+    var all = filteredAll();
+    var left = deck();
+    var el = $('news-progress');
+    if (!all.length) { el.textContent = ''; return; }
+    var current = left.length ? (all.length - left.length + 1) : all.length;
+    if (state.view === 'saved') {
+      el.textContent = state.saved.length ? (state.saved.length + ' đã lưu') : 'Chưa lưu';
+    } else if (!left.length) {
+      el.textContent = all.length + '/' + all.length;
+    } else {
+      el.textContent = current + '/' + all.length;
+    }
+    var link = $('news-saved-link');
+    link.textContent = 'Đã lưu' + (state.saved.length ? ' (' + state.saved.length + ')' : '');
+  }
+
+  function cardHtml(it, layer) {
     var now = new Date();
-    var items = filtered();
-    items.sort(function (a, b) {
-      return (parseTs(b.published) || 0) - (parseTs(a.published) || 0);
-    });
+    var ts = parseTs(it.published);
+    var rel = ts ? relTime(ts, now) : '';
+    var cls = 'swipe-card' + (layer === 0 ? ' is-top' : layer === 1 ? ' is-peek1' : ' is-peek2');
+    var tags = (it.tags || []).map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
+    return '<article class="' + cls + '" data-id="' + esc(itemKey(it)) + '" data-layer="' + layer + '">' +
+      '<div class="stamp stamp-like" aria-hidden="true">LIKE</div>' +
+      '<div class="stamp stamp-nope" aria-hidden="true">BỎ QUA</div>' +
+      '<div class="swipe-top"><span class="news-src" data-source="' + esc(it.source) + '">' + esc(label(it.source)) + '</span>' +
+      (rel ? '<time class="swipe-time" datetime="' + esc(it.published) + '">' + esc(rel) + '</time>' : '') + '</div>' +
+      '<h2 class="swipe-title"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h2>' +
+      (it.summary ? '<p class="swipe-sum">' + esc(it.summary) + '</p>' : '') +
+      (tags ? '<div class="swipe-tags">' + tags + '</div>' : '') +
+      '<a class="swipe-open" href="' + esc(it.url) + '" target="_blank" rel="noopener">Đọc gốc ↗</a>' +
+      '</article>';
+  }
+
+  function renderDeck() {
+    var stage = $('news-stage');
+    var actions = $('news-actions');
+    var hint = $('news-hint');
+    var items = deck();
+    var all = filteredAll();
     if (!state.items.length) {
-      status.textContent = '';
-      root.innerHTML = '<div class="news-empty"><h2>Chưa có tin</h2><p>Các bot sẽ ghi tin mới vào đây. Quay lại sau, hoặc thêm tin bằng công cụ <code>news/tools/add_news.py</code>.</p></div>';
+      actions.hidden = true;
+      hint.hidden = true;
+      stage.innerHTML = '<div class="news-empty"><h2>Chưa có tin</h2><p>Các bot sẽ ghi tin mới vào đây. Quay lại sau, hoặc thêm tin bằng công cụ <code>news/tools/add_news.py</code>.</p></div>';
       return;
     }
     if (!items.length) {
-      status.textContent = 'Không có tin khớp bộ lọc.';
-      root.innerHTML = '<div class="news-empty"><h2>Không tìm thấy</h2><p>Thử xóa ô tìm kiếm hoặc chọn nguồn khác.</p></div>';
+      actions.hidden = true;
+      hint.hidden = true;
+      var savedN = state.saved.length;
+      stage.innerHTML = '<div class="news-end" id="news-end"><h2>Hết tin rồi</h2><p>Bạn đã xem hết ' + all.length + ' tin' + (state.source !== 'all' ? ' của ' + esc(label(state.source)) : '') + '.</p><div class="news-end-actions">' +
+        '<button type="button" data-act="view-saved">Xem tin đã lưu' + (savedN ? ' (' + savedN + ')' : '') + '</button>' +
+        '<button type="button" data-act="reset">Xem lại từ đầu</button>' +
+        '<a href="#saved" data-act="view-saved">Danh sách đã lưu</a>' +
+        '</div></div>';
       return;
     }
-    status.textContent = items.length + ' tin' + (state.source !== 'all' || state.q ? ' khớp bộ lọc' : '') + '.';
-    var html = '';
-    var lastDay = '';
-    items.forEach(function (it) {
-      var ts = parseTs(it.published);
-      var key = ts ? dayKey(ts) : 'unknown';
-      if (key !== lastDay) {
-        if (lastDay) html += '</ul>';
-        lastDay = key;
-        html += '<h2 class="news-day">' + esc(ts ? dayHeading(ts, now) : 'Không rõ ngày') + '</h2><ul class="news-list">';
-      }
-      var rel = ts ? relTime(ts, now) : '';
-      var abs = ts ? absTime(ts) : '';
-      var tags = (it.tags || []).map(function (t) { return esc(t); }).join(', ');
-      html += '<li class="news-card"><h2><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h2>';
-      if (it.summary) html += '<p class="news-sum">' + esc(it.summary) + '</p>';
-      html += '<div class="news-foot"><span class="news-src" data-source="' + esc(it.source) + '">' + esc(label(it.source)) + '</span>';
-      if (rel) html += '<time datetime="' + esc(it.published) + '" title="' + esc(abs) + ' (UTC+7)">' + esc(rel) + '</time>';
-      if (tags) html += '<span>' + tags + '</span>';
-      html += '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">Đọc gốc</a></div></li>';
-    });
-    html += '</ul>';
-    root.innerHTML = html;
+    actions.hidden = false;
+    hint.hidden = !!lsGet('news-swipe-hint', false);
+    var html = '<div class="news-stack" id="news-stack">';
+    var peek = items.slice(0, 3);
+    for (var i = peek.length - 1; i >= 0; i--) html += cardHtml(peek[i], i);
+    html += '</div>';
+    stage.innerHTML = html;
+    bindTopCard();
+    syncActionButtons();
   }
 
-  function onFilter() {
+  function renderSaved() {
+    $('news-actions').hidden = true;
+    $('news-hint').hidden = true;
+    var stage = $('news-stage');
+    var html = '<div class="news-saved"><div class="news-saved-bar"><button type="button" data-act="back-deck">← Tiếp tục đọc</button></div><h2>Đã lưu</h2>';
+    if (!state.saved.length) {
+      html += '<p class="news-empty" style="padding:32px 8px">Chưa lưu tin nào. Quẹt phải hoặc bấm ♥ để lưu.</p></div>';
+      stage.innerHTML = html;
+      return;
+    }
+    html += '<ul class="saved-list">';
+    state.saved.forEach(function (it) {
+      html += '<li class="saved-item" data-id="' + esc(itemKey(it)) + '"><h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h3>' +
+        (it.summary ? '<p>' + esc(it.summary) + '</p>' : '') +
+        '<div class="saved-foot"><span class="news-src" data-source="' + esc(it.source) + '">' + esc(label(it.source)) + '</span>' +
+        '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">Đọc gốc</a>' +
+        '<button type="button" class="unsave-btn" data-act="unsave" data-id="' + esc(itemKey(it)) + '">Bỏ lưu</button></div></li>';
+    });
+    html += '</ul></div>';
+    stage.innerHTML = html;
+  }
+
+  function render() {
     writeQuery();
     renderChips();
+    updateProgress();
+    if (state.view === 'saved') renderSaved();
+    else renderDeck();
+  }
+
+  function syncActionButtons() {
+    var has = !!topItem();
+    var actions = $('news-actions');
+    var undoBtn = actions.querySelector('[data-act="undo"]');
+    var skip = actions.querySelector('[data-act="skip"]');
+    var like = actions.querySelector('[data-act="like"]');
+    var open = actions.querySelector('[data-act="open"]');
+    if (undoBtn) undoBtn.disabled = !state.undo.length || state.busy;
+    if (skip) skip.disabled = !has || state.busy;
+    if (like) like.disabled = !has || state.busy;
+    if (open) open.disabled = !has || state.busy;
+  }
+
+  function markHintSeen() {
+    lsSet('news-swipe-hint', true);
+    var hint = $('news-hint');
+    if (hint) hint.hidden = true;
+  }
+
+  function rememberSeen(key) {
+    if (key && state.seen.indexOf(key) === -1) state.seen.push(key);
+  }
+  function forgetSeen(key) {
+    state.seen = state.seen.filter(function (id) { return id !== key; });
+  }
+  function saveItem(it) {
+    var key = itemKey(it);
+    state.saved = state.saved.filter(function (s) { return itemKey(s) !== key; });
+    state.saved.unshift({
+      id: it.id, source: it.source, title: it.title, summary: it.summary,
+      url: it.url, published: it.published, tags: it.tags || []
+    });
+  }
+  function unsaveItem(key) {
+    state.saved = state.saved.filter(function (s) { return itemKey(s) !== key; });
+  }
+
+  function settle(dir, item) {
+    var key = itemKey(item);
+    rememberSeen(key);
+    if (dir === 'right') saveItem(item);
+    state.undo.push({ dir: dir, item: item });
+    if (state.undo.length > 30) state.undo.shift();
+    persist();
+    state.busy = false;
+    render();
+  }
+
+  function fly(card, dir, item) {
+    if (state.busy || !card || !item) return;
+    state.busy = true;
+    syncActionButtons();
+    markHintSeen();
+    var w = window.innerWidth || 400;
+    var x = (dir === 'right' ? 1 : -1) * (w + 80);
+    var rot = dir === 'right' ? 22 : -22;
+    card.style.transition = 'transform 280ms ease-out, opacity 220ms ease-out';
+    card.style.transform = 'translate(' + x + 'px, -24px) rotate(' + rot + 'deg)';
+    card.style.opacity = '0';
+    var like = card.querySelector('.stamp-like');
+    var nope = card.querySelector('.stamp-nope');
+    if (like) like.style.opacity = dir === 'right' ? '1' : '0';
+    if (nope) nope.style.opacity = dir === 'left' ? '1' : '0';
+    var done = false;
+    function finish() {
+      if (done) return;
+      done = true;
+      settle(dir, item);
+    }
+    card.addEventListener('transitionend', finish, { once: true });
+    setTimeout(finish, 360);
+  }
+
+  function snapBack(card) {
+    card.style.transition = 'transform 240ms cubic-bezier(.2,.8,.3,1)';
+    card.style.transform = '';
+    var like = card.querySelector('.stamp-like');
+    var nope = card.querySelector('.stamp-nope');
+    if (like) like.style.opacity = '0';
+    if (nope) nope.style.opacity = '0';
+    var peek1 = document.querySelector('.swipe-card.is-peek1');
+    var peek2 = document.querySelector('.swipe-card.is-peek2');
+    if (peek1) { peek1.style.transition = 'transform 240ms cubic-bezier(.2,.8,.3,1)'; peek1.style.transform = ''; }
+    if (peek2) { peek2.style.transition = 'transform 240ms cubic-bezier(.2,.8,.3,1)'; peek2.style.transform = ''; }
+  }
+
+  function applyDrag(card, dx, dy) {
+    var rot = Math.max(-20, Math.min(20, dx * 0.08));
+    card.style.transition = 'none';
+    card.style.transform = 'translate(' + dx + 'px,' + dy + 'px) rotate(' + rot + 'deg)';
+    var like = card.querySelector('.stamp-like');
+    var nope = card.querySelector('.stamp-nope');
+    var p = Math.max(0, Math.min(1, Math.abs(dx) / 110));
+    if (like) like.style.opacity = dx > 0 ? p : 0;
+    if (nope) nope.style.opacity = dx < 0 ? p : 0;
+    var lift = Math.min(1, Math.abs(dx) / 140);
+    var peek1 = document.querySelector('.swipe-card.is-peek1');
+    var peek2 = document.querySelector('.swipe-card.is-peek2');
+    if (peek1) {
+      peek1.style.transition = 'none';
+      peek1.style.transform = 'translateY(' + (12 - 12 * lift) + 'px) scale(' + (0.96 + 0.04 * lift) + ')';
+    }
+    if (peek2) {
+      peek2.style.transition = 'none';
+      peek2.style.transform = 'translateY(' + (22 - 10 * lift) + 'px) scale(' + (0.92 + 0.04 * lift) + ')';
+    }
+  }
+
+  function bindTopCard() {
+    var card = document.querySelector('.swipe-card.is-top');
+    if (!card) return;
+    var item = topItem();
+    var drag = null;
+
+    function point(e) { return { x: e.clientX, y: e.clientY, t: performance.now() }; }
+
+    card.addEventListener('pointerdown', function (e) {
+      if (state.busy || e.button) return;
+      if (e.target.closest('a,button')) return;
+      drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, dx: 0, dy: 0, vx: 0, t: performance.now(), moved: false };
+      try { card.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
+    });
+    card.addEventListener('pointermove', function (e) {
+      if (!drag || e.pointerId !== drag.id) return;
+      var dx = e.clientX - drag.x0;
+      var dy = e.clientY - drag.y0;
+      var now = performance.now();
+      var dt = Math.max(1, now - drag.t);
+      drag.vx = (dx - drag.dx) / dt;
+      drag.dx = dx; drag.dy = dy; drag.t = now;
+      if (!drag.moved && Math.hypot(dx, dy) < 8) return;
+      drag.moved = true;
+      e.preventDefault();
+      applyDrag(card, dx, dy);
+    });
+    function endDrag(e) {
+      if (!drag || (e && e.pointerId !== drag.id)) return;
+      var dx = drag.dx, dy = drag.dy, vx = drag.vx, moved = drag.moved;
+      drag = null;
+      if (!moved) {
+        if (e && e.type === 'pointerup' && !e.target.closest('a,button')) openItem(item);
+        return;
+      }
+      var threshold = Math.min(120, Math.max(72, card.getBoundingClientRect().width * 0.28));
+      var fling = Math.abs(vx) > 0.55 && Math.abs(dx) > 36;
+      if (dx > threshold || (fling && dx > 0)) fly(card, 'right', item);
+      else if (dx < -threshold || (fling && dx < 0)) fly(card, 'left', item);
+      else snapBack(card);
+    }
+    card.addEventListener('pointerup', endDrag);
+    card.addEventListener('pointercancel', endDrag);
+  }
+
+  function openItem(item) {
+    if (!item || !item.url) return;
+    window.open(item.url, '_blank', 'noopener');
+  }
+
+  function actSkip() {
+    var item = topItem();
+    var card = document.querySelector('.swipe-card.is-top');
+    if (!item || !card || state.busy) return;
+    fly(card, 'left', item);
+  }
+  function actLike() {
+    var item = topItem();
+    var card = document.querySelector('.swipe-card.is-top');
+    if (!item || !card || state.busy) return;
+    fly(card, 'right', item);
+  }
+  function actOpen() { openItem(topItem()); }
+  function actUndo() {
+    if (state.busy || !state.undo.length) return;
+    var last = state.undo.pop();
+    var key = itemKey(last.item);
+    forgetSeen(key);
+    if (last.dir === 'right') unsaveItem(key);
+    persist();
+    state.view = 'deck';
+    render();
+  }
+  function actReset() {
+    var keys = {};
+    filteredAll().forEach(function (it) { keys[itemKey(it)] = true; });
+    state.seen = state.seen.filter(function (id) { return !keys[id]; });
+    state.undo = [];
+    persist();
+    state.view = 'deck';
     render();
   }
 
@@ -201,23 +514,60 @@
     var btn = e.target.closest('button[data-source]');
     if (!btn) return;
     state.source = btn.getAttribute('data-source') || 'all';
-    onFilter();
+    if (state.view !== 'saved') state.view = 'deck';
+    render();
   });
-  $('news-q').addEventListener('input', function (e) {
-    state.q = e.target.value.trim();
-    onFilter();
+  $('news-saved-link').addEventListener('click', function (e) {
+    e.preventDefault();
+    state.view = 'saved';
+    render();
   });
-  var navForm = $('news-nav-search');
-  if (navForm) {
-    navForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var input = navForm.querySelector('input[name="q"]');
-      state.q = (input && input.value || '').trim();
-      $('news-q').value = state.q;
-      onFilter();
-    });
-  }
+  $('news-actions').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-act]');
+    if (!btn || btn.disabled) return;
+    var act = btn.getAttribute('data-act');
+    if (act === 'skip') actSkip();
+    else if (act === 'like') actLike();
+    else if (act === 'undo') actUndo();
+    else if (act === 'open') actOpen();
+  });
+  $('news-stage').addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-act]');
+    if (!btn) return;
+    if (btn.tagName === 'A') e.preventDefault();
+    var act = btn.getAttribute('data-act');
+    if (act === 'view-saved') { state.view = 'saved'; render(); }
+    else if (act === 'reset') actReset();
+    else if (act === 'back-deck') { state.view = 'deck'; render(); }
+    else if (act === 'unsave') {
+      unsaveItem(btn.getAttribute('data-id'));
+      persist();
+      render();
+    }
+  });
 
+  document.addEventListener('keydown', function (e) {
+    if (state.view !== 'deck' || state.busy) return;
+    var tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || e.target.isContentEditable) return;
+    var picker = document.querySelector('.tp-ov');
+    if (picker && !picker.hidden) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); actSkip(); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); actLike(); }
+    else if (e.key === 'Backspace') { e.preventDefault(); actUndo(); }
+    else if (e.key === 'Enter') { e.preventDefault(); actOpen(); }
+  });
+
+  window.addEventListener('hashchange', function () {
+    readQuery();
+    render();
+  });
+
+  var navForm = $('news-nav-search');
+  if (navForm) navForm.addEventListener('submit', function (e) { e.preventDefault(); });
+
+  state.seen = Array.isArray(lsGet(LS_SEEN, [])) ? lsGet(LS_SEEN, []) : [];
+  state.saved = Array.isArray(lsGet(LS_SAVED, [])) ? lsGet(LS_SAVED, []) : [];
   readQuery();
   fetch('news.json', { cache: 'no-store' })
     .then(function (res) {
@@ -231,12 +581,12 @@
       var known = {};
       state.items.forEach(function (it) { known[it.source] = true; });
       if (state.source !== 'all' && !known[state.source]) state.source = 'all';
-      renderChips();
       render();
     })
     .catch(function () {
-      $('news-status').textContent = '';
-      $('news-root').innerHTML = '<div class="news-empty"><h2>Không tải được tin</h2><p>Không đọc được file news.json. Thử tải lại trang.</p></div>';
+      $('news-actions').hidden = true;
+      $('news-progress').textContent = '';
+      $('news-stage').innerHTML = '<div class="news-empty"><h2>Không tải được tin</h2><p>Không đọc được file news.json. Thử tải lại trang.</p></div>';
     });
 })();
 </script>
