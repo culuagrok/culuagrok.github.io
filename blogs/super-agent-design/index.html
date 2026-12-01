@@ -61,7 +61,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 </ul>
 </section>
 <nav class="blog-toc" aria-label="Mục lục"><h2>Mục lục</h2><ol><li><a href="#1-super-agent">1. Super-agent</a></li><li><a href="#2-two-level-architecture">2. Kiến trúc hai tầng</a></li><li><a href="#2-1-router-layer">2.1 Tầng Router</a></li><li><a href="#2-2-worker-layer">2.2 Tầng Worker</a></li><li><a href="#3-event-driven-triggers">3. Trigger theo sự kiện</a></li><li><a href="#3-1-event-filtering">3.1 Lọc sự kiện</a></li><li><a href="#3-2-event-routing">3.2 Định tuyến sự kiện</a></li><li><a href="#3-3-context-organization">3.3 Tổ chức ngữ cảnh</a></li><li><a href="#3-4-acting-ahead">3.4 Hành động trước</a></li><li><a href="#4-full-duplex-multi-channel-interaction">4. Tương tác full-duplex đa kênh</a></li><li><a href="#4-1-full-duplex">4.1 Full-Duplex</a></li><li><a href="#4-2-multi-channel">4.2 Đa kênh</a></li><li><a href="#5-separating-compute-state-and-environments">5. Tách compute, state và môi trường</a></li><li><a href="#5-1-separating-compute-from-state">5.1 Tách compute khỏi state</a></li><li><a href="#5-2-separating-compute-from-execution-environments">5.2 Tách compute khỏi môi trường thực thi</a></li><li><a href="#6-watchdog">6. Watchdog</a></li><li><a href="#7-preliminary-experiments">7. Thí nghiệm sơ bộ</a></li><li><a href="#7-1-ablation-study">7.1 Nghiên cứu ablation</a></li><li><a href="#7-2-router-layer-batching">7.2 Batching tầng Router</a></li><li><a href="#8-open-problems">8. Các bài toán mở</a></li><li><a href="#8-1-how-to-scale-the-two-layer-architecture">8.1 Làm sao scale kiến trúc hai tầng</a></li><li><a href="#8-2-how-to-work-with-an-agent-without-sessions">8.2 Làm việc với agent không session như thế nào</a></li><li><a href="#8-3-how-to-define-context-boundaries-and-collaborate-via-a2a">8.3 Định nghĩa biên ngữ cảnh và cộng tác qua A2A</a></li><li><a href="#8-4-how-to-ensure-security-and-privacy">8.4 Đảm bảo bảo mật và riêng tư</a></li><li><a href="#9-conclusion">9. Kết luận</a></li></ol></nav>
-<img src="img/poster.jpg" alt="Ảnh bìa: Exploring Super-agent Design" width="1200" height="480" fetchpriority="high">
+<img src="img/poster.webp" alt="Ảnh bìa: Exploring Super-agent Design" width="1200" height="480" fetchpriority="high">
 
 <p class="blog-note" id="how-to"><strong>Ba chế độ đọc:</strong> dùng 3 nút tròn ở góc dưới bên phải để chuyển nhanh (trên điện thoại, ba nút nằm thành một thanh ở cuối màn hình để không đè chữ bên phải). <strong>VI</strong> — bản dịch tiếng Việt đầy đủ, theo từng đoạn. <strong>EN</strong> — bản tiếng Anh, không tách cụm. <strong>Cụm</strong> (mặc định, biểu tượng A gạch dưới) — tiếng Anh tách thành các cụm theo mệnh đề; <strong>rê chuột hoặc chạm vào một cụm để xem nghĩa tiếng Việt</strong>. Chạm lần nữa hoặc chạm ra ngoài để đóng; với cụm chứa liên kết, trên điện thoại chạm lần đầu để xem nghĩa, chạm lần hai để mở liên kết. Chế độ được ghi nhớ trên máy này; có thể mở thẳng bằng <code>?mode=vi</code>, <code>?mode=en</code> hoặc <code>?mode=chunk</code>.</p>
 <div class="ph-bar"><label><input type="checkbox" id="ph-hints" checked> Gạch chân nhẹ các cụm (bỏ chọn để đọc sạch hơn)</label><span>· 95 cụm · 90 đoạn &amp; mục</span></div>
@@ -99,9 +99,9 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">For example, our internal Super-agent on DeepSeek Harness continues a single task across IM and GitHub, and monitors public group chats—even without an @-mention—to diagnose root causes and open PR fixes:</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Ví dụ thực tế, Super-agent nội bộ nối mạch một việc qua IM và GitHub, tự theo dõi nhóm chat để tìm bug gốc và mở PR sửa.">For example, our internal Super-agent on DeepSeek Harness continues a single task across IM and GitHub, and monitors public group chats—even without an @-mention—to diagnose root causes and open PR fixes:</span></p>
 
-<img src="img/p0.jpg" alt="Cùng một nhiệm vụ tiếp tục qua nhóm chat IM và review Pull Request trên GitHub" loading="lazy" width="1200" height="1160" decoding="async">
+<img src="img/p0.webp" alt="Cùng một nhiệm vụ tiếp tục qua nhóm chat IM và review Pull Request trên GitHub" loading="lazy" width="1200" height="1160" decoding="async">
 <p class="cap">Cùng một nhiệm vụ tiếp tục qua nhóm chat IM và review Pull Request trên GitHub</p>
-<img src="img/p1.jpg" alt="Agent theo dõi nhóm chat công khai và, dù không bị @-mention, tìm ra bug rồi mở Pull Request để sửa" loading="lazy" width="1200" height="690" decoding="async">
+<img src="img/p1.webp" alt="Agent theo dõi nhóm chat công khai và, dù không bị @-mention, tìm ra bug rồi mở Pull Request để sửa" loading="lazy" width="1200" height="690" decoding="async">
 <p class="cap">Agent theo dõi nhóm chat công khai và, dù không bị @-mention, tìm ra bug rồi mở Pull Request để sửa</p>
 
 <p class="m-vi" lang="vi">Chúng tôi tin Super-agent có bốn đặc tính cốt lõi:</p>
@@ -123,7 +123,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Five modules form the backbone: two-level architecture (§2), event-driven triggers (§3), full-duplex multi-channel interaction (§4), compute/state/environment separation (§5), and an external Watchdog (§6).</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Năm module cốt lõi gồm: kiến trúc hai tầng, trigger sự kiện, full-duplex đa kênh, tách compute/state/môi trường và Watchdog.">Five modules form the backbone: two-level architecture (§2), event-driven triggers (§3), full-duplex multi-channel interaction (§4), compute/state/environment separation (§5), and an external Watchdog (§6).</span></p>
 
-<img src="img/p2.jpg" alt="Tổng quan kiến trúc Super-agent, nhãn [2] đến [6] tương ứng Mục 2 đến Mục 6" loading="lazy" width="1200" height="489" decoding="async">
+<img src="img/p2.webp" alt="Tổng quan kiến trúc Super-agent, nhãn [2] đến [6] tương ứng Mục 2 đến Mục 6" loading="lazy" width="1200" height="489" decoding="async">
 <p class="cap">Tổng quan kiến trúc Super-agent, nhãn [2] đến [6] tương ứng Mục 2 đến Mục 6</p>
 
 <div class="hd" id="2-two-level-architecture"><h2 class="m-vi" lang="vi">2. Kiến trúc hai tầng</h2><h2 class="m-en" lang="en">2. Two-level architecture</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="2. Kiến trúc hai tầng">2. Two-level architecture</span></h2></div>
@@ -140,7 +140,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Separating into two levels solves both: a long-lived Router layer (§2.1) handles user interaction and global coordination, while isolated Worker sessions (§2.2) execute tasks in parallel.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Tách hai tầng giải quyết cả hai: Router sống lâu lo giao tiếp và điều phối chung, Worker cô lập ngữ cảnh lo thực thi song song.">Separating into two levels solves both: a long-lived Router layer (§2.1) handles user interaction and global coordination, while isolated Worker sessions (§2.2) execute tasks in parallel.</span></p>
 
-<img src="img/p3.jpg" alt="Kiến trúc hai tầng: tầng Router xử lý mọi định tuyến và tương tác bên ngoài, trong khi nhiều Worker Session cô lập thực thi nhiệm vụ đồng thời" loading="lazy" width="1200" height="487" decoding="async">
+<img src="img/p3.webp" alt="Kiến trúc hai tầng: tầng Router xử lý mọi định tuyến và tương tác bên ngoài, trong khi nhiều Worker Session cô lập thực thi nhiệm vụ đồng thời" loading="lazy" width="1200" height="487" decoding="async">
 <p class="cap">Kiến trúc hai tầng: tầng Router xử lý mọi định tuyến và tương tác bên ngoài, trong khi nhiều Worker Session cô lập thực thi nhiệm vụ đồng thời</p>
 
 <p class="m-vi" lang="vi">Khi hệ thống tự lo quản lý ngữ cảnh và concurrency, session trở thành chi tiết triển khai ẩn bên dưới thay vì gánh nặng tư duy cho người dùng.</p>
@@ -179,7 +179,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Because live streams are noisy, two-stage Fast/Slow Path filtering lets deterministic code policies drop irrelevant traffic cheaply before an LLM semantic filter evaluates candidates.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Lọc hai giai đoạn kiểu Fast/Slow Path: code lọc thô hầu hết tin nhiễu trước khi LLM đánh giá ngữ nghĩa phần còn lại.">Because live streams are noisy, two-stage Fast/Slow Path filtering lets deterministic code policies drop irrelevant traffic cheaply before an LLM semantic filter evaluates candidates.</span></p>
 
-<img src="img/p4.jpg" alt="Lọc hai giai đoạn: chính sách lập trình sàng hầu hết tin không liên quan trước, chính sách ngữ nghĩa phán phần còn lại" loading="lazy" width="1200" height="387" decoding="async">
+<img src="img/p4.webp" alt="Lọc hai giai đoạn: chính sách lập trình sàng hầu hết tin không liên quan trước, chính sách ngữ nghĩa phán phần còn lại" loading="lazy" width="1200" height="387" decoding="async">
 <p class="cap">Lọc hai giai đoạn: chính sách lập trình sàng hầu hết tin không liên quan trước, chính sách ngữ nghĩa phán phần còn lại</p>
 
 <div class="hd" id="3-2-event-routing"><h3 class="m-vi" lang="vi">3.2 Định tuyến sự kiện</h3><h3 class="m-en" lang="en">3.2 Event routing</h3><h3 class="m-chunk" lang="en"><span class="ph" data-vi="3.2 Định tuyến sự kiện">3.2 Event routing</span></h3></div>
@@ -188,9 +188,9 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Events on the same PR, IM topic, or email chain form a Thread. The first event goes through the Router to spawn and subscribe a Worker; follow-ups pass directly to subscribed Workers on the Fast Path.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Sự kiện cùng PR/IM tạo thành Thread: sự kiện đầu qua Router để tạo Worker, còn follow-up đi thẳng (pass-through) tới Worker đã subscribe.">Events on the same PR, IM topic, or email chain form a Thread. The first event goes through the Router to spawn and subscribe a Worker; follow-ups pass directly to subscribed Workers on the Fast Path.</span></p>
 
-<img src="img/p5.jpg" alt="Ví dụ Thread: các Trigger liên tiếp dưới cùng chủ đề IM hoặc Pull Request GitHub tạo thành một Thread" loading="lazy" width="1200" height="502" decoding="async">
+<img src="img/p5.webp" alt="Ví dụ Thread: các Trigger liên tiếp dưới cùng chủ đề IM hoặc Pull Request GitHub tạo thành một Thread" loading="lazy" width="1200" height="502" decoding="async">
 <p class="cap">Ví dụ Thread: các Trigger liên tiếp dưới cùng chủ đề IM hoặc Pull Request GitHub tạo thành một Thread</p>
-<img src="img/p6.jpg" alt="Subscription và pass-through: sự kiện đầu qua tầng Router để tạo Worker đã subscribe, các sự kiện follow-up cùng Thread đi thẳng tới Worker đó" loading="lazy" width="1200" height="464" decoding="async">
+<img src="img/p6.webp" alt="Subscription và pass-through: sự kiện đầu qua tầng Router để tạo Worker đã subscribe, các sự kiện follow-up cùng Thread đi thẳng tới Worker đó" loading="lazy" width="1200" height="464" decoding="async">
 <p class="cap">Subscription và pass-through: sự kiện đầu qua tầng Router để tạo Worker đã subscribe, các sự kiện follow-up cùng Thread đi thẳng tới Worker đó</p>
 
 <div class="hd" id="3-3-context-organization"><h3 class="m-vi" lang="vi">3.3 Tổ chức ngữ cảnh</h3><h3 class="m-en" lang="en">3.3 Context organization</h3><h3 class="m-chunk" lang="en"><span class="ph" data-vi="3.3 Tổ chức ngữ cảnh">3.3 Context organization</span></h3></div>
@@ -199,7 +199,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Treating the context window as a cache, <strong>Inline &amp; Spill</strong> inlines nearby summaries/IDs while spilling long payloads behind pointers, and <strong>Chain of Recall</strong> links objects by ID so the Router can retrieve multi-hop context on demand.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Coi context window như cache: dùng Inline &amp; Spill theo locality và Chain of Recall theo ID để Router truy hồi ngữ cảnh nhiều bước khi cần.">Treating the context window as a cache, <strong>Inline &amp; Spill</strong> inlines nearby summaries/IDs while spilling long payloads behind pointers, and <strong>Chain of Recall</strong> links objects by ID so the Router can retrieve multi-hop context on demand.</span></p>
 
-<img src="img/p7.jpg" alt="Chain of Recall: mỗi đối tượng được recall inline ID các đối tượng hop kế, để ngữ cảnh mở rộng từng hop theo tham chiếu" loading="lazy" width="1199" height="321" decoding="async">
+<img src="img/p7.webp" alt="Chain of Recall: mỗi đối tượng được recall inline ID các đối tượng hop kế, để ngữ cảnh mở rộng từng hop theo tham chiếu" loading="lazy" width="1199" height="321" decoding="async">
 <p class="cap">Chain of Recall: mỗi đối tượng được recall inline ID các đối tượng hop kế, để ngữ cảnh mở rộng từng hop theo tham chiếu</p>
 
 <div class="hd" id="3-4-acting-ahead"><h3 class="m-vi" lang="vi">3.4 Hành động trước</h3><h3 class="m-en" lang="en">3.4 Acting ahead</h3><h3 class="m-chunk" lang="en"><span class="ph" data-vi="3.4 Hành động trước">3.4 Acting ahead</span></h3></div>
@@ -208,7 +208,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Borrowing <em>speculative execution</em>, the agent investigates issues, checks calendars, or drafts fixes in the background—delivering results only when verified useful and staying silent otherwise.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Áp dụng speculative execution: agent tự tái hiện lỗi hay soạn nháp ở nền, chỉ báo khi có kết quả chắc chắn.">Borrowing <em>speculative execution</em>, the agent investigates issues, checks calendars, or drafts fixes in the background—delivering results only when verified useful and staying silent otherwise.</span></p>
 
-<img src="img/p8.jpg" alt="Ví dụ speculative execution: trong khi nhóm còn đang thảo luận giải pháp, Super-agent đã mở Pull Request với bản sửa ở nền" loading="lazy" width="1200" height="691" decoding="async">
+<img src="img/p8.webp" alt="Ví dụ speculative execution: trong khi nhóm còn đang thảo luận giải pháp, Super-agent đã mở Pull Request với bản sửa ở nền" loading="lazy" width="1200" height="691" decoding="async">
 <p class="cap">Ví dụ speculative execution: trong khi nhóm còn đang thảo luận giải pháp, Super-agent đã mở Pull Request với bản sửa ở nền</p>
 
 <div class="hd" id="4-full-duplex-multi-channel-interaction"><h2 class="m-vi" lang="vi">4. Tương tác full-duplex đa kênh</h2><h2 class="m-en" lang="en">4. Full-duplex multi-channel interaction</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="4. Tương tác full-duplex đa kênh">4. Full-duplex multi-channel interaction</span></h2></div>
@@ -219,7 +219,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Replacing synchronous <code>run()</code> with async <code>start()</code>/<code>stop()</code> enables full-duplex ReAct: long tools return “Started” immediately while foreground chat keeps accepting new input.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Thay run() đồng bộ bằng start()/stop() bất đồng bộ giúp vòng ReAct chạy full-duplex, không chặn tin nhắn mới khi tool đang chạy nền.">Replacing synchronous <code>run()</code> with async <code>start()</code>/<code>stop()</code> enables full-duplex ReAct: long tools return “Started” immediately while foreground chat keeps accepting new input.</span></p>
 
-<img src="img/p9.jpg" alt="So sánh vòng ReAct cổ điển và bất đồng bộ: lời gọi bất đồng bộ trả thông báo Started ngay, và session vẫn phản hồi tin mới trong khi tool nền chạy" loading="lazy" width="1200" height="543" decoding="async">
+<img src="img/p9.webp" alt="So sánh vòng ReAct cổ điển và bất đồng bộ: lời gọi bất đồng bộ trả thông báo Started ngay, và session vẫn phản hồi tin mới trong khi tool nền chạy" loading="lazy" width="1200" height="543" decoding="async">
 <p class="cap">So sánh vòng ReAct cổ điển và bất đồng bộ: lời gọi bất đồng bộ trả thông báo Started ngay, và session vẫn phản hồi tin mới trong khi tool nền chạy</p>
 
 <div class="hd" id="4-2-multi-channel"><h3 class="m-vi" lang="vi">4.2 Đa kênh</h3><h3 class="m-en" lang="en">4.2 Multi-channel</h3><h3 class="m-chunk" lang="en"><span class="ph" data-vi="4.2 Đa kênh">4.2 Multi-channel</span></h3></div>
@@ -242,7 +242,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Instead of cloning heavy local environments into cloud sandboxes, run a lightweight daemon on user machines (BYOM) so uncommitted edits, local credentials, and toolchains stay put.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Đặt daemon nhẹ trên máy người dùng (BYOM) thay vì cố đồng bộ mọi thứ lên cloud sandbox, giữ nguyên code đang sửa và toolchain.">Instead of cloning heavy local environments into cloud sandboxes, run a lightweight daemon on user machines (BYOM) so uncommitted edits, local credentials, and toolchains stay put.</span></p>
 
-<img src="img/p10.jpg" alt="Tách compute–storage và môi trường thực thi tách rời: trên đám mây, Agent Loop tách khỏi state bền vững và với tới các môi trường thực thi khác nhau theo nhu cầu qua daemon endpoint" loading="lazy" width="1200" height="426" decoding="async">
+<img src="img/p10.webp" alt="Tách compute–storage và môi trường thực thi tách rời: trên đám mây, Agent Loop tách khỏi state bền vững và với tới các môi trường thực thi khác nhau theo nhu cầu qua daemon endpoint" loading="lazy" width="1200" height="426" decoding="async">
 <p class="cap">Tách compute–storage và môi trường thực thi tách rời: trên đám mây, Agent Loop tách khỏi state bền vững và với tới các môi trường thực thi khác nhau theo nhu cầu qua daemon endpoint</p>
 
 <div class="hd" id="6-watchdog"><h2 class="m-vi" lang="vi">6. Watchdog</h2><h2 class="m-en" lang="en">6. Watchdog</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="6. Watchdog">6. Watchdog</span></h2></div>
@@ -259,7 +259,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">Across 5 runs of a 300-message synthetic workload, Super-agent reached 12.4m p50 and 15.7m p95—far faster and steadier than single-session subagent setups (29.0–29.5m p95)—while pass-through cut Router cache-read tokens from 31.8M to 23.2M (~37% savings).</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Thí nghiệm cho thấy Super-agent hoàn thành nhanh và ổn định hơn hẳn single-session (p95 15,7 phút vs ~29 phút), còn pass-through giảm ~37% cache-read token.">Across 5 runs of a 300-message synthetic workload, Super-agent reached 12.4m p50 and 15.7m p95—far faster and steadier than single-session subagent setups (29.0–29.5m p95)—while pass-through cut Router cache-read tokens from 31.8M to 23.2M (~37% savings).</span></p>
 
-<img src="img/p11.jpg" alt="Số yêu cầu công việc đến tích lũy và số hoàn thành tích lũy dưới mỗi trong bốn thiết kế (trung bình 5 lần chạy; khoảng tin và thời lượng công việc scale 1/4; thời gian gọi mô hình không scale)" loading="lazy" width="1009" height="819" decoding="async">
+<img src="img/p11.webp" alt="Số yêu cầu công việc đến tích lũy và số hoàn thành tích lũy dưới mỗi trong bốn thiết kế (trung bình 5 lần chạy; khoảng tin và thời lượng công việc scale 1/4; thời gian gọi mô hình không scale)" loading="lazy" width="1009" height="819" decoding="async">
 <p class="cap">Số yêu cầu công việc đến tích lũy và số hoàn thành tích lũy dưới mỗi trong bốn thiết kế (trung bình 5 lần chạy; khoảng tin và thời lượng công việc scale 1/4; thời gian gọi mô hình không scale)</p>
 
 <div style="overflow-x:auto;margin:1em 0"><table style="width:100%;border-collapse:collapse;font-size:14px;line-height:1.4"><thead style="background:#f1f5f9"><tr><th>Thiết kế</th><th>Thời gian hoàn thành p50 / p95 (phút)</th><th>Cache-read token mỗi lần chạy (mọi session)</th></tr></thead><tbody><tr><td>Super-agent</td><td>12.4/15.7</td><td>23.2M</td></tr><tr><td>Super-agent không Pass-through</td><td>12.6/15.5</td><td>31.8M</td></tr><tr><td>Single Session với Subagent tool, prompt trung lập</td><td>20.4/29.5</td><td>6.1M</td></tr><tr><td>Single Session với Subagent tool, prompt ủy thác</td><td>13.8/29.0</td><td>10.8M</td></tr></tbody></table></div>
@@ -270,7 +270,7 @@ Thẻ: agents · architecture · deepseek-harness</p>
 <p class="m-en" lang="en">As Trigger rate climbed from ~1 to ~40/min, average batch size rose from 1.0 to 2.8 while request latency grew only from 2.5s to 3.9s—dropping amortized inference time per decision from 6.4s to 1.6s.</p>
 <p class="m-chunk" lang="en"><span class="ph" data-vi="Khi Trigger tăng từ 1 lên 40/phút, batching giúp thời gian suy luận tính trên mỗi quyết định giảm từ 6,4s xuống còn 1,6s.">As Trigger rate climbed from ~1 to ~40/min, average batch size rose from 1.0 to 2.8 while request latency grew only from 2.5s to 3.9s—dropping amortized inference time per decision from 6.4s to 1.6s.</span></p>
 
-<img src="img/p12.jpg" alt="Kích thước batch, thời gian mỗi request, và thời gian suy luận amortize mỗi quyết định của Router Session ở các tốc độ đến Trigger khác nhau" loading="lazy" width="1199" height="413" decoding="async">
+<img src="img/p12.webp" alt="Kích thước batch, thời gian mỗi request, và thời gian suy luận amortize mỗi quyết định của Router Session ở các tốc độ đến Trigger khác nhau" loading="lazy" width="1199" height="413" decoding="async">
 <p class="cap">Kích thước batch, thời gian mỗi request, và thời gian suy luận amortize mỗi quyết định của Router Session ở các tốc độ đến Trigger khác nhau</p>
 
 <div class="hd" id="8-open-problems"><h2 class="m-vi" lang="vi">8. Các bài toán mở</h2><h2 class="m-en" lang="en">8. Open problems</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="8. Các bài toán mở">8. Open problems</span></h2></div>
