@@ -148,4 +148,48 @@
       art.classList.toggle('hints-off', !cb.checked);
     });
   }
+
+  /* Reading progress bar + Back-to-top button inside floating pill */
+  var nav = d.querySelector('.site-nav');
+  var bar = null;
+  if (nav) {
+    bar = d.createElement('div');
+    bar.className = 'read-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    nav.appendChild(bar);
+  }
+  var fab = d.querySelector('.mode-fab');
+  var topBtn = null;
+  if (fab) {
+    topBtn = d.createElement('button');
+    topBtn.type = 'button';
+    topBtn.className = 'fab-top';
+    topBtn.hidden = true;
+    topBtn.title = 'Lên đầu trang';
+    topBtn.setAttribute('aria-label', 'Lên đầu trang');
+    topBtn.textContent = '↑';
+    topBtn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    fab.appendChild(topBtn);
+  }
+
+  var scrollRaf = 0;
+  function updateScrollUi() {
+    scrollRaf = 0;
+    var y = window.scrollY || root.scrollTop || 0;
+    var max = Math.max(1, root.scrollHeight - window.innerHeight);
+    var p = Math.min(1, Math.max(0, y / max));
+    if (bar) {
+      bar.style.transform = 'scaleX(' + p.toFixed(4) + ')';
+      bar.classList.toggle('is-active', y > 40);
+    }
+    if (topBtn) {
+      topBtn.hidden = y < 500;
+    }
+  }
+  window.addEventListener('scroll', function () {
+    if (!scrollRaf) scrollRaf = requestAnimationFrame(updateScrollUi);
+  }, { passive: true });
+  updateScrollUi();
 })();

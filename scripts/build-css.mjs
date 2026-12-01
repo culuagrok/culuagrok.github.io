@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const cliEntry = path.resolve('node_modules/@tailwindcss/cli/dist/index.mjs');
-const extraThemes = ['dark', 'steam', 'shadcn', 'dracula', 'catppuccin', 'nord', 'cupcake'];
+const extraThemes = ['dark', 'paper', 'slate'];
 
 function runTw(input, output) {
   execFileSync(process.execPath, [cliEntry, '-i', input, '-o', output, '--minify'], {
@@ -12,6 +12,12 @@ function runTw(input, output) {
 }
 
 fs.mkdirSync('assets/themes', { recursive: true });
+for (const f of fs.readdirSync('assets/themes')) {
+  if (!extraThemes.includes(f.replace(/\.css$/, ''))) {
+    fs.unlinkSync(path.join('assets/themes', f));
+  }
+}
+
 runTw('src/tailwind.css', 'assets/tailwind.css');
 
 for (const id of extraThemes) {

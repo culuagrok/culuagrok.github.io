@@ -1,0 +1,41 @@
+/* Deep Slate (Midnight Blue) theme with calm emerald accent. */
+html[data-theme="slate"] {
+  --color-bg: #0f172a;
+  --color-surface: #162033;
+  --color-fg: #f1f5f9;
+  --color-fg2: #cbd5e1;
+  --color-muted: #94a3b8;
+
+  --color-link: #38bdf8;
+  --color-visited: #c084fc;
+  --color-accent: #34d399;
+  --color-accent-fg: #022c22;
+  --color-accent-soft: rgba(52, 211, 153, 0.12);
+
+  --color-bd: rgba(148, 163, 184, 0.18);
+  --color-bd2: rgba(148, 163, 184, 0.14);
+  --color-line: rgba(148, 163, 184, 0.1);
+  --color-panel: #162033;
+  --color-panel2: #1e293b;
+  --color-btn: #34d399;
+  --color-btn-fg: #022c22;
+  --color-input-bd: rgba(148, 163, 184, 0.25);
+
+  --color-new: #34d399;
+  --color-new-fg: #022c22;
+  --color-warn-bg: rgba(251, 146, 60, 0.1);
+  --color-warn-bd: rgba(251, 146, 60, 0.28);
+  --color-warn-fg: #fdba74;
+
+  --color-picker-bg: #162033;
+  --color-picker-fg: #f1f5f9;
+  --color-picker-muted: #94a3b8;
+  --color-picker-bd: rgba(148, 163, 184, 0.18);
+  --color-picker-act: #1e293b;
+  --color-picker-acc: #34d399;
+  --shadow-picker: 0 24px 60px rgba(2, 6, 23, 0.7);
+  --shadow-card: 0 1px 2px rgba(2, 6, 23, 0.3);
+  --shadow-card-hover: 0 10px 28px -8px rgba(2, 6, 23, 0.6);
+
+  color-scheme: dark;
+}

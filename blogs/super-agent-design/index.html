@@ -21,30 +21,17 @@
   document.documentElement.classList.add('ph-js');
 })();
 </script>
-<link rel="stylesheet" id="theme-classic" href="../assets/blog-classic.css" media="not all">
 <link rel="stylesheet" href="../assets/article-modes.css">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../../assets/tailwind.css">
-<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(yahoojp|classic|dark|steam|shadcn|dracula|catppuccin|nord|cupcake)$/.test(t||""))t="yahoojp";d.setAttribute("data-theme",t);var s=document.getElementById("theme-classic");if(t!=="classic"){d.setAttribute("data-layout","portal");if(s)s.media="not all";if(t!=="yahoojp"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}}else if(s){s.media="all"}})()</script>
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(light|dark|paper|slate)$/.test(t||""))t=/^(steam|dracula|catppuccin)$/.test(t||"")?"dark":"light";d.setAttribute("data-theme",t);if(t!=="light"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}})()</script>
 <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/blogs/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body class="pg-blog">
-<div class="yj yj-page yj-mast"><div class="yj-util"><span class="yj-tick"><b>Blog</b><a href="../index.html">Bài dịch kỹ thuật</a></span><span class="yj-ulinks"><a href="../../index.html">Trang chủ</a><i>|</i><a href="../../viec-moi.html">Việc mới</a><i>|</i><a href="../index.html">Blog</a><i>|</i><button type="button" class="yj-linkbtn" data-theme-open>Giao diện (<span data-kbd>Ctrl+K</span>)</button></span></div>
-<div class="yj-logo-row"><nav class="yj-svc"><a href="../../viec-moi.html"><span>🆕</span>Việc mới</a><a href="../../viec-lam-chinh.html"><span>💼</span>Việc chính</a><a href="../index.html"><span>📝</span>Blog</a></nav>
-<a class="yj-word" href="../../index.html" aria-label="Bảng việc làm TP.HCM – Trang chủ"><b>VIỆC LÀM!</b><small>TP.HCM</small></a>
-<nav class="yj-svc"><a href="../../viec-lam-phu.html"><span>🛵</span>Việc phụ</a><a href="#" data-theme-open><span>🎨</span>Giao diện</a><a href="../../index.html"><span>🏠</span>Trang chủ</a></nav></div>
-<div class="yj-search"><form class="yj-sin" role="search"><div class="yj-stabs"><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc chính</a><a href="../../viec-lam-phu.html">Việc phụ</a><a href="../index.html" class="on">Blog</a></div>
-<div class="yj-sbox"><input type="search" name="q" placeholder="Tìm trên trang…" aria-label="Tìm"><button type="submit">🔍 Tìm kiếm</button></div></form></div>
-<div class="yj-ticker"><span><em>»</em><a href="../index.html">Blog dịch thuật kỹ thuật</a></span><span><em>»</em>Không bao giờ đóng tiền cọc hay phí khi ứng tuyển</span></div></div>
-<div class="yj-page yj-cols"><aside class="yj yj-left"><div class="yj-box"><h3>Chuyên mục</h3><ul class="yj-nav">
-<li><a href="../../index.html"><span>🏠</span>Trang chủ</a></li><li><a href="../../viec-moi.html"><span>🆕</span>Việc mới</a></li>
-<li><a href="../../viec-lam-chinh.html"><span>💼</span>Việc làm chính</a></li><li><a href="../../viec-lam-phu.html"><span>🛵</span>Việc làm phụ</a></li>
-<li><a href="../index.html" class="on"><span>📝</span>Blog</a></li></ul></div>
-</aside>
-
-<div class="yj-center">
-<header class="bh yj-hide-portal"><div><a href="../index.html">← Blog</a></div><h1 style="margin:8px 0 0;font-size:22px">Khám phá thiết kế Super-agent</h1></header>
+<header class="site-nav"><div class="site-nav-in"><a class="site-brand" href="../../index.html"><span class="site-brand-mark" aria-hidden="true"></span><span>Việc làm · Blog</span></a><nav class="site-links" aria-label="Điều hướng chính"><a href="../../index.html">Trang chủ</a><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc chính</a><a href="../../viec-lam-phu.html">Việc phụ</a><a href="../../blogs/" class="on" aria-current="page">Blog</a><a href="../../news/">Tin ngắn</a></nav><div class="site-actions"><button type="button" class="nav-icon-btn" data-theme-quick aria-label="Đổi sáng/tối"></button><button type="button" class="nav-theme-btn" data-theme-open><span class="nav-theme-label">Giao diện</span><kbd data-kbd>Ctrl+K</kbd></button></div></div></header>
+<div class="site-main">
 <main class="blog-wrap">
+<a class="blog-back" href="../index.html">← Tất cả bài viết</a>
 <article class="blog-prose">
 <h1>Khám phá thiết kế Super-agent: Hướng tới hệ thống agent tự chủ hơn</h1>
 <p class="blog-meta"><strong>Tiêu đề gốc:</strong> Exploring Super-agent Design: Towards a More Autonomous Agent System<br>
@@ -309,8 +296,7 @@ mindmap
 <p class="blog-meta" style="margin-top:2em"><a href="../index.html">← Danh sách blog</a> · <a href="https://x.com/DeepSeekHarness/status/2116857257245987236" target="_blank" rel="noopener">Bài gốc trên X</a> · <a href="https://github.com/deepseek-ai/dsh-superagent-prototype" target="_blank" rel="noopener">Prototype trên GitHub</a></p>
 </main>
 </div>
-</div>
-<footer class="yj yj-page yj-foot"><nav><a href="../../index.html">Trang chủ</a><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc làm chính</a><a href="../../viec-lam-phu.html">Việc làm phụ</a><a href="../index.html">Blog</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM · Giao diện lấy cảm hứng từ Yahoo! JAPAN, không liên kết với Yahoo! JAPAN hay LY Corporation.</p></footer>
+<footer class="site-foot"><div class="site-foot-in"><nav aria-label="Chân trang"><a href="../../index.html">Trang chủ</a><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc chính</a><a href="../../viec-lam-phu.html">Việc phụ</a><a href="../../blogs/">Blog</a><a href="../../news/">Tin ngắn</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM &amp; Blog kỹ thuật · Không bao giờ đóng tiền cọc hay phí khi ứng tuyển.</p></div></footer>
 <script type="module" src="../assets/mindmap.js"></script>
 <script defer src="../../theme.js"></script>
 <div id="ph-tip" role="tooltip"></div>

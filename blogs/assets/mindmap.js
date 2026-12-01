@@ -15,15 +15,15 @@
 const PELE_CDN = 'https://cdn.jsdelivr.net/npm/pele@1/dist/pele.js';
 const MERMAID_FALLBACK_CDN = 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 
-const DARK_THEMES = new Set(['dark', 'steam', 'dracula', 'catppuccin']);
+const DARK_THEMES = new Set(['dark', 'slate']);
 
 function currentTheme() {
   try {
     const fromDom = document.documentElement.getAttribute('data-theme');
     if (fromDom) return fromDom;
-    return localStorage.getItem('jb-theme') || 'yahoojp';
+    return localStorage.getItem('jb-theme') || 'light';
   } catch (_) {
-    return 'yahoojp';
+    return 'light';
   }
 }
 

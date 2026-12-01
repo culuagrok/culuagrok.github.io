@@ -1,0 +1,58 @@
+/* Minimalist Light theme (default). Original first-party design tokens. */
+@theme {
+  /* Surfaces & ink */
+  --color-bg: #fafafa;
+  --color-surface: #ffffff;
+  --color-fg: #0f172a;
+  --color-fg2: #334155;
+  --color-muted: #64748b;
+
+  /* Links & accent */
+  --color-link: #1d4ed8;
+  --color-visited: #6d28d9;
+  --color-accent: #2563eb;
+  --color-accent-fg: #ffffff;
+  --color-accent-soft: rgba(37, 99, 235, 0.08);
+
+  /* Borders & panels */
+  --color-bd: #e2e8f0;
+  --color-bd2: #e2e8f0;
+  --color-line: #edf2f7;
+  --color-panel: #ffffff;
+  --color-panel2: #f1f5f9;
+  --color-btn: #0f172a;
+  --color-btn-fg: #ffffff;
+  --color-input-bd: #cbd5e1;
+
+  /* Semantic badges & alerts */
+  --color-new: #0f766e;
+  --color-new-fg: #ffffff;
+  --color-warn-bg: #fff7ed;
+  --color-warn-bd: #fed7aa;
+  --color-warn-fg: #9a3412;
+
+  /* Theme picker modal */
+  --color-picker-bg: #ffffff;
+  --color-picker-fg: #0f172a;
+  --color-picker-muted: #64748b;
+  --color-picker-bd: #e2e8f0;
+  --color-picker-act: #f1f5f9;
+  --color-picker-acc: #2563eb;
+  --shadow-picker: 0 20px 50px -12px rgba(15, 23, 42, 0.22);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 8px 24px -8px rgba(15, 23, 42, 0.1);
+
+  /* Typography */
+  --font-portal: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-wordmark: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-picker: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-kbd: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Layout widths */
+  --container-portal: 1040px;
+  --container-portal-wide: 1220px;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
