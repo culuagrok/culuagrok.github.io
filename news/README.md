@@ -2,6 +2,8 @@
 
 Trang đọc tin tại [https://culuagrok.github.io/news/](https://culuagrok.github.io/news/).
 
+Giao diện đọc: một thẻ lớn kiểu flashcard, quẹt phải để lưu, quẹt trái để bỏ qua. Tin đã lưu và tin đã xem được nhớ trong `localStorage` trên máy người đọc.
+
 Các bot tin (vnexpress, x-to-discord, …) **ghi tin vào `news/news.json`**, không bắn từng tin vào Discord. Discord chỉ nhận **một tóm tắt mỗi ngày** (lệnh `digest` ở dưới).
 
 Làm việc trong repo `culuagrok/culuagrok.github.io`, bản làm việc `/workspace/ghpages`. `git pull` trước khi thêm tin. Không sửa file việc làm. Commit message viết bằng tiếng Anh. Không đăng thông tin cá nhân lên site.
