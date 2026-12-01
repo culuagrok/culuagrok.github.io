@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Xóa sạch Linux: hệ điều hành 113 KB bằng assembly thuần chạy LLM 2,5B và tự viết Flappy Bird — Blog</title>
+<meta name="description" content="Bản dịch tiếng Việt chuỗi bài của Alexey Fateev (@superalesha): một hệ điều hành 113 KB viết hoàn toàn bằng x86-64 assembly, không đĩa, chạy mô hình MiniCPM5-2B trên CPU và tự sinh game bằng assembly. Ba chế độ đọc: tiếng Việt, nguyên văn tiếng Anh, và tiếng Anh tách cụm.">
+<script>
+(function(){
+  var m='chunk';
+  try {
+    var q=new URLSearchParams(location.search).get('mode');
+    if(/^(vi|en|chunk)$/.test(q||'')) m=q;
+    else {
+      var h=(location.hash||'').replace(/^#/,'');
+      if(/^mode=(vi|en|chunk)$/.test(h)) m=h.slice(5);
+      else { var s=localStorage.getItem('blog-art-mode'); if(/^(vi|en|chunk)$/.test(s||'')) m=s; }
+    }
+  } catch(e){}
+  document.documentElement.setAttribute('data-art-mode', m);
+  document.documentElement.classList.add('ph-js');
+})();
+</script>
+<style id="theme-classic">body{margin:0;font-family:Segoe UI,Roboto,Arial,sans-serif;background:#f8fafc;color:#0f172a}
+a{color:#0f3d75}header.bh{background:linear-gradient(135deg,#0f3d75,#15803d);color:#fff;padding:18px 20px}header.bh a{color:#fde68a}
+.blog-wrap{max-width:70ch;margin:0 auto;padding:20px 16px 48px}
+.blog-note{background:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #ea580c;padding:12px 14px;margin:12px 0 20px;border-radius:4px;font-size:14px;line-height:1.55}
+.blog-meta{color:#475569;font-size:13px;margin:6px 0 14px;line-height:1.5}
+.blog-prose{font-size:16px;line-height:1.7}
+.blog-prose h1{font-size:1.85rem;margin:0 0 8px}
+.blog-prose h2{font-size:1.35rem;margin:1.6em 0 .55em;padding-bottom:4px;border-bottom:2px solid #cbd5e1;color:#0f3d75}
+.blog-prose h3{font-size:1.12rem;margin:1.3em 0 .4em}
+.blog-prose img{display:block;max-width:100%;height:auto;margin:1.2em auto;border-radius:8px}
+.blog-prose .cap{text-align:center;font-size:13px;color:#64748b;font-style:italic;margin:-.4em 0 1.2em}
+.blog-prose code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em;background:#e2e8f0;padding:.1em .35em;border-radius:3px}
+.blog-prose pre{overflow-x:auto;background:#0f172a;color:#e2e8f0;padding:14px 16px;border-radius:8px;margin:1em 0;font-size:13px;line-height:1.5}
+.blog-prose pre code{background:transparent;color:inherit;padding:0}
+.blog-toc{background:#f1f5f9;border:1px solid #cbd5e1;border-radius:8px;padding:12px 16px;margin:0 0 1.4em}
+.blog-toc h2{font-size:14px;margin:0 0 8px;border:0;padding:0;color:#0f3d75}
+.blog-list{list-style:none;margin:0;padding:0}
+.blog-list li{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:16px 18px;margin:0 0 14px;box-shadow:0 2px 8px #0001}
+.blog-list h2{margin:0 0 6px;font-size:1.2rem;border:0}
+.blog-list .d{font-size:13px;color:#64748b;margin:0 0 8px}
+.blog-tldr{background:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #2563eb;padding:14px 16px;margin:0 0 1.4em;border-radius:8px}
+.blog-tldr h2{font-size:1rem;margin:0 0 8px;padding:0;border:0;color:#1e40af}
+.blog-tldr ul{margin:.4em 0 0 1.2em;padding:0;font-size:15px;line-height:1.55}
+.blog-tldr li{margin:.35em 0}
+.blog-insight{background:#fefce8;border:1px solid #fde68a;border-left:4px solid #ca8a04;padding:14px 16px;margin:1.8em 0 0;border-radius:8px}
+.blog-insight h2{font-size:1.05rem;margin:0 0 6px;padding:0;border:0;color:#854d0e}
+.blog-insight .blog-insight-label{font-size:13px;font-weight:600;color:#a16207;margin:0 0 10px}
+.blog-insight ul,.blog-insight ol{margin:.5em 0 .5em 1.2em;padding:0;font-size:15px;line-height:1.55}
+.blog-insight li{margin:.4em 0}
+.blog-insight p{margin:.7em 0;font-size:15px;line-height:1.6}
+.blog-mindmap{margin:1.8em 0 0;padding:14px 16px;border:1px solid #cbd5e1;border-left:4px solid #2563eb;border-radius:8px;background:#f8fafc}
+.blog-mindmap h2{font-size:1.05rem;margin:0 0 10px;padding:0;border:0;color:#0f3d75}
+.blog-mindmap-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;padding:4px 0 8px}
+.blog-mindmap pre.mermaid{margin:0;background:transparent;color:inherit}
+.blog-mindmap svg{max-width:none;height:auto;display:block;margin:0 auto}
+footer.bf{max-width:70ch;margin:0 auto;padding:0 16px 32px;font-size:13px;color:#64748b}
+</style>
+<style id="page-local">
+.blog-prose figure{margin:1.2em 0}.blog-prose figure img{margin:0 auto .5em}
+.credits{font-size:13px;color:#64748b;margin:1.6em 0 0;padding-top:12px;border-top:1px solid #e2e8f0}
+.blog-prose sup{font-size:.75em}
+.art-modes p,.art-modes li{line-height:1.8}
+.art-modes h1.art-title{line-height:1.5;font-size:1.85rem;margin:0 0 8px}
+.art-modes .hd{scroll-margin-top:1rem}
+html[data-art-mode="chunk"] .art-modes p,html[data-art-mode="chunk"] .art-modes li{line-height:1.95}
+/* Three reading modes: default = chunk (also when attribute missing) */
+html:not([data-art-mode]) .m-vi,html:not([data-art-mode]) .m-en,
+html[data-art-mode="chunk"] .m-vi,html[data-art-mode="chunk"] .m-en,
+html[data-art-mode="en"] .m-vi,html[data-art-mode="en"] .m-chunk,
+html[data-art-mode="vi"] .m-en,html[data-art-mode="vi"] .m-chunk{display:none}
+html[data-art-mode="en"] .ph-bar,html[data-art-mode="vi"] .ph-bar{display:none}
+.m-vi,.m-en,.m-chunk{margin:0}
+li>.m-vi,li>.m-en,li>.m-chunk{display:inline}
+html[data-art-mode="chunk"] li>.m-vi,html[data-art-mode="chunk"] li>.m-en,
+html[data-art-mode="en"] li>.m-vi,html[data-art-mode="en"] li>.m-chunk,
+html[data-art-mode="vi"] li>.m-en,html[data-art-mode="vi"] li>.m-chunk,
+html:not([data-art-mode]) li>.m-vi,html:not([data-art-mode]) li>.m-en{display:none}
+.ph{border-radius:3px;cursor:help;text-decoration:underline dotted rgba(100,116,139,.55);text-decoration-thickness:1px;text-underline-offset:3px;transition:background .12s}
+.ph:hover,.ph.on{background:rgba(250,204,21,.34);text-decoration-color:#b45309}
+.art-modes.hints-off .ph{text-decoration:none}
+html:not(.ph-js) .ph{position:relative}
+html:not(.ph-js) .ph:hover::after{content:attr(data-vi);position:absolute;left:0;bottom:100%;z-index:50;width:max-content;max-width:min(300px,80vw);white-space:normal;background:#0f172a;color:#f8fafc;font-size:14px;line-height:1.45;padding:6px 10px;border-radius:6px;box-shadow:0 4px 14px #0004;text-decoration:none;font-style:normal;font-weight:400}
+#ph-tip{position:fixed;left:0;top:0;display:none;z-index:99999;max-width:min(340px,calc(100vw - 16px));box-sizing:border-box;background:#0f172a;color:#f8fafc;font:400 14px/1.45 system-ui,Segoe UI,Roboto,Arial,sans-serif;padding:7px 11px;border-radius:7px;box-shadow:0 6px 18px #0005;pointer-events:none;overflow-wrap:anywhere}
+.ph-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:.6em 0 1.2em;font-size:14px}
+.ph-bar label{display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+/* Floating mode switcher */
+.mode-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:40;display:flex;flex-direction:column;gap:8px;align-items:center}
+.mode-fab button{width:44px;height:44px;border-radius:50%;border:1px solid var(--color-bd2,#94a3b8);background:var(--color-panel,#fff);color:var(--color-fg,#0f172a);box-shadow:0 3px 15px #0002;font:700 13px/1 system-ui,Segoe UI,Roboto,Arial,sans-serif;cursor:pointer;padding:0;display:grid;place-items:center}
+.mode-fab .fab-aa{font:700 14px/1 system-ui,Segoe UI,Roboto,Arial,sans-serif;border-bottom:2px dotted currentColor;padding-bottom:1px}
+.mode-fab button[aria-pressed="true"]{background:#0f3d75;color:#fff;border-color:#0f3d75}
+.mode-fab button:focus-visible{outline:3px solid var(--color-link,#2563eb);outline-offset:3px}
+body:has(.mode-fab){padding-bottom:170px}
+@media(max-width:480px){
+  body:has(.mode-fab){padding-bottom:76px}
+  .mode-fab{flex-direction:row;right:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(50%);gap:8px;padding:6px 8px;border-radius:28px;background:var(--color-panel,#fff);border:1px solid var(--color-bd2,#94a3b8);box-shadow:0 3px 15px #0003}
+  .mode-fab button{width:42px;height:42px;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){.mode-fab button,.ph{transition:none}}
+@media print{.mode-fab,#ph-tip,.ph-bar{display:none!important}.m-vi,.m-en,.m-chunk,li>.m-vi,li>.m-en,li>.m-chunk{display:block!important}body{padding-bottom:0}}
+</style>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../assets/tailwind.css">
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(yahoojp|classic|dark|steam|shadcn|dracula|catppuccin|nord|cupcake)$/.test(t||""))t="yahoojp";d.setAttribute("data-theme",t);if(t!=="classic"){d.setAttribute("data-layout","portal");var s=document.getElementById("theme-classic");if(s)s.media="not all"}})()</script>
+</head>
+<body class="pg-blog">
+<div class="yj yj-page yj-mast"><div class="yj-util"><span class="yj-tick"><b>Blog</b><a href="../index.html">Bài dịch kỹ thuật</a></span><span class="yj-ulinks"><a href="../../index.html">Trang chủ</a><i>|</i><a href="../../viec-moi.html">Việc mới</a><i>|</i><a href="../index.html">Blog</a><i>|</i><button type="button" class="yj-linkbtn" data-theme-open>Giao diện (<span data-kbd>Ctrl+K</span>)</button></span></div>
+<div class="yj-logo-row"><nav class="yj-svc"><a href="../../viec-moi.html"><span>🆕</span>Việc mới</a><a href="../../viec-lam-chinh.html"><span>💼</span>Việc chính</a><a href="../index.html"><span>📝</span>Blog</a></nav>
+<a class="yj-word" href="../../index.html" aria-label="Bảng việc làm TP.HCM – Trang chủ"><b>VIỆC LÀM!</b><small>TP.HCM</small></a>
+<nav class="yj-svc"><a href="../../viec-lam-phu.html"><span>🛵</span>Việc phụ</a><a href="#" data-theme-open><span>🎨</span>Giao diện</a><a href="../../index.html"><span>🏠</span>Trang chủ</a></nav></div>
+<div class="yj-search"><form class="yj-sin" role="search"><div class="yj-stabs"><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc chính</a><a href="../../viec-lam-phu.html">Việc phụ</a><a href="../index.html" class="on">Blog</a></div>
+<div class="yj-sbox"><input type="search" name="q" placeholder="Tìm trên trang…" aria-label="Tìm"><button type="submit">🔍 Tìm kiếm</button></div></form></div>
+<div class="yj-ticker"><span><em>»</em><a href="../index.html">Blog dịch thuật kỹ thuật</a></span><span><em>»</em>Không bao giờ đóng tiền cọc hay phí khi ứng tuyển</span></div></div>
+<div class="yj-page yj-cols"><aside class="yj yj-left"><div class="yj-box"><h3>Chuyên mục</h3><ul class="yj-nav">
+<li><a href="../../index.html"><span>🏠</span>Trang chủ</a></li><li><a href="../../viec-moi.html"><span>🆕</span>Việc mới</a></li>
+<li><a href="../../viec-lam-chinh.html"><span>💼</span>Việc làm chính</a></li><li><a href="../../viec-lam-phu.html"><span>🛵</span>Việc làm phụ</a></li>
+<li><a href="../index.html" class="on"><span>📝</span>Blog</a></li></ul></div>
+</aside>
+
+<div class="yj-center">
+<header class="bh yj-hide-portal"><div><a href="../index.html">← Blog</a></div><h1 style="margin:8px 0 0;font-size:22px">Xóa sạch Linux: hệ điều hành 113 KB bằng assembly thuần chạy LLM 2,5B và tự viết Flappy Bird</h1></header>
+<main class="blog-wrap">
+<article class="blog-prose">
+<h1>Xóa sạch Linux: hệ điều hành 113 KB bằng assembly thuần chạy LLM 2,5B và tự viết Flappy Bird</h1>
+<p class="blog-meta"><strong>Bài gốc:</strong> <a href="https://x.com/superalesha/status/2127470584405565897" target="_blank" rel="noopener">chuỗi bài trên X</a> (“I deleted Linux AND every app on the OS…”)<br>
+<strong>Tác giả:</strong> Alexey Fateev (<a href="https://x.com/superalesha" target="_blank" rel="noopener">@superalesha</a>) · <strong>Ngày đăng:</strong> 30 tháng 11, 2026 (giờ UTC)<br>
+Thẻ: assembly · hệ điều hành · llm · học tăng cường</p>
+<p class="blog-note">Bản dịch tiếng Việt chuỗi bài của <a href="https://x.com/superalesha" target="_blank" rel="noopener">Alexey Fateev (@superalesha)</a> trên X, <a href="https://x.com/superalesha/status/2127470584405565897" target="_blank" rel="noopener">xem bài gốc tại đây</a>. Hình ảnh và nội dung gốc thuộc về tác giả. Bài dịch chỉ nhằm chia sẻ kỹ thuật; phần “Know-how &amp; Insight” là ghi chú của người dịch.</p>
+<section class="blog-tldr" aria-label="TL;DR">
+<h2>TL;DR</h2>
+<ul>
+<li>Một hệ điều hành chỉ 113 KB (115.160 byte), viết tay hoàn toàn bằng x86-64 assembly (NASM): không Linux, không C, không gcc, không ổ đĩa, không ứng dụng cài sẵn.</li>
+<li>Nhân nạp mô hình MiniCPM5-2B (Q8_0, 2,5 GiB) qua NVDIMM, chạy trên CPU; gõ “flappy bird” là mô hình viết game bằng assembly, nhân tự dịch ra mã máy và chạy trong sandbox Ring 3.</li>
+<li>Khi game bị lỗi CPU (lỗi trang, mã lệnh sai), nhân bắt lỗi, gửi dòng lỗi và địa chỉ CR2 cho mô hình, nhận bản vá 10–20 token trong ~0,3 giây.</li>
+<li>SFT thuần thất bại (0/32 biên dịch được); 120 bước GRPO với 16 máy ảo QEMU làm “trọng tài” nâng tỷ lệ biên dịch lên 56,2%.</li>
+<li>Bản NASM thuần nhanh hơn bản GCC -O3 của chính tác giả ~10%, còn Prefix KV-cache giảm prefill 2.354 token từ 13,3 giây xuống 93 ms.</li>
+</ul>
+</section>
+<nav class="blog-toc" aria-label="Mục lục"><h2>Mục lục</h2><ol>
+<li><a href="#bai-dang-chinh">Bài đăng chính</a></li>
+<li><a href="#so-lieu">Số liệu đối đầu</a></li>
+<li><a href="#tetris">Tetris</a></li>
+<li><a href="#arkanoid">Arkanoid</a></li>
+<li><a href="#huan-luyen">Huấn luyện mô hình</a></li>
+<li><a href="#lien-ket">Mô hình và mã nguồn</a></li>
+</ol></nav>
+
+<p class="blog-note" id="how-to"><strong>Ba chế độ đọc:</strong> dùng 3 nút tròn ở góc dưới bên phải để chuyển nhanh (trên điện thoại, ba nút nằm thành một thanh ở cuối màn hình để không đè chữ bên phải). <strong>VI</strong> — bản dịch tiếng Việt đầy đủ, theo từng đoạn. <strong>EN</strong> — bản gốc tiếng Anh, không tách cụm. <strong>Cụm</strong> (mặc định, biểu tượng A gạch dưới) — tiếng Anh tách thành các cụm theo mệnh đề; <strong>rê chuột hoặc chạm vào một cụm để xem nghĩa tiếng Việt</strong>. Chạm lần nữa hoặc chạm ra ngoài để đóng; với cụm chứa liên kết, trên điện thoại chạm lần đầu để xem nghĩa, chạm lần hai để mở liên kết. Chế độ được ghi nhớ trên máy này; có thể mở thẳng bằng <code>?mode=vi</code>, <code>?mode=en</code> hoặc <code>?mode=chunk</code>.</p>
+<div class="ph-bar"><label><input type="checkbox" id="ph-hints" checked> Gạch chân nhẹ các cụm (bỏ chọn để đọc sạch hơn)</label><span>· 80 cụm · 26 đoạn &amp; mục</span></div>
+<div class="art-modes" aria-describedby="how-to">
+
+<div class="hd" id="bai-dang-chinh"><h2 class="m-vi" lang="vi">Bài đăng chính</h2><h2 class="m-en" lang="en">The main post</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Bài đăng chính">The main post</span></h2></div>
+<p class="m-vi" lang="vi">Tôi đã xóa Linux, xóa luôn mọi ứng dụng trên hệ điều hành. Hệ điều hành 113 KB viết hoàn toàn bằng x86-64 assembly của tôi khởi động với 0 GB ổ đĩa, chạy một LLM 2,5 tỷ tham số trực tiếp trên CPU (bare-metal), tự viết Flappy Bird bằng x86-64 assembly thô, tự biên dịch (assemble) nó ngay lúc chạy, rồi khởi chạy trực tiếp khi bạn gõ lệnh “flappy bird”.</p>
+<p class="m-en" lang="en">I deleted Linux AND every app on the OS. My 113 KB pure x86-64 assembly OS boots with 0 GB of disk, runs a 2.5B LLM on bare-metal CPU, writes Flappy Bird in raw x86-64 assembly, assembles it at runtime, and launches it live when you prompt “flappy bird”.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Tôi đã xóa Linux, và xóa luôn mọi ứng dụng trên hệ điều hành.">I deleted Linux AND every app on the OS.</span> <span class="ph" data-vi="Hệ điều hành 113 KB viết thuần bằng x86-64 assembly của tôi">My 113 KB pure x86-64 assembly OS</span> <span class="ph" data-vi="khởi động mà không cần ổ đĩa (0 GB),">boots with 0 GB of disk,</span> <span class="ph" data-vi="chạy một LLM 2,5 tỷ tham số thẳng trên CPU, không qua hệ điều hành nào khác,">runs a 2.5B LLM on bare-metal CPU,</span> <span class="ph" data-vi="tự viết Flappy Bird bằng x86-64 assembly thô,">writes Flappy Bird in raw x86-64 assembly,</span> <span class="ph" data-vi="tự dịch mã assembly đó thành mã máy ngay lúc chạy,">assembles it at runtime,</span> <span class="ph" data-vi="và chạy luôn trò chơi khi bạn gõ “flappy bird”.">and launches it live when you prompt “flappy bird”.</span></p>
+<figure><a href="https://x.com/superalesha/status/2127470584405565897" target="_blank" rel="noopener"><img src="img/flappy-bird.jpg" alt="Proxmox dashboard of the diskless zero-app-os VM (frame from the Flappy Bird demo video)." loading="lazy"></a><figcaption class="cap">Khung hình đầu video demo: máy ảo <code>zero-app-os</code> trên Proxmox, ổ khởi động 0 B. <a href="https://x.com/superalesha/status/2127470584405565897" target="_blank" rel="noopener">Xem video gốc trên X</a>.</figcaption></figure>
+<p class="m-vi" lang="vi">Không Linux, không Windows, không C, không Rust, không gcc và không có ứng dụng cài sẵn nào. Toàn bộ nhân Multiboot (<code>zero-app-os.elf</code>) nặng 115.160 byte, gồm 19.138 dòng NASM viết tay. Nó khởi động thẳng vào chế độ 64-bit Long Mode, đánh thức mọi lõi CPU qua APIC, ánh xạ mô hình MiniCPM5-2B lượng tử hóa Q8_0 nặng 2,50 GiB trực tiếp qua NVDIMM, truyền dòng mã x86-64 assembly vào một micro-assembler tích hợp chạy ở Ring 0, rồi chạy ứng dụng trong một sandbox Ring 3 W^X được phần cứng cô lập.</p>
+<p class="m-en" lang="en">No Linux, no Windows, no C, no Rust, no gcc, and no preinstalled apps. The entire Multiboot kernel (<code>zero-app-os.elf</code>) is 115,160 bytes across 19,138 lines of handwritten NASM. It boots straight into 64-bit Long Mode, wakes every CPU core over APIC, maps a 2.50 GiB Q8_0 MiniCPM5-2B model directly over NVDIMM, streams x86-64 assembly into a built-in Ring-0 micro-assembler, and runs the app in a hardware-isolated Ring-3 W^X sandbox.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Không Linux, không Windows, không C, không Rust, không gcc,">No Linux, no Windows, no C, no Rust, no gcc,</span> <span class="ph" data-vi="và không có ứng dụng cài sẵn nào.">and no preinstalled apps.</span> <span class="ph" data-vi="Toàn bộ nhân Multiboot (zero-app-os.elf) chỉ nặng 115.160 byte">The entire Multiboot kernel (<code>zero-app-os.elf</code>) is 115,160 bytes</span> <span class="ph" data-vi="gồm 19.138 dòng NASM viết tay.">across 19,138 lines of handwritten NASM.</span> <span class="ph" data-vi="Nó khởi động thẳng vào chế độ 64-bit Long Mode,">It boots straight into 64-bit Long Mode,</span> <span class="ph" data-vi="đánh thức mọi lõi CPU thông qua APIC,">wakes every CPU core over APIC,</span> <span class="ph" data-vi="ánh xạ trực tiếp mô hình MiniCPM5-2B dạng Q8_0 nặng 2,50 GiB qua NVDIMM,">maps a 2.50 GiB Q8_0 MiniCPM5-2B model directly over NVDIMM,</span> <span class="ph" data-vi="truyền dòng mã x86-64 assembly vào một micro-assembler tích hợp chạy ở Ring 0,">streams x86-64 assembly into a built-in Ring-0 micro-assembler,</span> <span class="ph" data-vi="rồi chạy ứng dụng trong sandbox Ring 3 W^X do phần cứng cô lập.">and runs the app in a hardware-isolated Ring-3 W^X sandbox.</span></p>
+<p class="m-vi" lang="vi">Khi một ứng dụng do mô hình sinh ra gặp lỗi phần cứng PF (page fault, lỗi trang) hoặc UD (invalid opcode, mã lệnh không hợp lệ), Ring 0 sẽ bắt ngoại lệ CPU đó, gửi lại cho LLM đúng dòng gây lỗi cùng địa chỉ trong thanh ghi CR2, rồi áp một bản vá “phẫu thuật” (PATCH) chỉ 10–20 token trong khoảng 0,3 giây.</p>
+<p class="m-en" lang="en">When a generated app hits a hardware PF page fault or UD invalid opcode, Ring 0 traps the CPU exception, feeds the exact faulting line and CR2 address back to the LLM, and applies a 10 to 20 token surgical PATCH in ~0.3s.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Khi ứng dụng do mô hình sinh ra gặp lỗi trang (PF) hoặc mã lệnh không hợp lệ (UD) ở mức phần cứng,">When a generated app hits a hardware PF page fault or UD invalid opcode,</span> <span class="ph" data-vi="Ring 0 bắt lấy ngoại lệ CPU đó,">Ring 0 traps the CPU exception,</span> <span class="ph" data-vi="gửi lại cho LLM đúng dòng gây lỗi và địa chỉ trong thanh ghi CR2,">feeds the exact faulting line and CR2 address back to the LLM,</span> <span class="ph" data-vi="rồi áp một bản vá “phẫu thuật” dài 10–20 token trong khoảng 0,3 giây.">and applies a 10 to 20 token surgical PATCH in ~0.3s.</span></p>
+<div class="hd" id="so-lieu"><h3 class="m-vi" lang="vi">Số liệu đối đầu trên CPU bare-metal (Q8_0, 0% GPU)</h3><h3 class="m-en" lang="en">Head-to-head numbers on bare-metal CPU (Q8_0, 0% GPU)</h3><h3 class="m-chunk" lang="en"><span class="ph" data-vi="Số liệu đối đầu trên CPU bare-metal (Q8_0, 0% GPU)">Head-to-head numbers on bare-metal CPU (Q8_0, 0% GPU)</span></h3></div>
+<ul>
+<li><span class="m-vi" lang="vi">Kích thước nhân: 115.160 byte (nhỏ hơn 37,6% so với bản C+ASM 181 KB, không một lần gọi gcc)</span><span class="m-en" lang="en">Kernel binary: 115,160 bytes (37.6% smaller than the 181 KB C+ASM build, 0 gcc calls)</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Kích thước nhân: 115.160 byte">Kernel binary: 115,160 bytes</span> <span class="ph" data-vi="(nhỏ hơn 37,6% so với bản dựng C+ASM 181 KB, không gọi gcc lần nào)">(37.6% smaller than the 181 KB C+ASM build, 0 gcc calls)</span></span></li>
+<li><span class="m-vi" lang="vi">NASM thuần so với GCC -O3 (EPYC 7642, 20 luồng): prefill 277,6 so với 248,7 token/giây (+11,6%), decode 37,6 so với 34,3 token/giây (+9,6%), kết quả khớp từng byte với bản C</span><span class="m-en" lang="en">Pure NASM vs GCC -O3 (20T EPYC 7642): 277.6 vs 248.7 tok/s prefill (+11.6%) and 37.6 vs 34.3 tok/s decode (+9.6%), byte-exact with C</span><span class="m-chunk" lang="en"><span class="ph" data-vi="NASM thuần so với GCC -O3 (CPU EPYC 7642, 20 luồng):">Pure NASM vs GCC -O3 (20T EPYC 7642):</span> <span class="ph" data-vi="prefill 277,6 so với 248,7 token/giây (nhanh hơn 11,6%)">277.6 vs 248.7 tok/s prefill (+11.6%)</span> <span class="ph" data-vi="và decode 37,6 so với 34,3 token/giây (nhanh hơn 9,6%),">and 37.6 vs 34.3 tok/s decode (+9.6%),</span> <span class="ph" data-vi="đầu ra khớp từng byte với bản C">byte-exact with C</span></span></li>
+<li><span class="m-vi" lang="vi">Prefix KV-Cache trên bare-metal (LCP): prefill 2.354 token giảm từ 13,3 giây xuống 93 ms (nhanh hơn 142,8 lần)</span><span class="m-en" lang="en">Bare-metal Prefix KV-Cache (LCP): 2,354-token prefill drops from 13.3s to 93 ms (142.8x faster)</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Bộ đệm KV theo tiền tố trên bare-metal (so khớp tiền tố chung dài nhất, LCP):">Bare-metal Prefix KV-Cache (LCP):</span> <span class="ph" data-vi="prefill 2.354 token giảm từ 13,3 giây xuống 93 mili giây">2,354-token prefill drops from 13.3s to 93 ms</span> <span class="ph" data-vi="(nhanh hơn 142,8 lần)">(142.8x faster)</span></span></li>
+<li><span class="m-vi" lang="vi">Máy ảo Proxmox không đĩa 0 GB (Intel Xeon E5-2670 v3 đời 2014, 16 vCPU): khởi động thẳng từ RAM và biên dịch một bản Flappy Bird 20 màu chơi được (1.595 token, 230 lệnh, 1.074 byte mã máy)</span><span class="m-en" lang="en">Diskless 0 GB Proxmox VM (2014 Intel Xeon E5-2670 v3, 16 vCPUs): boots straight out of RAM and compiles a playable 20-color Flappy Bird (1,595 tokens, 230 instructions, 1,074 bytes of machine code)</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Máy ảo Proxmox không đĩa (Xeon E5-2670 v3 đời 2014, 16 vCPU):">Diskless 0 GB Proxmox VM (2014 Intel Xeon E5-2670 v3, 16 vCPUs):</span> <span class="ph" data-vi="khởi động thẳng từ RAM">boots straight out of RAM</span> <span class="ph" data-vi="và biên dịch ra một bản Flappy Bird 20 màu chơi được">and compiles a playable 20-color Flappy Bird</span> <span class="ph" data-vi="(1.595 token, 230 lệnh, 1.074 byte mã máy)">(1,595 tokens, 230 instructions, 1,074 bytes of machine code)</span></span></li>
+</ul>
+<p class="m-vi" lang="vi">Tetris, Arkanoid, quá trình học tăng cường (RL) để tự chữa lỗi PF ở Ring 0, cùng biểu đồ huấn luyện RL trên 4 card RTX 3090 nằm trong chuỗi trả lời bên dưới. Liên kết tới mô hình và repo nằm ở trả lời cuối cùng.</p>
+<p class="m-en" lang="en">Tetris, Arkanoid, Ring-0 PF self-healing RL, and the 4x 3090 RL training charts are in the thread below. The model and repo links are in the last reply.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Tetris, Arkanoid, phần học tăng cường để tự chữa lỗi trang ở Ring 0,">Tetris, Arkanoid, Ring-0 PF self-healing RL,</span> <span class="ph" data-vi="và biểu đồ huấn luyện RL trên 4 card 3090 nằm trong chuỗi bên dưới.">and the 4x 3090 RL training charts are in the thread below.</span> <span class="ph" data-vi="Liên kết mô hình và repo nằm ở trả lời cuối cùng.">The model and repo links are in the last reply.</span></p>
+<div class="hd" id="tetris"><h2 class="m-vi" lang="vi">Tetris</h2><h2 class="m-en" lang="en">tetris</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Tetris">tetris</span></h2></div>
+<p class="m-vi" lang="vi">MiniCPM5-2B truyền 2.524 token mã x86-64 assembly gọn nhẹ vào trình dịch assembly ở Ring 0, sinh ra 328 lệnh (1.366 byte mã máy) và thả một bàn Tetris 10 cột chơi được thẳng vào Ring 3.</p>
+<p class="m-en" lang="en">MiniCPM5-2B streams 2,524 tokens of compact x86-64 assembly into the Ring-0 assembler, emits 328 instructions (1,366 bytes of machine code), and drops a playable 10-column Tetris board straight into Ring 3.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="MiniCPM5-2B truyền ra 2.524 token mã x86-64 assembly gọn nhẹ">MiniCPM5-2B streams 2,524 tokens of compact x86-64 assembly</span> <span class="ph" data-vi="vào trình dịch assembly chạy ở Ring 0,">into the Ring-0 assembler,</span> <span class="ph" data-vi="sinh ra 328 lệnh (1.366 byte mã máy),">emits 328 instructions (1,366 bytes of machine code),</span> <span class="ph" data-vi="và thả một bàn Tetris 10 cột chơi được thẳng vào Ring 3.">and drops a playable 10-column Tetris board straight into Ring 3.</span></p>
+<figure><a href="https://x.com/superalesha/status/2127470588675657902" target="_blank" rel="noopener"><img src="img/tetris.jpg" alt="Frame from the Tetris demo video." loading="lazy"></a><figcaption class="cap">Khung hình từ video demo Tetris. <a href="https://x.com/superalesha/status/2127470588675657902" target="_blank" rel="noopener">Xem video trên X</a>.</figcaption></figure>
+<div class="hd" id="arkanoid"><h2 class="m-vi" lang="vi">Arkanoid</h2><h2 class="m-en" lang="en">arkanoid</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Arkanoid">arkanoid</span></h2></div>
+<p class="m-vi" lang="vi">1.243 token assembly được sinh ra, 177 lệnh, 755 byte mã máy. Năm hàng gạch neon, vật lý va chạm, điều khiển thanh đỡ bằng phím mũi tên, tất cả được biên dịch tức thời bên trong một nhân assembly 113 KB.</p>
+<p class="m-en" lang="en">1,243 tokens of generated assembly, 177 instructions, 755 bytes of machine code. 5 neon brick rows, collision physics, paddle steering on arrows, all compiled on the fly inside a 113 KB assembly kernel.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="1.243 token assembly được sinh ra, 177 lệnh, 755 byte mã máy.">1,243 tokens of generated assembly, 177 instructions, 755 bytes of machine code.</span> <span class="ph" data-vi="năm hàng gạch neon, vật lý va chạm, lái thanh đỡ bằng phím mũi tên,">5 neon brick rows, collision physics, paddle steering on arrows,</span> <span class="ph" data-vi="tất cả được biên dịch tức thời bên trong một nhân assembly 113 KB.">all compiled on the fly inside a 113 KB assembly kernel.</span></p>
+<figure><a href="https://x.com/superalesha/status/2127470591187865696" target="_blank" rel="noopener"><img src="img/arkanoid.jpg" alt="Frame from the Arkanoid demo video." loading="lazy"></a><figcaption class="cap">Khung hình từ video demo Arkanoid. <a href="https://x.com/superalesha/status/2127470591187865696" target="_blank" rel="noopener">Xem video trên X</a>.</figcaption></figure>
+<div class="hd" id="huan-luyen"><h2 class="m-vi" lang="vi">Huấn luyện mô hình 2B viết ứng dụng bare-metal</h2><h2 class="m-en" lang="en">How we trained the 2B model</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Huấn luyện mô hình 2B viết ứng dụng bare-metal">How we trained the 2B model</span></h2></div>
+<p class="m-vi" lang="vi">Cách chúng tôi huấn luyện một mô hình 2B để viết ứng dụng x86-64 bare-metal và tự sửa lỗi CPU của chính nó (trên 4 card RTX 3090):</p>
+<p class="m-en" lang="en">How we trained a 2B model to write bare-metal x86-64 apps and repair its own CPU faults (on 4x RTX 3090):</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Cách chúng tôi huấn luyện mô hình 2B viết ứng dụng x86-64 chạy trực tiếp trên phần cứng">How we trained a 2B model to write bare-metal x86-64 apps</span> <span class="ph" data-vi="và tự sửa lỗi CPU do chính nó gây ra (trên 4 card RTX 3090):">and repair its own CPU faults (on 4x RTX 3090):</span></p>
+<p class="m-vi" lang="vi">Chỉ dùng SFT (tinh chỉnh có giám sát) thì thất bại hoàn toàn trên các prompt kiểm tra chưa thấy khi huấn luyện (0/32 biên dịch được), vì mô hình bị kẹt trong việc trải (unroll) các vòng lặp ghi bộ nhớ cho tới khi chạm trần số token.</p>
+<p class="m-en" lang="en">Pure SFT failed completely on held-out prompts (0/32 compiled) because it got stuck unrolling memory loops until the token ceiling.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Chỉ tinh chỉnh có giám sát (SFT) thì thất bại hoàn toàn trên prompt kiểm tra (0/32 biên dịch được)">Pure SFT failed completely on held-out prompts (0/32 compiled)</span> <span class="ph" data-vi="vì mô hình bị kẹt trong việc trải phẳng các vòng lặp ghi bộ nhớ">because it got stuck unrolling memory loops</span> <span class="ph" data-vi="cho tới khi chạm trần số token.">until the token ceiling.</span></p>
+<p class="m-vi" lang="vi">Chạy 120 bước GRPO với 16 “trọng tài” QEMU KVM bare-metal chạy thật đã sửa được chuyện đó. Mọi chương trình sinh ra đều phải biên dịch được, sống sót qua 60 khung hình ở Ring 3, vẽ được hoạt cảnh nhiều màu và phản hồi phím bấm.</p>
+<p class="m-en" lang="en">Running 120 steps of GRPO against 16 live bare-metal QEMU KVM oracles fixed it. Every generated program had to assemble, survive 60 frames in Ring 3, render multicolor animation, and react to keyboard input.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Chạy 120 bước GRPO (học tăng cường)">Running 120 steps of GRPO</span> <span class="ph" data-vi="với 16 “trọng tài” là máy ảo QEMU KVM chạy thật đã khắc phục được.">against 16 live bare-metal QEMU KVM oracles fixed it.</span> <span class="ph" data-vi="Mọi chương trình sinh ra đều phải biên dịch được,">Every generated program had to assemble,</span> <span class="ph" data-vi="sống sót qua 60 khung hình ở Ring 3,">survive 60 frames in Ring 3,</span> <span class="ph" data-vi="vẽ được hoạt cảnh nhiều màu,">render multicolor animation,</span> <span class="ph" data-vi="và phản hồi khi bấm phím.">and react to keyboard input.</span></p>
+<ul>
+<li><span class="m-vi" lang="vi">Tỷ lệ biên dịch được ở lần thử đầu (0-shot) trên tập kiểm tra: 0,0% (SFT) → 56,2% (GRPO bước 90)</span><span class="m-en" lang="en">Held-out 0-shot compile rate: 0.0% (SFT) -> 56.2% (GRPO step 90)</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Tỷ lệ biên dịch được ngay lần đầu trên tập kiểm tra:">Held-out 0-shot compile rate:</span> <span class="ph" data-vi="0,0% (SFT) → 56,2% (GRPO ở bước 90)">0.0% (SFT) -> 56.2% (GRPO step 90)</span></span></li>
+<li><span class="m-vi" lang="vi">pass@6 vòng kín trên tập validation: 0,0% → 24,7% trên 73 prompt</span><span class="m-en" lang="en">Validation closed-loop pass@6: 0.0% -> 24.7% across 73 prompts</span><span class="m-chunk" lang="en"><span class="ph" data-vi="pass@6 vòng kín trên tập validation (đạt nếu 1 trong 6 lần thử thành công):">Validation closed-loop pass@6:</span> <span class="ph" data-vi="0,0% → 24,7% trên 73 prompt">0.0% -> 24.7% across 73 prompts</span></span></li>
+<li><span class="m-vi" lang="vi">PATCH@1 phẫu thuật ở Ring 0: 100% với lỗi DE (chia cho 0) và PF (truy cập con trỏ null), 87,5% với UD và PF chạm vùng bảo vệ framebuffer, trung bình 11,8 token mỗi bản vá</span><span class="m-en" lang="en">Ring-0 surgical PATCH@1: 100% on DE divide-by-zero and PF null deref, 87.5% on UD and PF framebuffer guard, averaging 11.8 tokens per fix</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Tỷ lệ vá đúng ngay lần đầu ở Ring 0:">Ring-0 surgical PATCH@1:</span> <span class="ph" data-vi="100% với lỗi chia cho 0 (DE) và truy cập con trỏ null (PF),">100% on DE divide-by-zero and PF null deref,</span> <span class="ph" data-vi="87,5% với mã lệnh sai (UD) và lỗi chạm trang bảo vệ framebuffer (PF),">87.5% on UD and PF framebuffer guard,</span> <span class="ph" data-vi="trung bình 11,8 token cho mỗi bản vá">averaging 11.8 tokens per fix</span></span></li>
+<li><span class="m-vi" lang="vi">Lượt huấn luyện “arcade” v2.1 đẩy PATCH@1 trên validation lên 90,0% và độ chính xác token lên 93,04%</span><span class="m-en" lang="en">v2.1 arcade pass pushed validation PATCH@1 to 90.0% and token accuracy to 93.04%</span><span class="m-chunk" lang="en"><span class="ph" data-vi="Lượt huấn luyện bổ sung “arcade” v2.1">v2.1 arcade pass</span> <span class="ph" data-vi="đẩy tỷ lệ vá đúng lần đầu trên validation lên 90,0%">pushed validation PATCH@1 to 90.0%</span> <span class="ph" data-vi="và độ chính xác token lên 93,04%">and token accuracy to 93.04%</span></span></li>
+</ul>
+<p class="m-vi" lang="vi">Viết lại 3 file C cuối cùng sang NASM thuần viết tay cũng giúp vượt GCC -O3 11,6% ở prefill và 9,6% ở decode, còn việc thêm Prefix KV-Cache cắt thời gian prefill “ấm” 2.354 token từ 13,3 giây xuống 93 ms.</p>
+<p class="m-en" lang="en">Porting the last 3 C files to pure handwritten NASM also beat GCC -O3 by 11.6% on prefill and 9.6% on decode, and adding Prefix KV-Cache cut warm 2,354-token prefill from 13.3s to 93 ms.</p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Chuyển 3 file C cuối cùng sang NASM thuần viết tay">Porting the last 3 C files to pure handwritten NASM</span> <span class="ph" data-vi="cũng vượt GCC -O3 11,6% ở prefill và 9,6% ở decode,">also beat GCC -O3 by 11.6% on prefill and 9.6% on decode,</span> <span class="ph" data-vi="còn thêm bộ đệm KV theo tiền tố">and adding Prefix KV-Cache</span> <span class="ph" data-vi="cắt thời gian prefill “ấm” 2.354 token từ 13,3 giây xuống 93 ms.">cut warm 2,354-token prefill from 13.3s to 93 ms.</span></p>
+<figure><img src="img/rl-training-1.jpg" alt="Charts: GRPO oracle reward over training steps, validation pass@6 by checkpoint, Ring-0 surgical PATCH@1 accuracy by fault class." loading="lazy"><figcaption class="cap">Học tăng cường với “trọng tài” lỗi phần cứng Ring 0: phần thưởng GRPO theo bước, pass@6 theo checkpoint, tỷ lệ vá đúng theo loại lỗi.</figcaption></figure>
+<figure><img src="img/rl-training-2.jpg" alt="Charts: kernel footprint 181 KB vs 113 KB, inference throughput NASM vs GCC -O3, prefix KV-cache 13,277 ms vs 93 ms." loading="lazy"><figcaption class="cap">Assembly viết tay so với GCC -O3: kích thước nhân, tốc độ suy luận và hiệu quả của Prefix KV-cache.</figcaption></figure>
+<div class="hd" id="lien-ket"><h2 class="m-vi" lang="vi">Mô hình và mã nguồn</h2><h2 class="m-en" lang="en">Model and source code</h2><h2 class="m-chunk" lang="en"><span class="ph" data-vi="Mô hình và mã nguồn">Model and source code</span></h2></div>
+<p class="m-vi" lang="vi">Trọng số mô hình (BF16, GGUF Q8_0, ảnh NVDIMM bare-metal <code>.zappm</code>), nhân NASM thuần 113 KB và file ISO GRUB2 khởi động được nặng 12 MB đều đã đăng trên Hugging Face: <a href="https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B" target="_blank" rel="noopener">huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B</a></p>
+<p class="m-en" lang="en">Model weights (BF16, Q8_0 GGUF, bare-metal NVDIMM <code>.zappm</code>), the 113 KB pure NASM kernel, and the 12 MB bootable GRUB2 ISO are all up on Hugging Face: <a href="https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B" target="_blank" rel="noopener">huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B</a></p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Trọng số mô hình (BF16, GGUF Q8_0, ảnh NVDIMM .zappm cho bare-metal),">Model weights (BF16, Q8_0 GGUF, bare-metal NVDIMM <code>.zappm</code>),</span> <span class="ph" data-vi="nhân NASM thuần 113 KB,">the 113 KB pure NASM kernel,</span> <span class="ph" data-vi="và file ISO GRUB2 khởi động được nặng 12 MB">and the 12 MB bootable GRUB2 ISO</span> <span class="ph" data-vi="đều đã có trên Hugging Face.">are all up on Hugging Face: <a href="https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B" target="_blank" rel="noopener">huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B</a></span></p>
+<p class="m-vi" lang="vi">Mã nguồn hệ điều hành NASM thuần: <a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">github.com/alesha-pro/llm.asm</a></p>
+<p class="m-en" lang="en">Pure NASM OS source code: <a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">github.com/alesha-pro/llm.asm</a></p>
+<p class="m-chunk" lang="en"><span class="ph" data-vi="Mã nguồn hệ điều hành viết bằng NASM thuần.">Pure NASM OS source code: <a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">github.com/alesha-pro/llm.asm</a></span></p>
+
+</div>
+
+<section class="blog-insight" aria-label="Know-how và Insight">
+<h2>Know-how &amp; Insight</h2>
+<p class="blog-insight-label">Ghi chú của người dịch — không phải lời của tác giả</p>
+<p>Chuỗi bài rất ngắn nhưng dồn nén nhiều khái niệm hệ thống. Vài điểm nền giúp đọc hiểu và đánh giá đúng:</p>
+<ol>
+<li><strong>“Bare-metal” và Ring 0/Ring 3.</strong> CPU x86 có các mức đặc quyền: nhân hệ điều hành chạy ở Ring 0 (toàn quyền), ứng dụng chạy ở Ring 3 (bị giới hạn). Ở đây nhân 113 KB tự làm mọi việc mà thường Linux lo: chuyển CPU sang Long Mode 64-bit, bật các lõi phụ qua APIC, dựng bảng trang. Game do mô hình sinh ra bị nhốt ở Ring 3 với chính sách <strong>W^X</strong> (một trang nhớ hoặc ghi được, hoặc thực thi được, không bao giờ cả hai), nên mã “ảo giác” có sai cũng không phá được nhân.</li>
+<li><strong>Mẹo NVDIMM thay cho ổ đĩa.</strong> QEMU cho phép gắn một file trên máy chủ thành “bộ nhớ không mất dữ liệu” (NVDIMM). Với nhân, 2,5 GiB trọng số hiện ra như một vùng RAM vật lý có sẵn — không cần driver đĩa, không cần hệ thống file. Đó là lý do “0 GB disk”: dữ liệu vẫn nằm trên máy chủ ảo hóa, chỉ là máy ảo không có ổ cứng.</li>
+<li><strong>Lỗi CPU thành phản hồi cho LLM.</strong> Khi xảy ra lỗi trang, CPU ghi địa chỉ gây lỗi vào thanh ghi <code>CR2</code>. Nhân bắt ngoại lệ, ghép dòng assembly gây lỗi với địa chỉ đó rồi hỏi lại mô hình — một vòng “chạy → hỏng → sửa” giống cách lập trình viên đọc stack trace, nhưng diễn ra trong ~0,3 giây ở tầng phần cứng.</li>
+<li><strong>Vì sao SFT thất bại mà GRPO thành công.</strong> SFT chỉ dạy mô hình bắt chước văn bản mẫu; nó không biết chương trình có chạy hay không. GRPO (Group Relative Policy Optimization, phổ biến từ DeepSeekMath/DeepSeek-R1) sinh nhiều lời giải cho cùng một prompt rồi thưởng theo kết quả tương đối trong nhóm. Ở đây phần thưởng đến từ máy ảo thật: biên dịch được không, sống qua 60 khung hình không, có vẽ màu và phản hồi phím không. Đây là ví dụ thu nhỏ của xu hướng “phần thưởng kiểm chứng được” (verifiable rewards) đang dùng để dạy mô hình viết code.</li>
+<li><strong>Prefill, decode và KV-cache.</strong> Prefill là đọc toàn bộ prompt (song song được, nên nhanh: ~278 token/giây); decode là sinh từng token một (tuần tự, ~38 token/giây trên CPU). Prefix KV-cache giữ lại kết quả tính toán của phần prompt dùng chung (như system prompt dài), nên lần sau chỉ phải tính phần mới — vì thế 13,3 giây còn 93 ms. llama.cpp, vLLM hay SGLang đều có cơ chế tương tự.</li>
+<li><strong>Đọc số liệu cho tỉnh táo.</strong> “113 KB” là riêng nhân; mô hình vẫn nặng 2,5 GiB và máy ảo cần ~3 GB RAM. Mức +11,6%/+9,6% là so với bản C+ASM của chính tác giả biên dịch bằng GCC -O3, không phải so với llama.cpp. pass@6 chỉ 24,7% nghĩa là phần lớn prompt vẫn cần nhiều lần thử; mô hình là “chuyên gia hẹp” cho game arcade ngắn, không phải chatbot đa năng — chính trang Hugging Face cũng nói vậy.</li>
+<li><strong>Bối cảnh rộng hơn.</strong> Hệ điều hành viết bằng assembly không mới (MenuetOS, KolibriOS; nhiều người bình luận nhắc tới TempleOS của Terry Davis). Điểm mới là ghép nó với ý tưởng “LLM là hệ điều hành”: không cài sẵn ứng dụng nào, cần gì thì mô hình viết ra ngay. Dự án này nối tiếp repo <code>llm.asm</code> trước đó của tác giả (suy luận Qwen3-0.6B trong 12 KB, một OS khởi động được chỉ 22 KB). Với người làm hệ thống nhúng hay unikernel, đây là minh chứng rằng một runtime LLM tối giản, không phụ thuộc, hoàn toàn khả thi trên CPU phổ thông đời cũ.</li>
+</ol>
+<p>Mô hình phát hành theo giấy phép Apache 2.0 (kế thừa từ <code>openbmb/MiniCPM5-2B</code>); tác giả cho biết mã nguồn và benchmark mở theo giấy phép MIT.</p>
+</section>
+<section class="blog-mindmap" aria-label="Mindmap">
+<h2>Mindmap</h2>
+<div class="blog-mindmap-scroll pele">
+<pre class="mermaid">
+mindmap
+  root((Hệ điều hành 113 KB chạy LLM))
+    Nhân assembly thuần
+      19.138 dòng NASM
+      Không Linux, không C
+      Long Mode 64-bit
+      Đánh thức lõi qua APIC
+    Không ổ đĩa
+      Trọng số qua NVDIMM
+      Khởi động từ RAM
+      Không ứng dụng cài sẵn
+    Mô hình MiniCPM5-2B
+      Lượng tử Q8_0 2,5 GiB
+      Chạy trên CPU, 0% GPU
+      Prefix KV-cache nhanh 142 lần
+    Sinh ứng dụng
+      Micro-assembler Ring 0
+      Sandbox Ring 3 W^X
+      Flappy Bird, Tetris, Arkanoid
+    Tự chữa lỗi
+      Bắt lỗi PF, UD
+      Gửi dòng lỗi và CR2
+      Bản vá 10–20 token
+    Huấn luyện
+      SFT thất bại
+      GRPO với QEMU KVM
+      4 card RTX 3090
+    So với GCC -O3
+      Nhỏ hơn 37,6%
+      Prefill nhanh hơn 11,6%
+      Decode nhanh hơn 9,6%
+</pre>
+</div>
+</section>
+</article>
+<p class="blog-meta" style="margin-top:2em"><a href="../index.html">← Danh sách blog</a> · <a href="https://x.com/superalesha/status/2127470584405565897" target="_blank" rel="noopener">Bài gốc của @superalesha trên X</a> · <a href="https://huggingface.co/alesha-pro/I-Deleted-Linux-ZeroApp-2B" target="_blank" rel="noopener">Mô hình trên Hugging Face</a> · <a href="https://github.com/alesha-pro/llm.asm" target="_blank" rel="noopener">Mã nguồn trên GitHub</a></p>
+</main>
+</div>
+</div>
+<footer class="yj yj-page yj-foot"><nav><a href="../../index.html">Trang chủ</a><a href="../../viec-moi.html">Việc mới</a><a href="../../viec-lam-chinh.html">Việc làm chính</a><a href="../../viec-lam-phu.html">Việc làm phụ</a><a href="../index.html">Blog</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM · Giao diện lấy cảm hứng từ Yahoo! JAPAN, không liên kết với Yahoo! JAPAN hay LY Corporation.</p></footer>
+<script type="module" src="../assets/mindmap.js"></script>
+<script src="../../theme.js"></script>
+<div id="ph-tip" role="tooltip"></div>
+<nav class="mode-fab" aria-label="Chế độ đọc">
+<button type="button" data-mode="vi" title="Toàn bộ tiếng Việt" aria-label="Chế độ toàn bộ tiếng Việt">VI</button>
+<button type="button" data-mode="en" title="Bản gốc tiếng Anh" aria-label="Chế độ bản gốc tiếng Anh">EN</button>
+<button type="button" data-mode="chunk" title="Tiếng Anh tách cụm, rê chuột hoặc chạm để xem nghĩa" aria-label="Chế độ tiếng Anh tách cụm, rê chuột hoặc chạm để xem nghĩa"><span class="fab-aa">Aa</span></button>
+</nav>
+<script>
+(function(){
+  var d=document,root=d.documentElement,tip=d.getElementById("ph-tip"),cur=null,lastType="mouse";
+  var VALID={vi:1,en:1,chunk:1};
+  function current(){ return root.getAttribute('data-art-mode')||'chunk'; }
+  function apply(m, updateUrl){
+    if(!VALID[m]) m='chunk';
+    root.setAttribute('data-art-mode', m);
+    d.querySelectorAll('.mode-fab [data-mode]').forEach(function(btn){
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-mode')===m));
+    });
+    try{ localStorage.setItem('blog-art-mode', m); }catch(e){}
+    if(updateUrl){
+      try{
+        var url=new URL(location.href);
+        url.searchParams.set('mode', m);
+        history.replaceState(null,'',url);
+      }catch(e){}
+    }
+    hide();
+  }
+  d.querySelectorAll('.mode-fab [data-mode]').forEach(function(btn){
+    btn.addEventListener('click', function(){ apply(btn.getAttribute('data-mode'), true); });
+  });
+  apply(current(), false);
+
+  function rectFor(el,x,y){var rs=el.getClientRects(),i;if(x==null)return rs[0]||el.getBoundingClientRect();for(i=0;i<rs.length;i++){if(y>=rs[i].top-3&&y<=rs[i].bottom+3)return rs[i];}return rs[0]||el.getBoundingClientRect();}
+  function place(el,x,y){var r=rectFor(el,x,y),vw=root.clientWidth,tw,th,px,py;tip.style.left="0px";tip.style.top="0px";tw=tip.offsetWidth;th=tip.offsetHeight;
+    px=r.left+r.width/2-tw/2;px=Math.max(8,Math.min(px,vw-tw-8));py=r.top-th-8;if(py<8)py=r.bottom+8;tip.style.left=px+"px";tip.style.top=py+"px";}
+  function show(el,x,y){if(cur&&cur!==el)cur.classList.remove("on");cur=el;tip.textContent=el.getAttribute("data-vi");tip.style.display="block";el.classList.add("on");place(el,x,y);}
+  function hide(){if(cur){cur.classList.remove("on");cur=null;}tip.style.display="none";}
+  d.addEventListener("pointerdown",function(e){lastType=e.pointerType||"mouse";},true);
+  d.addEventListener("pointerover",function(e){if(current()!=='chunk')return;if(e.pointerType&&e.pointerType!=="mouse")return;var el=e.target.closest&&e.target.closest(".ph");if(el)show(el,e.clientX,e.clientY);});
+  d.addEventListener("pointermove",function(e){if(current()!=='chunk')return;if(e.pointerType&&e.pointerType!=="mouse")return;var el=e.target.closest&&e.target.closest(".ph");if(el&&el===cur)place(el,e.clientX,e.clientY);});
+  d.addEventListener("pointerout",function(e){if(e.pointerType&&e.pointerType!=="mouse")return;var el=e.target.closest&&e.target.closest(".ph");if(el&&!(e.relatedTarget&&el.contains(e.relatedTarget)))hide();});
+  d.addEventListener("click",function(e){if(e.target.closest&&e.target.closest('.mode-fab'))return;
+    if(current()!=='chunk')return;
+    if(lastType==="mouse")return;var el=e.target.closest&&e.target.closest(".ph");
+    if(!el){hide();return;}
+    if(cur===el){hide();return;}
+    show(el,e.clientX,e.clientY);if(e.target.closest("a"))e.preventDefault();});
+  window.addEventListener("scroll",function(){if(lastType!=="mouse")hide();else if(cur)hide();},{passive:true});
+  d.addEventListener("keydown",function(e){if(e.key==="Escape")hide();});
+  var cb=d.getElementById("ph-hints"),art=d.querySelector(".art-modes");
+  if(cb&&art)cb.addEventListener("change",function(){art.classList.toggle("hints-off",!cb.checked);});
+})();
+</script>
+</body>
+</html>
