@@ -22,6 +22,17 @@
     ]
   },
   {
+    "id": "vnexpress-5151372",
+    "source": "vnexpress",
+    "title": "PNJ nới chênh lệch giá mua, bán vàng nhẫn lên 6 triệu đồng",
+    "summary": "PNJ nới khoảng cách giữa giá mua vào và bán ra vàng nhẫn lên 6 triệu đồng mỗi lượng. Người mua cần cân nhắc rủi ro chênh lệch khi giao dịch.",
+    "url": "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html",
+    "published": "2026-12-02T11:32:53+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151330",
     "source": "vnexpress",
     "title": "Lý do phòng không Ukraine bất lực nhìn tên lửa Nga đánh sập cầu huyết mạch",
@@ -52,6 +63,17 @@
     "published": "2026-12-02T10:21:33+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151299",
+    "source": "vnexpress",
+    "title": "Thủ tướng: Khả năng đạt mục tiêu tăng trưởng hai chữ số là hiện hữu",
+    "summary": "Thủ tướng cho rằng mục tiêu tăng trưởng GDP hai chữ số hoàn toàn có thể đạt được. Nhiều địa phương cũng ước tính tăng trưởng hai chữ số trong năm nay.",
+    "url": "https://vnexpress.net/thu-tuong-kha-nang-dat-muc-tieu-tang-truong-hai-chu-so-la-hien-huu-5151299.html",
+    "published": "2026-12-02T09:52:56+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
@@ -187,6 +209,17 @@
     ]
   },
   {
+    "id": "x-2127907745345229302",
+    "source": "x",
+    "title": "Vercel ra mắt Board để nhiều AI agent phối hợp như một đội",
+    "summary": "CEO Vercel thúc đẩy hệ thống đa agent dùng bảng nhiệm vụ chung để các agent nhận việc, tránh làm trùng lặp.",
+    "url": "https://x.com/rauchg/status/2127907745345229302",
+    "published": "2026-12-02T06:28:35+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2127901740410478810",
     "source": "x",
     "title": "Warren Buffett qua đời ở tuổi 96",
@@ -204,6 +237,17 @@
     "summary": "Trong hồ sơ mới nộp tòa, Apple tăng số bí mật bị cho là lọt sang OpenAI từ 104 lên 481, xoay quanh cựu lãnh đạo thiết kế Tang Tan; OpenAI bác bỏ và đã kiện ngược.",
     "url": "https://x.com/unusual_whales/status/2127878152491778140",
     "published": "2026-12-02T04:31:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127858652015116734",
+    "source": "x",
+    "title": "Macron: châu Âu đã có đủ nền tảng để thành công trong AI",
+    "summary": "Tổng thống Pháp nhấn mạnh tiềm năng AI của châu Âu là thực tế về công nghiệp, khoa học và khởi nghiệp, đồng thời kêu gọi đầu tư thêm.",
+    "url": "https://x.com/EmmanuelMacron/status/2127858652015116734",
+    "published": "2026-12-02T03:13:30+07:00",
     "tags": [
       "ai"
     ]
@@ -297,12 +341,34 @@
     ]
   },
   {
+    "id": "x-2127787607367340378",
+    "source": "x",
+    "title": "OpenAI khó gọi vốn, hạ mục tiêu xuống 20 tỷ USD",
+    "summary": "Theo FT, OpenAI giảm mục tiêu gọi vốn từ 30 xuống 20 tỷ USD và định giá từ 1,4 xuống 1,25 nghìn tỷ USD vì nhu cầu yếu.",
+    "url": "https://x.com/unusual_whales/status/2127787607367340378",
+    "published": "2026-12-01T22:31:12+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2127782082101572012",
     "source": "x",
     "title": "Injective ra mắt CypherOS, chuyển tiền riêng tư bằng zero-knowledge",
     "summary": "Nền tảng CypherOS chạy trên testnet của Injective cho phép che giấu số dư INJ và USDC, gửi riêng tư rồi chuyển lại ví công khai khi cần, dùng bằng chứng zero-knowledge để xác thực.",
     "url": "https://x.com/injective/status/2127782082101572012",
     "published": "2026-12-01T22:09:15+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2127781455694532925",
+    "source": "x",
+    "title": "Ngân hàng trung ương lo tấn công mạng làm tê liệt thanh toán toàn cầu",
+    "summary": "Các ngân hàng trung ương cảnh báo tấn công mạng có thể đánh sập những hệ thống thanh toán lớn và gây thiệt hại kinh tế nặng nề.",
+    "url": "https://x.com/WatcherGuru/status/2127781455694532925",
+    "published": "2026-12-01T22:06:45+07:00",
     "tags": [
       "crypto"
     ]
