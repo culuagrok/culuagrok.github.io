@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151498",
+    "source": "vnexpress",
+    "title": "Rosatom sẽ hỗ trợ Việt Nam phát triển công nghệ lượng tử",
+    "summary": "Bộ Khoa học và Công nghệ cùng tập đoàn hạt nhân Rosatom của Nga sẽ hợp tác nghiên cứu, phát triển công nghệ lượng tử tại Việt Nam.",
+    "url": "https://vnexpress.net/rosatom-se-ho-tro-viet-nam-phat-trien-cong-nghe-luong-tu-5151498.html",
+    "published": "2026-12-02T18:00:05+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5151505",
+    "source": "vnexpress",
+    "title": "Bốn tháng liên tiếp rau quả xuất khẩu thu tỷ USD",
+    "summary": "Tháng 10, xuất khẩu rau quả tiếp tục vượt 1 tỷ USD, tháng thứ tư liền; tổng 10 tháng đạt 8,3 tỷ USD, tăng 17,3% so với cùng kỳ.",
+    "url": "https://vnexpress.net/bon-thang-lien-tiep-rau-qua-xuat-khau-thu-ty-usd-5151505.html",
+    "published": "2026-12-02T17:17:09+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151451",
     "source": "vnexpress",
     "title": "Việt Nam nằm trong nhóm quốc gia có chất lượng phát triển con người cao",
@@ -30,6 +52,17 @@
     "published": "2026-12-02T15:34:46+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128041580812726683",
+    "source": "x",
+    "title": "Zoho Schools ngừng đào tạo lập trình vì khó xin việc",
+    "summary": "Nhà sáng lập Zoho Sridhar Vembu cho biết Zoho Schools thôi tuyển học viên ngành phát triển phần mềm do triển vọng việc làm kém, chuyển sang đào tạo thiết bị y tế, thiết kế chip và robot.",
+    "url": "https://x.com/svembu/status/2128041580812726683",
+    "published": "2026-12-02T15:20:24+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -74,6 +107,17 @@
     "published": "2026-12-02T15:00:00+07:00",
     "tags": [
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128032826465337562",
+    "source": "x",
+    "title": "Token RITUAL tăng vọt hàng trăm phần trăm sau khi lên Upbit",
+    "summary": "Token AI phi tập trung Ritual tăng hơn 700% và lọt top 120 vốn hóa ngay sau khi sàn Hàn Quốc Upbit niêm yết; nhiều người cảnh báo đây là cú bơm giá do thanh khoản mỏng.",
+    "url": "https://x.com/coingecko/status/2128032826465337562",
+    "published": "2026-12-02T14:45:37+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -708,6 +752,17 @@
     ]
   },
   {
+    "id": "x-2127722218821980303",
+    "source": "x",
+    "title": "Christine Lagarde sắp làm Chủ tịch Diễn đàn Kinh tế Thế giới",
+    "summary": "WEF dự kiến bầu Lagarde làm chủ tịch sau khi bà rời ECB đầu 2027; trên X nhiều người phản đối, nhắc lại bản án sơ suất năm 2016 của bà tại Pháp.",
+    "url": "https://x.com/robinmonotti/status/2127722218821980303",
+    "published": "2026-12-01T18:11:22+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "x-2127721748258844821",
     "source": "x",
     "title": "BritishHodl bỏ hẳn tự lưu ký, chuyển toàn bộ Bitcoin sang ETF",
@@ -916,6 +971,17 @@
     "tags": [
       "ai",
       "an-ninh-mang"
+    ]
+  },
+  {
+    "id": "x-2127256115436241376",
+    "source": "x",
+    "title": "Thủ tướng Malaysia hoãn thăm Bangladesh vì bất ổn chính trị",
+    "summary": "Anwar Ibrahim lùi chuyến thăm Dhaka do lo bạo lực, giữa lúc cựu Thủ tướng lưu vong Sheikh Hasina tuyên bố sẽ về nước ngày 16/12 bất chấp án tử hình vắng mặt.",
+    "url": "https://x.com/anwaribrahim/status/2127256115436241376",
+    "published": "2026-11-30T11:19:15+07:00",
+    "tags": [
+      "the-gioi"
     ]
   }
 ]
