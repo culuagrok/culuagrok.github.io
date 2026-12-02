@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151309",
+    "source": "vnexpress",
+    "title": "Jensen Huang bị chỉ trích 'quá ngây thơ' sau phiên điều trần 11 tiếng",
+    "summary": "Sau 11 giờ điều trần trước Quốc hội Mỹ, CEO Nvidia bị nhiều nghị sĩ cho là xem nhẹ những toan tính của Trung Quốc trong cuộc đua công nghệ AI.",
+    "url": "https://vnexpress.net/jensen-huang-bi-chi-trich-qua-ngay-tho-sau-phien-dieu-tran-11-tieng-5151309.html",
+    "published": "2026-12-02T10:21:33+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151245",
+    "source": "vnexpress",
+    "title": "Estonia đóng cửa biên giới với Nga",
+    "summary": "Viện lý do an ninh, Estonia đóng tất cả cửa khẩu đường bộ sang Nga, khiến Moskva lên tiếng phản đối gay gắt.",
+    "url": "https://vnexpress.net/estonia-dong-cua-bien-gioi-voi-nga-5151245.html",
+    "published": "2026-12-02T09:46:12+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151297",
     "source": "vnexpress",
     "title": "Vietnam Airlines, Vietjet, Vietravel đề xuất lùi khai thác thương mại ở Long Thành",
@@ -99,6 +121,28 @@
     ]
   },
   {
+    "id": "x-2127831265730756809",
+    "source": "x",
+    "title": "AI agent tự huấn luyện và đăng mô hình 400 triệu tham số lên Hugging Face",
+    "summary": "Agent thử nghiệm @teenydroid tự dựng mô hình 'Embryo' khoảng 400 triệu tham số từ dữ liệu công cộng bằng CPU của nó, đăng lên Hugging Face và lập vòng lặp tự chỉnh trọng số, kèm giới hạn an toàn cố định.",
+    "url": "https://x.com/senamakel/status/2127831265730756809",
+    "published": "2026-12-02T01:24:41+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127821432625197149",
+    "source": "x",
+    "title": "Thẩm phán Mỹ cấm luật sư dùng AI trả lời ngay tại phiên tòa",
+    "summary": "Một luật sư ở Illinois liên tục dừng lại gõ câu hỏi của thẩm phán vào điện thoại để AI trả lời, khiến thẩm phán sửa quy định, cấm dùng ChatGPT và công cụ tương tự khi tranh luận tại tòa.",
+    "url": "https://x.com/IThinkIAgree/status/2127821432625197149",
+    "published": "2026-12-02T00:45:37+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2127818893351866417",
     "source": "x",
     "title": "Nhật Bản có khoản vay yên thế chấp bằng XRP đầu tiên",
@@ -154,12 +198,34 @@
     ]
   },
   {
+    "id": "x-2127779433050501417",
+    "source": "x",
+    "title": "Tacit ra mắt tai nghe AI đọc khẩu hình, ra lệnh không cần phát âm",
+    "summary": "Startup của hai nhà thần kinh học Stanford dùng cảm biến sóng radio trong chụp tai để bắt chuyển động môi, lưỡi, hàm rồi AI chuyển thành chữ hoặc lệnh theo thời gian thực; công ty đã gọi được 93,5 triệu USD, bản đầu giá 499 USD.",
+    "url": "https://x.com/tbenst/status/2127779433050501417",
+    "published": "2026-12-01T21:58:43+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2127777780527927572",
     "source": "x",
     "title": "Swift mở rộng sổ cái blockchain cho thanh toán xuyên biên giới 24/7",
     "summary": "Swift giới thiệu các đối tác như Chainlink, Cosmos, IBM, Oracle giúp ngân hàng kết nối vào sổ cái blockchain dùng chung, hướng tới chuyển tiền quốc tế chạy suốt ngày đêm. Hơn 40 tổ chức tài chính đã tham gia thử nghiệm.",
     "url": "https://x.com/swiftcommunity/status/2127777780527927572",
     "published": "2026-12-01T21:52:09+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2127770022097633563",
+    "source": "x",
+    "title": "Ví Phantom hoàn 12.400 USD cho người dùng sau lệnh swap trượt giá",
+    "summary": "Lệnh đổi stablecoin CASH sang SOL ngay trong app Phantom bị định tuyến qua pool thanh khoản mỏng nên người dùng mất khoảng 12.400 USD; Phantom xác nhận lỗi và bù lại chỉ sau vài giờ.",
+    "url": "https://x.com/tetsuoai/status/2127770022097633563",
+    "published": "2026-12-01T21:21:19+07:00",
     "tags": [
       "crypto"
     ]
