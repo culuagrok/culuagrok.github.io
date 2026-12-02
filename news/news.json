@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151195",
+    "source": "vnexpress",
+    "title": "iPhone 18e có thể bỏ 'tai thỏ'",
+    "summary": "Mẫu iPhone giá rẻ thế hệ tới được cho là sẽ bỏ thiết kế tai thỏ dùng hơn 10 năm qua để chuyển sang Dynamic Island như các dòng cao cấp.",
+    "url": "https://vnexpress.net/iphone-18e-co-the-bo-tai-tho-5151195.html",
+    "published": "2026-12-02T08:51:07+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5151233",
+    "source": "vnexpress",
+    "title": "Anh triệu quan chức Nga sau vụ nhà đại sứ ở Kiev trúng mảnh vỡ UAV",
+    "summary": "Nhà riêng của Đại sứ Anh Neil Crompton tại Kiev bị mảnh vỡ UAV rơi trúng trong đợt tập kích, khiến London triệu tập Đại biện Nga để phản đối.",
+    "url": "https://vnexpress.net/anh-trieu-quan-chuc-nga-sau-vu-nha-dai-su-o-kiev-trung-manh-vo-uav-5151233.html",
+    "published": "2026-12-02T08:42:31+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151224",
     "source": "vnexpress",
     "title": "Đối thủ của ông Netanyahu tự tin sắp trở thành Thủ tướng Israel",
@@ -55,6 +77,17 @@
     ]
   },
   {
+    "id": "x-2127818893351866417",
+    "source": "x",
+    "title": "Nhật Bản có khoản vay yên thế chấp bằng XRP đầu tiên",
+    "summary": "Fintertech, công ty cho vay thuộc Daiwa Securities và Credit Saison, trở thành đơn vị đăng ký đầu tiên ở Nhật cho doanh nghiệp vay yên bằng cách thế chấp XRP thay vì bán.",
+    "url": "https://x.com/WatcherGuru/status/2127818893351866417",
+    "published": "2026-12-02T00:35:31+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
     "id": "x-2127810961277063453",
     "source": "x",
     "title": "Lando Norris vô địch thế giới F1 2026",
@@ -74,6 +107,28 @@
     "published": "2026-12-02T00:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2127782082101572012",
+    "source": "x",
+    "title": "Injective ra mắt CypherOS, chuyển tiền riêng tư bằng zero-knowledge",
+    "summary": "Nền tảng CypherOS chạy trên testnet của Injective cho phép che giấu số dư INJ và USDC, gửi riêng tư rồi chuyển lại ví công khai khi cần, dùng bằng chứng zero-knowledge để xác thực.",
+    "url": "https://x.com/injective/status/2127782082101572012",
+    "published": "2026-12-01T22:09:15+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2127777780527927572",
+    "source": "x",
+    "title": "Swift mở rộng sổ cái blockchain cho thanh toán xuyên biên giới 24/7",
+    "summary": "Swift giới thiệu các đối tác như Chainlink, Cosmos, IBM, Oracle giúp ngân hàng kết nối vào sổ cái blockchain dùng chung, hướng tới chuyển tiền quốc tế chạy suốt ngày đêm. Hơn 40 tổ chức tài chính đã tham gia thử nghiệm.",
+    "url": "https://x.com/swiftcommunity/status/2127777780527927572",
+    "published": "2026-12-01T21:52:09+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -273,6 +328,17 @@
     "summary": "Một bài viết lan rộng cho rằng người dùng miễn phí giờ là khoản tốn kém nhất của OpenAI, trong khi vài thuê bao Pro 200 USD/tháng cũng bắt đầu cân nhắc hủy vì chất lượng mô hình.",
     "url": "https://x.com/ShirleyLinx/status/2127609812204540304",
     "published": "2026-12-01T10:44:42+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127481816756216165",
+    "source": "x",
+    "title": "ChatGPT tròn 4 tuổi, Sam Altman kêu gọi đặt giới hạn cho AI",
+    "summary": "Nhân dịp 4 năm ra mắt ChatGPT, Sam Altman nói AI đã tiến rất xa nhưng ông dè dặt hơn về 4 năm tới và muốn có giới hạn để con người vẫn nắm quyền kiểm soát. OpenAI cũng công bố bộ nguyên tắc an toàn cho ngành, gồm giới hạn với siêu trí tuệ.",
+    "url": "https://x.com/sama/status/2127481816756216165",
+    "published": "2026-12-01T02:16:06+07:00",
     "tags": [
       "ai"
     ]
