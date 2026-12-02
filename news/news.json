@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151462",
+    "source": "vnexpress",
+    "title": "Tây Ninh đón 200 hài cốt liệt sĩ hy sinh tại Campuchia về nước",
+    "summary": "Tỉnh Tây Ninh tiếp nhận 200 hài cốt liệt sĩ quân tình nguyện và chuyên gia Việt Nam hy sinh tại Campuchia được quy tập về nước.",
+    "url": "https://vnexpress.net/tay-ninh-don-200-hai-cot-liet-si-hy-sinh-tai-campuchia-ve-nuoc-5151462.html",
+    "published": "2026-12-02T14:18:02+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5151292",
+    "source": "vnexpress",
+    "title": "Startup AI tỷ USD bán dữ liệu người dùng sau phá sản",
+    "summary": "Một startup AI từng được định giá hàng tỷ USD đã rao bán dữ liệu người dùng sau khi phá sản, làm dấy lên lo ngại về quyền riêng tư.",
+    "url": "https://vnexpress.net/startup-ai-ty-usd-ban-du-lieu-nguoi-dung-sau-pha-san-5151292.html",
+    "published": "2026-12-02T13:00:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151407",
     "source": "vnexpress",
     "title": "Thưởng Tết Nguyên đán 2027 cao nhất hơn 1,8 tỷ đồng",
@@ -270,6 +292,17 @@
     "summary": "Agent thử nghiệm @teenydroid tự dựng mô hình 'Embryo' khoảng 400 triệu tham số từ dữ liệu công cộng bằng CPU của nó, đăng lên Hugging Face và lập vòng lặp tự chỉnh trọng số, kèm giới hạn an toàn cố định.",
     "url": "https://x.com/senamakel/status/2127831265730756809",
     "published": "2026-12-02T01:24:41+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127821586510094611",
+    "source": "x",
+    "title": "Cổ phiếu Anthropic tăng 51% từ đáy 25/11, sát đỉnh kỷ lục",
+    "summary": "Cổ phiếu Anthropic vượt 112 USD, tăng khoảng 51% so với đáy ngày 25/11 và chỉ cách mức cao kỷ lục chưa tới 3%.",
+    "url": "https://x.com/KobeissiLetter/status/2127821586510094611",
+    "published": "2026-12-02T00:46:13+07:00",
     "tags": [
       "ai"
     ]
@@ -630,6 +663,17 @@
     ]
   },
   {
+    "id": "x-2127647342405054646",
+    "source": "x",
+    "title": "OpenAI hợp nhất hạn mức ChatGPT và Codex cho gói trả phí",
+    "summary": "Hạn mức dùng ChatGPT và Codex của người dùng trả phí được gộp chung, kèm đợt reset toàn cầu vào chiều hôm sau theo giờ Thái Bình Dương.",
+    "url": "https://x.com/thsottiaux/status/2127647342405054646",
+    "published": "2026-12-01T13:13:50+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5150960",
     "source": "vnexpress",
     "title": "Sắp có thêm tuyến cáp quang biển tư nhân tại Việt Nam",
@@ -658,6 +702,17 @@
     "summary": "Một bài viết lan rộng cho rằng người dùng miễn phí giờ là khoản tốn kém nhất của OpenAI, trong khi vài thuê bao Pro 200 USD/tháng cũng bắt đầu cân nhắc hủy vì chất lượng mô hình.",
     "url": "https://x.com/ShirleyLinx/status/2127609812204540304",
     "published": "2026-12-01T10:44:42+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127590324671308101",
+    "source": "x",
+    "title": "Canada phát hiện nghi vấn tấn công mạng có AI hỗ trợ",
+    "summary": "Canada cho biết phát hiện một vụ tấn công mạng nghi do AI hỗ trợ nhắm vào hệ thống của mình và cảnh báo một số dịch vụ trực tuyến có thể phải tạm ngừng.",
+    "url": "https://x.com/AP/status/2127590324671308101",
+    "published": "2026-12-01T09:27:16+07:00",
     "tags": [
       "ai"
     ]
