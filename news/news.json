@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151451",
+    "source": "vnexpress",
+    "title": "Việt Nam nằm trong nhóm quốc gia có chất lượng phát triển con người cao",
+    "summary": "Báo cáo của UNDP cho thấy chỉ số phát triển con người của Việt Nam năm 2025 đạt 0,769, đứng thứ 96/193, cao hơn 55% so với năm 1990.",
+    "url": "https://vnexpress.net/viet-nam-nam-trong-nhom-quoc-gia-co-chat-luong-phat-trien-con-nguoi-cao-5151451.html",
+    "published": "2026-12-02T16:46:09+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5151544",
+    "source": "vnexpress",
+    "title": "Oxford chọn 'slopaganda' là Từ của năm 2026",
+    "summary": "Nhà xuất bản Đại học Oxford chọn 'slopaganda', từ ghép giữa nội dung rác (slop) và tuyên truyền (propaganda), làm Từ của năm 2026.",
+    "url": "https://vnexpress.net/oxford-chon-slopaganda-la-tu-cua-nam-2026-5151544.html",
+    "published": "2026-12-02T16:15:36+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151448",
     "source": "vnexpress",
     "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
@@ -452,6 +474,18 @@
     ]
   },
   {
+    "id": "x-2127817958038949948",
+    "source": "x",
+    "title": "Meta bán thiết bị AI bỏ túi Muse Charm giá 299 USD",
+    "summary": "Mark Gurman (Bloomberg) dùng thử Muse Charm, thiết bị nhỏ có màn hình, camera, 5G và điều khiển bằng giọng nói, và nhận xét nó cho thấy máy AI chuyên dụng có thể sớm làm thay nhiều việc của điện thoại.",
+    "url": "https://x.com/markgurman/status/2127817958038949948",
+    "published": "2026-12-02T00:31:48+07:00",
+    "tags": [
+      "ai",
+      "iot-hardware"
+    ]
+  },
+  {
     "id": "x-2127810961277063453",
     "source": "x",
     "title": "Lando Norris vô địch thế giới F1 2026",
@@ -592,6 +626,17 @@
     "published": "2026-12-01T20:30:18+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2127749432837873840",
+    "source": "x",
+    "title": "CISA cảnh báo hacker dùng AI agent để tăng tốc tấn công",
+    "summary": "Cơ quan an ninh mạng Mỹ cho biết tin tặc đang dùng các bộ công cụ tấn công tự động bằng AI như ARTEX, PentAGI, HexStrike để mở rộng các vụ xâm nhập, và khuyến cáo các tổ chức tăng phòng thủ.",
+    "url": "https://x.com/CISACyber/status/2127749432837873840",
+    "published": "2026-12-01T19:59:31+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
