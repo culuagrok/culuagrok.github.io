@@ -1,5 +1,38 @@
 [
   {
+    "id": "vnexpress-5151620",
+    "source": "vnexpress",
+    "title": "Nhà khoa học bàn giải pháp thu hồi nguyên liệu nhựa đã sử dụng",
+    "summary": "Giới khoa học đưa ra các hướng tái chế nhựa, trong đó có thu hồi lại thành phần hóa học gốc để sản xuất nhựa mới, giảm ô nhiễm môi trường.",
+    "url": "https://vnexpress.net/nha-khoa-hoc-ban-giai-phap-thu-hoi-nguyen-lieu-nhua-da-su-dung-5151620.html",
+    "published": "2026-12-02T20:04:19+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5151626",
+    "source": "vnexpress",
+    "title": "Sĩ quan Malaysia dùng máy bay quân sự vận chuyển ma túy",
+    "summary": "Một số sĩ quan không quân Malaysia bị bắt vì bị cáo buộc giúp đường dây buôn hàng tấn ma túy, có cả việc chở hàng cấm bằng máy bay vận tải quân sự.",
+    "url": "https://vnexpress.net/si-quan-malaysia-dung-may-bay-quan-su-van-chuyen-ma-tuy-5151626.html",
+    "published": "2026-12-02T19:58:56+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128107057681138108",
+    "source": "x",
+    "title": "Hàn Quốc buộc sàn crypto báo cáo chuyển tiền ra nước ngoài từ 3/12",
+    "summary": "Theo luật ngoại hối sửa đổi, các sàn tiền số phải báo cho ngân hàng trung ương các giao dịch xuyên biên giới hoặc với ví tự lưu ký, kèm thông tin người dùng.",
+    "url": "https://x.com/Cointelegraph/status/2128107057681138108",
+    "published": "2026-12-02T19:40:35+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
     "id": "vnexpress-5151590",
     "source": "vnexpress",
     "title": "Đề xuất 9 thành phố lớn 'phấn đấu chuyển 100% xe ôm công nghệ sang điện'",
@@ -8,6 +41,17 @@
     "published": "2026-12-02T19:29:22+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128102031340572829",
+    "source": "x",
+    "title": "FBI cảnh báo 'nhà đầu tư châu Âu' giả lừa startup để rút crypto",
+    "summary": "Kẻ gian đóng vai quỹ đầu tư châu Âu, đàm phán rót vốn rồi yêu cầu startup chứng minh tài sản crypto thế chấp, từ đó chiếm khóa ví và rút sạch tiền.",
+    "url": "https://x.com/Cointelegraph/status/2128102031340572829",
+    "published": "2026-12-02T19:20:37+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -52,6 +96,17 @@
     "published": "2026-12-02T17:17:09+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128069859699486724",
+    "source": "x",
+    "title": "Lahore ô nhiễm nhất thế giới, chỉ số AQI vượt 500",
+    "summary": "Chất lượng không khí ở Lahore (Pakistan) liên tục ở mức nguy hại, trong khi chính quyền Punjab vừa nhận giải thưởng bền vững khiến dân mạng chỉ trích.",
+    "url": "https://x.com/arslankhalid_m/status/2128069859699486724",
+    "published": "2026-12-02T17:12:46+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
@@ -537,6 +592,17 @@
     "published": "2026-12-02T01:21:43+07:00",
     "tags": [
       "crypto"
+    ]
+  },
+  {
+    "id": "x-2127828099622695164",
+    "source": "x",
+    "title": "Amazon mở trọng số Ergo, mô hình MoE 1,1 nghìn tỷ tham số",
+    "summary": "Jeff Bezos giới thiệu Ergo, mô hình mở của Amazon với 55 tỷ tham số hoạt động, context 1 triệu token, cho phép tinh chỉnh và dùng thương mại; bản chạy nhanh có trên Bedrock.",
+    "url": "https://x.com/JeffBezos/status/2127828099622695164",
+    "published": "2026-12-02T01:12:06+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
