@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151224",
+    "source": "vnexpress",
+    "title": "Đối thủ của ông Netanyahu tự tin sắp trở thành Thủ tướng Israel",
+    "summary": "Cựu tư lệnh quân đội Gadi Eisenkot cho rằng mình sắp lập được chính phủ mới thay ông Netanyahu, sau khi chốt thỏa thuận với một đối tác liên minh.",
+    "url": "https://vnexpress.net/doi-thu-cua-ong-netanyahu-tu-tin-sap-tro-thanh-thu-tuong-israel-5151224.html",
+    "published": "2026-12-02T07:12:42+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151222",
+    "source": "vnexpress",
+    "title": "Ông Trump: Jensen Huang rất 'thành thật' với quốc hội Mỹ",
+    "summary": "Tổng thống Trump khen CEO Nvidia Jensen Huang nói thẳng trước quốc hội Mỹ, khi ông Huang khẳng định không tin Alice Huang là gián điệp.",
+    "url": "https://vnexpress.net/ong-trump-jensen-huang-rat-thanh-that-voi-quoc-hoi-my-5151222.html",
+    "published": "2026-12-02T06:51:46+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151213",
     "source": "vnexpress",
     "title": "TP HCM thu hồi 220 ha đất dự án khu nghỉ dưỡng Paradise",
@@ -33,6 +55,17 @@
     ]
   },
   {
+    "id": "x-2127810961277063453",
+    "source": "x",
+    "title": "Lando Norris vô địch thế giới F1 2026",
+    "summary": "Norris giành chức vô địch tay đua F1 2026 sau khi về thứ ba ở chặng chốt Abu Dhabi, sau Max Verstappen và đồng đội Oscar Piastri. Đây là danh hiệu vô địch thế giới đầu tiên trong sự nghiệp của anh.",
+    "url": "https://x.com/F1/status/2127810961277063453",
+    "published": "2026-12-02T00:04:00+07:00",
+    "tags": [
+      "the-thao"
+    ]
+  },
+  {
     "id": "vnexpress-5151207",
     "source": "vnexpress",
     "title": "Metro Bến Thành - Suối Tiên tăng chuyến, kéo dài giờ chạy",
@@ -41,6 +74,28 @@
     "published": "2026-12-02T00:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2127764458030145854",
+    "source": "x",
+    "title": "PQB: giao dịch Bitcoin kháng lượng tử rẻ hơn ~20 lần, không cần soft fork",
+    "summary": "Nhà nghiên cứu Oren Yomtov (Fireblocks) công bố PQB, định dạng mã nguồn mở kết hợp chữ ký truyền thống với hash kháng lượng tử, hạ chi phí bảo vệ giao dịch từ khoảng 60 USD xuống 3 USD. Tác giả nói đây vẫn là giải pháp mức nghiên cứu, dành cho người dùng chấp nhận rủi ro.",
+    "url": "https://x.com/orenyomtov/status/2127764458030145854",
+    "published": "2026-12-01T20:59:13+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2127760962211995873",
+    "source": "x",
+    "title": "Sony đăng ký sáng chế đoán trước lúc game thủ sắp 'ragequit'",
+    "summary": "Hệ thống của Sony phân tích hành vi, lịch sử chơi và dữ liệu người chơi khác để nhận ra khi ai đó sắp bỏ game, rồi gợi ý vũ khí, mẹo hoặc giảm độ khó. Nhiều game thủ phản đối vì cho rằng vượt khó mới là cái thú.",
+    "url": "https://x.com/Pirat_Nation/status/2127760962211995873",
+    "published": "2026-12-01T20:45:19+07:00",
+    "tags": [
+      "game"
     ]
   },
   {
@@ -176,6 +231,17 @@
     "published": "2026-12-01T14:17:00+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2127653819987206628",
+    "source": "x",
+    "title": "Nga mở giao dịch crypto có quản lý, Sberbank chạy thử trên sàn Moscow",
+    "summary": "Ngân hàng lớn nhất Nga Sberbank đã thực hiện các giao dịch tiền số thử nghiệm đầu tiên trên Sở giao dịch Moscow. Cùng ngày, ông Putin gọi tiền số là thành phần quan trọng của hệ thống tài chính và nói Nga đang phát triển đồng tiền số quốc gia.",
+    "url": "https://x.com/WatcherGuru/status/2127653819987206628",
+    "published": "2026-12-01T13:39:35+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
