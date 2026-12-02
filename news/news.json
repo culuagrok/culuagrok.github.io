@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151448",
+    "source": "vnexpress",
+    "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
+    "summary": "Giá USD trong nước tăng nhanh và đạt mức cao nhất trong ba tháng, gây áp lực lên tỷ giá.",
+    "url": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html",
+    "published": "2026-12-02T15:34:46+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5151415",
+    "source": "vnexpress",
+    "title": "Nvidia ra mắt siêu máy tính cho trung tâm dữ liệu không gian",
+    "summary": "Nvidia giới thiệu hệ thống siêu máy tính thiết kế cho các trung tâm dữ liệu đặt ngoài không gian, mở rộng hạ tầng AI lên quỹ đạo.",
+    "url": "https://vnexpress.net/nvidia-ra-mat-sieu-may-tinh-cho-trung-tam-du-lieu-khong-gian-5151415.html",
+    "published": "2026-12-02T15:00:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151462",
     "source": "vnexpress",
     "title": "Tây Ninh đón 200 hài cốt liệt sĩ hy sinh tại Campuchia về nước",
@@ -8,6 +30,17 @@
     "published": "2026-12-02T14:18:02+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128009073203597579",
+    "source": "x",
+    "title": "Mẹo bảo Claude đóng vai lập trình viên đang 'flow' khi viết code",
+    "summary": "Một lập trình viên chia sẻ cách yêu cầu Claude đóng vai phiên bản mình ở trạng thái flow, đã học khoa học máy tính cả thập kỷ, để cho ra code tốt hơn.",
+    "url": "https://x.com/notch/status/2128009073203597579",
+    "published": "2026-12-02T13:11:14+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -165,6 +198,17 @@
     ]
   },
   {
+    "id": "x-2127933224349564940",
+    "source": "x",
+    "title": "Boardy AI gây chú ý tại demo day HF0",
+    "summary": "Nhà đầu tư Robert Scoble kể founder Boardy pitch trước hàng trăm nhà đầu tư và phần lớn đã biết sản phẩm từ trước.",
+    "url": "https://x.com/Scobleizer/status/2127933224349564940",
+    "published": "2026-12-02T08:09:50+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2127930245349023874",
     "source": "x",
     "title": "Chainlink vượt mốc 37 nghìn tỷ USD giá trị giao dịch hỗ trợ dù giá LINK giảm",
@@ -182,6 +226,17 @@
     "summary": "Cố vấn AI của Nhà Trắng David Sacks yêu cầu Dario Amodei giải thích việc để Claude tự góp ý hiến chương của mình, đồng thời chê đề xuất quản lý mô hình biên của Anthropic sẽ đè nặng lên công ty nhỏ.",
     "url": "https://x.com/TheChiefNerd/status/2127926431665508694",
     "published": "2026-12-02T07:42:50+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127923202923860274",
+    "source": "x",
+    "title": "OpenAI ra mắt GPT-6.2 Cyber, tài trợ 25 triệu USD credit AWS",
+    "summary": "Mô hình mới tập trung vào an ninh mạng và dùng token hiệu quả hơn; OpenAI tài trợ tới 25 triệu USD credit AWS cho các đội bảo mật ở lĩnh vực thiết yếu.",
+    "url": "https://x.com/OpenAI/status/2127923202923860274",
+    "published": "2026-12-02T07:30:01+07:00",
     "tags": [
       "ai"
     ]
@@ -250,6 +305,18 @@
     "published": "2026-12-02T06:04:44+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2127886498452083047",
+    "source": "x",
+    "title": "Token ra mắt qua Bankr trên Base đạt hơn 5,6 tỷ USD khối lượng giao dịch",
+    "summary": "Bankr khởi đầu là AI agent hoán đổi token, nay thành bộ công cụ trên Base để các đội ra mắt token công khai, với tổng khối lượng trên 5,6 tỷ USD.",
+    "url": "https://x.com/base/status/2127886498452083047",
+    "published": "2026-12-02T05:04:10+07:00",
+    "tags": [
+      "crypto",
+      "ai"
     ]
   },
   {
