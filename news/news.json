@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151330",
+    "source": "vnexpress",
+    "title": "Lý do phòng không Ukraine bất lực nhìn tên lửa Nga đánh sập cầu huyết mạch",
+    "summary": "Giới chức Ukraine thừa nhận đã cạn tên lửa đánh chặn nên không thể chặn đợt tập kích bằng tên lửa và UAV làm sập cây cầu quan trọng ở Cherkasy.",
+    "url": "https://vnexpress.net/ly-do-phong-khong-ukraine-bat-luc-nhin-ten-lua-nga-danh-sap-cau-huyet-mach-5151330.html",
+    "published": "2026-12-02T11:31:23+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151311",
+    "source": "vnexpress",
+    "title": "90 trạm khí tượng lập kỷ lục nhiệt độ trong tháng 11",
+    "summary": "Tháng 11 vừa qua, 90 trạm khí tượng ghi nhận nhiệt độ trung bình cao nhất từ trước tới nay, có nơi ở Sơn La vượt 33 độ C; tháng 12 được dự báo vẫn nóng ở mức 29-32 độ C.",
+    "url": "https://vnexpress.net/90-tram-khi-tuong-lap-ky-luc-nhiet-do-trong-thang-11-5151311.html",
+    "published": "2026-12-02T10:34:18+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5151309",
     "source": "vnexpress",
     "title": "Jensen Huang bị chỉ trích 'quá ngây thơ' sau phiên điều trần 11 tiếng",
@@ -66,6 +88,17 @@
     ]
   },
   {
+    "id": "x-2127930245349023874",
+    "source": "x",
+    "title": "Chainlink vượt mốc 37 nghìn tỷ USD giá trị giao dịch hỗ trợ dù giá LINK giảm",
+    "summary": "Hạ tầng oracle của Chainlink đã phục vụ tổng giá trị giao dịch hơn 37 nghìn tỷ USD và được Swift chọn làm đối tác sổ cái thanh toán, trong khi token LINK vẫn chịu áp lực giảm giá.",
+    "url": "https://x.com/BSCNews/status/2127930245349023874",
+    "published": "2026-12-02T07:58:00+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
     "id": "vnexpress-5151224",
     "source": "vnexpress",
     "title": "Đối thủ của ông Netanyahu tự tin sắp trở thành Thủ tướng Israel",
@@ -74,6 +107,17 @@
     "published": "2026-12-02T07:12:42+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2127915897679475001",
+    "source": "x",
+    "title": "Malaysia niêm yết ETF Bitcoin đầu tiên tuân thủ luật Hồi giáo",
+    "summary": "Quỹ ETF Bitcoin giao ngay của Halogen Capital lên sàn Bursa Malaysia ngày 2/12, nắm ít nhất 95% BTC thật do BitGo lưu ký và được giới thiệu là ETF Bitcoin chuẩn Shariah đầu tiên thế giới.",
+    "url": "https://x.com/Cointelegraph/status/2127915897679475001",
+    "published": "2026-12-02T07:00:59+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -264,6 +308,17 @@
     ]
   },
   {
+    "id": "x-2127734468559462592",
+    "source": "x",
+    "title": "Phim ngắn 'ALLOW' gây bàn tán: AI tiện quá khiến người lười nghĩ",
+    "summary": "Bộ phim khoa học viễn tưởng 4 phút của Gakku.ai vẽ ra thế giới nơi AI lo hết mọi quyết định, khiến nhiều người trên X tranh luận về việc nên dạy trẻ tư duy thế nào khi AI làm được mọi thứ.",
+    "url": "https://x.com/gakkuai/status/2127734468559462592",
+    "published": "2026-12-01T19:00:03+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5150779",
     "source": "vnexpress",
     "title": "Trung - Triều muốn gì từ chuyến thăm của ông Kim?",
@@ -340,6 +395,17 @@
     "published": "2026-12-01T16:45:09+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2127700354426884297",
+    "source": "x",
+    "title": "Avatar AI Emma 'phát điên' khi bị bắt lặp chữ A 100 lần",
+    "summary": "Đoạn clip avatar AI thời gian thực Emma của Nuance Labs méo mặt, phát ra âm thanh kỳ dị khi bị yêu cầu lặp một chữ cái liên tục lan truyền mạnh, cho thấy điểm yếu quen thuộc của mô hình khi gặp chuỗi lặp.",
+    "url": "https://x.com/RT_com/status/2127700354426884297",
+    "published": "2026-12-01T16:44:29+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
