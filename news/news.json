@@ -11,6 +11,28 @@
     ]
   },
   {
+    "id": "x-2128218886428393905",
+    "source": "x",
+    "title": "Tranh luận quanh đề xuất quản lý AI kiểu ngân hàng của CEO Anthropic",
+    "summary": "Dario Amodei đề xuất đánh giá rủi ro bắt buộc và kiểm định của chính phủ để 'điều tốc' AI tiên phong; nhiều người phản biện rằng hệ sinh thái mô hình mở trọng số là cách hiệu quả và ít rủi ro hơn.",
+    "url": "https://x.com/ajscalia/status/2128218886428393905",
+    "published": "2026-12-03T03:04:57+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128216058708492468",
+    "source": "x",
+    "title": "Scale AI ra RSI Bench đo khả năng AI tự cải tiến",
+    "summary": "Scale AI Labs công bố bộ đánh giá 40 tác vụ xem AI agent có thể tự thúc đẩy nghiên cứu AI tới đâu; kết quả ban đầu cho thấy AI chưa thật sự tự cải tiến đệ quy.",
+    "url": "https://x.com/ScaleAILabs/status/2128216058708492468",
+    "published": "2026-12-03T02:53:43+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128208175711113373",
     "source": "x",
     "title": "Goldman Sachs thấy dấu hiệu đầu tiên AI thay thế việc làm ở Mỹ",
@@ -55,6 +77,17 @@
     ]
   },
   {
+    "id": "vnexpress-5151641",
+    "source": "vnexpress",
+    "title": "Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm",
+    "summary": "Trong khoảng tháng 11/2024 đến 30/9 năm nay, ông Phạm Nhật Vượng đã đưa khoảng 47.500 tỷ đồng (khoảng 1,9 tỷ USD) vào VinFast để hỗ trợ hãng xe điện.",
+    "url": "https://vnexpress.net/ong-pham-nhat-vuong-da-rot-1-9-ty-usd-vao-vinfast-sau-hai-nam-5151641.html",
+    "published": "2026-12-02T21:52:47+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "x-2128136924430991456",
     "source": "x",
     "title": "OpenAI mở Dots cho gói Plus toàn cầu, kể cả EU",
@@ -63,6 +96,17 @@
     "published": "2026-12-02T21:39:16+07:00",
     "tags": [
       "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151637",
+    "source": "vnexpress",
+    "title": "Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm",
+    "summary": "Ngân hàng Nhà nước hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, bơm gần 50.000 tỷ đồng giúp các ngân hàng cân đối nguồn vốn mùa cuối năm.",
+    "url": "https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html",
+    "published": "2026-12-02T21:28:48+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
@@ -85,6 +129,17 @@
     "published": "2026-12-02T19:58:56+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128107253303476382",
+    "source": "x",
+    "title": "Telegram sắp có bảng tin gom bài từ nhiều kênh",
+    "summary": "Pavel Durov công bố Telegram sẽ có news feed theo thuật toán, hiển thị bài từ nhiều kênh trong một dòng tin cho từng người dùng, giúp dễ khám phá kênh mới hơn.",
+    "url": "https://x.com/DegenerateNews/status/2128107253303476382",
+    "published": "2026-12-02T19:41:22+07:00",
+    "tags": [
+      "tech"
     ]
   },
   {
@@ -371,6 +426,17 @@
     "published": "2026-12-02T11:31:23+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2127978422441767192",
+    "source": "x",
+    "title": "Z.ai ra mắt GLM-5.4 với kiến trúc Loop Transformer",
+    "summary": "GLM-5.4 đã có API, giữ nguyên giá như GLM-5.3; mô hình dùng lại các lớp qua nhiều vòng để suy luận sâu hơn mà không tăng số tham số, mạnh hơn ở lập trình và tác vụ agent.",
+    "url": "https://x.com/Zai_org/status/2127978422441767192",
+    "published": "2026-12-02T11:09:26+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
