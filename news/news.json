@@ -1,5 +1,71 @@
 [
   {
+    "id": "vnexpress-5151589",
+    "source": "vnexpress",
+    "title": "Tuổi nghỉ hưu tiếp tục tăng từ năm 2027",
+    "summary": "Từ 1/1/2027, lao động nam nghỉ hưu ở tuổi 61 tuổi 9 tháng, nữ 57 tuổi 4 tháng, tức tăng thêm 3 và 4 tháng so với năm nay theo lộ trình điều chỉnh.",
+    "url": "https://vnexpress.net/tuoi-nghi-huu-tiep-tuc-tang-tu-nam-2027-5151589.html",
+    "published": "2026-12-03T04:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128208175711113373",
+    "source": "x",
+    "title": "Goldman Sachs thấy dấu hiệu đầu tiên AI thay thế việc làm ở Mỹ",
+    "summary": "Báo cáo của Goldman Sachs ghi nhận việc làm yếu đi ở các mảng như marketing, thiết kế đồ họa, chăm sóc khách hàng và công nghệ, và cho rằng một phần có liên quan tới AI.",
+    "url": "https://x.com/WatcherGuru/status/2128208175711113373",
+    "published": "2026-12-03T02:22:23+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128205883603898584",
+    "source": "x",
+    "title": "Meta sắp thuê lượng lớn chip TPU của Google qua Crux AI",
+    "summary": "Theo Bloomberg, Meta gần chốt thỏa thuận trị giá hàng chục tỷ USD để thuê khoảng 375 MW năng lực TPU của Google từ Crux AI, chiếm phần lớn công suất dự kiến của công ty này.",
+    "url": "https://x.com/StockMKTNewz/status/2128205883603898584",
+    "published": "2026-12-03T02:13:17+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151642",
+    "source": "vnexpress",
+    "title": "TP HCM thông xe đường trong Thủ Thiêm, giảm ùn tắc đại lộ Mai Chí Thọ",
+    "summary": "Đoạn đường Trần Bạch Đằng dài khoảng 1 km được thông xe ngày 3/12, tạo lối đi mới từ khu Lương Định Của – Trần Não ra cầu Thủ Thiêm, giúp giảm tải cho đại lộ Mai Chí Thọ.",
+    "url": "https://vnexpress.net/tp-hcm-thong-xe-duong-trong-thu-thiem-giam-un-tac-dai-lo-mai-chi-tho-5151642.html",
+    "published": "2026-12-03T00:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128158992551587996",
+    "source": "x",
+    "title": "Subquadratic ra mắt SubQ Savant: context 4 triệu token, rẻ hơn Sonnet 20 lần",
+    "summary": "Mô hình suy luận SubQ Savant dùng cơ chế attention thưa có độ phức tạp tuyến tính thay cho Transformer truyền thống, hỗ trợ ngữ cảnh 4 triệu token với giá khoảng 0,1 USD/0,5 USD mỗi triệu token vào/ra.",
+    "url": "https://x.com/alex_whedon/status/2128158992551587996",
+    "published": "2026-12-02T23:06:57+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128136924430991456",
+    "source": "x",
+    "title": "OpenAI mở Dots cho gói Plus toàn cầu, kể cả EU",
+    "summary": "OpenAI cho biết tính năng trợ lý chủ động Dots bắt đầu có trong các gói ChatGPT Plus, Pro, Business và Enterprise trên toàn thế giới, lần đầu gồm cả EU, Anh và Thụy Sĩ.",
+    "url": "https://x.com/OpenAI/status/2128136924430991456",
+    "published": "2026-12-02T21:39:16+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151620",
     "source": "vnexpress",
     "title": "Nhà khoa học bàn giải pháp thu hồi nguyên liệu nhựa đã sử dụng",
