@@ -1,5 +1,49 @@
 [
   {
+    "id": "vnexpress-5151213",
+    "source": "vnexpress",
+    "title": "TP HCM thu hồi 220 ha đất dự án khu nghỉ dưỡng Paradise",
+    "summary": "Khu đất 220 ha sát biển Bãi Sau (phường Tam Thắng) thuộc dự án nghỉ dưỡng phức hợp Paradise bị thông báo thu hồi vì đã hết thời hạn sử dụng đất.",
+    "url": "https://vnexpress.net/tp-hcm-thu-hoi-220-ha-dat-du-an-khu-nghi-duong-paradise-5151213.html",
+    "published": "2026-12-02T06:31:08+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2127901740410478810",
+    "source": "x",
+    "title": "Warren Buffett qua đời ở tuổi 96",
+    "summary": "Berkshire Hathaway xác nhận nhà đầu tư huyền thoại Warren Buffett đã mất, khép lại một thời đại đầu tư giá trị; tin lan nhanh trên X với hàng chục nghìn lượt tưởng niệm.",
+    "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
+    "published": "2026-12-02T06:04:44+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2127832171171946553",
+    "source": "x",
+    "title": "levelsio: thị trường việc làm đang ở giai đoạn chuyển đổi vì AI",
+    "summary": "Nhiều người trên X kể chuyện designer, copywriter mất việc nhiều tháng; levelsio cho rằng quá trình chuyển đổi do AI có thể chỉ mất 5-20 năm thay vì 80 năm như Cách mạng công nghiệp.",
+    "url": "https://x.com/levelsio/status/2127832171171946553",
+    "published": "2026-12-02T01:28:17+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151207",
+    "source": "vnexpress",
+    "title": "Metro Bến Thành - Suối Tiên tăng chuyến, kéo dài giờ chạy",
+    "summary": "Từ 2/12, tuyến metro số 1 chạy thêm 18-20 chuyến mỗi ngày và nới giờ hoạt động vào cuối tuần, dịp lễ Tết do lượng khách tăng.",
+    "url": "https://vnexpress.net/metro-ben-thanh-suoi-tien-tang-chuyen-keo-dai-gio-chay-5151207.html",
+    "published": "2026-12-02T00:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5150779",
     "source": "vnexpress",
     "title": "Trung - Triều muốn gì từ chuyến thăm của ông Kim?",
@@ -154,6 +198,29 @@
     "published": "2026-12-01T10:49:45+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2127609812204540304",
+    "source": "x",
+    "title": "Tranh luận: OpenAI đang ở thế khó vì chi phí người dùng miễn phí",
+    "summary": "Một bài viết lan rộng cho rằng người dùng miễn phí giờ là khoản tốn kém nhất của OpenAI, trong khi vài thuê bao Pro 200 USD/tháng cũng bắt đầu cân nhắc hủy vì chất lượng mô hình.",
+    "url": "https://x.com/ShirleyLinx/status/2127609812204540304",
+    "published": "2026-12-01T10:44:42+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2127456487869943990",
+    "source": "x",
+    "title": "Ghana giới hạn rút tiền sau loạt tấn công mạng nghi dùng AI",
+    "summary": "Hệ thống ngân hàng Ghana bị tấn công mạng nghi do một bầy AI agent thực hiện, làm tê liệt app ngân hàng và buộc ngân hàng trung ương hạn chế rút tiền toàn quốc; các ngân hàng trung ương khác lo ngại rủi ro tương tự với hệ thống thanh toán.",
+    "url": "https://x.com/BRICSinfo/status/2127456487869943990",
+    "published": "2026-12-01T00:35:27+07:00",
+    "tags": [
+      "ai",
+      "an-ninh-mang"
     ]
   }
 ]
