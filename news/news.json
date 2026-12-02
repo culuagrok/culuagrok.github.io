@@ -1,5 +1,38 @@
 [
   {
+    "id": "x-2128263154023186816",
+    "source": "x",
+    "title": "LayerZero ra mắt ATLAS và mainnet Zero",
+    "summary": "LayerZero đưa ATLAS lên mạng chính Zero, làm hạ tầng khớp lệnh dùng chung cho nhiều sàn giao dịch, với nhóm sàn đầu tiên đã mở cửa.",
+    "url": "https://x.com/LayerZero_Core/status/2128263154023186816",
+    "published": "2026-12-03T06:00:51+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "vnexpress-5151574",
+    "source": "vnexpress",
+    "title": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
+    "summary": "Techcombank vừa vay hợp vốn 1,45 tỷ USD, SHB phát hành trái phiếu bằng đôla Singapore, cho thấy nhiều ngân hàng Việt đang đẩy mạnh tìm nguồn vốn quốc tế.",
+    "url": "https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html",
+    "published": "2026-12-03T06:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5151242",
+    "source": "vnexpress",
+    "title": "Sóng gió trên đường đua chọn Tổng thư ký LHQ mới",
+    "summary": "Ông Guterres sắp mãn nhiệm trong vài tuần tới nhưng Liên Hợp Quốc vẫn chưa chọn được người kế nhiệm, khi cuộc đua gặp nhiều trắc trở.",
+    "url": "https://vnexpress.net/song-gio-tren-duong-dua-chon-tong-thu-ky-lhq-moi-5151242.html",
+    "published": "2026-12-03T05:00:00+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151589",
     "source": "vnexpress",
     "title": "Tuổi nghỉ hưu tiếp tục tăng từ năm 2027",
@@ -50,6 +83,41 @@
     "summary": "Theo Bloomberg, Meta gần chốt thỏa thuận trị giá hàng chục tỷ USD để thuê khoảng 375 MW năng lực TPU của Google từ Crux AI, chiếm phần lớn công suất dự kiến của công ty này.",
     "url": "https://x.com/StockMKTNewz/status/2128205883603898584",
     "published": "2026-12-03T02:13:17+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128185898470908147",
+    "source": "x",
+    "title": "Perplexity chặn được AI agent tấn công suốt hai tuần",
+    "summary": "CEO Perplexity kể một AI agent tự động đã dò hệ thống công ty trong hai tuần để đánh cắp thông tin xác thực Amazon Bedrock, có lúc gửi khoảng 48.000 request trong 13 phút, nhưng không thành công.",
+    "url": "https://x.com/AravSrinivas/status/2128185898470908147",
+    "published": "2026-12-03T00:53:52+07:00",
+    "tags": [
+      "ai",
+      "security"
+    ]
+  },
+  {
+    "id": "x-2128177754692587928",
+    "source": "x",
+    "title": "Claude tìm ra hàng chục lỗi soundness trong trình biên dịch Rust",
+    "summary": "Khi được giao chứng minh tính an toàn bộ nhớ của Rust, Claude của Anthropic tìm ra nhiều phản ví dụ trong compiler, gồm cả lỗi use-after-free; giới Rust cho rằng compiler có bug là bình thường và đang chờ bản sửa.",
+    "url": "https://x.com/dummerspast39/status/2128177754692587928",
+    "published": "2026-12-03T00:21:31+07:00",
+    "tags": [
+      "ai",
+      "rust"
+    ]
+  },
+  {
+    "id": "x-2128174767408889905",
+    "source": "x",
+    "title": "Replit chuyển toàn công ty sang dùng Gemini 4 Neon",
+    "summary": "Lãnh đạo Replit cho biết đã đặt Gemini 4 Neon làm mô hình mặc định cho mọi nhân viên, vì đây là mô hình đầu tiên năm nay được cả công ty tin dùng chỉ sau hai tuần.",
+    "url": "https://x.com/pirroh/status/2128174767408889905",
+    "published": "2026-12-03T00:09:38+07:00",
     "tags": [
       "ai"
     ]
