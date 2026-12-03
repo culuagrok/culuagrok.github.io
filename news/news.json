@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5151666",
+    "source": "vnexpress",
+    "title": "Bộ trưởng Vũ Hải Quân: 'Đất nước rất cần các nhà khoa học trẻ'",
+    "summary": "Gặp sinh viên và nghiên cứu sinh Việt Nam tại Nga, Bộ trưởng Khoa học và Công nghệ Vũ Hải Quân khẳng định Việt Nam đang rất cần lực lượng nhà khoa học trẻ.",
+    "url": "https://vnexpress.net/bo-truong-vu-hai-quan-dat-nuoc-rat-can-cac-nha-khoa-hoc-tre-5151666.html",
+    "published": "2026-12-03T06:05:40+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "x-2128263154023186816",
     "source": "x",
     "title": "LayerZero ra mắt ATLAS và mainnet Zero",
@@ -30,6 +41,17 @@
     "published": "2026-12-03T05:00:00+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151325",
+    "source": "vnexpress",
+    "title": "Nguy cơ đứt gãy vận tải hàng hóa nếu đóng ga Giáp Bát, chuyển về Phú Xuyên",
+    "summary": "Chuyên gia cảnh báo nếu ngừng khai thác ga Giáp Bát và dời vận tải hàng hóa đường sắt về ga tạm Phú Xuyên, chi phí logistics sẽ đội lên và đường bộ phải gánh thêm áp lực.",
+    "url": "https://vnexpress.net/nguy-co-dut-gay-van-tai-hang-hoa-neu-dong-ga-giap-bat-chuyen-ve-phu-xuyen-5151325.html",
+    "published": "2026-12-03T04:00:00+07:00",
+    "tags": [
+      "thoi-su"
     ]
   },
   {
@@ -88,6 +110,17 @@
     ]
   },
   {
+    "id": "x-2128191064435802542",
+    "source": "x",
+    "title": "Anthropic: dùng AI có chủ đích gắn với hạnh phúc cao hơn",
+    "summary": "Nghiên cứu theo dõi khoảng 2.000 người dùng Claude trong sáu tháng cho thấy ai dùng AI có chủ đích thì hài lòng với cuộc sống hơn, nhưng một phần người trẻ lại thấy kỹ năng của mình sa sút.",
+    "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+    "published": "2026-12-03T01:14:24+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128185898470908147",
     "source": "x",
     "title": "Perplexity chặn được AI agent tấn công suốt hai tuần",
@@ -97,6 +130,17 @@
     "tags": [
       "ai",
       "security"
+    ]
+  },
+  {
+    "id": "x-2128183444467540264",
+    "source": "x",
+    "title": "Hàn Quốc lùi thuế crypto lần thứ 4, sang năm 2029",
+    "summary": "Quốc hội Hàn Quốc thông qua sửa đổi hoãn thuế 22% trên lãi crypto từ 2027 sang 2029, kèm quyền chuyển lỗ trong ba năm; giới đầu tư xem đây là tín hiệu thân thiện với Bitcoin.",
+    "url": "https://x.com/pete_rizzo_/status/2128183444467540264",
+    "published": "2026-12-03T00:44:07+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -140,6 +184,17 @@
     "summary": "Mô hình suy luận SubQ Savant dùng cơ chế attention thưa có độ phức tạp tuyến tính thay cho Transformer truyền thống, hỗ trợ ngữ cảnh 4 triệu token với giá khoảng 0,1 USD/0,5 USD mỗi triệu token vào/ra.",
     "url": "https://x.com/alex_whedon/status/2128158992551587996",
     "published": "2026-12-02T23:06:57+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128150195246661867",
+    "source": "x",
+    "title": "Agent AI nhớ tốt hơn khi tự truy vấn log thô",
+    "summary": "Một bài phân tích cho thấy agent chỉ cần chạy SQL và tìm kiếm trên log sự kiện gốc đã đạt điểm cao nhất ở các benchmark bộ nhớ, vượt các hệ thống tóm tắt như Mem0 và càng mạnh khi mô hình thông minh hơn.",
+    "url": "https://x.com/arjunkmrm/status/2128150195246661867",
+    "published": "2026-12-02T22:32:00+07:00",
     "tags": [
       "ai"
     ]
@@ -560,6 +615,17 @@
     "published": "2026-12-02T09:31:30+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2127953397911597189",
+    "source": "x",
+    "title": "Game Petit Planet của HoYoverse ra mắt toàn cầu 4/12",
+    "summary": "Game mô phỏng đời sống miễn phí Petit Planet phát hành ngày 4/12 trên PC, iOS và Android, chơi chéo nền tảng; bản Nintendo Switch 2 dự kiến năm 2027.",
+    "url": "https://x.com/PetitPlanetGame/status/2127953397911597189",
+    "published": "2026-12-02T09:30:00+07:00",
+    "tags": [
+      "game"
     ]
   },
   {
