@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5152084",
+    "source": "vnexpress",
+    "title": "Việt Nam vay ADB 500 triệu USD để phát triển kinh tế tư nhân",
+    "summary": "Ngày 3/12, Ngân hàng Phát triển châu Á (ADB) công bố khoản vay 500 triệu USD cho Việt Nam trong chương trình tăng năng lực cạnh tranh và thương mại. Tiền gắn với ba nhóm cải cách: đơn giản hóa đăng ký kinh doanh, hỗ trợ doanh nghiệp nhỏ và vừa tiếp cận tài chính số; hoàn thiện chính sách thuế, đầu tư và hợp tác công - tư; hiện đại hóa hải quan, quản lý thương mại điện tử. Chương trình hỗ trợ Nghị quyết 68, với mục tiêu ít nhất 3 triệu doanh nghiệp tư nhân đóng góp trên 60% GDP vào năm 2045. Đến nay ADB đã cấp cho Việt Nam 462 khoản vay và hỗ trợ, tổng cộng 16,6 tỷ USD.",
+    "url": "https://vnexpress.net/viet-nam-vay-adb-500-trieu-usd-de-phat-trien-kinh-te-tu-nhan-5152084.html",
+    "published": "2026-12-03T19:23:24+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151864",
     "source": "vnexpress",
     "title": "TP HCM sắp có trung tâm dữ liệu siêu lớn",
@@ -55,6 +66,18 @@
     ]
   },
   {
+    "id": "x-2128413948504686721",
+    "source": "x",
+    "title": "NVIDIA: để agent tự quyết khi nào nén ngữ cảnh giúp tăng mạnh điểm số",
+    "summary": "Nhóm NVIDIA NeMo (arXiv 2611.34147) so sánh hai cách quản lý ngữ cảnh cho AI agent: harness tự tóm tắt lịch sử khi cửa sổ đầy, hoặc trao cho mô hình một 'context API' để nó tự chọn lúc nào và phần nào cần nén. Ở ngân sách 32K token trên OfficeQA Pro v2, GPT 6.1 tăng từ 21% lên 56%, còn Kimi đạt điểm ngang hoặc hơn mà dùng ít hơn tới 41% token đầu vào. Các mô hình khác nhau nhiều về tần suất và độ mạnh tay khi nén, và prompt có thể đổi thời điểm nén. Nhóm cũng cho thấy engine suy luận tái dùng KV cache của phần đuôi không đổi sau khi sửa ngữ cảnh, giảm tới 15% tính toán prefill mỗi request.",
+    "url": "https://x.com/bosezi666/status/2128413948504686721",
+    "published": "2026-12-03T16:00:03+07:00",
+    "tags": [
+      "ai",
+      "agents"
+    ]
+  },
+  {
     "id": "vnexpress-5151979",
     "source": "vnexpress",
     "title": "Cổ phiếu bất động sản rung lắc mạnh",
@@ -85,6 +108,19 @@
     "published": "2026-12-03T14:44:18+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128385993011306505",
+    "source": "x",
+    "title": "Vì sao chỉ vLLM là chưa đủ: nhập môn lớp định tuyến suy luận LLM",
+    "summary": "Một người đóng góp cho AIBrix và llm-d viết bài giải thích lớp routing đứng trước các engine suy luận. vLLM tối ưu tốt bên trong một máy nhờ PagedAttention, continuous batching và prefix caching, nhưng mỗi bản sao chỉ biết hàng đợi và cache của chính nó; load balancer web thông thường không biết request nào có prefix đã nằm trong cache ở đâu. Theo bài báo AIBrix, chia sẻ KV cache giữa các bản sao giúp tăng khoảng 52% token/giây và rút thời gian ra token đầu từ 1.000 ms xuống 349 ms. Bài cũng nhắc router phải nhanh: tác giả sửa một bước kiểm tra gọi Redis 5.006 lần mỗi request xuống 22 lần, giảm độ trễ p99 khoảng 7 lần.",
+    "url": "https://x.com/say_lee_x/status/2128385993011306505",
+    "published": "2026-12-03T14:08:58+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "opensource"
     ]
   },
   {
@@ -121,6 +157,18 @@
     ]
   },
   {
+    "id": "x-2128363658900353306",
+    "source": "x",
+    "title": "LeCun và Balestriero: cho LLM suy luận về dữ liệu khoa học mà không cần dữ liệu ghép cặp",
+    "summary": "Bài báo 'Platonic Reasoning' (arXiv 2611.41696) của Randall Balestriero và Yann LeCun giải bài toán: nhiều loại dữ liệu khoa học như điện não đồ hay mô phỏng vật lý gần như không có dữ liệu ghép với văn bản. Ý tưởng là giữ nguyên encoder sẵn có của dữ liệu đó làm 'mỏ neo', rồi huấn luyện một JEPA chỉ trên văn bản (Wikipedia) sao cho không gian biểu diễn của nó khớp với mỏ neo, sau đó nối hai bên bằng một phép biến đổi tuyến tính học từ vài cặp mẫu. JEPA 109 triệu tham số khớp với DINOv2 tốt hơn cả LLM 284 tỷ tham số. Chỉ với 10 cặp, phương pháp đạt 66,2% khi trả lời về mô phỏng vật lý, so với 51,3% của các VLM đã fine-tune.",
+    "url": "https://x.com/askalphaxiv/status/2128363658900353306",
+    "published": "2026-12-03T12:40:14+07:00",
+    "tags": [
+      "ai",
+      "paper"
+    ]
+  },
+  {
     "id": "vnexpress-5151873",
     "source": "vnexpress",
     "title": "'Nhiều doanh nghiệp Việt thận trọng với AI'",
@@ -145,6 +193,17 @@
     ]
   },
   {
+    "id": "vnexpress-5151459",
+    "source": "vnexpress",
+    "title": "Mũi khoan mạch PCB - 'đấu trường' mới của Trung Quốc thời AI",
+    "summary": "Trung Quốc đang đẩy mạnh sản xuất mũi khoan siêu nhỏ dùng cho bo mạch in (PCB), mảng phụ trợ bị kéo căng bởi phần cứng AI. Bo mạch laptop chỉ 4-8 lớp, nhưng bo GPU H100 hơn 20 lớp và hệ thống Rubin Ultra của Nvidia tới 78 lớp, nên tỷ lệ sâu/đường kính lỗ khoan tăng từ khoảng 20:1 lên 30:1-40:1. Vật liệu laminate mới cứng hơn khiến một mũi khoan carbide vonfram chỉ khoan được dưới 200 lỗ, so với khoảng 2.000 lỗ trước đây. HSBC dự báo nhu cầu tăng 55% mỗi năm và thiếu hụt 24% nguồn cung vào 2027; Guangdong Dtech, hãng lớn nhất, nâng công suất lên hơn 235 triệu mũi mỗi tháng.",
+    "url": "https://vnexpress.net/mui-khoan-mach-pcb-dau-truong-moi-cua-trung-quoc-thoi-ai-5151459.html",
+    "published": "2026-12-03T12:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5151674",
     "source": "vnexpress",
     "title": "4 điểm mờ trong phiên điều trần 11 tiếng của Jensen Huang",
@@ -153,6 +212,18 @@
     "published": "2026-12-03T11:57:16+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128341151262400822",
+    "source": "x",
+    "title": "Chạy Qwen3.8-27B BF16 không lượng tử hóa trên TPU miễn phí của Kaggle",
+    "summary": "Một dev cho chạy Qwen3.8-27B ở độ chính xác BF16 đầy đủ trên TPU v5e-8 miễn phí của Kaggle, đạt khoảng 130 token/giây khi sinh và 10.000 token/giây khi xử lý prompt, cấu hình ngữ cảnh 262K, phục vụ qua API tương thích OpenAI. Điểm đáng chú ý là không cần lượng tử hóa: riêng trọng số 27B ở BF16 đã chiếm khoảng 54 GB, vượt hầu hết GPU tiêu dùng. Bài phân biệt rõ hai chỉ số: decode là tốc độ sinh câu trả lời, còn prefill là tốc độ đọc prompt, thứ quyết định độ trễ với coding agent phải nạp nhiều file, log và lỗi mỗi lượt. Các con số là do người dùng tự báo cáo.",
+    "url": "https://x.com/Oluwaphilemon1/status/2128341151262400822",
+    "published": "2026-12-03T11:10:47+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
