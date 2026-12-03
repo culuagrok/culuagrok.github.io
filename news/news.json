@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5151731",
+    "source": "vnexpress",
+    "title": "Hội An rực rỡ trước lễ hội đèn lồng quốc tế",
+    "summary": "Hàng chục cụm đèn lồng nghệ thuật của 12 thành phố từ 8 nước châu Á đã thắp sáng phố cổ Hội An, trước lễ khai mạc lễ hội tối 3/12.",
+    "url": "https://vnexpress.net/hoi-an-ruc-ro-truoc-le-hoi-den-long-quoc-te-5151731.html",
+    "published": "2026-12-03T11:03:25+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5151776",
     "source": "vnexpress",
     "title": "Ukraine lo nguy cơ Nga đánh sập loạt cầu, chia đôi đất nước",
@@ -8,6 +19,17 @@
     "published": "2026-12-03T10:39:07+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151800",
+    "source": "vnexpress",
+    "title": "Warren Buffett từng ví AI như bom nguyên tử",
+    "summary": "Buffett từng so AI với bom nguyên tử, cho rằng 'thần đèn đã ra khỏi chai' và công nghệ này có thể gây hại lớn nếu bị dùng sai.",
+    "url": "https://vnexpress.net/warren-buffett-tung-vi-ai-nhu-bom-nguyen-tu-5151800.html",
+    "published": "2026-12-03T10:37:30+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
@@ -99,6 +121,17 @@
     ]
   },
   {
+    "id": "x-2128273899054100955",
+    "source": "x",
+    "title": "WEF: AI xóa 18 triệu việc làm nhưng tạo 19 triệu đến 2032",
+    "summary": "Diễn đàn Kinh tế Thế giới dự báo đến năm 2032 AI sẽ loại bỏ khoảng 18 triệu việc làm và tạo ra 19 triệu, lãi ròng chỉ khoảng 1 triệu, kéo theo lo ngại về kỹ năng lao động.",
+    "url": "https://x.com/Polymarket/status/2128273899054100955",
+    "published": "2026-12-03T06:43:33+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151666",
     "source": "vnexpress",
     "title": "Bộ trưởng Vũ Hải Quân: 'Đất nước rất cần các nhà khoa học trẻ'",
@@ -162,6 +195,17 @@
     "published": "2026-12-03T05:00:00+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128239016919302326",
+    "source": "x",
+    "title": "BlackRock lần đầu đưa Solana vào báo cáo nghiên cứu blockchain",
+    "summary": "Báo cáo 'Smart Contract Blockchains' của BlackRock xếp Solana dẫn đầu về lượng giao dịch, khoảng 1.790 giao dịch mỗi giây với phí trung bình 0,0025 USD; Hyperliquid đứng đầu về doanh thu.",
+    "url": "https://x.com/solana/status/2128239016919302326",
+    "published": "2026-12-03T04:24:57+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -492,6 +536,17 @@
     "summary": "Bản nâng cấp cho vay gốc của XRP Ledger bị rút lại sau khi đợt kiểm chứng toán học cuối phát hiện lỗi; số validator ủng hộ giảm từ 30 xuống 19 chỉ trong vài giờ.",
     "url": "https://x.com/CoinDesk/status/2128082427700707814",
     "published": "2026-12-02T18:02:43+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2128082321064759746",
+    "source": "x",
+    "title": "USDT trên TRON đạt khoảng 92 tỷ USD",
+    "summary": "Tại Binance Blockchain Week, Justin Sun cho biết lượng USDT phát hành trên TRON đã lên khoảng 92 tỷ USD, còn stablecoin USDD đạt chừng 1,5 tỷ USD.",
+    "url": "https://x.com/trondao/status/2128082321064759746",
+    "published": "2026-12-02T18:02:17+07:00",
     "tags": [
       "crypto"
     ]
