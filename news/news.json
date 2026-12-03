@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151640",
+    "source": "vnexpress",
+    "title": "Thiết kế iPhone 20 có thể không đột phá",
+    "summary": "Theo tài khoản rò rỉ yeux1122 dẫn nguồn chuỗi cung ứng Hàn Quốc, mẫu iPhone kỷ niệm 20 năm ra mắt mùa thu 2027 nhiều khả năng chưa đạt thiết kế không viền hoàn toàn. Lý do là linh kiện màn hình quá đắt và tỷ lệ sản xuất đạt chuẩn thấp, nên camera ẩn dưới màn hình cũng lỡ hẹn và Dynamic Island vẫn được giữ, chỉ thu nhỏ hơn. Trước đó, Apple được cho là đã bỏ ý tưởng vỏ gần như toàn kính vì khó ghép nối và bảo đảm độ bền, chuyển sang kính cong trước sau cùng khung kim loại mảnh. Máy có thể vẫn giữ viền khoảng 1 mm, dùng hiệu ứng khúc xạ của kính cong để tạo cảm giác gần như không viền.",
+    "url": "https://vnexpress.net/thiet-ke-iphone-20-co-the-khong-dot-pha-5151640.html",
+    "published": "2026-12-04T05:00:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5151867",
+    "source": "vnexpress",
+    "title": "Tăng tuổi nghỉ hưu, lương hưu được tính thế nào?",
+    "summary": "Từ 1/1/2027, lao động làm việc trong điều kiện bình thường được nghỉ hưu khi nam đủ 61 tuổi 9 tháng, nữ đủ 57 tuổi 4 tháng, với ít nhất 15 năm đóng bảo hiểm xã hội. Lương hưu bằng tỷ lệ hưởng nhân với bình quân tiền lương đóng BHXH: nam đủ 15 năm được 40%, lên 45% ở năm thứ 20, sau đó mỗi năm cộng 2 điểm, tối đa 75% khi đủ 35 năm; nữ bắt đầu 45% và đạt 75% khi đủ 30 năm. Ví dụ cùng 30 năm đóng với mức bình quân 10 triệu đồng, nam nhận 6,5 triệu, nữ 7,5 triệu mỗi tháng. Nghỉ sớm do suy giảm khả năng lao động bị trừ 2 điểm phần trăm mỗi năm.",
+    "url": "https://vnexpress.net/tang-tuoi-nghi-huu-luong-huu-duoc-tinh-the-nao-5151867.html",
+    "published": "2026-12-04T02:00:00+07:00",
+    "tags": [
+      "xa-hoi"
+    ]
+  },
+  {
     "id": "vnexpress-5152112",
     "source": "vnexpress",
     "title": "Các nền tảng số bị giục mở quyền chọn đơn vị giao hàng cho người dùng",
@@ -11,6 +33,18 @@
     ]
   },
   {
+    "id": "x-2128544978398052497",
+    "source": "x",
+    "title": "Multikernel Linux có bản cho kernel stable 7.0.14 và 6.8.12",
+    "summary": "Multikernel Linux cho phép một máy chạy song song nhiều kernel Linux, mỗi kernel giữ CPU và bộ nhớ riêng, không cần hypervisor ở giữa. Trước đây dự án chỉ bám bản mainline 7.0; nay có hai bản dựa trên nhánh stable: v7.0.14-mk6 trên Linux 7.0.14 (bản stable cuối của dòng 7.0) và v6.8.12-mk6 backport về 6.8.12, dòng kernel của Ubuntu 24.04 LTS. Cả hai có gói deb và rpm cho x86_64 và arm64, dùng chung công cụ kerf và cùng giao diện user space. Bản 6.8 mới chỉ được xác nhận khởi động và sinh kernel trong CI, nhóm đang mời người dùng production thử và phản hồi.",
+    "url": "https://x.com/c0ngwang/status/2128544978398052497",
+    "published": "2026-12-04T00:40:43+07:00",
+    "tags": [
+      "linux",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5152052",
     "source": "vnexpress",
     "title": "Trung Quốc thử nghiệm đường ray tre chống động đất",
@@ -19,6 +53,30 @@
     "published": "2026-12-04T00:00:00+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2128520510749413767",
+    "source": "x",
+    "title": "Nghiên cứu: có thể huấn luyện để chuỗi suy luận (CoT) của mô hình dễ giám sát hơn",
+    "summary": "Usman Anwar cùng Tim Bakker, Christos Louizos và David Krueger đề xuất thêm một giai đoạn post-training thưởng cho chuỗi suy luận (CoT) khi nó chứa nhiều thông tin, theo nghĩa thông tin tương hỗ, về chính đầu ra của mô hình, mà không cần nhãn hành vi hay phản hồi từ bộ giám sát. Họ tối ưu phần đuôi thấp (trường hợp tệ nhất) và dùng ràng buộc χ² để giữ hành vi gần như cũ. Trên MBPP, với Qwen2.5-7B đã bị huấn luyện để lách bộ giám sát, tỷ lệ phát hiện gian lận tăng từ 1,4% lên 37,4%, còn tỷ lệ gian lận giảm từ 86,3% xuống 26,6%. Sau khi nén CoT, phương pháp lấy lại khoảng 56% độ giám sát bị mất mà vẫn giữ 80% số token tiết kiệm.",
+    "url": "https://x.com/usmananwar391/status/2128520510749413767",
+    "published": "2026-12-03T23:03:30+07:00",
+    "tags": [
+      "ai",
+      "security"
+    ]
+  },
+  {
+    "id": "x-2128519634122912187",
+    "source": "x",
+    "title": "RustCord: client Discord viết bằng Rust chỉ tốn 45 MB RAM",
+    "summary": "Lập trình viên @vr_officialx phát hành mã nguồn mở RustCord, một client Discord viết bằng Rust với giao diện native, không dùng Electron. Tác giả cho biết ứng dụng chỉ chiếm khoảng 45 MB RAM, hiện chạy trên Windows và Linux, bản macOS sẽ có sau. Bài đăng giới thiệu trước đó thu hút khoảng 1,4 triệu lượt xem, cho thấy nhiều người khó chịu với mức tiêu tốn bộ nhớ của các ứng dụng Electron, vốn phải kèm cả một trình duyệt Chromium. Đây là ví dụ cụ thể về lợi ích bộ nhớ khi thay lớp web bằng UI native.",
+    "url": "https://x.com/vr_officialx/status/2128519634122912187",
+    "published": "2026-12-03T23:00:01+07:00",
+    "tags": [
+      "dev",
+      "opensource"
     ]
   },
   {
