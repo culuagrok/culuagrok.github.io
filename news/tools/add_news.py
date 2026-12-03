@@ -372,7 +372,7 @@ def build_parser() -> argparse.ArgumentParser:
     add.add_argument("--id", help="item id (optional; derived from url when omitted)")
     add.add_argument("--source", help="source slug, e.g. vnexpress or x")
     add.add_argument("--title", help="headline")
-    add.add_argument("--summary", help="1-2 sentence summary")
+    add.add_argument("--summary", help="3-5 sentence Vietnamese summary, about 60-110 words")
     add.add_argument("--url", help="canonical URL of the original story")
     add.add_argument("--published", help="ISO 8601 timestamp, e.g. 2026-12-01T19:00:00+07:00")
     add.add_argument("--tag", action="append", default=[], help="optional tag (repeatable)")

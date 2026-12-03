@@ -17,7 +17,7 @@ Một mảng JSON, tin mới nhất nên ở đầu (script tự sắp xếp). M
 | `id` | nên có | Định danh ổn định, ví dụ `vnexpress-5150779` hoặc `x-2127629552889254193`. Nếu bỏ trống, script lấy từ URL. |
 | `source` | có | Slug nguồn: `vnexpress`, `x`, … |
 | `title` | có | Tiêu đề |
-| `summary` | có | Tóm tắt 1–2 câu |
+| `summary` | có | Tóm tắt 3–5 câu tiếng Việt (khoảng 60–110 từ): nêu việc gì xảy ra, chi tiết cụ thể, và vì sao đáng đọc; nếu có ý kỹ thuật thì giải thích rõ |
 | `url` | có | Link bài gốc (`http` hoặc `https`) |
 | `published` | có | ISO 8601, nên có múi giờ `+07:00`, ví dụ `2026-12-01T19:00:00+07:00` |
 | `tags` | không | Mảng chuỗi, ví dụ `["kinh-doanh"]` |
@@ -34,7 +34,7 @@ Chạy từ gốc repo (`/workspace/ghpages`):
 
 ```bash
 # Một hoặc nhiều tin từ stdin (object hoặc array)
-echo '[{"id":"vnexpress-5150779","source":"vnexpress","title":"Tiêu đề","summary":"Tóm tắt một câu.","url":"https://vnexpress.net/vi-du-5150779.html","published":"2026-12-01T19:00:00+07:00","tags":["the-gioi"]}]' \
+echo '[{"id":"vnexpress-5150779","source":"vnexpress","title":"Tiêu đề","summary":"Tóm tắt 3–5 câu, khoảng 60–110 từ.","url":"https://vnexpress.net/vi-du-5150779.html","published":"2026-12-01T19:00:00+07:00","tags":["the-gioi"]}]' \
   | python3 news/tools/add_news.py
 
 # Từ file
@@ -44,7 +44,7 @@ python3 news/tools/add_news.py --file items.json
 python3 news/tools/add_news.py \
   --source x \
   --title "Tiêu đề" \
-  --summary "Tóm tắt một câu." \
+  --summary "Tóm tắt 3–5 câu, khoảng 60–110 từ." \
   --url "https://x.com/user/status/123" \
   --published "2026-12-01T18:20:00+07:00" \
   --id x-123 \

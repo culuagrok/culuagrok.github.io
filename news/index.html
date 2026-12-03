@@ -21,7 +21,12 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 .news-chips button{font:500 13px/1 var(--font-portal);cursor:pointer;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg2);border-radius:999px;padding:7px 13px;transition:all .15s}
 .news-chips button[aria-pressed="true"]{background:var(--color-fg);border-color:var(--color-fg);color:var(--color-bg);font-weight:600}
 .news-progress{font-variant-numeric:tabular-nums;font-weight:650;font-size:13.5px;color:var(--color-muted);white-space:nowrap}
-.news-saved-link{font-size:13px;font-weight:600;margin-left:auto;white-space:nowrap;color:var(--color-accent)}
+.news-saved-link{font-size:13px;font-weight:600;margin-left:auto;white-space:nowrap;color:var(--color-accent);text-decoration:none}
+.news-saved-link[aria-pressed="true"]{color:var(--color-fg);background:var(--color-surface);border:1px solid var(--color-fg);border-radius:999px;padding:4px 10px}
+.news-restore-row{margin:0 0 8px}
+.news-restore-row[hidden]{display:none!important}
+.news-restore{font:600 12.5px/1.2 var(--font-portal);cursor:pointer;border:0;background:none;color:var(--color-muted);padding:0;white-space:normal;text-align:left}
+.news-restore:hover{color:var(--color-accent)}
 
 .news-stage{flex:1;display:flex;flex-direction:column;min-height:0;position:relative}
 .news-stack{position:relative;flex:1;width:100%;max-width:28rem;min-height:300px;margin:0 auto;touch-action:none;user-select:none}
@@ -38,7 +43,8 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 .swipe-title{margin:0 0 10px;font-size:clamp(1.2rem,4.4vw,1.65rem);line-height:1.28;font-weight:750;letter-spacing:-.022em;color:var(--color-fg)}
 .swipe-title a{color:inherit;text-decoration:none}
 .swipe-title a:hover{text-decoration:underline}
-.swipe-sum{margin:0;flex:1;min-height:0;font-size:15.5px;line-height:1.62;color:var(--color-fg2);overflow:hidden}
+.swipe-sum{margin:0;flex:1;min-height:0;font-size:15.5px;line-height:1.62;color:var(--color-fg2);overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scrollbar-width:thin}
+.swipe-card.is-top .swipe-sum{touch-action:pan-y}
 .swipe-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
 .swipe-tags span{font-size:11.5px;border:1px solid var(--color-bd);background:var(--color-panel2);border-radius:999px;padding:3px 9px;color:var(--color-muted)}
 .swipe-open{display:inline-flex;align-items:center;gap:4px;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--color-accent)}
@@ -47,6 +53,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 .stamp-nope{right:16px;color:#e11d48;border-color:#e11d48;transform:rotate(18deg)}
 
 .news-actions{display:flex;justify-content:center;align-items:center;gap:14px;padding:16px 8px calc(14px + env(safe-area-inset-bottom,0px));flex-shrink:0}
+.news-actions[hidden]{display:none!important}
 .news-actions button{width:50px;height:50px;border-radius:50%;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg);font-size:21px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;box-shadow:var(--shadow-card);line-height:1;transition:transform .12s,border-color .15s}
 .news-actions button:hover:not(:disabled){transform:translateY(-2px);border-color:var(--color-input-bd)}
 .news-actions button:disabled{opacity:.35;cursor:default;box-shadow:none}
@@ -61,6 +68,8 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 .news-empty h2,.news-end h2,.news-saved h2{margin:0;font-size:1.3rem;color:var(--color-fg)}
 .news-empty p,.news-end p{margin:0 0 8px;color:var(--color-muted);line-height:1.55;max-width:28rem}
 .news-end-actions,.news-saved-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+.news-saved-bar{position:sticky;top:0;z-index:2;background:var(--color-bg);padding:8px 0 10px;margin:0 0 4px;justify-content:flex-start}
+.news-end-actions [data-act="reset"]{color:var(--color-muted);font-weight:600}
 .news-end-actions button,.news-end-actions a,.news-saved-bar button,.unsave-btn{
   font:600 13.5px/1 var(--font-portal);cursor:pointer;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg);border-radius:999px;padding:9px 15px;text-decoration:none
 }
@@ -85,6 +94,19 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 @media (prefers-reduced-motion:reduce){
   .swipe-card{transition:none!important}
 }
+
+.news-modal{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:20px 16px;background:color-mix(in srgb,var(--color-fg) 45%,transparent)}
+.news-modal[hidden]{display:none}
+.news-modal-card{width:100%;max-width:22rem;background:var(--color-surface);color:var(--color-fg);border:1px solid var(--color-bd);border-radius:16px;padding:20px 18px 16px;box-shadow:var(--shadow-card-hover)}
+.news-modal-card h2{margin:0 0 8px;font-size:1.15rem}
+.news-modal-card p{margin:0 0 16px;color:var(--color-fg2);line-height:1.55;font-size:14.5px}
+.news-modal-actions{display:flex;justify-content:flex-end;gap:8px}
+.news-modal-actions button{font:600 13.5px/1 var(--font-portal);cursor:pointer;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg);border-radius:999px;padding:9px 15px}
+.news-modal-actions button[data-modal="ok"]{background:var(--color-fg);border-color:var(--color-fg);color:var(--color-bg)}
+
+.news-toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:10px;max-width:min(28rem,calc(100vw - 24px));background:var(--color-fg);color:var(--color-bg);border-radius:14px;padding:11px 14px;box-shadow:var(--shadow-card-hover);font-size:13.5px;line-height:1.4}
+.news-toast[hidden]{display:none}
+.news-toast button{font:700 13px/1 var(--font-portal);cursor:pointer;border:0;background:transparent;color:inherit;text-decoration:underline;white-space:nowrap}
 </style>
 </head>
 <body class="pg-news">
@@ -98,7 +120,10 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   <div class="news-toolbar">
     <div class="news-chips" id="news-chips" role="group" aria-label="Lọc theo nguồn"></div>
     <div class="news-progress" id="news-progress" aria-live="polite"></div>
-    <a class="news-saved-link" href="#saved" id="news-saved-link">Đã lưu</a>
+    <a class="news-saved-link" href="#saved" id="news-saved-link" aria-pressed="false">Đã lưu</a>
+  </div>
+  <div class="news-restore-row" id="news-restore-row" hidden>
+    <button type="button" class="news-restore" id="news-restore">Khôi phục trạng thái đã đọc</button>
   </div>
   <p class="news-hint" id="news-hint">Quẹt phải để lưu · Quẹt trái để bỏ qua</p>
   <div class="news-stage" id="news-stage"></div>
@@ -111,6 +136,17 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 </main>
 </div>
 <footer class="site-foot"><div class="site-foot-in"><nav aria-label="Chân trang"><a href="../index.html">Trang chủ</a><a href="../viec-moi.html">Việc mới</a><a href="../viec-lam-chinh.html">Việc chính</a><a href="../viec-lam-phu.html">Việc phụ</a><a href="../blogs/">Blog</a><a href="index.html">Tin Đơ</a><a href="#" data-theme-open>Giao diện</a></nav><p>Bảng việc làm TP.HCM &amp; Blog kỹ thuật · Không bao giờ đóng tiền cọc hay phí khi ứng tuyển.</p></div></footer>
+<div id="news-modal" class="news-modal" hidden>
+  <div class="news-modal-card" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+    <h2 id="news-modal-title"></h2>
+    <p id="news-modal-body"></p>
+    <div class="news-modal-actions">
+      <button type="button" data-modal="cancel">Hủy</button>
+      <button type="button" data-modal="ok">OK</button>
+    </div>
+  </div>
+</div>
+<div id="news-toast" class="news-toast" hidden role="status"></div>
 <script defer src="../theme.js"></script>
 <script>
 (function () {
@@ -119,7 +155,9 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   var SOURCE_LABEL = { vnexpress: 'VnExpress', x: 'X' };
   var LS_SEEN = 'news-swipe-seen';
   var LS_SAVED = 'news-swipe-saved';
+  var LS_SEEN_BACKUP = 'news-swipe-seen-backup';
   var state = { items: [], source: 'all', view: 'deck', seen: [], saved: [], undo: [], busy: false, drag: null };
+  var toastTimer = null;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -186,6 +224,66 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     return filteredAll().filter(function (it) { return !isSeen(it); });
   }
   function topItem() { return deck()[0] || null; }
+  function savedPool() {
+    return (state.saved || []).filter(function (it) { return it && itemKey(it); });
+  }
+  function filteredSaved() {
+    return savedPool().filter(function (it) {
+      return state.source === 'all' || it.source === state.source;
+    });
+  }
+  function getSeenBackup() {
+    var b = lsGet(LS_SEEN_BACKUP, null);
+    if (!b || !Array.isArray(b.seen) || !b.seen.length) return null;
+    return b;
+  }
+  function saveSeenBackup(seen) {
+    lsSet(LS_SEEN_BACKUP, {
+      seen: (seen || []).slice(),
+      at: new Date().toISOString(),
+      count: (seen || []).length
+    });
+  }
+  function confirmDialog(opts, onOk) {
+    var modal = $('news-modal');
+    if (!modal) { if (window.confirm(opts.body || opts.title)) onOk(); return; }
+    $('news-modal-title').textContent = opts.title || '';
+    $('news-modal-body').textContent = opts.body || '';
+    var okBtn = modal.querySelector('[data-modal="ok"]');
+    var cancelBtn = modal.querySelector('[data-modal="cancel"]');
+    if (okBtn) okBtn.textContent = opts.ok || 'OK';
+    if (cancelBtn) cancelBtn.textContent = opts.cancel || 'Hủy';
+    modal.hidden = false;
+    function close() {
+      modal.hidden = true;
+      if (okBtn) okBtn.onclick = null;
+      if (cancelBtn) cancelBtn.onclick = null;
+      modal.onclick = null;
+      document.removeEventListener('keydown', onKey);
+    }
+    function onKey(e) {
+      if (e.key === 'Escape') { e.preventDefault(); close(); }
+    }
+    document.addEventListener('keydown', onKey);
+    if (cancelBtn) cancelBtn.onclick = close;
+    if (okBtn) okBtn.onclick = function () { close(); onOk(); };
+    modal.onclick = function (e) { if (e.target === modal) close(); };
+    if (okBtn) okBtn.focus();
+  }
+  function showToast(msg, canUndo) {
+    var el = $('news-toast');
+    if (!el) return;
+    el.innerHTML = '<span>' + esc(msg) + '</span>' + (canUndo ? '<button type="button" data-act="undo-reset">Hoàn tác</button>' : '');
+    el.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.hidden = true; }, 10000);
+    var btn = el.querySelector('[data-act="undo-reset"]');
+    if (btn) btn.onclick = function () {
+      if (toastTimer) clearTimeout(toastTimer);
+      el.hidden = true;
+      restoreSeen(true);
+    };
+  }
 
   function readQuery() {
     var usp = new URLSearchParams(location.search);
@@ -206,14 +304,15 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 
   function renderChips() {
     var box = $('news-chips');
+    var pool = state.view === 'saved' ? savedPool() : state.items;
     var counts = {}, order = [];
-    state.items.forEach(function (it) {
+    pool.forEach(function (it) {
       var s = it.source || 'khac';
       if (!counts[s]) { counts[s] = 0; order.push(s); }
       counts[s]++;
     });
     order.sort();
-    var html = '<button type="button" data-source="all" aria-pressed="' + (state.source === 'all' ? 'true' : 'false') + '">Tất cả (' + state.items.length + ')</button>';
+    var html = '<button type="button" data-source="all" aria-pressed="' + (state.source === 'all' ? 'true' : 'false') + '">Tất cả (' + pool.length + ')</button>';
     order.forEach(function (s) {
       html += '<button type="button" data-source="' + esc(s) + '" aria-pressed="' + (state.source === s ? 'true' : 'false') + '">' + esc(label(s)) + ' (' + counts[s] + ')</button>';
     });
@@ -221,20 +320,29 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   }
 
   function updateProgress() {
-    var all = filteredAll();
-    var left = deck();
     var el = $('news-progress');
-    if (!all.length) { el.textContent = ''; return; }
-    var current = left.length ? (all.length - left.length + 1) : all.length;
     if (state.view === 'saved') {
-      el.textContent = state.saved.length ? (state.saved.length + ' đã lưu') : 'Chưa lưu';
-    } else if (!left.length) {
-      el.textContent = all.length + '/' + all.length;
+      var total = savedPool().length;
+      var shown = filteredSaved().length;
+      el.textContent = total ? (shown + '/' + total) : '0/0';
     } else {
-      el.textContent = current + '/' + all.length;
+      var all = filteredAll();
+      var left = deck();
+      if (!all.length) el.textContent = '';
+      else if (!left.length) el.textContent = all.length + '/' + all.length;
+      else el.textContent = (all.length - left.length + 1) + '/' + all.length;
     }
     var link = $('news-saved-link');
-    link.textContent = 'Đã lưu' + (state.saved.length ? ' (' + state.saved.length + ')' : '');
+    var savedN = savedPool().length;
+    link.textContent = 'Đã lưu' + (savedN ? ' (' + savedN + ')' : '');
+    link.setAttribute('aria-pressed', state.view === 'saved' ? 'true' : 'false');
+    link.setAttribute('aria-label', state.view === 'saved' ? 'Quay lại danh sách tin' : 'Xem tin đã lưu');
+    link.title = state.view === 'saved' ? 'Chạm để quay lại danh sách tin' : 'Xem tin đã lưu';
+    var restore = $('news-restore');
+    var restoreRow = $('news-restore-row');
+    var backup = getSeenBackup();
+    if (restoreRow) restoreRow.hidden = !backup;
+    if (restore) restore.hidden = !backup;
   }
 
   function cardHtml(it, layer) {
@@ -271,10 +379,14 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       actions.hidden = true;
       hint.hidden = true;
       var savedN = state.saved.length;
+      var resetN = state.seen.filter(function (id) {
+        return all.some(function (it) { return itemKey(it) === id; });
+      }).length;
+      var backup = getSeenBackup();
       stage.innerHTML = '<div class="news-end" id="news-end"><h2>Hết tin rồi</h2><p>Bạn đã xem hết ' + all.length + ' tin' + (state.source !== 'all' ? ' của ' + esc(label(state.source)) : '') + '.</p><div class="news-end-actions">' +
         '<button type="button" data-act="view-saved">Xem tin đã lưu' + (savedN ? ' (' + savedN + ')' : '') + '</button>' +
-        '<button type="button" data-act="reset">Xem lại từ đầu</button>' +
-        '<a href="#saved" data-act="view-saved">Danh sách đã lưu</a>' +
+        (resetN ? '<button type="button" data-act="reset">Đặt lại tất cả về chưa đọc</button>' : '') +
+        (backup ? '<button type="button" data-act="restore-seen">Khôi phục trạng thái đã đọc</button>' : '') +
         '</div></div>';
       return;
     }
@@ -293,14 +405,21 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     $('news-actions').hidden = true;
     $('news-hint').hidden = true;
     var stage = $('news-stage');
+    var shown = filteredSaved();
+    var total = savedPool().length;
     var html = '<div class="news-saved"><div class="news-saved-bar"><button type="button" data-act="back-deck">← Tiếp tục đọc</button></div><h2>Đã lưu</h2>';
-    if (!state.saved.length) {
+    if (!total) {
       html += '<p class="news-empty" style="padding:32px 8px">Chưa lưu tin nào. Quẹt phải hoặc bấm ♥ để lưu.</p></div>';
       stage.innerHTML = html;
       return;
     }
+    if (!shown.length) {
+      html += '<p class="news-empty" style="padding:32px 8px">Không có tin đã lưu' + (state.source !== 'all' ? ' của ' + esc(label(state.source)) : '') + '.</p></div>';
+      stage.innerHTML = html;
+      return;
+    }
     html += '<ul class="saved-list">';
-    state.saved.forEach(function (it) {
+    shown.forEach(function (it) {
       html += '<li class="saved-item" data-id="' + esc(itemKey(it)) + '"><h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h3>' +
         (it.summary ? '<p>' + esc(it.summary) + '</p>' : '') +
         '<div class="saved-foot"><span class="news-src" data-source="' + esc(it.source) + '">' + esc(label(it.source)) + '</span>' +
@@ -438,8 +557,11 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     card.addEventListener('pointerdown', function (e) {
       if (state.busy || e.button) return;
       if (e.target.closest('a,button')) return;
-      drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, dx: 0, dy: 0, vx: 0, t: performance.now(), moved: false };
-      try { card.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
+      var inSum = e.target.closest('.swipe-sum');
+      drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, dx: 0, dy: 0, vx: 0, t: performance.now(), moved: false, mode: null, inSum: !!inSum };
+      if (!inSum) {
+        try { card.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
+      }
     });
     card.addEventListener('pointermove', function (e) {
       if (!drag || e.pointerId !== drag.id) return;
@@ -449,15 +571,28 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       var dt = Math.max(1, now - drag.t);
       drag.vx = (dx - drag.dx) / dt;
       drag.dx = dx; drag.dy = dy; drag.t = now;
-      if (!drag.moved && Math.hypot(dx, dy) < 8) return;
+      if (!drag.mode) {
+        if (Math.hypot(dx, dy) < 8) return;
+        if (drag.inSum && Math.abs(dy) >= Math.abs(dx)) {
+          drag.mode = 'scroll';
+          return;
+        }
+        drag.mode = 'swipe';
+        drag.moved = true;
+        if (drag.inSum) {
+          try { card.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
+        }
+      }
+      if (drag.mode === 'scroll') return;
       drag.moved = true;
       e.preventDefault();
       applyDrag(card, dx, dy);
     });
     function endDrag(e) {
       if (!drag || (e && e.pointerId !== drag.id)) return;
-      var dx = drag.dx, dy = drag.dy, vx = drag.vx, moved = drag.moved;
+      var dx = drag.dx, dy = drag.dy, vx = drag.vx, moved = drag.moved, mode = drag.mode;
       drag = null;
+      if (mode === 'scroll') return;
       if (!moved) {
         if (e && e.type === 'pointerup' && !e.target.closest('a,button')) openItem(item);
         return;
@@ -503,25 +638,57 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   function actReset() {
     var keys = {};
     filteredAll().forEach(function (it) { keys[itemKey(it)] = true; });
-    state.seen = state.seen.filter(function (id) { return !keys[id]; });
-    state.undo = [];
-    persist();
-    state.view = 'deck';
-    render();
+    var clearing = state.seen.filter(function (id) { return keys[id]; });
+    var n = clearing.length;
+    if (!n) return;
+    var scope = state.source !== 'all' ? ' của ' + label(state.source) : '';
+    confirmDialog({
+      title: 'Đặt lại tất cả về chưa đọc?',
+      body: 'Bạn sắp đặt lại ' + n + ' tin đã đọc' + scope + ' về chưa đọc. Trạng thái hiện tại sẽ được lưu để có thể khôi phục.',
+      ok: 'Đặt lại',
+      cancel: 'Hủy'
+    }, function () {
+      saveSeenBackup(state.seen.slice());
+      state.seen = state.seen.filter(function (id) { return !keys[id]; });
+      state.undo = [];
+      persist();
+      state.view = 'deck';
+      render();
+      showToast('Đã đặt lại ' + n + ' tin về chưa đọc', true);
+    });
+  }
+  function restoreSeen(fromToast) {
+    var backup = getSeenBackup();
+    if (!backup) return;
+    var n = backup.seen.length;
+    function apply() {
+      state.seen = backup.seen.slice();
+      persist();
+      render();
+      showToast('Đã khôi phục ' + n + ' tin đã đọc', false);
+    }
+    if (fromToast) { apply(); return; }
+    confirmDialog({
+      title: 'Khôi phục trạng thái đã đọc?',
+      body: 'Khôi phục danh sách ' + n + ' tin đã đọc đã lưu trước lần đặt lại gần nhất. Tin đã lưu không bị thay đổi.',
+      ok: 'Khôi phục',
+      cancel: 'Hủy'
+    }, apply);
   }
 
   $('news-chips').addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-source]');
     if (!btn) return;
     state.source = btn.getAttribute('data-source') || 'all';
-    if (state.view !== 'saved') state.view = 'deck';
     render();
   });
   $('news-saved-link').addEventListener('click', function (e) {
     e.preventDefault();
-    state.view = 'saved';
+    state.view = (state.view === 'saved') ? 'deck' : 'saved';
     render();
   });
+  var restoreBtn = $('news-restore');
+  if (restoreBtn) restoreBtn.addEventListener('click', function () { restoreSeen(false); });
   $('news-actions').addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-act]');
     if (!btn || btn.disabled) return;
@@ -538,6 +705,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     var act = btn.getAttribute('data-act');
     if (act === 'view-saved') { state.view = 'saved'; render(); }
     else if (act === 'reset') actReset();
+    else if (act === 'restore-seen') restoreSeen(false);
     else if (act === 'back-deck') { state.view = 'deck'; render(); }
     else if (act === 'unsave') {
       unsaveItem(btn.getAttribute('data-id'));
