@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151864",
+    "source": "vnexpress",
+    "title": "TP HCM sắp có trung tâm dữ liệu siêu lớn",
+    "summary": "Tổ hợp trung tâm dữ liệu Starmason công suất 90 MW, vốn hơn 480 triệu USD, vừa khởi công ở Khu Công nghệ cao TP HCM. Giai đoạn đầu dự kiến vận hành năm 2029.",
+    "url": "https://vnexpress.net/tp-hcm-sap-co-trung-tam-du-lieu-sieu-lon-5151864.html",
+    "published": "2026-12-03T18:14:16+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5151939",
+    "source": "vnexpress",
+    "title": "Việt Nam cần trở thành mắt xích quan trọng trong chuỗi bán dẫn toàn cầu",
+    "summary": "Phó thủ tướng Hồ Quốc Dũng kêu gọi doanh nghiệp trong nước tham gia sâu hơn vào chuỗi giá trị bán dẫn. Mục tiêu là đưa Việt Nam thành mắt xích không thể thiếu của ngành chip thế giới.",
+    "url": "https://vnexpress.net/viet-nam-can-tro-thanh-mat-xich-quan-trong-trong-chuoi-ban-dan-toan-cau-5151939.html",
+    "published": "2026-12-03T17:32:30+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151981",
     "source": "vnexpress",
     "title": "Giải pháp AI thay con người theo dõi camera",
@@ -107,6 +129,17 @@
     "published": "2026-12-03T13:42:51+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2128376186699173932",
+    "source": "x",
+    "title": "Stanford mở miễn phí khóa CS329Z về xây dựng AI agent",
+    "summary": "Toàn bộ khóa cao học CS329Z của Stanford về kỹ thuật AI agent được chia sẻ công khai. Nội dung gồm context engineering, RAG, dùng công cụ, hệ đa agent, bộ nhớ và đánh giá.",
+    "url": "https://x.com/suraj_sharma14/status/2128376186699173932",
+    "published": "2026-12-03T13:30:00+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -252,6 +285,17 @@
     "published": "2026-12-03T10:21:35+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128328091781226844",
+    "source": "x",
+    "title": "Big Tech ra tuyên bố chung kêu gọi chuyển sang mật mã hậu lượng tử",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle cùng ủng hộ hướng dẫn của chính phủ Mỹ, thúc các tổ chức sớm chuyển sang thuật toán mật mã hậu lượng tử của NIST. CEO Cloudflare nói vấn đề này rất cấp bách.",
+    "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+    "published": "2026-12-03T10:18:54+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -605,6 +649,17 @@
     "tags": [
       "ai",
       "security"
+    ]
+  },
+  {
+    "id": "x-2128185830896177514",
+    "source": "x",
+    "title": "Nghiên cứu: các AI trò chuyện với nhau rơi vào 'sụp đổ ngữ nghĩa'",
+    "summary": "Bài báo trên Nature Machine Intelligence cho ba agent AI tự trò chuyện tới 1.000 lượt mà không có chủ đề. Kết quả là ý tưởng ngày càng hẹp lại và lặp ý, kể cả khi thử 13 cách phá vòng lặp.",
+    "url": "https://x.com/ValerioCapraro/status/2128185830896177514",
+    "published": "2026-12-03T00:53:36+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -1211,6 +1266,17 @@
     "published": "2026-12-02T10:21:33+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2127964620803493910",
+    "source": "x",
+    "title": "Jensen Huang khai Nvidia bị gợi ý tặng 25 triệu USD cho phòng tiệc Nhà Trắng",
+    "summary": "Theo nghị sĩ Gregory Meeks, CEO Nvidia khai trong phiên kín rằng hãng được đề nghị đóng góp 25 triệu USD, không lâu trước khi chính quyền cho phép bán chip H200 sang Trung Quốc. Ông Huang cũng kể từng bị đòi chia 50% doanh thu trước khi thương lượng xuống 25%.",
+    "url": "https://x.com/AFP/status/2127964620803493910",
+    "published": "2026-12-02T10:14:35+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
