@@ -11,6 +11,17 @@
     ]
   },
   {
+    "id": "vnexpress-5152066",
+    "source": "vnexpress",
+    "title": "Sản xuất sôi động cuối năm",
+    "summary": "Nhiều nhà máy chạy hết công suất cuối năm nhờ đơn hàng tăng; ví dụ công ty may Dony ở TP HCM nhận đơn lớn bất ngờ từ châu Phi, giúp doanh thu cả năm có thể tăng khoảng 20%, gấp đôi kế hoạch. Chỉ số PMI của S&P Global cho thấy sản lượng và đơn hàng mới ngành sản xuất Việt Nam tiếp tục tăng mạnh, nối dài chuỗi 19 tháng đi lên. Cục Thống kê ước chỉ số sản xuất công nghiệp tháng 11 tăng 18,6% so với cùng kỳ, cộng dồn 11 tháng tăng 13%, cao nhất giai đoạn 2019-2026. Vasep dự báo xuất khẩu thủy sản năm nay đạt kỷ lục 12,5 tỷ USD nhờ nhu cầu mua sắm Tết.",
+    "url": "https://vnexpress.net/san-xuat-soi-dong-cuoi-nam-5152066.html",
+    "published": "2026-12-04T04:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151867",
     "source": "vnexpress",
     "title": "Tăng tuổi nghỉ hưu, lương hưu được tính thế nào?",
@@ -42,6 +53,30 @@
     "tags": [
       "linux",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2128539993316454576",
+    "source": "x",
+    "title": "Claude không chứng minh được Rust an toàn kiểu, mà tìm ra hàng chục lỗi compiler",
+    "summary": "Anthropic giao cho Claude nhiệm vụ chứng minh rằng safe Rust an toàn về kiểu, nhưng mô hình liên tục tìm ra phản ví dụ, kết quả là vài chục lỗi type-safety trong trình biên dịch Rust. Một lỗi cho phép chương trình được compiler chấp nhận dù đọc vùng nhớ không hợp lệ; vài lỗi đã được sửa, bản vá cho lỗi này đang làm. Cùng cách tiếp cận, Claude tìm hơn một trăm lỗi soundness trong bộ kiểm tra eBPF của Linux và một lỗi leo thang đặc quyền trên macOS. Điểm đáng chú ý: trên 21 lỗi cũ đã vá, Claude review code thuần túy tìm được 11 lỗi không cần gợi ý, còn các thiết lập fuzzing và symbolic execution không tìm được lỗi nào.",
+    "url": "https://x.com/mark_k/status/2128539993316454576",
+    "published": "2026-12-04T00:20:55+07:00",
+    "tags": [
+      "ai",
+      "security",
+      "dev"
+    ]
+  },
+  {
+    "id": "vnexpress-5152087",
+    "source": "vnexpress",
+    "title": "Núi nứt dài hơn 100 m, đe dọa hơn 400 người ở Gia Lai",
+    "summary": "Mưa lớn kéo dài khiến sườn núi phía sau làng Đồng Mít (thôn 2) và thôn 5, xã An Vinh, Gia Lai xuất hiện các vết nứt dài trên 100 m, nguy cơ sạt lở cao. Ở Đồng Mít, chỉ sau hai ngày vết nứt đã dài 130 m, rộng 1-3 m, sâu 2-4 m, đe dọa 71 hộ với 256 người; 213 người đã được sơ tán. Ở thôn 5, vết nứt rộng 2-4 m, đe dọa 35 hộ với 163 người. Xã đã đề nghị tỉnh công bố tình huống khẩn cấp về thiên tai, vì đất đã ngấm nước có thể sạt bất ngờ ngay cả khi mưa giảm, trong khi địa phương thiếu chuyên gia, thiết bị khảo sát và kinh phí.",
+    "url": "https://vnexpress.net/nui-nut-dai-hon-100-m-de-doa-hon-400-nguoi-o-gia-lai-5152087.html",
+    "published": "2026-12-04T00:00:00+07:00",
+    "tags": [
+      "thoi-su"
     ]
   },
   {
@@ -90,6 +125,18 @@
       "security",
       "dev",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2128505809231372743",
+    "source": "x",
+    "title": "MiniMax-M4: MoE 2,74T tham số, đẩy KV cache xuống SSD để phục vụ với ít HBM",
+    "summary": "MiniMax đã đưa lên repo báo cáo kỹ thuật của MiniMax-M4, mô hình MoE 2,74 nghìn tỷ tham số với 66 tỷ tham số hoạt động, ngữ cảnh 1 triệu token và đa phương thức gốc; trọng số sẽ công bố sau. Điểm kỹ thuật chính là kết hợp sparse attention MSA2 với việc đẩy KV cache thẳng xuống SSD, nhờ đó có thể phục vụ chỉ với khoảng một nửa dung lượng HBM của GB300. Hãng tuyên bố đạt 1.589 token/giây mỗi chip ở tốc độ 100 token/giây mỗi người dùng trên Huawei Ascend 950DT, và đứng đầu nhóm open-weight ở 27/30 benchmark tự chọn. Đây là ví dụ đồng thiết kế kiến trúc và hệ thống để vượt giới hạn bộ nhớ HBM.",
+    "url": "https://x.com/javierbits/status/2128505809231372743",
+    "published": "2026-12-03T22:05:05+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
