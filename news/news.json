@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5151873",
+    "source": "vnexpress",
+    "title": "'Nhiều doanh nghiệp Việt thận trọng với AI'",
+    "summary": "Khảo sát hơn 1.500 doanh nghiệp trong năm 2026 cho thấy phần lớn vẫn đang cân nhắc hoặc chưa tính đến việc ứng dụng AI, theo PGS Phan Thị Thục Anh.",
+    "url": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html",
+    "published": "2026-12-03T12:20:54+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151817",
+    "source": "vnexpress",
+    "title": "Giá USD ngân hàng cao kỷ lục",
+    "summary": "Sáng 3/12 nhiều ngân hàng đồng loạt nâng mạnh giá bán USD, có nơi niêm yết tới 26.555 đồng, mức cao nhất từ trước tới nay.",
+    "url": "https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html",
+    "published": "2026-12-03T11:06:14+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151731",
     "source": "vnexpress",
     "title": "Hội An rực rỡ trước lễ hội đèn lồng quốc tế",
@@ -41,6 +64,28 @@
     "published": "2026-12-03T10:21:35+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128315031125172560",
+    "source": "x",
+    "title": "Zcash tăng 140% từ đầu năm, cá voi gom mạnh",
+    "summary": "ZEC đã tăng khoảng 140% trong năm khi nhu cầu riêng tư lên cao; theo Lookonchain, ba ví mới vừa nhận gần 25.000 ZEC (khoảng 20 triệu USD) từ Wintermute.",
+    "url": "https://x.com/BSCNews/status/2128315031125172560",
+    "published": "2026-12-03T09:27:00+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2128313844863029424",
+    "source": "x",
+    "title": "Oxford chọn 'slopaganda' là từ của năm 2026",
+    "summary": "Từ điển Oxford chọn 'slopaganda', chỉ nội dung tuyên truyền kém chất lượng do AI tạo ra tràn lan trên mạng, làm từ của năm, vượt qua 'doomerism' và 'microdrama'.",
+    "url": "https://x.com/Suchitrk/status/2128313844863029424",
+    "published": "2026-12-03T09:22:17+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -286,6 +331,17 @@
     ]
   },
   {
+    "id": "x-2128202254297497908",
+    "source": "x",
+    "title": "Neuralink tung video tổng kết tiến độ 2026",
+    "summary": "Neuralink công bố đoạn phim 'This is Neuralink 2026' điểm lại quá trình chế tạo chip cấy não, robot phẫu thuật và dự án Blindsight giúp người mù nhìn lại.",
+    "url": "https://x.com/neuralink/status/2128202254297497908",
+    "published": "2026-12-03T01:58:52+07:00",
+    "tags": [
+      "iot-hardware"
+    ]
+  },
+  {
     "id": "x-2128191064435802542",
     "source": "x",
     "title": "Anthropic: dùng AI có chủ đích gắn với hạnh phúc cao hơn",
@@ -437,6 +493,17 @@
     "summary": "Quỹ thanh khoản USD token hóa của Fidelity International dùng hạ tầng Chainlink để nhận đăng ký 24/7, tất toán gần như tức thì và mở thêm kênh phân phối cho tổ chức.",
     "url": "https://x.com/chainlink/status/2128129217523306585",
     "published": "2026-12-02T21:08:38+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
+    "id": "x-2128123473494945870",
+    "source": "x",
+    "title": "Binance bắt đầu thu hồi tiền từ vụ hack tháng 10",
+    "summary": "Binance xác nhận đã nhận lại khoảng 28 triệu USD stablecoin USD1 từ BitGo, phần tài sản bị đóng băng sau vụ tấn công hồi tháng 10.",
+    "url": "https://x.com/BSCNews/status/2128123473494945870",
+    "published": "2026-12-02T20:45:49+07:00",
     "tags": [
       "crypto"
     ]
