@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151981",
+    "source": "vnexpress",
+    "title": "Giải pháp AI thay con người theo dõi camera",
+    "summary": "Nhóm nghiên cứu Đại học Quốc gia Hà Nội phát triển mô hình thị giác máy tính có thể gắn vào hệ thống camera sẵn có. Mô hình tự phân tích hình ảnh, phục vụ giám sát trong công nghiệp, giao thông và y tế.",
+    "url": "https://vnexpress.net/giai-phap-ai-thay-con-nguoi-theo-doi-camera-5151981.html",
+    "published": "2026-12-03T16:59:06+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151984",
+    "source": "vnexpress",
+    "title": "Cao tốc từ Nha Trang tới Vĩnh Hảo sẽ tăng phí",
+    "summary": "Nhà đầu tư hai đoạn cao tốc Nha Trang - Cam Lâm và Cam Lâm - Vĩnh Hảo đề xuất nâng phí khoảng 11%. Mức mới dự kiến áp dụng từ 1/1/2027.",
+    "url": "https://vnexpress.net/cao-toc-tu-nha-trang-toi-vinh-hao-se-tang-phi-5151984.html",
+    "published": "2026-12-03T16:31:21+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5152011",
     "source": "vnexpress",
     "title": "Techcombank huy động thành công khoản vay hợp vốn 1,45 tỷ USD",
@@ -140,6 +162,17 @@
     "summary": "Sau 11 giờ bị chất vấn về quan hệ riêng tư và nguy cơ chip Nvidia bị rò rỉ, CEO Jensen Huang vẫn chưa xua tan được hoài nghi của các nghị sĩ Mỹ.",
     "url": "https://vnexpress.net/4-diem-mo-trong-phien-dieu-tran-11-tieng-cua-jensen-huang-5151674.html",
     "published": "2026-12-03T11:57:16+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128347569185333705",
+    "source": "x",
+    "title": "Indonesia phát hiện mỏ đất hiếm trị giá hơn 200 tỷ USD",
+    "summary": "Tổng thống Prabowo cho biết Indonesia vừa tìm thấy trữ lượng đất hiếm ước tính hơn 200 tỷ USD. Phát hiện có thể giúp nước này tham gia sâu hơn chuỗi cung ứng khoáng sản cho chip và xe điện.",
+    "url": "https://x.com/BRICSinfo/status/2128347569185333705",
+    "published": "2026-12-03T11:36:17+07:00",
     "tags": [
       "the-gioi"
     ]
@@ -675,6 +708,17 @@
     ]
   },
   {
+    "id": "x-2128161531204456915",
+    "source": "x",
+    "title": "BBC mở cuộc rà soát độc lập về đưa tin xung đột Israel - Palestine",
+    "summary": "BBC giao cho một cựu quan chức cấp cao của Anh chủ trì đánh giá độc lập cách hãng đưa tin về xung đột Israel - Palestine. Cuộc rà soát tập trung vào tính khách quan và chính xác của nội dung.",
+    "url": "https://x.com/BBCNews/status/2128161531204456915",
+    "published": "2026-12-02T23:17:03+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "x-2128158992551587996",
     "source": "x",
     "title": "Subquadratic ra mắt SubQ Savant: context 4 triệu token, rẻ hơn Sonnet 20 lần",
@@ -692,6 +736,17 @@
     "summary": "Một bài phân tích cho thấy agent chỉ cần chạy SQL và tìm kiếm trên log sự kiện gốc đã đạt điểm cao nhất ở các benchmark bộ nhớ, vượt các hệ thống tóm tắt như Mem0 và càng mạnh khi mô hình thông minh hơn.",
     "url": "https://x.com/arjunkmrm/status/2128150195246661867",
     "published": "2026-12-02T22:32:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128141210326081700",
+    "source": "x",
+    "title": "Eternal (Zomato) mở nền tảng AI nội bộ Ether cho doanh nghiệp lớn",
+    "summary": "Một nhóm kỹ sư Zomato tự xây nền tảng AI giúp nhân viên không biết lập trình tạo hơn 5.000 ứng dụng, quy trình và agent. Eternal nay mở Ether cho các công ty trên 1.000 nhân viên.",
+    "url": "https://x.com/deepigoyal/status/2128141210326081700",
+    "published": "2026-12-02T21:56:18+07:00",
     "tags": [
       "ai"
     ]
