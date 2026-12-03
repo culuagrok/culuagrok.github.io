@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151900",
+    "source": "vnexpress",
+    "title": "TP HCM bổ sung Fidel Castro vào ngân hàng tên đường",
+    "summary": "TP HCM thêm 431 tên mới vào danh mục đặt tên đường, trong đó có lãnh tụ Cuba Fidel Castro, phi công Mỹ Hugh Thompson và nhà kháng chiến Pháp Raymond Aubrac.",
+    "url": "https://vnexpress.net/tp-hcm-bo-sung-fidel-castro-vao-ngan-hang-ten-duong-5151900.html",
+    "published": "2026-12-03T13:54:09+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5151883",
+    "source": "vnexpress",
+    "title": "Bản đồ chi tiết nhất về dải Ngân Hà",
+    "summary": "ESA vừa công bố bản đồ dải Ngân Hà gồm 2,8 tỷ ngôi sao, dựng từ 1,5 nghìn tỷ lượt quan sát của sứ mệnh Gaia, chi tiết nhất từ trước tới nay.",
+    "url": "https://vnexpress.net/ban-do-chi-tiet-nhat-ve-dai-ngan-ha-5151883.html",
+    "published": "2026-12-03T13:42:51+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "x-2128367640989323419",
     "source": "x",
     "title": "Bitcoin thủng 57.000 USD, ETH dưới 1.600 USD",
@@ -43,6 +65,17 @@
     "published": "2026-12-03T11:57:16+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128346064511979861",
+    "source": "x",
+    "title": "Trump Media vay 450 triệu USD thế chấp bằng Bitcoin",
+    "summary": "Theo NYT, Trump Media dùng chính lượng Bitcoin mình nắm giữ để vay 450 triệu USD từ Coinbase và Blockchain.com, nhằm trả hơn 800 triệu USD nợ trái phiếu.",
+    "url": "https://x.com/Cointelegraph/status/2128346064511979861",
+    "published": "2026-12-03T11:30:19+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -332,6 +365,17 @@
     ]
   },
   {
+    "id": "x-2128221494069092809",
+    "source": "x",
+    "title": "Bernie Sanders cảnh báo AI có thể xóa sổ nhân loại",
+    "summary": "Thượng nghị sĩ Bernie Sanders phát biểu tại Thượng viện rằng AI phát triển quá nhanh, đe dọa việc làm và cả sự tồn vong, đồng thời kêu gọi ban bố tình trạng khẩn cấp.",
+    "url": "https://x.com/TMZ/status/2128221494069092809",
+    "published": "2026-12-03T03:15:19+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128218886428393905",
     "source": "x",
     "title": "Tranh luận quanh đề xuất quản lý AI kiểu ngân hàng của CEO Anthropic",
@@ -432,6 +476,17 @@
     ]
   },
   {
+    "id": "x-2128179789261607286",
+    "source": "x",
+    "title": "Hermes Desktop của Nous Research được thiết kế lại toàn bộ",
+    "summary": "Ứng dụng agent AI mã nguồn mở Hermes Desktop có giao diện mới với trang chủ, thanh điều hướng và trang agent riêng; người dùng chọn kênh cập nhật 'Every commit' để dùng thử sớm.",
+    "url": "https://x.com/HermesWatcher/status/2128179789261607286",
+    "published": "2026-12-03T00:29:36+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128177754692587928",
     "source": "x",
     "title": "Claude tìm ra hàng chục lỗi soundness trong trình biên dịch Rust",
@@ -485,6 +540,17 @@
     "published": "2026-12-03T00:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128167746064244862",
+    "source": "x",
+    "title": "Trump xác nhận Nga dự hội nghị G20 ở Miami",
+    "summary": "Tổng thống Trump nói Nga sẽ tham dự G20 ngày 14–15/12 tại khu nghỉ dưỡng Doral của ông ở Miami, nhưng chưa rõ ông Putin có đích thân tới hay không.",
+    "url": "https://x.com/TheInsiderPaper/status/2128167746064244862",
+    "published": "2026-12-02T23:41:44+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
