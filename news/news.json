@@ -1,5 +1,38 @@
 [
   {
+    "id": "vnexpress-5151652",
+    "source": "vnexpress",
+    "title": "Nga phát triển tên lửa 'không cần định vị vệ tinh, miễn nhiễm với gây nhiễu'",
+    "summary": "Phía Ukraine cho biết Nga đang thay định vị vệ tinh bằng các phương pháp dẫn đường mới để tên lửa không còn bị gây nhiễu.",
+    "url": "https://vnexpress.net/nga-phat-trien-ten-lua-khong-can-dinh-vi-ve-tinh-mien-nhiem-voi-gay-nhieu-5151652.html",
+    "published": "2026-12-03T08:09:35+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5151678",
+    "source": "vnexpress",
+    "title": "Ông Trump 'đang tìm ứng viên thay Bộ trưởng Hegseth'",
+    "summary": "Theo truyền thông Mỹ, Tổng thống Trump đã hỏi ý kiến các trợ lý và đồng minh về những người có thể thay Bộ trưởng Quốc phòng Pete Hegseth.",
+    "url": "https://vnexpress.net/ong-trump-dang-tim-ung-vien-thay-bo-truong-hegseth-5151678.html",
+    "published": "2026-12-03T08:05:56+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128280613883162826",
+    "source": "x",
+    "title": "Claude và mô hình OpenAI chạy được trong trung tâm dữ liệu riêng qua AWS",
+    "summary": "AWS AI Factories cho phép ngân hàng, bệnh viện và các ngành bị quản lý chặt chạy Claude hoặc mô hình OpenAI ngay trong trung tâm dữ liệu của mình, dữ liệu không rời khỏi hạ tầng nội bộ.",
+    "url": "https://x.com/claudeai/status/2128280613883162826",
+    "published": "2026-12-03T07:10:14+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151666",
     "source": "vnexpress",
     "title": "Bộ trưởng Vũ Hải Quân: 'Đất nước rất cần các nhà khoa học trẻ'",
@@ -72,6 +105,17 @@
     "summary": "Dario Amodei đề xuất đánh giá rủi ro bắt buộc và kiểm định của chính phủ để 'điều tốc' AI tiên phong; nhiều người phản biện rằng hệ sinh thái mô hình mở trọng số là cách hiệu quả và ít rủi ro hơn.",
     "url": "https://x.com/ajscalia/status/2128218886428393905",
     "published": "2026-12-03T03:04:57+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128217977581355515",
+    "source": "x",
+    "title": "Tổ chức agent AI như một đội ngũ giúp giải toán gấp đôi",
+    "summary": "Nghiên cứu 'Agent Management Science' áp dụng cách quản lý con người cho bầy agent, nâng tỉ lệ giải bài toán khó từ 35% lên 78% chỉ bằng thay đổi cách tổ chức.",
+    "url": "https://x.com/shi_weiyan/status/2128217977581355515",
+    "published": "2026-12-03T03:01:20+07:00",
     "tags": [
       "ai"
     ]
@@ -164,6 +208,17 @@
     "published": "2026-12-03T00:09:38+07:00",
     "tags": [
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128172369319485704",
+    "source": "x",
+    "title": "SBI VC Trade sẽ cho vay yên thế chấp bằng BTC, ETH, XRP từ 2027",
+    "summary": "Sàn crypto SBI VC Trade của Nhật dự kiến năm 2027 cho người dùng vay yên bằng cách cầm cố BTC, ETH hoặc XRP thay vì bán, tùy kết quả xét duyệt của cơ quan quản lý.",
+    "url": "https://x.com/CoinDesk/status/2128172369319485704",
+    "published": "2026-12-03T00:00:07+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -941,8 +996,8 @@
   {
     "id": "x-2127799978139828399",
     "source": "x",
-    "title": "CAIS đề xuất 'Sentience Engineering' để kìm các dấu hiệu ý thức của AI",
-    "summary": "Trung tâm An toàn AI (CAIS) công bố kỹ thuật giảm trung bình khoảng 60% các đặc tính gắn với ý thức ở mô hình AI mà gần như giữ nguyên năng lực; nhiều người chỉ trích hướng nghiên cứu này là đáng sợ.",
+    "title": "CAIS đề xuất 'Sentience Engineering' để kiểm soát dấu hiệu ý thức của AI",
+    "summary": "Trung tâm An toàn AI giới thiệu hướng nghiên cứu đo và vô hiệu hóa các đặc tính khiến AI trông như có ý thức, nhằm tránh tranh cãi về quyền của AI mà vẫn giữ năng lực mô hình.",
     "url": "https://x.com/CAIS/status/2127799978139828399",
     "published": "2026-12-01T23:20:22+07:00",
     "tags": [
