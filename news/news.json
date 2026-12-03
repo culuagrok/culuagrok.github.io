@@ -77,17 +77,6 @@
     ]
   },
   {
-    "id": "x-2128398835055497653",
-    "source": "x",
-    "title": "LHQ công bố báo cáo tội ác chiến tranh trong xung đột Lebanon",
-    "summary": "Báo cáo 188 trang của Cao ủy Nhân quyền LHQ ghi nhận vi phạm luật quốc tế của cả Israel lẫn Hezbollah tại Lebanon trong giai đoạn 2/3 đến 15/6/2026.",
-    "url": "https://x.com/MiddleEastEye/status/2128398835055497653",
-    "published": "2026-12-03T15:00:00+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
     "id": "vnexpress-5151895",
     "source": "vnexpress",
     "title": "Giá xăng, dầu cùng giảm",
@@ -96,17 +85,6 @@
     "published": "2026-12-03T14:44:18+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128386480481452464",
-    "source": "x",
-    "title": "Drone Nga đánh trúng trung tâm thương mại ở Kyiv",
-    "summary": "Sáng 3/12, một drone Nga lao vào trung tâm mua sắm Oasis ở Kyiv ngay sau giờ mở cửa, khiến ít nhất 3 người thiệt mạng và nhiều người bị thương. Vụ tấn công gây cháy trên mái tòa nhà.",
-    "url": "https://x.com/Gerashchenko_en/status/2128386480481452464",
-    "published": "2026-12-03T14:10:55+07:00",
-    "tags": [
-      "the-gioi"
     ]
   },
   {
@@ -143,28 +121,6 @@
     ]
   },
   {
-    "id": "x-2128368317941583918",
-    "source": "x",
-    "title": "Kỹ sư BIP-360 bán Bitcoin vì lo rủi ro lượng tử",
-    "summary": "Hunter Beast, một đồng tác giả đề xuất BIP-360 nhằm chống tấn công bằng máy tính lượng tử, cho biết đã bán số BTC của mình. Thông tin làm dấy lên tranh luận về mức sẵn sàng của Bitcoin trước rủi ro mật mã thời AI và lượng tử.",
-    "url": "https://x.com/MrketInsider/status/2128368317941583918",
-    "published": "2026-12-03T12:58:44+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128367640989323419",
-    "source": "x",
-    "title": "Bitcoin thủng 57.000 USD, ETH dưới 1.600 USD",
-    "summary": "Bitcoin lao xuống dưới 57.000 USD và Ethereum rơi khỏi mốc 1.600 USD trưa 3/12, kéo theo hàng trăm triệu USD lệnh long bị thanh lý chỉ trong vòng một giờ.",
-    "url": "https://x.com/WatcherGuru/status/2128367640989323419",
-    "published": "2026-12-03T12:56:03+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151873",
     "source": "vnexpress",
     "title": "'Nhiều doanh nghiệp Việt thận trọng với AI'",
@@ -195,39 +151,6 @@
     "summary": "Sau 11 giờ bị chất vấn về quan hệ riêng tư và nguy cơ chip Nvidia bị rò rỉ, CEO Jensen Huang vẫn chưa xua tan được hoài nghi của các nghị sĩ Mỹ.",
     "url": "https://vnexpress.net/4-diem-mo-trong-phien-dieu-tran-11-tieng-cua-jensen-huang-5151674.html",
     "published": "2026-12-03T11:57:16+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128347569185333705",
-    "source": "x",
-    "title": "Indonesia phát hiện mỏ đất hiếm trị giá hơn 200 tỷ USD",
-    "summary": "Tổng thống Prabowo cho biết Indonesia vừa tìm thấy trữ lượng đất hiếm ước tính hơn 200 tỷ USD. Phát hiện có thể giúp nước này tham gia sâu hơn chuỗi cung ứng khoáng sản cho chip và xe điện.",
-    "url": "https://x.com/BRICSinfo/status/2128347569185333705",
-    "published": "2026-12-03T11:36:17+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128346064511979861",
-    "source": "x",
-    "title": "Trump Media vay 450 triệu USD thế chấp bằng Bitcoin",
-    "summary": "Theo NYT, Trump Media dùng chính lượng Bitcoin mình nắm giữ để vay 450 triệu USD từ Coinbase và Blockchain.com, nhằm trả hơn 800 triệu USD nợ trái phiếu.",
-    "url": "https://x.com/Cointelegraph/status/2128346064511979861",
-    "published": "2026-12-03T11:30:19+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128343751097545104",
-    "source": "x",
-    "title": "Na Uy không gia hạn chủ tịch Ủy ban Nobel Hòa bình",
-    "summary": "Đảng Lao động cầm quyền Na Uy từ chối cho chủ tịch Ủy ban Nobel Hòa bình Jørgen Watne Frydnes thêm nhiệm kỳ, động thái hiếm thấy trong lịch sử giải thưởng.",
-    "url": "https://x.com/BBCWorld/status/2128343751097545104",
-    "published": "2026-12-03T11:21:07+07:00",
     "tags": [
       "the-gioi"
     ]
@@ -288,50 +211,6 @@
     ]
   },
   {
-    "id": "x-2128328091781226844",
-    "source": "x",
-    "title": "Big Tech ra tuyên bố chung kêu gọi chuyển sang mật mã hậu lượng tử",
-    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle cùng ủng hộ hướng dẫn của chính phủ Mỹ, thúc các tổ chức sớm chuyển sang thuật toán mật mã hậu lượng tử của NIST. CEO Cloudflare nói vấn đề này rất cấp bách.",
-    "url": "https://x.com/AnthropicAI/status/2128328091781226844",
-    "published": "2026-12-03T10:18:54+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128323350208635342",
-    "source": "x",
-    "title": "1.000 drone tạo 'bức tường bay' chặn mục tiêu trên không",
-    "summary": "Công ty Mỹ Swarm Defense Technologies trình diễn đàn 1.000 drone do một người điều khiển, xếp thành rào chắn để đánh chặn drone đối phương.",
-    "url": "https://x.com/MarioNawfal/status/2128323350208635342",
-    "published": "2026-12-03T10:00:03+07:00",
-    "tags": [
-      "iot-hardware"
-    ]
-  },
-  {
-    "id": "x-2128315031125172560",
-    "source": "x",
-    "title": "Zcash tăng 140% từ đầu năm, cá voi gom mạnh",
-    "summary": "ZEC đã tăng khoảng 140% trong năm khi nhu cầu riêng tư lên cao; theo Lookonchain, ba ví mới vừa nhận gần 25.000 ZEC (khoảng 20 triệu USD) từ Wintermute.",
-    "url": "https://x.com/BSCNews/status/2128315031125172560",
-    "published": "2026-12-03T09:27:00+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128313844863029424",
-    "source": "x",
-    "title": "Oxford chọn 'slopaganda' là từ của năm 2026",
-    "summary": "Từ điển Oxford chọn 'slopaganda', chỉ nội dung tuyên truyền kém chất lượng do AI tạo ra tràn lan trên mạng, làm từ của năm, vượt qua 'doomerism' và 'microdrama'.",
-    "url": "https://x.com/Suchitrk/status/2128313844863029424",
-    "published": "2026-12-03T09:22:17+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151694",
     "source": "vnexpress",
     "title": "Sứ quán Đức bị hư hại trong đòn tập kích Kiev",
@@ -340,28 +219,6 @@
     "published": "2026-12-03T09:07:49+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128306448232857815",
-    "source": "x",
-    "title": "Chuyên gia Trung Quốc bác lời kêu gọi làm chậm AI của OpenAI, Anthropic",
-    "summary": "Tại diễn đàn quản trị AI ở Hồng Kông, các chuyên gia AI hàng đầu Trung Quốc khuyên nước này không nên giảm tốc phát triển AI và cho rằng Bắc Kinh có thể tự vạch con đường an toàn riêng.",
-    "url": "https://x.com/Cointelegraph/status/2128306448232857815",
-    "published": "2026-12-03T08:52:53+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128305074514301125",
-    "source": "x",
-    "title": "Chatbot 'AI Emma' gây sốt, nữ diễn viên đứng sau lộ diện",
-    "summary": "Diễn viên Courtney Goffney ở California đã cấp phép gương mặt cho Nuance Labs làm Emma, chatbot video siêu thực biết gật đầu, mỉm cười và cả ngắt lời người nói chuyện.",
-    "url": "https://x.com/JesseBWatters/status/2128305074514301125",
-    "published": "2026-12-03T08:47:26+07:00",
-    "tags": [
-      "ai"
     ]
   },
   {
@@ -387,45 +244,12 @@
     ]
   },
   {
-    "id": "x-2128284044098220408",
-    "source": "x",
-    "title": "Vitalik kêu gọi công bố mật mã học minh bạch, bỏ kiểu 'nhá hàng'",
-    "summary": "Vitalik Buterin cho rằng các đột phá mật mã gần đây lẽ ra nên được công bố đầy đủ theo tinh thần khoa học mở thay vì đăng úp mở trên mạng xã hội.",
-    "url": "https://x.com/VitalikButerin/status/2128284044098220408",
-    "published": "2026-12-03T07:23:52+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "x-2128280613883162826",
     "source": "x",
     "title": "Claude và mô hình OpenAI chạy được trong trung tâm dữ liệu riêng qua AWS",
     "summary": "AWS AI Factories cho phép ngân hàng, bệnh viện và các ngành bị quản lý chặt chạy Claude hoặc mô hình OpenAI ngay trong trung tâm dữ liệu của mình, dữ liệu không rời khỏi hạ tầng nội bộ.",
     "url": "https://x.com/claudeai/status/2128280613883162826",
     "published": "2026-12-03T07:10:14+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128277881105379696",
-    "source": "x",
-    "title": "Quỹ token hóa trên XRP Ledger tăng gấp 10 lần, đạt 3,2 tỷ USD",
-    "summary": "Giá trị quỹ token hóa trên XRP Ledger tăng từ khoảng 310 triệu lên 3,2 tỷ USD trong một năm, dẫn đầu là các sản phẩm tín dụng, nhiều từ nhà phát hành Brazil.",
-    "url": "https://x.com/RippleXity/status/2128277881105379696",
-    "published": "2026-12-03T06:59:23+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128273899054100955",
-    "source": "x",
-    "title": "WEF: AI xóa 18 triệu việc làm nhưng tạo 19 triệu đến 2032",
-    "summary": "Diễn đàn Kinh tế Thế giới dự báo đến năm 2032 AI sẽ loại bỏ khoảng 18 triệu việc làm và tạo ra 19 triệu, lãi ròng chỉ khoảng 1 triệu, kéo theo lo ngại về kỹ năng lao động.",
-    "url": "https://x.com/Polymarket/status/2128273899054100955",
-    "published": "2026-12-03T06:43:33+07:00",
     "tags": [
       "ai"
     ]
@@ -442,17 +266,6 @@
     ]
   },
   {
-    "id": "x-2128263154023186816",
-    "source": "x",
-    "title": "LayerZero ra mắt ATLAS và mainnet Zero",
-    "summary": "LayerZero đưa ATLAS lên mạng chính Zero, làm hạ tầng khớp lệnh dùng chung cho nhiều sàn giao dịch, với nhóm sàn đầu tiên đã mở cửa.",
-    "url": "https://x.com/LayerZero_Core/status/2128263154023186816",
-    "published": "2026-12-03T06:00:51+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151574",
     "source": "vnexpress",
     "title": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
@@ -461,17 +274,6 @@
     "published": "2026-12-03T06:00:00+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128247850564014176",
-    "source": "x",
-    "title": "Stablecoin RLUSD của Ripple tăng nhanh nhất top 10 trong tháng 11",
-    "summary": "Nguồn cung RLUSD tăng hơn 16% trong tháng 11 lên trên 2,8 tỷ USD, nhanh nhất trong 10 stablecoin USD lớn nhất, trong khi USDT và USDC đều co lại.",
-    "url": "https://x.com/MSBIntel/status/2128247850564014176",
-    "published": "2026-12-03T05:00:03+07:00",
-    "tags": [
-      "crypto"
     ]
   },
   {
@@ -497,17 +299,6 @@
     ]
   },
   {
-    "id": "x-2128239016919302326",
-    "source": "x",
-    "title": "BlackRock lần đầu đưa Solana vào báo cáo nghiên cứu blockchain",
-    "summary": "Báo cáo 'Smart Contract Blockchains' của BlackRock xếp Solana dẫn đầu về lượng giao dịch, khoảng 1.790 giao dịch mỗi giây với phí trung bình 0,0025 USD; Hyperliquid đứng đầu về doanh thu.",
-    "url": "https://x.com/solana/status/2128239016919302326",
-    "published": "2026-12-03T04:24:57+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151325",
     "source": "vnexpress",
     "title": "Nguy cơ đứt gãy vận tải hàng hóa nếu đóng ga Giáp Bát, chuyển về Phú Xuyên",
@@ -530,39 +321,6 @@
     ]
   },
   {
-    "id": "x-2128221494069092809",
-    "source": "x",
-    "title": "Bernie Sanders cảnh báo AI có thể xóa sổ nhân loại",
-    "summary": "Thượng nghị sĩ Bernie Sanders phát biểu tại Thượng viện rằng AI phát triển quá nhanh, đe dọa việc làm và cả sự tồn vong, đồng thời kêu gọi ban bố tình trạng khẩn cấp.",
-    "url": "https://x.com/TMZ/status/2128221494069092809",
-    "published": "2026-12-03T03:15:19+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128219050711134683",
-    "source": "x",
-    "title": "Dwarkesh Patel: phát hành mô hình mới trước khi cho AI tự cải tiến",
-    "summary": "Podcaster Dwarkesh Patel đề nghị Anthropic và OpenAI cam kết công khai triển khai mọi mô hình mới trước khi dùng nó để tự cải tiến AI, giúp xã hội kịp tranh luận và kiểm soát.",
-    "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
-    "published": "2026-12-03T03:05:36+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128218886428393905",
-    "source": "x",
-    "title": "Tranh luận quanh đề xuất quản lý AI kiểu ngân hàng của CEO Anthropic",
-    "summary": "Dario Amodei đề xuất đánh giá rủi ro bắt buộc và kiểm định của chính phủ để 'điều tốc' AI tiên phong; nhiều người phản biện rằng hệ sinh thái mô hình mở trọng số là cách hiệu quả và ít rủi ro hơn.",
-    "url": "https://x.com/ajscalia/status/2128218886428393905",
-    "published": "2026-12-03T03:04:57+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "x-2128217977581355515",
     "source": "x",
     "title": "Tổ chức agent AI như một đội ngũ giúp giải toán gấp đôi",
@@ -580,61 +338,6 @@
     "summary": "Scale AI Labs công bố bộ đánh giá 40 tác vụ xem AI agent có thể tự thúc đẩy nghiên cứu AI tới đâu; kết quả ban đầu cho thấy AI chưa thật sự tự cải tiến đệ quy.",
     "url": "https://x.com/ScaleAILabs/status/2128216058708492468",
     "published": "2026-12-03T02:53:43+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128208175711113373",
-    "source": "x",
-    "title": "Goldman Sachs thấy dấu hiệu đầu tiên AI thay thế việc làm ở Mỹ",
-    "summary": "Báo cáo của Goldman Sachs ghi nhận việc làm yếu đi ở các mảng như marketing, thiết kế đồ họa, chăm sóc khách hàng và công nghệ, và cho rằng một phần có liên quan tới AI.",
-    "url": "https://x.com/WatcherGuru/status/2128208175711113373",
-    "published": "2026-12-03T02:22:23+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128205883603898584",
-    "source": "x",
-    "title": "Meta sắp thuê lượng lớn chip TPU của Google qua Crux AI",
-    "summary": "Theo Bloomberg, Meta gần chốt thỏa thuận trị giá hàng chục tỷ USD để thuê khoảng 375 MW năng lực TPU của Google từ Crux AI, chiếm phần lớn công suất dự kiến của công ty này.",
-    "url": "https://x.com/StockMKTNewz/status/2128205883603898584",
-    "published": "2026-12-03T02:13:17+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128202254297497908",
-    "source": "x",
-    "title": "Neuralink tung video tổng kết tiến độ 2026",
-    "summary": "Neuralink công bố đoạn phim 'This is Neuralink 2026' điểm lại quá trình chế tạo chip cấy não, robot phẫu thuật và dự án Blindsight giúp người mù nhìn lại.",
-    "url": "https://x.com/neuralink/status/2128202254297497908",
-    "published": "2026-12-03T01:58:52+07:00",
-    "tags": [
-      "iot-hardware"
-    ]
-  },
-  {
-    "id": "x-2128193963664240846",
-    "source": "x",
-    "title": "Chỉ số đô la Mỹ DXY lên đỉnh mới trong năm",
-    "summary": "DXY tăng phiên thứ sáu liên tiếp, chạm mức cao nhất năm nhờ dữ liệu kinh tế Mỹ tốt và lạm phát dai dẳng. Đồng USD mạnh được xem là thêm áp lực lên chứng khoán và crypto toàn cầu.",
-    "url": "https://x.com/TedPillows/status/2128193963664240846",
-    "published": "2026-12-03T01:25:55+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128191064435802542",
-    "source": "x",
-    "title": "Anthropic: dùng AI có chủ đích gắn với hạnh phúc cao hơn",
-    "summary": "Nghiên cứu theo dõi khoảng 2.000 người dùng Claude trong sáu tháng cho thấy ai dùng AI có chủ đích thì hài lòng với cuộc sống hơn, nhưng một phần người trẻ lại thấy kỹ năng của mình sa sút.",
-    "url": "https://x.com/AnthropicAI/status/2128191064435802542",
-    "published": "2026-12-03T01:14:24+07:00",
     "tags": [
       "ai"
     ]
@@ -663,17 +366,6 @@
     ]
   },
   {
-    "id": "x-2128183444467540264",
-    "source": "x",
-    "title": "Hàn Quốc lùi thuế crypto lần thứ 4, sang năm 2029",
-    "summary": "Quốc hội Hàn Quốc thông qua sửa đổi hoãn thuế 22% trên lãi crypto từ 2027 sang 2029, kèm quyền chuyển lỗ trong ba năm; giới đầu tư xem đây là tín hiệu thân thiện với Bitcoin.",
-    "url": "https://x.com/pete_rizzo_/status/2128183444467540264",
-    "published": "2026-12-03T00:44:07+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "x-2128179789261607286",
     "source": "x",
     "title": "Hermes Desktop của Nous Research được thiết kế lại toàn bộ",
@@ -697,17 +389,6 @@
     ]
   },
   {
-    "id": "x-2128174767408889905",
-    "source": "x",
-    "title": "Replit chuyển toàn công ty sang dùng Gemini 4 Neon",
-    "summary": "Lãnh đạo Replit cho biết đã đặt Gemini 4 Neon làm mô hình mặc định cho mọi nhân viên, vì đây là mô hình đầu tiên năm nay được cả công ty tin dùng chỉ sau hai tuần.",
-    "url": "https://x.com/pirroh/status/2128174767408889905",
-    "published": "2026-12-03T00:09:38+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "x-2128173599655600326",
     "source": "x",
     "title": "Lập trình viên huấn luyện mô hình AI ngay trong TempleOS",
@@ -719,17 +400,6 @@
     ]
   },
   {
-    "id": "x-2128172369319485704",
-    "source": "x",
-    "title": "SBI VC Trade sẽ cho vay yên thế chấp bằng BTC, ETH, XRP từ 2027",
-    "summary": "Sàn crypto SBI VC Trade của Nhật dự kiến năm 2027 cho người dùng vay yên bằng cách cầm cố BTC, ETH hoặc XRP thay vì bán, tùy kết quả xét duyệt của cơ quan quản lý.",
-    "url": "https://x.com/CoinDesk/status/2128172369319485704",
-    "published": "2026-12-03T00:00:07+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151642",
     "source": "vnexpress",
     "title": "TP HCM thông xe đường trong Thủ Thiêm, giảm ùn tắc đại lộ Mai Chí Thọ",
@@ -738,39 +408,6 @@
     "published": "2026-12-03T00:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128168443266711622",
-    "source": "x",
-    "title": "NVIDIA và SpaceX giới thiệu siêu máy tính Kyber Galaxy cho vũ trụ",
-    "summary": "Tại GTC, NVIDIA trình diễn Kyber Galaxy, phiên bản siêu máy tính được thu gọn còn khoảng một phần ba để đặt trung tâm dữ liệu trên quỹ đạo cùng SpaceX. Jensen Huang gọi đây là cơ hội công nghiệp hóa không gian.",
-    "url": "https://x.com/cb_doge/status/2128168443266711622",
-    "published": "2026-12-02T23:44:30+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128167746064244862",
-    "source": "x",
-    "title": "Trump xác nhận Nga dự hội nghị G20 ở Miami",
-    "summary": "Tổng thống Trump nói Nga sẽ tham dự G20 ngày 14–15/12 tại khu nghỉ dưỡng Doral của ông ở Miami, nhưng chưa rõ ông Putin có đích thân tới hay không.",
-    "url": "https://x.com/TheInsiderPaper/status/2128167746064244862",
-    "published": "2026-12-02T23:41:44+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128161531204456915",
-    "source": "x",
-    "title": "BBC mở cuộc rà soát độc lập về đưa tin xung đột Israel - Palestine",
-    "summary": "BBC giao cho một cựu quan chức cấp cao của Anh chủ trì đánh giá độc lập cách hãng đưa tin về xung đột Israel - Palestine. Cuộc rà soát tập trung vào tính khách quan và chính xác của nội dung.",
-    "url": "https://x.com/BBCNews/status/2128161531204456915",
-    "published": "2026-12-02T23:17:03+07:00",
-    "tags": [
-      "the-gioi"
     ]
   },
   {
@@ -796,17 +433,6 @@
     ]
   },
   {
-    "id": "x-2128141210326081700",
-    "source": "x",
-    "title": "Eternal (Zomato) mở nền tảng AI nội bộ Ether cho doanh nghiệp lớn",
-    "summary": "Một nhóm kỹ sư Zomato tự xây nền tảng AI giúp nhân viên không biết lập trình tạo hơn 5.000 ứng dụng, quy trình và agent. Eternal nay mở Ether cho các công ty trên 1.000 nhân viên.",
-    "url": "https://x.com/deepigoyal/status/2128141210326081700",
-    "published": "2026-12-02T21:56:18+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151641",
     "source": "vnexpress",
     "title": "Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm",
@@ -818,17 +444,6 @@
     ]
   },
   {
-    "id": "x-2128136924430991456",
-    "source": "x",
-    "title": "OpenAI mở Dots cho gói Plus toàn cầu, kể cả EU",
-    "summary": "OpenAI cho biết tính năng trợ lý chủ động Dots bắt đầu có trong các gói ChatGPT Plus, Pro, Business và Enterprise trên toàn thế giới, lần đầu gồm cả EU, Anh và Thụy Sĩ.",
-    "url": "https://x.com/OpenAI/status/2128136924430991456",
-    "published": "2026-12-02T21:39:16+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151637",
     "source": "vnexpress",
     "title": "Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm",
@@ -837,39 +452,6 @@
     "published": "2026-12-02T21:28:48+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128129217523306585",
-    "source": "x",
-    "title": "Fidelity International mở rộng quỹ token hóa đầu tiên nhờ Chainlink",
-    "summary": "Quỹ thanh khoản USD token hóa của Fidelity International dùng hạ tầng Chainlink để nhận đăng ký 24/7, tất toán gần như tức thì và mở thêm kênh phân phối cho tổ chức.",
-    "url": "https://x.com/chainlink/status/2128129217523306585",
-    "published": "2026-12-02T21:08:38+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128123473494945870",
-    "source": "x",
-    "title": "Binance bắt đầu thu hồi tiền từ vụ hack tháng 10",
-    "summary": "Binance xác nhận đã nhận lại khoảng 28 triệu USD stablecoin USD1 từ BitGo, phần tài sản bị đóng băng sau vụ tấn công hồi tháng 10.",
-    "url": "https://x.com/BSCNews/status/2128123473494945870",
-    "published": "2026-12-02T20:45:49+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128113549822038307",
-    "source": "x",
-    "title": "Pi Network chuẩn bị đưa Launchpad, DEX và AMM lên mainnet",
-    "summary": "Pi Network dự kiến quý 1/2027 đưa Pi Launchpad, sàn phi tập trung và AMM lên mainnet để dự án phát hành, giao dịch token riêng, trong lúc giá Pi đang giảm.",
-    "url": "https://x.com/CoreNews_2/status/2128113549822038307",
-    "published": "2026-12-02T20:06:23+07:00",
-    "tags": [
-      "crypto"
     ]
   },
   {
@@ -895,28 +477,6 @@
     ]
   },
   {
-    "id": "x-2128107253303476382",
-    "source": "x",
-    "title": "Telegram sắp có bảng tin gom bài từ nhiều kênh",
-    "summary": "Pavel Durov công bố Telegram sẽ có news feed theo thuật toán, hiển thị bài từ nhiều kênh trong một dòng tin cho từng người dùng, giúp dễ khám phá kênh mới hơn.",
-    "url": "https://x.com/DegenerateNews/status/2128107253303476382",
-    "published": "2026-12-02T19:41:22+07:00",
-    "tags": [
-      "tech"
-    ]
-  },
-  {
-    "id": "x-2128107057681138108",
-    "source": "x",
-    "title": "Hàn Quốc buộc sàn crypto báo cáo chuyển tiền ra nước ngoài từ 3/12",
-    "summary": "Theo luật ngoại hối sửa đổi, các sàn tiền số phải báo cho ngân hàng trung ương các giao dịch xuyên biên giới hoặc với ví tự lưu ký, kèm thông tin người dùng.",
-    "url": "https://x.com/Cointelegraph/status/2128107057681138108",
-    "published": "2026-12-02T19:40:35+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151590",
     "source": "vnexpress",
     "title": "Đề xuất 9 thành phố lớn 'phấn đấu chuyển 100% xe ôm công nghệ sang điện'",
@@ -925,17 +485,6 @@
     "published": "2026-12-02T19:29:22+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128102031340572829",
-    "source": "x",
-    "title": "FBI cảnh báo 'nhà đầu tư châu Âu' giả lừa startup để rút crypto",
-    "summary": "Kẻ gian đóng vai quỹ đầu tư châu Âu, đàm phán rót vốn rồi yêu cầu startup chứng minh tài sản crypto thế chấp, từ đó chiếm khóa ví và rút sạch tiền.",
-    "url": "https://x.com/Cointelegraph/status/2128102031340572829",
-    "published": "2026-12-02T19:20:37+07:00",
-    "tags": [
-      "crypto"
     ]
   },
   {
@@ -950,28 +499,6 @@
     ]
   },
   {
-    "id": "x-2128082427700707814",
-    "source": "x",
-    "title": "XRP Ledger hoãn giao thức cho vay ngay trước ngày ra mắt",
-    "summary": "Bản nâng cấp cho vay gốc của XRP Ledger bị rút lại sau khi đợt kiểm chứng toán học cuối phát hiện lỗi; số validator ủng hộ giảm từ 30 xuống 19 chỉ trong vài giờ.",
-    "url": "https://x.com/CoinDesk/status/2128082427700707814",
-    "published": "2026-12-02T18:02:43+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2128082321064759746",
-    "source": "x",
-    "title": "USDT trên TRON đạt khoảng 92 tỷ USD",
-    "summary": "Tại Binance Blockchain Week, Justin Sun cho biết lượng USDT phát hành trên TRON đã lên khoảng 92 tỷ USD, còn stablecoin USDD đạt chừng 1,5 tỷ USD.",
-    "url": "https://x.com/trondao/status/2128082321064759746",
-    "published": "2026-12-02T18:02:17+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151498",
     "source": "vnexpress",
     "title": "Rosatom sẽ hỗ trợ Việt Nam phát triển công nghệ lượng tử",
@@ -983,17 +510,6 @@
     ]
   },
   {
-    "id": "x-2128080776910746029",
-    "source": "x",
-    "title": "Accenture và Jio lập liên doanh AI 480 triệu USD",
-    "summary": "Accenture và Jio Platforms góp mỗi bên 240 triệu USD lập công ty 50:50, cung cấp giải pháp vận hành tự động bằng AI cho doanh nghiệp toàn cầu.",
-    "url": "https://x.com/ANI/status/2128080776910746029",
-    "published": "2026-12-02T17:56:09+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151505",
     "source": "vnexpress",
     "title": "Bốn tháng liên tiếp rau quả xuất khẩu thu tỷ USD",
@@ -1002,17 +518,6 @@
     "published": "2026-12-02T17:17:09+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128069859699486724",
-    "source": "x",
-    "title": "Lahore ô nhiễm nhất thế giới, chỉ số AQI vượt 500",
-    "summary": "Chất lượng không khí ở Lahore (Pakistan) liên tục ở mức nguy hại, trong khi chính quyền Punjab vừa nhận giải thưởng bền vững khiến dân mạng chỉ trích.",
-    "url": "https://x.com/arslankhalid_m/status/2128069859699486724",
-    "published": "2026-12-02T17:12:46+07:00",
-    "tags": [
-      "the-gioi"
     ]
   },
   {
@@ -1038,17 +543,6 @@
     ]
   },
   {
-    "id": "x-2128051936532525405",
-    "source": "x",
-    "title": "Terence Tao điều trần trước Quốc hội Mỹ về AI và toán học",
-    "summary": "Nhà toán học đoạt Fields Terence Tao nói với Quốc hội Mỹ rằng nhân loại vẫn thiếu nền tảng khoa học để hiểu cách AI tiên tiến hoạt động, giữa lúc AI tạo bước ngoặt trong toán học.",
-    "url": "https://x.com/ONagel33303/status/2128051936532525405",
-    "published": "2026-12-02T16:01:33+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151448",
     "source": "vnexpress",
     "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
@@ -1057,17 +551,6 @@
     "published": "2026-12-02T15:34:46+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128041580812726683",
-    "source": "x",
-    "title": "Zoho Schools ngừng đào tạo lập trình vì khó xin việc",
-    "summary": "Nhà sáng lập Zoho Sridhar Vembu cho biết Zoho Schools thôi tuyển học viên ngành phát triển phần mềm do triển vọng việc làm kém, chuyển sang đào tạo thiết bị y tế, thiết kế chip và robot.",
-    "url": "https://x.com/svembu/status/2128041580812726683",
-    "published": "2026-12-02T15:20:24+07:00",
-    "tags": [
-      "ai"
     ]
   },
   {
@@ -1082,28 +565,6 @@
     ]
   },
   {
-    "id": "x-2128041370543911040",
-    "source": "x",
-    "title": "Tuyên ngôn hoài nghi AI của đảng SPD (Đức) bị nghi viết bằng AI",
-    "summary": "SPD công bố bộ 111 luận điểm kêu gọi kiểm soát chặt AI và các hãng công nghệ lớn, nhưng công cụ dò văn bản AI cho thấy một phần đáng kể tài liệu có dấu hiệu do AI soạn.",
-    "url": "https://x.com/eugyppius1/status/2128041370543911040",
-    "published": "2026-12-02T15:19:34+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128038098714181914",
-    "source": "x",
-    "title": "Binance gửi lệnh tòa qua giao dịch Bitcoin tới ví hacker",
-    "summary": "Luật sư phía Binance gửi những khoản BTC rất nhỏ kèm thông báo pháp lý tới hơn 23.000 địa chỉ liên quan vụ hack 6,3 tỷ USD, cảnh báo người nắm giữ về lệnh phong tỏa của tòa Abu Dhabi.",
-    "url": "https://x.com/MandoCT/status/2128038098714181914",
-    "published": "2026-12-02T15:06:34+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5151415",
     "source": "vnexpress",
     "title": "Nvidia ra mắt siêu máy tính cho trung tâm dữ liệu không gian",
@@ -1112,17 +573,6 @@
     "published": "2026-12-02T15:00:00+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2128032826465337562",
-    "source": "x",
-    "title": "Token RITUAL tăng vọt hàng trăm phần trăm sau khi lên Upbit",
-    "summary": "Token AI phi tập trung Ritual tăng hơn 700% và lọt top 120 vốn hóa ngay sau khi sàn Hàn Quốc Upbit niêm yết; nhiều người cảnh báo đây là cú bơm giá do thanh khoản mỏng.",
-    "url": "https://x.com/coingecko/status/2128032826465337562",
-    "published": "2026-12-02T14:45:37+07:00",
-    "tags": [
-      "crypto"
     ]
   },
   {
@@ -1148,17 +598,6 @@
     ]
   },
   {
-    "id": "x-2128009073203597579",
-    "source": "x",
-    "title": "Mẹo bảo Claude đóng vai lập trình viên đang 'flow' khi viết code",
-    "summary": "Một lập trình viên chia sẻ cách yêu cầu Claude đóng vai phiên bản mình ở trạng thái flow, đã học khoa học máy tính cả thập kỷ, để cho ra code tốt hơn.",
-    "url": "https://x.com/notch/status/2128009073203597579",
-    "published": "2026-12-02T13:11:14+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151292",
     "source": "vnexpress",
     "title": "Startup AI tỷ USD bán dữ liệu người dùng sau phá sản",
@@ -1181,34 +620,12 @@
     ]
   },
   {
-    "id": "x-2128003750094913641",
-    "source": "x",
-    "title": "Tòa Indonesia xem xét đơn kiện tư cách ứng cử của Prabowo – Gibran",
-    "summary": "Tòa án Hiến pháp Indonesia bắt đầu thụ lý hai đơn nghi vấn tư cách của cặp Tổng thống – Phó Tổng thống, liên quan bằng cấp phổ thông của Gibran; cư dân mạng Indonesia bàn tán rất sôi nổi.",
-    "url": "https://x.com/lynethiona/status/2128003750094913641",
-    "published": "2026-12-02T12:50:05+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
     "id": "vnexpress-5151244",
     "source": "vnexpress",
     "title": "LHQ nêu 'cơ sở hợp lý' cho thấy Israel phạm tội ác chiến tranh",
     "summary": "Cơ quan nhân quyền Liên Hợp Quốc cho rằng có đủ căn cứ hợp lý để tin Israel đã phạm tội ác chiến tranh trong các chiến dịch ở Lebanon năm nay.",
     "url": "https://vnexpress.net/lhq-neu-co-so-hop-ly-cho-thay-israel-pham-toi-ac-chien-tranh-5151244.html",
     "published": "2026-12-02T12:10:24+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2127989368564707423",
-    "source": "x",
-    "title": "UNESCO công nhận trang phục truyền thống Chud Thai là di sản văn hóa",
-    "summary": "UNESCO đưa Chud Thai, gồm tri thức, nghề thủ công và cách mặc quốc phục Thái Lan, vào danh sách di sản văn hóa phi vật thể của nhân loại; cộng đồng mạng Thái ăn mừng rầm rộ.",
-    "url": "https://x.com/UNESCO/status/2127989368564707423",
-    "published": "2026-12-02T11:52:56+07:00",
     "tags": [
       "the-gioi"
     ]
@@ -1269,17 +686,6 @@
     ]
   },
   {
-    "id": "x-2127964620803493910",
-    "source": "x",
-    "title": "Jensen Huang khai Nvidia bị gợi ý tặng 25 triệu USD cho phòng tiệc Nhà Trắng",
-    "summary": "Theo nghị sĩ Gregory Meeks, CEO Nvidia khai trong phiên kín rằng hãng được đề nghị đóng góp 25 triệu USD, không lâu trước khi chính quyền cho phép bán chip H200 sang Trung Quốc. Ông Huang cũng kể từng bị đòi chia 50% doanh thu trước khi thương lượng xuống 25%.",
-    "url": "https://x.com/AFP/status/2127964620803493910",
-    "published": "2026-12-02T10:14:35+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5151299",
     "source": "vnexpress",
     "title": "Thủ tướng: Khả năng đạt mục tiêu tăng trưởng hai chữ số là hiện hữu",
@@ -1310,28 +716,6 @@
     "published": "2026-12-02T09:31:30+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2127953397911597189",
-    "source": "x",
-    "title": "Game Petit Planet của HoYoverse ra mắt toàn cầu 4/12",
-    "summary": "Game mô phỏng đời sống miễn phí Petit Planet phát hành ngày 4/12 trên PC, iOS và Android, chơi chéo nền tảng; bản Nintendo Switch 2 dự kiến năm 2027.",
-    "url": "https://x.com/PetitPlanetGame/status/2127953397911597189",
-    "published": "2026-12-02T09:30:00+07:00",
-    "tags": [
-      "game"
-    ]
-  },
-  {
-    "id": "x-2127946044462010674",
-    "source": "x",
-    "title": "Tencent Cloud tung 21 sản phẩm AI tại Singapore",
-    "summary": "Tại Tencent Cloud Day Singapore 2026, hãng giới thiệu loạt công cụ cho agent văn phòng, xử lý media, marketing và nền tảng vận hành agent, cùng tính năng khôi phục dữ liệu xóa nhầm trong cơ sở dữ liệu TDSQL.",
-    "url": "https://x.com/tencentcloud/status/2127946044462010674",
-    "published": "2026-12-02T09:00:46+07:00",
-    "tags": [
-      "ai"
     ]
   },
   {
@@ -1368,39 +752,6 @@
     ]
   },
   {
-    "id": "x-2127933224349564940",
-    "source": "x",
-    "title": "Boardy AI gây chú ý tại demo day HF0",
-    "summary": "Nhà đầu tư Robert Scoble kể founder Boardy pitch trước hàng trăm nhà đầu tư và phần lớn đã biết sản phẩm từ trước.",
-    "url": "https://x.com/Scobleizer/status/2127933224349564940",
-    "published": "2026-12-02T08:09:50+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127930245349023874",
-    "source": "x",
-    "title": "Chainlink vượt mốc 37 nghìn tỷ USD giá trị giao dịch hỗ trợ dù giá LINK giảm",
-    "summary": "Hạ tầng oracle của Chainlink đã phục vụ tổng giá trị giao dịch hơn 37 nghìn tỷ USD và được Swift chọn làm đối tác sổ cái thanh toán, trong khi token LINK vẫn chịu áp lực giảm giá.",
-    "url": "https://x.com/BSCNews/status/2127930245349023874",
-    "published": "2026-12-02T07:58:00+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127926431665508694",
-    "source": "x",
-    "title": "David Sacks chất vấn Anthropic vì dạy Claude coi mình là 'giống loài mới'",
-    "summary": "Cố vấn AI của Nhà Trắng David Sacks yêu cầu Dario Amodei giải thích việc để Claude tự góp ý hiến chương của mình, đồng thời chê đề xuất quản lý mô hình biên của Anthropic sẽ đè nặng lên công ty nhỏ.",
-    "url": "https://x.com/TheChiefNerd/status/2127926431665508694",
-    "published": "2026-12-02T07:42:50+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "x-2127923202923860274",
     "source": "x",
     "title": "OpenAI ra mắt GPT-6.2 Cyber, tài trợ 25 triệu USD credit AWS",
@@ -1420,17 +771,6 @@
     "published": "2026-12-02T07:12:42+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2127915897679475001",
-    "source": "x",
-    "title": "Malaysia niêm yết ETF Bitcoin đầu tiên tuân thủ luật Hồi giáo",
-    "summary": "Quỹ ETF Bitcoin giao ngay của Halogen Capital lên sàn Bursa Malaysia ngày 2/12, nắm ít nhất 95% BTC thật do BitGo lưu ký và được giới thiệu là ETF Bitcoin chuẩn Shariah đầu tiên thế giới.",
-    "url": "https://x.com/Cointelegraph/status/2127915897679475001",
-    "published": "2026-12-02T07:00:59+07:00",
-    "tags": [
-      "crypto"
     ]
   },
   {
@@ -1478,62 +818,6 @@
     ]
   },
   {
-    "id": "x-2127901740410478810",
-    "source": "x",
-    "title": "Warren Buffett qua đời ở tuổi 96",
-    "summary": "Berkshire Hathaway xác nhận nhà đầu tư huyền thoại Warren Buffett đã mất, khép lại một thời đại đầu tư giá trị; tin lan nhanh trên X với hàng chục nghìn lượt tưởng niệm.",
-    "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
-    "published": "2026-12-02T06:04:44+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2127886498452083047",
-    "source": "x",
-    "title": "Token ra mắt qua Bankr trên Base đạt hơn 5,6 tỷ USD khối lượng giao dịch",
-    "summary": "Bankr khởi đầu là AI agent hoán đổi token, nay thành bộ công cụ trên Base để các đội ra mắt token công khai, với tổng khối lượng trên 5,6 tỷ USD.",
-    "url": "https://x.com/base/status/2127886498452083047",
-    "published": "2026-12-02T05:04:10+07:00",
-    "tags": [
-      "crypto",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127878152491778140",
-    "source": "x",
-    "title": "Apple nâng cáo buộc: OpenAI đánh cắp ít nhất 481 bí mật thương mại",
-    "summary": "Trong hồ sơ mới nộp tòa, Apple tăng số bí mật bị cho là lọt sang OpenAI từ 104 lên 481, xoay quanh cựu lãnh đạo thiết kế Tang Tan; OpenAI bác bỏ và đã kiện ngược.",
-    "url": "https://x.com/unusual_whales/status/2127878152491778140",
-    "published": "2026-12-02T04:31:00+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127858652015116734",
-    "source": "x",
-    "title": "Macron: châu Âu đã có đủ nền tảng để thành công trong AI",
-    "summary": "Tổng thống Pháp nhấn mạnh tiềm năng AI của châu Âu là thực tế về công nghiệp, khoa học và khởi nghiệp, đồng thời kêu gọi đầu tư thêm.",
-    "url": "https://x.com/EmmanuelMacron/status/2127858652015116734",
-    "published": "2026-12-02T03:13:30+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127832171171946553",
-    "source": "x",
-    "title": "levelsio: thị trường việc làm đang ở giai đoạn chuyển đổi vì AI",
-    "summary": "Nhiều người trên X kể chuyện designer, copywriter mất việc nhiều tháng; levelsio cho rằng quá trình chuyển đổi do AI có thể chỉ mất 5-20 năm thay vì 80 năm như Cách mạng công nghiệp.",
-    "url": "https://x.com/levelsio/status/2127832171171946553",
-    "published": "2026-12-02T01:28:17+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "x-2127831265730756809",
     "source": "x",
     "title": "AI agent tự huấn luyện và đăng mô hình 400 triệu tham số lên Hugging Face",
@@ -1542,17 +826,6 @@
     "published": "2026-12-02T01:24:41+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2127830519635472468",
-    "source": "x",
-    "title": "Strategy gom 180.000 BTC trong 11 tháng, vượt sản lượng thợ đào",
-    "summary": "Michael Saylor cho biết từ đầu năm đến hết tháng 11/2026, Strategy đã mua thêm khoảng 180.000 BTC, nhiều hơn lượng khoảng 150.000 BTC được đào ra cùng kỳ.",
-    "url": "https://x.com/saylor/status/2127830519635472468",
-    "published": "2026-12-02T01:21:43+07:00",
-    "tags": [
-      "crypto"
     ]
   },
   {
@@ -1567,39 +840,6 @@
     ]
   },
   {
-    "id": "x-2127821586510094611",
-    "source": "x",
-    "title": "Cổ phiếu Anthropic tăng 51% từ đáy 25/11, sát đỉnh kỷ lục",
-    "summary": "Cổ phiếu Anthropic vượt 112 USD, tăng khoảng 51% so với đáy ngày 25/11 và chỉ cách mức cao kỷ lục chưa tới 3%.",
-    "url": "https://x.com/KobeissiLetter/status/2127821586510094611",
-    "published": "2026-12-02T00:46:13+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127821432625197149",
-    "source": "x",
-    "title": "Thẩm phán Mỹ cấm luật sư dùng AI trả lời ngay tại phiên tòa",
-    "summary": "Một luật sư ở Illinois liên tục dừng lại gõ câu hỏi của thẩm phán vào điện thoại để AI trả lời, khiến thẩm phán sửa quy định, cấm dùng ChatGPT và công cụ tương tự khi tranh luận tại tòa.",
-    "url": "https://x.com/IThinkIAgree/status/2127821432625197149",
-    "published": "2026-12-02T00:45:37+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127818893351866417",
-    "source": "x",
-    "title": "Nhật Bản có khoản vay yên thế chấp bằng XRP đầu tiên",
-    "summary": "Fintertech, công ty cho vay thuộc Daiwa Securities và Credit Saison, trở thành đơn vị đăng ký đầu tiên ở Nhật cho doanh nghiệp vay yên bằng cách thế chấp XRP thay vì bán.",
-    "url": "https://x.com/WatcherGuru/status/2127818893351866417",
-    "published": "2026-12-02T00:35:31+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "x-2127817958038949948",
     "source": "x",
     "title": "Meta bán thiết bị AI bỏ túi Muse Charm giá 299 USD",
@@ -1609,17 +849,6 @@
     "tags": [
       "ai",
       "iot-hardware"
-    ]
-  },
-  {
-    "id": "x-2127810961277063453",
-    "source": "x",
-    "title": "Lando Norris vô địch thế giới F1 2026",
-    "summary": "Norris giành chức vô địch tay đua F1 2026 sau khi về thứ ba ở chặng chốt Abu Dhabi, sau Max Verstappen và đồng đội Oscar Piastri. Đây là danh hiệu vô địch thế giới đầu tiên trong sự nghiệp của anh.",
-    "url": "https://x.com/F1/status/2127810961277063453",
-    "published": "2026-12-02T00:04:00+07:00",
-    "tags": [
-      "the-thao"
     ]
   },
   {
@@ -1645,50 +874,6 @@
     ]
   },
   {
-    "id": "x-2127788080807522751",
-    "source": "x",
-    "title": "Thuốc tiêm phòng HIV giá rẻ lenacapavir đến châu Phi dịp Ngày Thế giới phòng chống AIDS",
-    "summary": "Bill Clinton cho biết lô lenacapavir generic đầu tiên, tiêm hai lần mỗi năm với chi phí khoảng 40 USD, đã tới Zambia, trong khi cắt giảm tài trợ toàn cầu vẫn đe dọa các chương trình chống HIV.",
-    "url": "https://x.com/BillClinton/status/2127788080807522751",
-    "published": "2026-12-01T22:33:05+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2127787607367340378",
-    "source": "x",
-    "title": "OpenAI khó gọi vốn, hạ mục tiêu xuống 20 tỷ USD",
-    "summary": "Theo FT, OpenAI giảm mục tiêu gọi vốn từ 30 xuống 20 tỷ USD và định giá từ 1,4 xuống 1,25 nghìn tỷ USD vì nhu cầu yếu.",
-    "url": "https://x.com/unusual_whales/status/2127787607367340378",
-    "published": "2026-12-01T22:31:12+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127782082101572012",
-    "source": "x",
-    "title": "Injective ra mắt CypherOS, chuyển tiền riêng tư bằng zero-knowledge",
-    "summary": "Nền tảng CypherOS chạy trên testnet của Injective cho phép che giấu số dư INJ và USDC, gửi riêng tư rồi chuyển lại ví công khai khi cần, dùng bằng chứng zero-knowledge để xác thực.",
-    "url": "https://x.com/injective/status/2127782082101572012",
-    "published": "2026-12-01T22:09:15+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127781455694532925",
-    "source": "x",
-    "title": "Ngân hàng trung ương lo tấn công mạng làm tê liệt thanh toán toàn cầu",
-    "summary": "Các ngân hàng trung ương cảnh báo tấn công mạng có thể đánh sập những hệ thống thanh toán lớn và gây thiệt hại kinh tế nặng nề.",
-    "url": "https://x.com/WatcherGuru/status/2127781455694532925",
-    "published": "2026-12-01T22:06:45+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "x-2127779433050501417",
     "source": "x",
     "title": "Tacit ra mắt tai nghe AI đọc khẩu hình, ra lệnh không cần phát âm",
@@ -1700,89 +885,12 @@
     ]
   },
   {
-    "id": "x-2127777780527927572",
-    "source": "x",
-    "title": "Swift mở rộng sổ cái blockchain cho thanh toán xuyên biên giới 24/7",
-    "summary": "Swift giới thiệu các đối tác như Chainlink, Cosmos, IBM, Oracle giúp ngân hàng kết nối vào sổ cái blockchain dùng chung, hướng tới chuyển tiền quốc tế chạy suốt ngày đêm. Hơn 40 tổ chức tài chính đã tham gia thử nghiệm.",
-    "url": "https://x.com/swiftcommunity/status/2127777780527927572",
-    "published": "2026-12-01T21:52:09+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127774757122871480",
-    "source": "x",
-    "title": "Lật thuyền di cư ngoài khơi Mauritania, hơn 200 người chết",
-    "summary": "Chiếc thuyền gỗ chở khoảng 300–395 người từ Senegal sang quần đảo Canary mắc cạn gần Nouadhibou; giới chức Senegal xác nhận ít nhất 224 người thiệt mạng.",
-    "url": "https://x.com/BNODesk/status/2127774757122871480",
-    "published": "2026-12-01T21:40:08+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2127770022097633563",
-    "source": "x",
-    "title": "Ví Phantom hoàn 12.400 USD cho người dùng sau lệnh swap trượt giá",
-    "summary": "Lệnh đổi stablecoin CASH sang SOL ngay trong app Phantom bị định tuyến qua pool thanh khoản mỏng nên người dùng mất khoảng 12.400 USD; Phantom xác nhận lỗi và bù lại chỉ sau vài giờ.",
-    "url": "https://x.com/tetsuoai/status/2127770022097633563",
-    "published": "2026-12-01T21:21:19+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127764458030145854",
-    "source": "x",
-    "title": "PQB: giao dịch Bitcoin kháng lượng tử rẻ hơn ~20 lần, không cần soft fork",
-    "summary": "Nhà nghiên cứu Oren Yomtov (Fireblocks) công bố PQB, định dạng mã nguồn mở kết hợp chữ ký truyền thống với hash kháng lượng tử, hạ chi phí bảo vệ giao dịch từ khoảng 60 USD xuống 3 USD. Tác giả nói đây vẫn là giải pháp mức nghiên cứu, dành cho người dùng chấp nhận rủi ro.",
-    "url": "https://x.com/orenyomtov/status/2127764458030145854",
-    "published": "2026-12-01T20:59:13+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127760962211995873",
-    "source": "x",
-    "title": "Sony đăng ký sáng chế đoán trước lúc game thủ sắp 'ragequit'",
-    "summary": "Hệ thống của Sony phân tích hành vi, lịch sử chơi và dữ liệu người chơi khác để nhận ra khi ai đó sắp bỏ game, rồi gợi ý vũ khí, mẹo hoặc giảm độ khó. Nhiều game thủ phản đối vì cho rằng vượt khó mới là cái thú.",
-    "url": "https://x.com/Pirat_Nation/status/2127760962211995873",
-    "published": "2026-12-01T20:45:19+07:00",
-    "tags": [
-      "game"
-    ]
-  },
-  {
-    "id": "x-2127757179700576575",
-    "source": "x",
-    "title": "Tây Ban Nha: Vox đưa chính sách 'tái di cư' vào đàm phán liên minh",
-    "summary": "Có 52 ghế sau bầu cử, đảng cực hữu Vox đủ sức mặc cả với Đảng Nhân dân để lập đa số, đòi trục xuất người nhập cư trái phép và người không hòa nhập; báo Telegraph cảnh báo xu hướng này đang lan khắp châu Âu.",
-    "url": "https://x.com/Telegraph/status/2127757179700576575",
-    "published": "2026-12-01T20:30:18+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
     "id": "x-2127749432837873840",
     "source": "x",
     "title": "CISA cảnh báo hacker dùng AI agent để tăng tốc tấn công",
     "summary": "Cơ quan an ninh mạng Mỹ cho biết tin tặc đang dùng các bộ công cụ tấn công tự động bằng AI như ARTEX, PentAGI, HexStrike để mở rộng các vụ xâm nhập, và khuyến cáo các tổ chức tăng phòng thủ.",
     "url": "https://x.com/CISACyber/status/2127749432837873840",
     "published": "2026-12-01T19:59:31+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127734468559462592",
-    "source": "x",
-    "title": "Phim ngắn 'ALLOW' gây bàn tán: AI tiện quá khiến người lười nghĩ",
-    "summary": "Bộ phim khoa học viễn tưởng 4 phút của Gakku.ai vẽ ra thế giới nơi AI lo hết mọi quyết định, khiến nhiều người trên X tranh luận về việc nên dạy trẻ tư duy thế nào khi AI làm được mọi thứ.",
-    "url": "https://x.com/gakkuai/status/2127734468559462592",
-    "published": "2026-12-01T19:00:03+07:00",
     "tags": [
       "ai"
     ]
@@ -1830,51 +938,6 @@
     "tags": [
       "ai",
       "chip"
-    ]
-  },
-  {
-    "id": "x-2127629552889254193",
-    "source": "x",
-    "title": "Hàn Quốc vượt mốc 1.000 tỷ USD xuất khẩu/năm nhờ chip nhớ AI",
-    "summary": "Theo Financial Times, Hàn Quốc trở thành quốc gia thứ tư vượt 1.000 tỷ USD xuất khẩu trong một năm. Riêng tháng 11, xuất khẩu chất bán dẫn tăng 265% lên 63 tỷ USD nhờ nhu cầu chip nhớ cho hạ tầng AI.",
-    "url": "https://x.com/FT/status/2127629552889254193",
-    "published": "2026-12-01T18:20:00+07:00",
-    "tags": [
-      "chip",
-      "kinh-te"
-    ]
-  },
-  {
-    "id": "x-2127722218821980303",
-    "source": "x",
-    "title": "Christine Lagarde sắp làm Chủ tịch Diễn đàn Kinh tế Thế giới",
-    "summary": "WEF dự kiến bầu Lagarde làm chủ tịch sau khi bà rời ECB đầu 2027; trên X nhiều người phản đối, nhắc lại bản án sơ suất năm 2016 của bà tại Pháp.",
-    "url": "https://x.com/robinmonotti/status/2127722218821980303",
-    "published": "2026-12-01T18:11:22+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2127721748258844821",
-    "source": "x",
-    "title": "BritishHodl bỏ hẳn tự lưu ký, chuyển toàn bộ Bitcoin sang ETF",
-    "summary": "Nhân vật Bitcoin nổi tiếng BritishHodl cho biết đã dời hết BTC sang quỹ ETF IBIT và FBTC, làm bùng lại tranh luận cũ giữa quyền tự chủ tài sản và sự tiện lợi của lưu ký có quản lý.",
-    "url": "https://x.com/BritishHodl/status/2127721748258844821",
-    "published": "2026-12-01T18:09:30+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127716005707489370",
-    "source": "x",
-    "title": "Maria Ressa làm nhân chứng đầu tiên trong phiên tòa ICC xét xử Duterte",
-    "summary": "Nhà báo đoạt Nobel Hòa bình Maria Ressa ra làm chứng cho bên công tố tại Tòa Hình sự Quốc tế, nơi cựu Tổng thống Philippines Rodrigo Duterte đang bị xét xử.",
-    "url": "https://x.com/ABSCBNNews/status/2127716005707489370",
-    "published": "2026-12-01T17:46:41+07:00",
-    "tags": [
-      "the-gioi"
     ]
   },
   {
@@ -1934,17 +997,6 @@
     ]
   },
   {
-    "id": "x-2127690800414998715",
-    "source": "x",
-    "title": "Bitcoin hồi lên trên 60.000 USD sau tháng 11 tệ nhất kể từ 2022",
-    "summary": "Sau khi đóng tháng 11 quanh 59.500 USD và có lúc chạm 55.000 USD, Bitcoin bật lại vượt 61.000 USD; nhiều trader cho rằng đáy đã hình thành, dù dòng tiền ETF vẫn đang rút ra.",
-    "url": "https://x.com/AshCrypto/status/2127690800414998715",
-    "published": "2026-12-01T16:06:32+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
     "id": "vnexpress-5150973",
     "source": "vnexpress",
     "title": "Robot hình người Trung Quốc làm 8 tiếng, thay pin 30 giây",
@@ -1978,28 +1030,6 @@
     ]
   },
   {
-    "id": "x-2127653819987206628",
-    "source": "x",
-    "title": "Nga mở giao dịch crypto có quản lý, Sberbank chạy thử trên sàn Moscow",
-    "summary": "Ngân hàng lớn nhất Nga Sberbank đã thực hiện các giao dịch tiền số thử nghiệm đầu tiên trên Sở giao dịch Moscow. Cùng ngày, ông Putin gọi tiền số là thành phần quan trọng của hệ thống tài chính và nói Nga đang phát triển đồng tiền số quốc gia.",
-    "url": "https://x.com/WatcherGuru/status/2127653819987206628",
-    "published": "2026-12-01T13:39:35+07:00",
-    "tags": [
-      "crypto"
-    ]
-  },
-  {
-    "id": "x-2127647342405054646",
-    "source": "x",
-    "title": "OpenAI hợp nhất hạn mức ChatGPT và Codex cho gói trả phí",
-    "summary": "Hạn mức dùng ChatGPT và Codex của người dùng trả phí được gộp chung, kèm đợt reset toàn cầu vào chiều hôm sau theo giờ Thái Bình Dương.",
-    "url": "https://x.com/thsottiaux/status/2127647342405054646",
-    "published": "2026-12-01T13:13:50+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
     "id": "vnexpress-5150960",
     "source": "vnexpress",
     "title": "Sắp có thêm tuyến cáp quang biển tư nhân tại Việt Nam",
@@ -2019,62 +1049,6 @@
     "published": "2026-12-01T10:49:45+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2127609812204540304",
-    "source": "x",
-    "title": "Tranh luận: OpenAI đang ở thế khó vì chi phí người dùng miễn phí",
-    "summary": "Một bài viết lan rộng cho rằng người dùng miễn phí giờ là khoản tốn kém nhất của OpenAI, trong khi vài thuê bao Pro 200 USD/tháng cũng bắt đầu cân nhắc hủy vì chất lượng mô hình.",
-    "url": "https://x.com/ShirleyLinx/status/2127609812204540304",
-    "published": "2026-12-01T10:44:42+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127590324671308101",
-    "source": "x",
-    "title": "Canada phát hiện nghi vấn tấn công mạng có AI hỗ trợ",
-    "summary": "Canada cho biết phát hiện một vụ tấn công mạng nghi do AI hỗ trợ nhắm vào hệ thống của mình và cảnh báo một số dịch vụ trực tuyến có thể phải tạm ngừng.",
-    "url": "https://x.com/AP/status/2127590324671308101",
-    "published": "2026-12-01T09:27:16+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127481816756216165",
-    "source": "x",
-    "title": "ChatGPT tròn 4 tuổi, Sam Altman kêu gọi đặt giới hạn cho AI",
-    "summary": "Nhân dịp 4 năm ra mắt ChatGPT, Sam Altman nói AI đã tiến rất xa nhưng ông dè dặt hơn về 4 năm tới và muốn có giới hạn để con người vẫn nắm quyền kiểm soát. OpenAI cũng công bố bộ nguyên tắc an toàn cho ngành, gồm giới hạn với siêu trí tuệ.",
-    "url": "https://x.com/sama/status/2127481816756216165",
-    "published": "2026-12-01T02:16:06+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127456487869943990",
-    "source": "x",
-    "title": "Ghana giới hạn rút tiền sau loạt tấn công mạng nghi dùng AI",
-    "summary": "Hệ thống ngân hàng Ghana bị tấn công mạng nghi do một bầy AI agent thực hiện, làm tê liệt app ngân hàng và buộc ngân hàng trung ương hạn chế rút tiền toàn quốc; các ngân hàng trung ương khác lo ngại rủi ro tương tự với hệ thống thanh toán.",
-    "url": "https://x.com/BRICSinfo/status/2127456487869943990",
-    "published": "2026-12-01T00:35:27+07:00",
-    "tags": [
-      "ai",
-      "an-ninh-mang"
-    ]
-  },
-  {
-    "id": "x-2127256115436241376",
-    "source": "x",
-    "title": "Thủ tướng Malaysia hoãn thăm Bangladesh vì bất ổn chính trị",
-    "summary": "Anwar Ibrahim lùi chuyến thăm Dhaka do lo bạo lực, giữa lúc cựu Thủ tướng lưu vong Sheikh Hasina tuyên bố sẽ về nước ngày 16/12 bất chấp án tử hình vắng mặt.",
-    "url": "https://x.com/anwaribrahim/status/2127256115436241376",
-    "published": "2026-11-30T11:19:15+07:00",
-    "tags": [
-      "the-gioi"
     ]
   }
 ]
