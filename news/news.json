@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152092",
+    "source": "vnexpress",
+    "title": "'Các nhà khoa học quốc tế hãy cùng giải bài toán lớn của Việt Nam'",
+    "summary": "Tại hội nghị Đổi mới sáng tạo mở lần ba trong Tuần lễ Khoa học Công nghệ VinFuture ngày 3/12, GS.TS Nguyễn Xuân Thắng kêu gọi giới khoa học quốc tế cùng Việt Nam giải các bài toán về kết nối dữ liệu và năng lượng. Theo ông, năng lực quốc gia thời AI nằm ở mức độ kết nối, chất lượng dữ liệu và khả năng dùng AI biến dữ liệu thành căn cứ ra quyết định; Việt Nam còn phải trả lời dữ liệu thuộc về ai và giá trị được chia ra sao. Về năng lượng, CEO Euglena (Nhật) Mitsuru Izumo ước Việt Nam cần hơn một triệu mét khối ethanol mỗi năm cho xăng E10, trong khi sản xuất trong nước mới đáp ứng khoảng 20%.",
+    "url": "https://vnexpress.net/cac-nha-khoa-hoc-quoc-te-hay-cung-giai-bai-toan-lon-cua-viet-nam-5152092.html",
+    "published": "2026-12-03T20:39:42+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5152081",
+    "source": "vnexpress",
+    "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm soát toàn bộ chuỗi cung ứng thực phẩm",
+    "summary": "Chiều 3/12, khi làm việc với Ban Chỉ đạo liên ngành Trung ương về an toàn thực phẩm, Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu thực phẩm an toàn phải thành chuẩn chung để mọi người dân đều tiếp cận được. An toàn thực phẩm cần được kiểm soát suốt chuỗi cung ứng, từ nguyên liệu, nguồn nước, chế biến, bảo quản đến vận chuyển, phân phối, với trọng tâm là bếp ăn trường học, bệnh viện, khu công nghiệp, chợ đầu mối, cơ sở giết mổ, thức ăn đường phố và bán hàng online. Người đứng đầu địa phương phải trực tiếp chịu trách nhiệm. Ông nhấn mạnh thước đo hiệu quả là mức giảm nguy cơ cho sức khỏe người dân, không phải số văn bản hay số vụ xử phạt.",
+    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-soat-toan-bo-chuoi-cung-ung-thuc-pham-5152081.html",
+    "published": "2026-12-03T19:53:33+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5152084",
     "source": "vnexpress",
     "title": "Việt Nam vay ADB 500 triệu USD để phát triển kinh tế tư nhân",
@@ -8,6 +30,19 @@
     "published": "2026-12-03T19:23:24+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128456639556763879",
+    "source": "x",
+    "title": "BasinKV: chạy ngữ cảnh 256K trên GPU 24GB nhờ đẩy KV cache ra RAM và SSD",
+    "summary": "BasinKV là dự án mã nguồn mở của Zellige, hiện thực kiến trúc OasisKV (arXiv 2608.08097), giải bài toán KV cache phình tuyến tính theo độ dài ngữ cảnh. Mỗi attention head chỉ giữ một 'vùng làm việc' cố định khoảng 2.048 token trên GPU, toàn bộ lịch sử nằm ở RAM pinned hoặc NVMe; GPU chấm điểm các block đã bị đẩy ra và prefetch block cần dùng qua PCIe trong lúc các lớp trước đang tính. Vì buffer trên GPU có kích thước tĩnh, kernel FlashAttention và CUDA graph gốc vẫn chạy không cần sửa. Trên llama.cpp, Qwen3.6-35B-A3B đạt 67,1 token/giây ở ngữ cảnh 256K với chỉ 84,8 MiB KV trên GPU, trong khi bản gốc hết bộ nhớ ở 64K; chưa hỗ trợ Vulkan, ROCm.",
+    "url": "https://x.com/bebuu_ai/status/2128456639556763879",
+    "published": "2026-12-03T18:49:42+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
     ]
   },
   {
@@ -44,6 +79,17 @@
     ]
   },
   {
+    "id": "x-2128422896511135833",
+    "source": "x",
+    "title": "vBulletin2Shell: lỗi RCE 9.8 điểm, một request không cần đăng nhập, đã có PoC công khai",
+    "summary": "Lỗ hổng CVE-2026-137330 (vBulletin2Shell) trên phần mềm diễn đàn vBulletin tự host vừa có mã khai thác mẫu công khai, kèm phân tích đầy đủ của nhà nghiên cứu Duarte Santos. Gốc lỗi là PHP object injection trong cách vBulletin xử lý thiết lập đính kèm BBCode: dữ liệu không tin cậy đi tới đoạn code khôi phục đối tượng đã lưu, rồi bị dẫn thành lệnh hệ điều hành. Chỉ một request từ khách chưa đăng nhập là đủ, lệnh chạy với quyền user web server. VulnCheck chấm 9,8 (CVSS 3.1); bản vá là Patch Level 1 cho các nhánh 6.2.2, 6.2.3 và 6.2.4, không có workaround chính thức, còn vBulletin Cloud đã được vá tự động.",
+    "url": "https://x.com/TheHackersNews/status/2128422896511135833",
+    "published": "2026-12-03T16:35:37+07:00",
+    "tags": [
+      "security"
+    ]
+  },
+  {
     "id": "vnexpress-5151984",
     "source": "vnexpress",
     "title": "Cao tốc từ Nha Trang tới Vĩnh Hảo sẽ tăng phí",
@@ -75,6 +121,18 @@
     "tags": [
       "ai",
       "agents"
+    ]
+  },
+  {
+    "id": "x-2128413534216430013",
+    "source": "x",
+    "title": "openSUSE Tumbleweed tháng 11: kernel 7.3.6, systemd 262, PostgreSQL 19",
+    "summary": "Bản rolling release openSUSE Tumbleweed nhận 23 snapshot trong tháng 11. Nhân Linux đi từ 7.3.1 lên 7.3.6, Mesa lên 26.2.8, systemd chuyển sang nhánh 262, PostgreSQL lên 19.0, cùng KDE Plasma 6.8.3, Frameworks 6.32.0, GNOME 51.2, Qt 6.12.1 và GIMP 3.2.8. Mảng lưu trữ có xfsprogs 7.3.0, lvm2 2.03.44 và các thay đổi để cryptsetup tuân thủ CNSA, trong khi nhiều đợt vá CVE lớn dồn vào PostgreSQL, LibreOffice, sssd và rpm. Đáng chú ý là KDE Gear và Plasma được đẩy theo các 'mega-snapshot' cập nhật hơn trăm gói trong một giao dịch, và openSUSE nhắc người dùng dùng snapper để rollback nếu gặp lỗi.",
+    "url": "https://x.com/openSUSE/status/2128413534216430013",
+    "published": "2026-12-03T15:58:25+07:00",
+    "tags": [
+      "linux",
+      "opensource"
     ]
   },
   {
@@ -190,6 +248,18 @@
     "tags": [
       "khoa-hoc-cong-nghe",
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128353875388444926",
+    "source": "x",
+    "title": "Lumine 2: agent mở chơi hết cốt truyện Cyberpunk 2077 chỉ từ pixel màn hình",
+    "summary": "Lumine 2 (arXiv 2612.02332) là agent mã nguồn mở đọc thẳng hình ảnh màn hình 720p và xuất thao tác bàn phím, chuột, được huấn luyện trên hơn 10.000 giờ gameplay của 134 game với backbone Qwen3.5-9B. Điểm kỹ thuật chính là bộ nhớ hai tầng thời gian: 24 giây lịch sử gần cộng lịch sử 'tập' kéo dài vài phút, được duy trì qua phiên dài tùy ý nhờ cơ chế suy luận SASH và serving engine riêng, đủ nhanh để chạy realtime trên một RTX 5090 dùng chung với game. Nhóm cho biết đây là agent đầu tiên hoàn thành cốt truyện chính của game AAA hiện đại: Cyberpunk 2077 trong 23,7 giờ và Spider-Man 2 khoảng 23 giờ (các bài đánh giá dài dùng H100 từ xa). Trọng số, dữ liệu và công thức huấn luyện đều được công bố.",
+    "url": "https://x.com/crazyMLguy/status/2128353875388444926",
+    "published": "2026-12-03T12:01:21+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
