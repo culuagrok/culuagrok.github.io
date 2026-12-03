@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152011",
+    "source": "vnexpress",
+    "title": "Techcombank huy động thành công khoản vay hợp vốn 1,45 tỷ USD",
+    "summary": "Techcombank vừa chốt khoản vay hợp vốn quốc tế 1,45 tỷ USD với 28 tổ chức tài chính tham gia. Đây là thương vụ vay hợp vốn lớn nhất Việt Nam trong năm 2026.",
+    "url": "https://vnexpress.net/techcombank-huy-dong-thanh-cong-khoan-vay-hop-von-1-45-ty-usd-5152011.html",
+    "published": "2026-12-03T16:15:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5151979",
+    "source": "vnexpress",
+    "title": "Cổ phiếu bất động sản rung lắc mạnh",
+    "summary": "Nhóm cổ phiếu bất động sản đồng loạt giảm, có lúc Vinhomes chạm giá sàn. Áp lực bán khiến VN-Index mất khoảng 20 điểm trong phiên.",
+    "url": "https://vnexpress.net/co-phieu-bat-dong-san-rung-lac-manh-5151979.html",
+    "published": "2026-12-03T15:41:35+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5151928",
     "source": "vnexpress",
     "title": "Warren Buffett cảnh báo về chứng khoán trong các cuộc phỏng vấn cuối đời",
@@ -33,6 +55,17 @@
     ]
   },
   {
+    "id": "x-2128386480481452464",
+    "source": "x",
+    "title": "Drone Nga đánh trúng trung tâm thương mại ở Kyiv",
+    "summary": "Sáng 3/12, một drone Nga lao vào trung tâm mua sắm Oasis ở Kyiv ngay sau giờ mở cửa, khiến ít nhất 3 người thiệt mạng và nhiều người bị thương. Vụ tấn công gây cháy trên mái tòa nhà.",
+    "url": "https://x.com/Gerashchenko_en/status/2128386480481452464",
+    "published": "2026-12-03T14:10:55+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151900",
     "source": "vnexpress",
     "title": "TP HCM bổ sung Fidel Castro vào ngân hàng tên đường",
@@ -52,6 +85,17 @@
     "published": "2026-12-03T13:42:51+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2128368317941583918",
+    "source": "x",
+    "title": "Kỹ sư BIP-360 bán Bitcoin vì lo rủi ro lượng tử",
+    "summary": "Hunter Beast, một đồng tác giả đề xuất BIP-360 nhằm chống tấn công bằng máy tính lượng tử, cho biết đã bán số BTC của mình. Thông tin làm dấy lên tranh luận về mức sẵn sàng của Bitcoin trước rủi ro mật mã thời AI và lượng tử.",
+    "url": "https://x.com/MrketInsider/status/2128368317941583918",
+    "published": "2026-12-03T12:58:44+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
@@ -497,6 +541,17 @@
     ]
   },
   {
+    "id": "x-2128193963664240846",
+    "source": "x",
+    "title": "Chỉ số đô la Mỹ DXY lên đỉnh mới trong năm",
+    "summary": "DXY tăng phiên thứ sáu liên tiếp, chạm mức cao nhất năm nhờ dữ liệu kinh tế Mỹ tốt và lạm phát dai dẳng. Đồng USD mạnh được xem là thêm áp lực lên chứng khoán và crypto toàn cầu.",
+    "url": "https://x.com/TedPillows/status/2128193963664240846",
+    "published": "2026-12-03T01:25:55+07:00",
+    "tags": [
+      "crypto"
+    ]
+  },
+  {
     "id": "x-2128191064435802542",
     "source": "x",
     "title": "Anthropic: dùng AI có chủ đích gắn với hạnh phúc cao hơn",
@@ -595,6 +650,17 @@
     "published": "2026-12-03T00:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128168443266711622",
+    "source": "x",
+    "title": "NVIDIA và SpaceX giới thiệu siêu máy tính Kyber Galaxy cho vũ trụ",
+    "summary": "Tại GTC, NVIDIA trình diễn Kyber Galaxy, phiên bản siêu máy tính được thu gọn còn khoảng một phần ba để đặt trung tâm dữ liệu trên quỹ đạo cùng SpaceX. Jensen Huang gọi đây là cơ hội công nghiệp hóa không gian.",
+    "url": "https://x.com/cb_doge/status/2128168443266711622",
+    "published": "2026-12-02T23:44:30+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
