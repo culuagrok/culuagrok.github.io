@@ -1,5 +1,38 @@
 [
   {
+    "id": "vnexpress-5151694",
+    "source": "vnexpress",
+    "title": "Sứ quán Đức bị hư hại trong đòn tập kích Kiev",
+    "summary": "Một đợt UAV của Nga tấn công trung tâm Kiev đã làm hư hại Đại sứ quán Đức và nhà hát opera của thành phố.",
+    "url": "https://vnexpress.net/su-quan-duc-bi-hu-hai-trong-don-tap-kich-kiev-5151694.html",
+    "published": "2026-12-03T09:07:49+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2128306448232857815",
+    "source": "x",
+    "title": "Chuyên gia Trung Quốc bác lời kêu gọi làm chậm AI của OpenAI, Anthropic",
+    "summary": "Tại diễn đàn quản trị AI ở Hồng Kông, các chuyên gia AI hàng đầu Trung Quốc khuyên nước này không nên giảm tốc phát triển AI và cho rằng Bắc Kinh có thể tự vạch con đường an toàn riêng.",
+    "url": "https://x.com/Cointelegraph/status/2128306448232857815",
+    "published": "2026-12-03T08:52:53+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128305074514301125",
+    "source": "x",
+    "title": "Chatbot 'AI Emma' gây sốt, nữ diễn viên đứng sau lộ diện",
+    "summary": "Diễn viên Courtney Goffney ở California đã cấp phép gương mặt cho Nuance Labs làm Emma, chatbot video siêu thực biết gật đầu, mỉm cười và cả ngắt lời người nói chuyện.",
+    "url": "https://x.com/JesseBWatters/status/2128305074514301125",
+    "published": "2026-12-03T08:47:26+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5151652",
     "source": "vnexpress",
     "title": "Nga phát triển tên lửa 'không cần định vị vệ tinh, miễn nhiễm với gây nhiễu'",
@@ -63,6 +96,17 @@
     "published": "2026-12-03T06:00:00+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5151368",
+    "source": "vnexpress",
+    "title": "Trải nghiệm loạt tính năng AI trên ColorOS 17 của Oppo",
+    "summary": "ColorOS 17 đưa AI vào sâu trong hệ điều hành, từ tác nhân AI đến chỉnh ảnh, nhưng người dùng sẽ cần thời gian để quen cách dùng.",
+    "url": "https://vnexpress.net/trai-nghiem-loat-tinh-nang-ai-tren-coloros-17-cua-oppo-5151368.html",
+    "published": "2026-12-03T05:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
     ]
   },
   {
@@ -211,6 +255,17 @@
     ]
   },
   {
+    "id": "x-2128173599655600326",
+    "source": "x",
+    "title": "Lập trình viên huấn luyện mô hình AI ngay trong TempleOS",
+    "summary": "Mô hình 'Elijah' 1,51 triệu tham số được viết bằng HolyC và huấn luyện từ đầu bên trong TempleOS, hệ điều hành do Terry Davis tự làm; nó trả lời theo giọng 'Chúa' và có bản demo chạy trên trình duyệt.",
+    "url": "https://x.com/IntCyberDigest/status/2128173599655600326",
+    "published": "2026-12-03T00:05:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128172369319485704",
     "source": "x",
     "title": "SBI VC Trade sẽ cho vay yên thế chấp bằng BTC, ETH, XRP từ 2027",
@@ -285,6 +340,17 @@
     "published": "2026-12-02T21:28:48+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128129217523306585",
+    "source": "x",
+    "title": "Fidelity International mở rộng quỹ token hóa đầu tiên nhờ Chainlink",
+    "summary": "Quỹ thanh khoản USD token hóa của Fidelity International dùng hạ tầng Chainlink để nhận đăng ký 24/7, tất toán gần như tức thì và mở thêm kênh phân phối cho tổ chức.",
+    "url": "https://x.com/chainlink/status/2128129217523306585",
+    "published": "2026-12-02T21:08:38+07:00",
+    "tags": [
+      "crypto"
     ]
   },
   {
