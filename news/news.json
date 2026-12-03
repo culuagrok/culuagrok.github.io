@@ -1,5 +1,66 @@
 [
   {
+    "id": "vnexpress-5152112",
+    "source": "vnexpress",
+    "title": "Các nền tảng số bị giục mở quyền chọn đơn vị giao hàng cho người dùng",
+    "summary": "Cục Thương mại điện tử yêu cầu các nền tảng số lớn, tức trên 3 triệu người dùng, phải thực hiện nghiêm việc cho người mua tự chọn đơn vị giao hàng từ ngày 1/1/2027. Việt Nam hiện có 9 nền tảng thuộc nhóm này, gồm Shopee, TikTok Shop, Lazada, Tiki, Grab, ShopeeFood, Xanh SM, Be và Zalo mini app. Theo phản ánh từ Viettel Post và VNPost, các sàn vẫn ưu tiên hiển thị hãng vận chuyển trong hệ sinh thái của mình, đẩy đơn ở tỉnh xa, ít, kém hiệu quả cho nhà vận chuyển Việt rồi lại phạt khi giao chậm. Quy định này đã có trong Luật Thương mại điện tử 2025 và Nghị định 248, nhằm tạo cạnh tranh công bằng khi thương mại điện tử bán lẻ năm nay ước đạt 37 tỷ USD.",
+    "url": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html",
+    "published": "2026-12-04T01:55:28+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5152052",
+    "source": "vnexpress",
+    "title": "Trung Quốc thử nghiệm đường ray tre chống động đất",
+    "summary": "Nhóm nghiên cứu Đại học Giao thông Tây Nam (Trung Quốc) đang thử nghiệm đường ray không đá dăm, trong đó tà vẹt làm từ tre composite thay cho bê tông. Kết cấu gồm tấm bê tông cốt thép làm đế, lớp vữa polymer giảm chấn, rồi tà vẹt tre đỡ thanh ray tiêu chuẩn. Thử trên mô hình thu nhỏ, mô phỏng tàu chạy 160–200 km/h và nền đất lún, dịch chuyển, tà vẹt tre đạt chuẩn an toàn và bền tương đương bê tông cứng. Hướng này hữu ích cho các tuyến qua vùng đứt gãy như Tứ Xuyên – Tây Tạng, đồng thời giảm phụ thuộc vào cát sông, biển ngày càng khan hiếm vì tre mọc nhanh và tái tạo được.",
+    "url": "https://vnexpress.net/trung-quoc-thu-nghiem-duong-ray-tre-chong-dong-dat-5152052.html",
+    "published": "2026-12-04T00:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2128509296325304764",
+    "source": "x",
+    "title": "node-tar dính lỗi chèn xuống dòng vào header PAX, có thể dẫn tới RCE",
+    "summary": "Thư viện node-tar (gói npm tar) dưới bản 8.0.0 có lỗ hổng CVE-2026-140238 mức High, đã có PoC công khai. Nguyên nhân: bộ phân tích header PAX coi ký tự xuống dòng trong giá trị là ranh giới bản ghi, thay vì cắt theo độ dài đã khai báo, nên kẻ tấn công có thể giả mạo thuộc tính như đường dẫn của entry trong file nén. Khi giải nén không dùng strip, file có thể ghi đè một đường dẫn trong thư mục đích; trên Windows trong chuỗi npm install, nó ghi đè package.json để chèn script postinstall và chạy mã tùy ý. Bài học: parser định dạng có trường độ dài phải tin vào độ dài, không tin dấu phân cách; hãy nâng lên 8.0.0.",
+    "url": "https://x.com/UpwindMDR/status/2128509296325304764",
+    "published": "2026-12-03T22:18:56+07:00",
+    "tags": [
+      "security",
+      "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128504906101166486",
+    "source": "x",
+    "title": "llm.asm: GPU assembly viết tay chạy Qwen3.5-35B-A3B nhanh hơn llama.cpp 46%",
+    "summary": "Dự án mã nguồn mở llm.asm (MIT) giải mã Qwen3.5-35B-A3B bản Q4_K_M đạt 224,55 tok/s trên một RTX 3090, so với 153,51 tok/s của llama.cpp CUDA trên cùng card. Không dùng CUDA toolkit hay libc: host viết bằng NASM, mọi GEMM, bộ định tuyến MoE và kernel DeltaNet được viết tay thẳng ra SASS SM86; thậm chí có bản UEFI 528 KB chạy mô hình không cần hệ điều hành. Phần tăng tốc chủ yếu đến từ việc gửi đúng một lần lên GPU cho mỗi token, dùng tích vô hướng int8 DP4A và chọn token argmax ngay trên GPU. Điểm trừ: với prompt thô, độ giống logit so với CUDA tụt còn 0,815–0,885, nên khi đổi engine cần đo cả tốc độ lẫn độ khớp đầu ra.",
+    "url": "https://x.com/KostyaAI/status/2128504906101166486",
+    "published": "2026-12-03T22:01:29+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "hardware"
+    ]
+  },
+  {
+    "id": "x-2128488046819684690",
+    "source": "x",
+    "title": "Chip AI mới thua Nvidia vì trình biên dịch, không phải vì silicon",
+    "summary": "Một kỹ sư làm LLVM và vLLM viết bài phân tích vì sao nhiều chip AI có thông số vượt H100 lại chạy chậm thực tế. Giai đoạn decode là bài toán băng thông bộ nhớ: mỗi token phải đọc toàn bộ trọng số một lần, Llama 3.2 1B trên H100 có trần lý thuyết khoảng 1.350 tok/s, trong khi GPU cần khoảng 300 phép tính mỗi byte để bận đủ còn decode chỉ cho khoảng 1. Thời gian bị lãng phí ở khoảng trống giữa hàng trăm kernel (khoảng 1,3 µs mỗi lần launch), hiệu ứng đuôi và việc không prefetch. Vì vậy trình biên dịch phải quyết định fuse, tile matmul theo chip, gộp giải lượng tử FP8 vào matmul; trên Nvidia lợi ích chỉ cỡ 1,25x, nhưng trên chip mới nó quyết định đạt spec hay không.",
+    "url": "https://x.com/krishgupta72/status/2128488046819684690",
+    "published": "2026-12-03T20:54:30+07:00",
+    "tags": [
+      "ai",
+      "hardware",
+      "dev"
+    ]
+  },
+  {
     "id": "vnexpress-5152092",
     "source": "vnexpress",
     "title": "'Các nhà khoa học quốc tế hãy cùng giải bài toán lớn của Việt Nam'",
