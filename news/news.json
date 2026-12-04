@@ -1,5 +1,38 @@
 [
   {
+    "id": "vnexpress-5152050",
+    "source": "vnexpress",
+    "title": "Doanh nghiệp lợi gì khi Việt Nam được nâng hạng tín nhiệm quốc gia?",
+    "summary": "Việt Nam hiện được Moody's xếp Ba1, S&P và Fitch xếp BB+, chỉ cách ngưỡng Đầu tư một bậc, còn R&I của Nhật đã nâng lên BBB- từ tháng 10. Theo VIS Ratings, việc Moody's nâng từ Ba2 lên Ba1 về lý thuyết giúp doanh nghiệp giảm khoảng 0,6 điểm phần trăm chi phí vay vốn ngoại, và nếu đạt hạng Đầu tư sẽ giảm thêm 0,8 điểm. Xếp hạng quốc gia đóng vai trò trần cho xếp hạng doanh nghiệp, nên khi trần nâng, doanh nghiệp dễ tiếp cận quỹ hưu trí, bảo hiểm quốc tế và các kênh như trái phiếu Panda lãi 1-3%. Điều này quan trọng vì tín dụng ngân hàng trong nước đã chạm giới hạn.",
+    "url": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html",
+    "published": "2026-12-04T07:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128635040926171378",
+    "source": "x",
+    "title": "Kaggle ra mắt QualsBench: đo khả năng AI agent tự làm nghiên cứu tính toán",
+    "summary": "Kaggle hợp tác Quadrillion Labs công bố QualsBench, benchmark công khai đầu tiên kiểm tra AI agent có tự làm nghiên cứu tính toán trong điều kiện mơ hồ hay không, đặt tên theo kỳ thi qualifying của nghiên cứu sinh. Agent chỉ nhận đề ngắn, công cụ tìm kiếm web và tài nguyên tính toán, không có code mẫu hay gợi ý phương pháp; chúng phải tự khám phá dữ liệu, đọc tài liệu, chọn hướng và nộp mô hình chạy được, sau đó được chấm trên dữ liệu ẩn. Bộ gồm 160 tác vụ (118 công khai, 42 riêng tư), mỗi mô hình chạy 5 lần, xếp hạng bằng Elo kèm số token và thời gian. Kết luận: mô hình giỏi khi có hướng dẫn rõ, nhưng yếu khi phải tự chẩn đoán vì sao thí nghiệm kém; hiện Gemini 4 Neon dẫn đầu với 1.716 điểm.",
+    "url": "https://x.com/kaggle/status/2128635040926171378",
+    "published": "2026-12-04T06:38:36+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5152128",
+    "source": "vnexpress",
+    "title": "Việt Nam thúc đẩy các dự án công nghệ hạt nhân, vũ trụ với Nga",
+    "summary": "Ngày 3/12 tại Saint Petersburg, Bộ trưởng Khoa học và Công nghệ Vũ Hải Quân làm việc với Rosatom và Roscosmos về hợp tác hạt nhân và vũ trụ. Với Rosatom, hai bên bàn việc đẩy nhanh dự án Trung tâm Nghiên cứu khoa học và công nghệ hạt nhân, duy trì lò phản ứng Đà Lạt và mở rộng sang công nghệ lượng tử; phía Nga gợi ý thêm y học hạt nhân, dược phẩm phóng xạ và bản sao số của trung tâm. Với Roscosmos, nội dung ưu tiên là hiệp định liên chính phủ về hệ thống định vị Glonass, hướng tới ký năm 2027, cùng hợp tác vệ tinh và đào tạo nhân lực.",
+    "url": "https://vnexpress.net/viet-nam-thuc-day-cac-du-an-cong-nghe-hat-nhan-vu-tru-voi-nga-5152128.html",
+    "published": "2026-12-04T06:05:21+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "vnexpress-5151640",
     "source": "vnexpress",
     "title": "Thiết kế iPhone 20 có thể không đột phá",
@@ -41,6 +74,19 @@
     "published": "2026-12-04T01:55:28+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128549832675496333",
+    "source": "x",
+    "title": "Engine Rust + CUDA chạy mô hình robot π0.5 3,3B trên Jetson 8GB giá 250 USD",
+    "summary": "Một lập trình viên tự viết engine Rust + CUDA để chạy mô hình điều khiển robot π0.5 3,3 tỷ tham số của Physical Intelligence trên Jetson 8GB giá 250 USD, dùng dưới 4,8GB bộ nhớ. Engine kết hợp lượng tử hóa SpinQuant của Meta, vốn xoay ma trận bằng phép biến đổi Hadamard để giảm giá trị ngoại lai trước khi lượng tử 8-bit, với kỹ thuật Real-Time Chunking. Các kernel đáng chú ý gồm phép xoay Hadamard 8-bit được fuse ngay trong thanh ghi, kernel int8 Tensor Core theo nhóm 128 nhanh hơn cuBLAS, và kernel GPU viết bằng Rust qua cuda-oxide chỉ chậm hơn nvcc trong khoảng 1%. Tác giả báo cáo tốc độ gấp 3 lần một mô hình nhỏ hơn 7 lần, không mất độ chính xác đo được qua gần 2.000 lần chạy thử.",
+    "url": "https://x.com/aryan559552/status/2128549832675496333",
+    "published": "2026-12-04T01:00:01+07:00",
+    "tags": [
+      "ai",
+      "hardware",
+      "opensource"
     ]
   },
   {
