@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5152350",
+    "source": "vnexpress",
+    "title": "Giá USD ngân hàng biến động mạnh",
+    "summary": "Ngày 4/12, giá USD tại ngân hàng đảo chiều giảm tới 200 đồng sau khi lập đỉnh 26.550 đồng hôm trước, trong khi tỷ giá trung tâm của Ngân hàng Nhà nước đứng yên ở 25.700 đồng. Vietcombank niêm yết 25.940-26.350 đồng, Techcombank 25.951-26.356 đồng một USD; thị trường tự do mua vào cao hơn ngân hàng 100-200 đồng. Điểm bất thường là từ cuối tháng 11 tỷ giá liên tục nhảy hơn 100 đồng mỗi phiên, thay vì vài chục đồng như trước. Ngân hàng Nhà nước cho biết sẽ điều hành linh hoạt, còn Techcombank kỳ vọng kiều hối, FDI cuối năm và chênh lệch lãi suất VND-USD sẽ giảm áp lực.",
+    "url": "https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html",
+    "published": "2026-12-04T14:41:22+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5152337",
+    "source": "vnexpress",
+    "title": "Trung Quốc đề xuất quy định ngăn con người yêu robot",
+    "summary": "Bộ Công nghiệp và Công nghệ Thông tin Trung Quốc ngày 2/12 đưa ra dự thảo chuẩn đạo đức cho robot hình người, lấy ý kiến công chúng đến tuần sau. Robot phải có nút bấm một chạm để tắt \"chế độ cảm xúc\", phải được người dùng chủ động đồng ý trước khi tiếp xúc thân mật và thường xuyên nhắc rằng mình chỉ là máy. Dự thảo cũng yêu cầu mã hóa dữ liệu sinh trắc học, hủy dữ liệu khi robot bị loại bỏ, trẻ dưới 14 tuổi cần cha mẹ đồng ý khi dùng AI giao tiếp như người, còn người dưới 18 tuổi bị cấm quan hệ thân mật ảo. Đây là động thái đáng chú ý vì Trung Quốc chiếm hơn 90% thị trường robot hình người toàn cầu theo Counterpoint.",
+    "url": "https://vnexpress.net/trung-quoc-de-xuat-quy-dinh-ngan-con-nguoi-yeu-robot-5152337.html",
+    "published": "2026-12-04T14:11:42+07:00",
+    "tags": [
+      "the-gioi",
+      "cong-nghe"
+    ]
+  },
+  {
     "id": "x-2128736085123666120",
     "source": "x",
     "title": "GameDojo: benchmark agent thời gian thực qua 120 trận đánh boss",
@@ -198,6 +221,18 @@
     "published": "2026-12-04T06:05:21+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2128617751518630363",
+    "source": "x",
+    "title": "OpenZFS 2.4.5: hỗ trợ kernel 7.3, sửa RAID-Z expansion và khôi phục pool",
+    "summary": "OpenZFS 2.4.5 chính thức hỗ trợ Linux kernel 4.18 đến 7.3 cùng FreeBSD 13.3 và 14.x, sửa nhận diện write cache trên kernel từ 6.11 và lỗi phát hiện SHA-256 trên chip ARM. Khôi phục pool nhanh hơn nhờ tăng tốc rewind và chấp nhận hư hỏng nhỏ; luồng đồng bộ transaction group không còn đốt CPU liên tục khi pool bị treo. Phần RAID-Z expansion được vá quan trọng: từ chối ổ thay thế nhỏ hơn, dựng lại đúng dữ liệu ở các hàng chưa reflow, giữ dữ liệu khôi phục khi import thất bại. Bản này còn sửa use-after-free trong ARC/L2ARC, deadlock với extended attributes, lỗi receive khối nén Zstandard và thêm `zpool status -c phy` để xem thống kê SAS PHY, nên người chạy RAID-Z nên nâng cấp.",
+    "url": "https://x.com/linuxiac/status/2128617751518630363",
+    "published": "2026-12-04T05:29:54+07:00",
+    "tags": [
+      "linux",
+      "opensource"
     ]
   },
   {
