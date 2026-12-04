@@ -1,5 +1,53 @@
 [
   {
+    "id": "vnexpress-5152466",
+    "source": "vnexpress",
+    "title": "Google, Facebook, TikTok áp đảo thị trường quảng cáo số Việt Nam",
+    "summary": "Theo Cục Thông tin điện tử và Chuyển đổi số, thị trường quảng cáo Việt Nam năm nay ước đạt 85.600 tỷ đồng (khoảng 3,31 tỷ USD), tăng 8,5% so với năm 2025. Quảng cáo số chiếm 50,8%, tương đương khoảng 1,7 tỷ USD, với các hình thức nổi bật như video ngắn, livestream, tiếp thị liên kết và quảng cáo theo thuật toán. Tuy vậy, các nền tảng xuyên biên giới như Google, Facebook, TikTok nắm 70-75% thị phần quảng cáo số cùng dữ liệu và công nghệ phân phối, khiến doanh nghiệp nội địa phụ thuộc. Quảng cáo vi phạm cũng chủ yếu xuất hiện trên các nền tảng này; nửa đầu năm Meta gỡ 53 đường dẫn, TikTok gỡ 20 video và Google, Apple chặn 26 ứng dụng theo yêu cầu cơ quan quản lý.",
+    "url": "https://vnexpress.net/google-facebook-tiktok-ap-dao-thi-truong-quang-cao-so-viet-nam-5152466.html",
+    "published": "2026-12-04T19:20:48+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5152488",
+    "source": "vnexpress",
+    "title": "Bạo loạn lan rộng ở Indonesia, 64 người thiệt mạng",
+    "summary": "Cảnh sát Indonesia cho biết bạo loạn ngày 1-2/12 ở tỉnh Papua và một số khu vực khác đã làm ít nhất 64 người chết, 69 người bị thương và hơn 11.000 người phải sơ tán. Bất ổn bùng phát sau vụ tấn công, phóng hỏa ký túc xá sinh viên Papua tại Kendari làm hai sinh viên thiệt mạng, chỉ vài giờ sau các cuộc tuần hành kỷ niệm 65 năm Papua tuyên bố độc lập. Tin đồn \"18 sinh viên Papua thiệt mạng\" lan nhanh, châm ngòi cho đốt phá nhà cửa, cửa hàng và xe cộ; riêng thị trấn Wamena có 39 người chết. Hai người đã bị bắt vì tung tin giả dẫn tới bạo lực, trong khi Ân xá Quốc tế kêu gọi chính quyền xử lý theo hướng bảo vệ nhân quyền.",
+    "url": "https://vnexpress.net/bao-loan-lan-rong-o-indonesia-64-nguoi-thiet-mang-5152488.html",
+    "published": "2026-12-04T18:24:27+07:00",
+    "tags": [
+      "thế-giới"
+    ]
+  },
+  {
+    "id": "x-2128811709229838560",
+    "source": "x",
+    "title": "WireGuard v2 đang được phát triển để chuẩn bị cho mật mã hậu lượng tử",
+    "summary": "Theo Phoronix, Jason Donenfeld, tác giả WireGuard, xác nhận trên mailing list rằng ông đã bắt đầu nghiên cứu WireGuard v2 trước lo ngại tiến bộ của AI có thể làm suy yếu các chuẩn mật mã hiện nay. Trước mắt, ông khuyên người dùng bật tùy chọn pre-shared key 256 bit, nhất là khi khóa được trao đổi an toàn ngoài mạng, vì như vậy rất khó phá WireGuard. Giao thức vốn được thiết kế theo kiểu \"versioned crypto\": khi một primitive bị phá, chỉ cần tăng số phiên bản và thay thuật toán mới thay vì đàm phán linh hoạt dễ sinh lỗi. Thách thức kỹ thuật là các primitive hậu lượng tử hiện có kém gọn gàng hơn ECC, nên giữ được sự đơn giản và các tính chất của WireGuard sẽ không dễ.",
+    "url": "https://x.com/phoronix/status/2128811709229838560",
+    "published": "2026-12-04T18:20:37+07:00",
+    "tags": [
+      "linux",
+      "security",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128807627421372793",
+    "source": "x",
+    "title": "Patch Linux xác nhận CPU AMD Zen 6 miễn nhiễm lỗ hổng VMScape",
+    "summary": "Một patch mới gửi lên mailing list nhân Linux đánh dấu CPU AMD Zen 6 không bị ảnh hưởng bởi VMScape, nên không cần bật biện pháp giảm thiểu. VMScape là lỗ hổng kiểu Spectre BTI xuyên ảo hóa công bố năm ngoái, cho phép máy ảo độc hại làm rò rỉ dữ liệu nhạy cảm từ hypervisor chạy ở user space trên host; Zen 1 đến Zen 5 và nhiều đời CPU Intel đều dính. Zen 6 tránh được nhờ tính năng BTB CTX isolation, cô lập bộ đệm dự đoán nhánh theo ngữ cảnh, đồng thời giúp chống lỗ hổng SRSO. Linux 7.4 đã thêm hỗ trợ BTB CTX isolation, và patch này cho phép bỏ qua mitigation tốn hiệu năng trên các CPU có tính năng đó.",
+    "url": "https://x.com/phoronix/status/2128807627421372793",
+    "published": "2026-12-04T18:04:24+07:00",
+    "tags": [
+      "linux",
+      "security",
+      "hardware"
+    ]
+  },
+  {
     "id": "vnexpress-5152494",
     "source": "vnexpress",
     "title": "'Không hợp thức hóa sai phạm' ở 12 dự án Mường Thanh",
@@ -157,6 +205,18 @@
     "tags": [
       "hardware",
       "linux",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128752756387422376",
+    "source": "x",
+    "title": "NVIDIA AnyFlow 2.0: chưng cất diffusion vài bước mà không mất độ đa dạng",
+    "summary": "NVIDIA công bố AnyFlow 2.0, phương pháp chưng cất mô hình diffusion lớn thành mô hình sinh ảnh, video chỉ cần vài bước, kèm code và trọng số trên GitHub NVlabs. Theo paper, các cách chưng cất kết hợp trước đây vẫn làm giảm độ đa dạng vì giám sát quỹ đạo và giám sát phân phối được áp lên những trạng thái khác nhau. Kỹ thuật mới, distributional trajectory regression, tham số hóa liên tục quỹ đạo đầu ra của mô hình học sinh trong mỗi bước nhảy lớn và áp cả hai loại giám sát lên cùng các trạng thái trung gian on-policy, kèm một fake score có tham số để ước lượng phân phối chính xác hơn. Kết quả đạt mức tốt nhất cho chưng cất không cần dữ liệu trên các mô hình text-to-image, text-to-video và đa phương thức từ 5,6B đến 33B tham số.",
+    "url": "https://x.com/_akhaliq/status/2128752756387422376",
+    "published": "2026-12-04T14:26:22+07:00",
+    "tags": [
+      "ai",
       "opensource"
     ]
   },
