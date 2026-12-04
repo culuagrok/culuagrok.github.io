@@ -1,5 +1,28 @@
 [
   {
+    "id": "x-2128676466992754792",
+    "source": "x",
+    "title": "Qwen4-35B-A3B ra mắt: kết hợp DeltaNet, sparse attention và 4 dòng residual",
+    "summary": "Alibaba phát hành Qwen4-35B-A3B, mô hình MoE đa phương thức (văn bản, ảnh, video), ngữ cảnh 1M token, giấy phép Apache 2.0, được Hugging Face hỗ trợ ngay trong transformers, llama.cpp, vLLM, SGLang và MLX. Mô hình có khoảng 35B tham số chính, chỉ 3,8B kích hoạt mỗi token, cộng thêm bảng embedding n-gram theo lớp 20,5B mà mỗi token chỉ tra 16 dòng. Bộ giải mã lặp khối 4 lớp: ba lớp Gated DeltaNet cập nhật một bộ nhớ cố định, lớp thứ tư dùng Qwen Sparse Attention, trong đó bộ chỉ mục gom token theo nhóm 4 và chọn tối đa 512 nhóm, tức khoảng 2.048 token, để attention đọc. Mỗi token còn mang 4 dòng residual song song, được cổng học trộn trước mỗi khối; đây là cách giữ chi phí ngữ cảnh dài thấp mà vẫn tra được chi tiết ở bất kỳ đâu.",
+    "url": "https://x.com/mervenoyann/status/2128676466992754792",
+    "published": "2026-12-04T09:23:13+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152161",
+    "source": "vnexpress",
+    "title": "Thiết bị báo trộm khiến nhiều chìa khóa thông minh tại TP HCM tê liệt",
+    "summary": "Người dân quanh đường số 57B, phường Tân Tạo, TP HCM phản ánh smartkey ôtô, xe máy và remote cửa cuốn đồng loạt không dùng được. Trung tâm Tần số vô tuyến điện khu vực II dò ra nguồn nhiễu là một hệ thống báo trộm có wifi và sóng di động, lắp đã lâu nhưng bị lỗi nên phát liên tục ở tần số 433,9225 MHz, trùng dải mà các chìa khóa thông minh dùng. Chủ nhà đồng ý tháo thiết bị và mọi thứ hoạt động lại ngay. Cục Tần số cho biết đã gặp nhiều ca tương tự như bộ báo cháy không dây ở Hà Nội hồi tháng 4, và khuyên chỉ dùng thiết bị vô tuyến có chứng nhận hợp quy.",
+    "url": "https://vnexpress.net/thiet-bi-bao-trom-khien-nhieu-chia-khoa-thong-minh-tai-tp-hcm-te-liet-5152161.html",
+    "published": "2026-12-04T08:55:09+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5152106",
     "source": "vnexpress",
     "title": "Mỹ cảnh báo nguy cơ AI bẻ khóa hệ thống mã hóa toàn cầu",
@@ -65,6 +88,29 @@
       "ai",
       "opensource",
       "3d"
+    ]
+  },
+  {
+    "id": "x-2128613072969281543",
+    "source": "x",
+    "title": "Alpine Linux 3.25: lên kernel 7.3 LTS, PostgreSQL 19 mặc định",
+    "summary": "Alpine Linux 3.25, bản phân phối nhẹ không dùng systemd, xây trên musl libc và BusyBox, đã ra mắt. Thay đổi lớn nhất là chuyển từ kernel 6.18 LTS lên 7.3 LTS (riêng Raspberry Pi vẫn ở 6.18), cùng GNOME 51, KDE Plasma 6.8, COSMIC 1.12 và Qt 6.12. Phía máy chủ và container có Docker 29.10, Valkey 9.2, Xen 4.22; PostgreSQL 19 thành mặc định và PostgreSQL 16 bị gỡ khỏi kho. Bộ công cụ dev được nâng cấp: Go 1.27, Rust 1.100, LLVM 23, Node.js 26.13 LTS, .NET 11. Khi nâng cấp cần chạy lại grub-install vì GRUB lên 2.16, chuyển dữ liệu khỏi PostgreSQL 16 trước, và dùng apk upgrade --available.",
+    "url": "https://x.com/linuxiac/status/2128613072969281543",
+    "published": "2026-12-04T05:11:18+07:00",
+    "tags": [
+      "linux",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5151386",
+    "source": "vnexpress",
+    "title": "Nỗi bất an khiến Estonia đóng cửa biên giới với Nga",
+    "summary": "Ngày 30/11, Estonia đóng Cầu Hữu nghị ở Narva cùng 4 cửa khẩu đường bộ khác trên đường biên giới dài 338 km với Nga trong ít nhất 6 tháng, viện dẫn lý do an ninh quốc gia. Quyết định đến sau hai vụ nhắm vào doanh nghiệp quốc phòng: vụ cháy tại Milrem Robotics, hãng làm xe mặt đất không người lái, ngày 15/8 và âm mưu đánh bom, phóng hỏa Threod Systems, hãng UAV, bị chặn ngày 14/11; cơ quan an ninh KAPO cáo buộc tình báo Nga đứng sau. Từ năm 2022, Estonia quy cho Nga ít nhất 30 vụ phá hoại, còn AP đếm hơn 225 vụ trên khắp châu Âu. Người dân nói tiếng Nga ở Narva, vốn qua lại hai bên để thăm người thân, sẽ chịu ảnh hưởng nặng nhất.",
+    "url": "https://vnexpress.net/noi-bat-an-khien-estonia-dong-cua-bien-gioi-voi-nga-5151386.html",
+    "published": "2026-12-04T05:00:00+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
@@ -257,6 +303,17 @@
     ]
   },
   {
+    "id": "x-2128489440318230726",
+    "source": "x",
+    "title": "Quantinuum chạy tính toán logic chịu lỗi với giải mã lỗi thời gian thực trên GPU",
+    "summary": "Quantinuum công bố bài kỹ thuật về lần đầu tiên thực hiện tính toán logic phổ quát chịu lỗi trên máy Helios, trong đó việc giải mã lỗi chạy thời gian thực trên GPU. Họ kết hợp mã sửa lỗi qLDPC tỉ lệ cao, các phép logic non-Clifford có thể điều khiển riêng, và bộ giải mã tương quan chạy trên phần cứng NVIDIA Grace Hopper nối với máy lượng tử qua NVQLink. Giải mã thời gian thực là nút thắt lớn: hệ thống phải đoán lỗi và đưa quyết định sửa ngược lại vào mạch kịp lúc trong khi phép tính vẫn đang chạy. Công ty xem đây là khối lượng giải mã thời gian thực phức tạp nhất từng làm, và là bước kiểm chứng kiến trúc cho máy Apollo chịu lỗi hoàn toàn dự kiến năm 2029.",
+    "url": "https://x.com/QuantinuumQC/status/2128489440318230726",
+    "published": "2026-12-03T21:00:02+07:00",
+    "tags": [
+      "hardware"
+    ]
+  },
+  {
     "id": "x-2128488046819684690",
     "source": "x",
     "title": "Chip AI mới thua Nvidia vì trình biên dịch, không phải vì silicon",
@@ -427,6 +484,18 @@
     "published": "2026-12-03T15:41:35+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128404724332503524",
+    "source": "x",
+    "title": "Nén KV cache theo nhóm, giải nén ngay trong thanh ghi: giảm 6 lần bộ nhớ",
+    "summary": "Một bài nghiên cứu mới giảm bộ nhớ KV cache khi suy luận LLM xuống khoảng 6 lần. Ý chính: giữ các token đầu và gần nhất ở độ chính xác cao, còn token cũ được nén theo khối; trong mỗi nhóm, phần chung (như giá trị trung bình) được lưu một lần và chỉ lượng tử hóa phần chênh lệch nhỏ, nên ít bit mà sai số thấp. Điểm thứ hai là kernel attention giải nén thẳng trong thanh ghi GPU rồi dùng luôn, tránh ghi bản giải nén ra bộ nhớ khiến băng thông bị tốn lại. Thử với vLLM, Qwen3-8B, ngữ cảnh 64K trên một H100, cấu hình 2-bit cho thông lượng giải mã đỉnh gấp 3,4 lần BF16, chủ yếu nhờ chạy được batch lớn hơn chứ không phải từng request nhanh hơn. Ở 3–4 bit chất lượng gần BF16, còn 2 bit thì độ chính xác giảm rõ.",
+    "url": "https://x.com/_avichawla/status/2128404724332503524",
+    "published": "2026-12-03T15:23:24+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
