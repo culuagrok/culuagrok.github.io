@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152416",
+    "source": "vnexpress",
+    "title": "Sự cố nghiêm trọng xảy ra tại cơ sở hạt nhân Nga",
+    "summary": "Tối 3/12, một sự cố xảy ra tại cơ sở sản xuất của Trung tâm Hạt nhân Liên bang Nga RFNC-VNIIEF ở thị trấn Sarov, tỉnh Nizhny Novgorod, gây hỏa hoạn và làm 5 người thiệt mạng theo cơ quan tình trạng khẩn cấp địa phương. Đơn vị thuộc Rosatom cho biết đây là cơ sở sản xuất vũ khí phi hạt nhân, sự cố đã được khống chế, không đe dọa môi trường hay kho vật liệu phân hạch. RFNC-VNIIEF là nơi phát triển, thử nghiệm vũ khí hạt nhân và nghiên cứu vật lý năng lượng cao, laser, siêu máy tính. Cùng đêm đó, tỉnh trưởng địa phương nói hơn 80 UAV Ukraine bị đánh chặn trong khu vực, nhưng không nêu liên hệ với sự cố.",
+    "url": "https://vnexpress.net/su-co-nghiem-trong-xay-ra-tai-co-so-hat-nhan-nga-5152416.html",
+    "published": "2026-12-04T16:27:18+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152332",
+    "source": "vnexpress",
+    "title": "Bánh xe thám hiểm Mặt Trăng 40.000 USD bị trộm rao bán trên Facebook",
+    "summary": "Christopher Garcia, 28 tuổi, cựu nhân viên hợp đồng ở Trung tâm Vũ trụ Johnson của NASA, đã nhận tội lấy trộm một bánh xe trị giá 40.000 USD của robot tự hành VIPER rồi rao bán 2.000 USD trên Facebook Marketplace. Một nhân viên NASA phát hiện tin rao vào tháng 6/2025; Garcia đối mặt mức án tối đa 10 năm tù, phiên tuyên án dự kiến 25/2/2027. Bánh xe này được thiết kế riêng: đường kính khoảng 50 cm, gờ cao 2,5 cm để bám đất, bốn bánh lái độc lập giúp xe đi ngang hoặc chéo, và có thể nhấc từng bánh như bước chân để thoát khỏi đất lún. VIPER sẽ tìm băng nước ở cực nam Mặt Trăng, dự kiến được đưa lên cuối 2027 bằng tàu Blue Moon Mark 1.",
+    "url": "https://vnexpress.net/banh-xe-tham-hiem-mat-trang-40-000-usd-bi-trom-rao-ban-tren-facebook-5152332.html",
+    "published": "2026-12-04T16:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "vnexpress-5152227",
     "source": "vnexpress",
     "title": "UAV trợ chiến Mỹ tự bay hàng nghìn km để tham gia diễn tập",
@@ -455,6 +477,18 @@
     "published": "2026-12-04T01:15:31+07:00",
     "tags": [
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128552176729694556",
+    "source": "x",
+    "title": "FLUX 3.1 Image: tạo và sửa ảnh trong 3 giây, thêm sửa ảnh bằng mask",
+    "summary": "Black Forest Labs ra FLUX 3.1 Image, mô hình tạo và chỉnh sửa ảnh tạo ảnh 1 MP trong khoảng 3 giây và ảnh 16 MP (tới 4K) dưới 15 giây; theo hãng, nó tăng 14 bậc trên bảng Elo so với FLUX 3 và vượt Nano Banana 2.1. Điểm mới đáng chú ý là sửa ảnh bằng mask: vùng người dùng tô quyết định pixel nào được phép đổi, phần còn lại giữ nguyên, cùng khả năng chỉ định màu bằng mã hex và vẽ bounding box để đặt vật thể. Model ghép được tới 10 ảnh tham chiếu để giữ nhất quán sản phẩm hay nhân vật. API có hai chế độ cùng tính năng: fast giá 0,015 USD/ảnh 1 MP cho khối lượng lớn, quality 0,030 USD khi cần chữ, chi tiết nhỏ; doanh nghiệp có thể mua quyền dùng weights để fine-tune và tự host.",
+    "url": "https://x.com/bfl_ai/status/2128552176729694556",
+    "published": "2026-12-04T01:09:20+07:00",
+    "tags": [
+      "ai",
+      "3d"
     ]
   },
   {
