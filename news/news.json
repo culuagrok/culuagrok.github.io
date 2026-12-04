@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5151750",
+    "source": "vnexpress",
+    "title": "'Hà Nội cần phối hợp liên vùng để giảm ô nhiễm không khí'",
+    "summary": "Ông Đỗ Đức Hồng Hà, Phó chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường của Quốc hội, cho rằng Hà Nội phải kiểm soát đồng bộ các nguồn thải và phối hợp với các tỉnh lân cận mới cải thiện được chất lượng không khí. Dù năm 2026 có cải thiện bước đầu, các đợt ô nhiễm vẫn quay lại cuối năm, một phần do hiện tượng nghịch nhiệt mùa đông giữ chất ô nhiễm sát mặt đất. Ông đề xuất chuyển từ ứng phó sang kiểm soát thường xuyên, mở rộng mạng quan trắc và nối với dữ liệu kiểm kê phát thải để biết nguồn nào gây ô nhiễm ở đâu, lúc nào. Luật Bảo vệ môi trường sửa đổi vừa thông qua đã bổ sung kiểm kê, dự báo và vùng phát thải thấp.",
+    "url": "https://vnexpress.net/ha-noi-can-phoi-hop-lien-vung-de-giam-o-nhiem-khong-khi-5151750.html",
+    "published": "2026-12-05T05:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128952880363176304",
+    "source": "x",
+    "title": "PixelProof: tạo dữ liệu ảnh tổng hợp có thể tự kiểm chứng để huấn luyện VLM",
+    "summary": "RL với phần thưởng kiểm chứng được đã giúp LLM giỏi code và toán, nhưng với thị giác thì thiếu dữ liệu có đáp án chắc chắn. PixelProof cho LLM viết code vẽ ảnh kèm câu hỏi và đáp án, rồi thay vì dùng một VLM làm giám khảo vừa chậm vừa đắt, mô hình phải viết thêm code kiểm tra ngược đáp án từ chính ảnh đã vẽ. Vòng ngược này bắt được lỗi render thật, ví dụ GPT-5.6 Sol vẽ 5 phím đen thay vì 4. Fine-tune ba mô hình open-weight trên dữ liệu này tăng 10,7 điểm trên câu hỏi PixelProof giữ lại và 6,6% trên các benchmark thị giác bên ngoài.",
+    "url": "https://x.com/septisum/status/2128952880363176304",
+    "published": "2026-12-05T03:41:35+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5152572",
     "source": "vnexpress",
     "title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
@@ -45,6 +67,17 @@
     ]
   },
   {
+    "id": "vnexpress-5152243",
+    "source": "vnexpress",
+    "title": "Bốn công trình thắng giải VinFuture 2026",
+    "summary": "Giải chính VinFuture 2026 trị giá 3 triệu USD thuộc về sáu nhà khoa học đại dương: William Cheung, Sylvia Earle, Éric Karsenti, Daniel Pauly, Enric Sala và Ussif Rashid Sumaila; ba giải đặc biệt dành cho chăm sóc bà mẹ trẻ em, pin sạc nhanh và hệ vi sinh đường ruột. Điểm đáng chú ý là dữ liệu: dự án Sea Around Us của GS Pauly dựng lại sản lượng đánh bắt toàn cầu 1950-2010 và thấy con số thực cao hơn khoảng 50% so với báo cáo cho FAO. GS Cheung mô hình hóa cho thấy giữ mức nóng lên 1,5 độ C giúp sản lượng tiềm năng cao hơn khoảng 6 triệu tấn/năm so với 3,5 độ, còn GS Sumaila chỉ ra 22,2 trong 35,4 tỷ USD trợ cấp thủy sản năm 2018 làm tăng năng lực đánh bắt.",
+    "url": "https://vnexpress.net/bon-cong-trinh-thang-giai-vinfuture-2026-5152243.html",
+    "published": "2026-12-04T22:40:08+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "x-2128872532161814638",
     "source": "x",
     "title": "Agent tự sửa mình giỏi hơn, nhưng có giỏi hơn ở việc tự cải thiện không?",
@@ -53,6 +86,31 @@
     "published": "2026-12-04T22:22:18+07:00",
     "tags": [
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128870703713681573",
+    "source": "x",
+    "title": "TimeTravelContainer của NVIDIA: fork nóng cả container cho agent trong 1 giây",
+    "summary": "Một bài báo của NVIDIA giới thiệu TimeTravelContainer (TTC), runtime container không cần root, cho phép agent nhân bản nguyên trạng thái đang chạy trong RAM của công cụ (shell, trình mô phỏng, EDA) để thử nhiều nhánh rồi quay lui. TTC dựa trên Sentry, kernel userspace của gVisor: khi fork, mọi trang nhớ được đánh dấu copy-on-write, chỉ trang nào bị ghi mới được chép 4 KiB, và hệ thống file cũng là cây CoW. Vì vậy chi phí fork tỷ lệ với lượng dữ liệu khác biệt sau fork chứ không phải tổng RAM. Kết quả: thời gian clone giảm từ 86,5 giây xuống 1,03 giây, bộ nhớ thường trú giảm 31–72%, và tăng tốc đầu-cuối tới 9,4 lần trên các luồng EDA.",
+    "url": "https://x.com/deeponailabs/status/2128870703713681573",
+    "published": "2026-12-04T22:15:02+07:00",
+    "tags": [
+      "ai",
+      "linux",
+      "dev"
+    ]
+  },
+  {
+    "id": "x-2128856577385910628",
+    "source": "x",
+    "title": "Crawlee v4: giao dịch khi ghi dữ liệu, session gói proxy, cookie và fingerprint",
+    "summary": "Apify phát hành Crawlee v4, thư viện Node.js mã nguồn mở để thu thập dữ liệu web. Thay đổi lớn nhất là ghi storage theo kiểu giao dịch: handler lỗi sẽ không để lại dữ liệu dở, và chạy lại không sinh bản trùng. Mỗi session giờ gắn chặt proxy, cookie và fingerprint trình duyệt, nên khi bị chặn cả ba được thay cùng lúc thay vì lộ ra tổ hợp lệch. Crawler Playwright và Puppeteer có thể nối tới trình duyệt từ xa, timeout của handler và của điều hướng được tách riêng thay vì cộng dồn, còn storage có thể chọn lưu đĩa hoặc chỉ trong bộ nhớ cho từng crawler.",
+    "url": "https://x.com/patrikbraborec/status/2128856577385910628",
+    "published": "2026-12-04T21:18:54+07:00",
+    "tags": [
+      "dev",
+      "opensource"
     ]
   },
   {
@@ -123,6 +181,18 @@
     "published": "2026-12-04T18:50:21+07:00",
     "tags": [
       "khoa-học"
+    ]
+  },
+  {
+    "id": "x-2128814910595358983",
+    "source": "x",
+    "title": "Mô hình 135M không có lớp cố định: một lõi ODE lặp theo thời gian, tự dừng sớm từng token",
+    "summary": "Một dev huấn luyện từ đầu mô hình ngôn ngữ 135 triệu tham số với khoảng 60 USD, bỏ hẳn chồng lớp transformer. Thay vào đó, một lõi ODE chung 61 MB lặp theo thời gian, mỗi nhịp chọn một trong bốn phép: gated DeltaNet, sparse MQA 4 bank, SwiGLU hoặc dừng; nhờ vậy token dễ như \"):\" dừng sau khoảng 5 ms, token khó chạy đủ 16 nhịp. KV cache chỉ 1.024 byte mỗi token, đủ chứa 2,1 triệu token trong 2,03 GB VRAM. Bản int4 97,3 MB chạy 101–187 tok/s trên Mac mini M4 không cần PyTorch; repo MIT, kèm paper 27 trang, đây là số liệu tác giả tự báo cáo.",
+    "url": "https://x.com/thebasedcapital/status/2128814910595358983",
+    "published": "2026-12-04T18:33:20+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
