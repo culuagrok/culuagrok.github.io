@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152106",
+    "source": "vnexpress",
+    "title": "Mỹ cảnh báo nguy cơ AI bẻ khóa hệ thống mã hóa toàn cầu",
+    "summary": "Ngày 3/12, NSA cảnh báo các phát hiện mới từ những công ty AI, nổi bật là Anthropic, là mối đe dọa đáng kể với hệ mật mã hiện hành, và thúc giục chuyển sang mật mã hậu lượng tử càng sớm càng tốt. Cả NSA lẫn Anthropic chưa công bố chi tiết kỹ thuật; giới bảo mật cho rằng Anthropic có thể đã tìm ra một hướng tấn công lượng tử trên lý thuyết nhắm vào các bài toán nền tảng của mật mã. NSA đưa ra danh sách việc cần làm như rà soát mọi ứng dụng dùng mã hóa và nâng máy chủ TLS lên chuẩn mới nhất. Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle cùng ủng hộ chuyển sang thuật toán chuẩn NIST, vì dữ liệu mã hóa bị thu thập hôm nay có thể bị giải mã sau này.",
+    "url": "https://vnexpress.net/my-canh-bao-nguy-co-ai-be-khoa-he-thong-ma-hoa-toan-cau-5152106.html",
+    "published": "2026-12-04T07:50:47+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5152151",
+    "source": "vnexpress",
+    "title": "Giá vàng thế giới lên cao nhất hai tuần",
+    "summary": "Phiên 3/12, vàng giao ngay tăng 73 USD lên 3.732 USD/ounce, có lúc chạm 3.778 USD, mức cao nhất kể từ giữa tháng 11. Lực đẩy đến từ số liệu việc làm tư nhân Mỹ của ADP yếu đi và giá dầu giảm, khiến thị trường bớt lo Fed phải siết lãi suất thêm. Dòng tiền cũng rời tiền số sau khi Bitcoin xuống thấp nhất hai năm, giữa lúc các hãng công nghệ kêu gọi gấp rút chuyển sang mã hóa hậu lượng tử. Bạc tăng hơn 3% lên 45,7 USD và bạch kim tăng 2% lên 1.360 USD; báo cáo việc làm chính thức của Mỹ ra ngày 4/12 sẽ là phép thử tiếp theo.",
+    "url": "https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html",
+    "published": "2026-12-04T07:44:05+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5152050",
     "source": "vnexpress",
     "title": "Doanh nghiệp lợi gì khi Việt Nam được nâng hạng tín nhiệm quốc gia?",
@@ -30,6 +52,19 @@
     "published": "2026-12-04T06:05:21+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2128613624021229888",
+    "source": "x",
+    "title": "Ai2 ra Molmo 3 4B/8B: mô hình thị giác không gian 3D mở hoàn toàn",
+    "summary": "Allen Institute for AI phát hành Molmo 3 bản 4B và 8B (model card ghi thực tế 9B tham số), giấy phép Apache 2.0, mở cả trọng số lẫn dữ liệu huấn luyện. Mô hình ước lượng độ sâu và hướng bề mặt, khớp cùng một điểm qua nhiều góc nhìn, vẽ hộp bao 3D và xuất mặt nạ phân đoạn; bản 4B cần khoảng 16 GB VRAM. Điểm đáng chú ý là model card nói thẳng việc dự đoán hành động robot nằm ngoài phạm vi. Nghĩa là dev làm robot gắp thả hay ứng dụng AR có sẵn một lớp nhận thức không gian miễn phí chạy trên một GPU, nhưng lập kế hoạch chuyển động và cầm nắm vẫn phải tự làm.",
+    "url": "https://x.com/MartinSzerment/status/2128613624021229888",
+    "published": "2026-12-04T05:13:30+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "3d"
     ]
   },
   {
@@ -77,6 +112,17 @@
     ]
   },
   {
+    "id": "x-2128553734695166449",
+    "source": "x",
+    "title": "Bengio và cộng sự: độ bất định lớn nhất chưa chắc là cái quyết định phụ thuộc",
+    "summary": "Bài báo mới trên Nature Machine Intelligence (có Yoshua Bengio) xem lại cách đo bất định bằng ensemble: huấn luyện cùng một mô hình nhiều lần trên mẫu dữ liệu khác nhau, các bản càng bất đồng thì càng bất định. Phương pháp mới tách sự bất đồng của vài chục bản sao thành các thành phần chính, mỗi thành phần có hai con số: chiếm bao nhiêu phần bất đồng và quyết định cuối phụ thuộc vào nó bao nhiêu. Với mô hình dự đoán hiệu suất phản ứng Buchwald-Hartwig, hai con số trùng nhau; nhưng với reward model chấm 8 câu trả lời LLM, 93% bất đồng chỉ là dịch đều điểm mọi câu, vô hại, còn phần ảnh hưởng tới lựa chọn nằm ở 7% còn lại. Bài học: trước khi tốn tiền thu thêm dữ liệu, hãy kiểm tra bạn đang giảm đúng loại bất định mà quyết định cần.",
+    "url": "https://x.com/bravo_abad/status/2128553734695166449",
+    "published": "2026-12-04T01:15:31+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128549832675496333",
     "source": "x",
     "title": "Engine Rust + CUDA chạy mô hình robot π0.5 3,3B trên Jetson 8GB giá 250 USD",
@@ -99,6 +145,18 @@
     "tags": [
       "linux",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2128542213567361121",
+    "source": "x",
+    "title": "Decagon kể cách huấn luyện Arcus >500B cho agent CSKH bằng RL nhiều lượt",
+    "summary": "Decagon công bố Arcus, mô hình hơn 500 tỷ tham số được post-train để chạy agent chăm sóc khách hàng, đạt 75,6% trên adherence-bench (100 tác vụ ở 5 công ty giả lập) với độ trễ thấp hơn GPT-6.2 Sol và Claude Opus 5.5. Mô hình học bằng RL nhiều lượt trong môi trường mô phỏng có trạng thái: một LLM khác đóng vai khách hàng hay giấu thông tin, công cụ thật sự thay đổi dữ liệu, và lỗi gặp ngoài production được biến thành kịch bản huấn luyện. Thuật toán theo kiểu GRPO với 8 rollout mỗi nhóm, nhưng không chia độ lệch chuẩn (như Dr. GRPO) và không chuẩn hóa loss theo độ dài từng hội thoại (như DAPO), để tránh khuếch đại nhiễu của giám khảo và tránh nhẹ tay với hội thoại dài thất bại. Ngoài phần thưởng cả hội thoại, họ cộng phạt theo từng lượt cho lỗi cục bộ như gọi tool sai hay hành động trước khi tra quy trình, rồi tinh chỉnh thêm bằng on-policy self-distillation.",
+    "url": "https://x.com/cyrusasg/status/2128542213567361121",
+    "published": "2026-12-04T00:29:44+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
@@ -321,6 +379,19 @@
     "published": "2026-12-03T16:15:00+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128415472559210728",
+    "source": "x",
+    "title": "Fork NCCL VRAMShare v3: dùng copy engine, prompt nhanh hơn 19% trên 3 RTX 3090",
+    "summary": "Một dev phát hành bản v3 của VRAMShare, fork mã nguồn mở của NCCL dùng cho suy luận LLM nhiều GPU. Trên ba RTX 3090 chạy Qwen3.8-Flash-Next, xử lý prompt nhanh hơn khoảng 19% so với NCCL gốc qua P2P và 8% so với NCCL đi qua RAM hệ thống, còn tốc độ sinh token giữ nguyên. Cách làm: mỗi card ánh xạ VRAM của card khác qua dma-buf của nvidia-drm, và các bản sao lớn được giao cho copy engine của GPU thay vì chiếm lõi tính toán. Điều bất ngờ là P2P lại chậm nhất vì một card nằm sau chipset X570, cho thấy sơ đồ làn PCIe của bo mạch quan trọng ngang phần mềm; v3 cũng giúp all-reduce cỡ vừa nhanh hơn 20–35% với P2P trên RTX 30.",
+    "url": "https://x.com/kamilskowron/status/2128415472559210728",
+    "published": "2026-12-03T16:06:07+07:00",
+    "tags": [
+      "ai",
+      "hardware",
+      "opensource"
     ]
   },
   {
