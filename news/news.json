@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5150543",
+    "source": "vnexpress",
+    "title": "Hà Nội tính lấy vốn từ đâu để phát triển mạng lưới metro?",
+    "summary": "Năm tuyến metro số 1, 2, 8, 10 và 14 của Hà Nội cần hơn 1 triệu tỷ đồng; các tuyến này làm theo hình thức chìa khóa trao tay do liên danh của Vingroup thực hiện. Hơn 80% vốn (khoảng 893.300 tỷ) đến từ ngân sách thành phố, phần còn lại khoảng 190.300 tỷ do Trung ương cấp. Để bù vốn, thành phố dự kiến phát hành tối đa hơn 121.660 tỷ đồng trái phiếu năm 2027, kỳ hạn 5–20 năm, lãi dự kiến 8%/năm, và trông vào khoảng 450.000 tỷ từ mô hình TOD, tức khai thác quỹ đất quanh nhà ga và depot. Kế hoạch này cho thấy metro phụ thuộc lớn vào khả năng vay nợ và giá trị đất đô thị.",
+    "url": "https://vnexpress.net/ha-noi-tinh-lay-von-tu-dau-de-phat-trien-mang-luoi-metro-5150543.html",
+    "published": "2026-12-05T06:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5152209",
+    "source": "vnexpress",
+    "title": "Nhóm nào được đóng BHXH một lần cho thời gian thiếu để hưởng lương hưu?",
+    "summary": "Luật Bảo hiểm xã hội 2024 giảm thời gian đóng tối thiểu để hưởng lương hưu từ 20 xuống 15 năm và cho phép đóng một lần phần còn thiếu trong một số trường hợp. Người đủ tuổi nghỉ hưu, đã đóng BHXH bắt buộc từ 14 năm 6 tháng, được đóng nốt tối đa 6 tháng với mức 22% tiền lương (8% phần người lao động, 14% phần chủ sử dụng); người tham gia tự nguyện được đóng bù tối đa 5 năm. Ví dụ lương đóng 10 triệu, thiếu ba tháng thì đóng tổng 6,6 triệu đồng. Từ 1/1/2027, tuổi nghỉ hưu là 61 tuổi 9 tháng với nam và 57 tuổi 4 tháng với nữ; thời gian đóng bù không tính vào điều kiện nghỉ hưu sớm.",
+    "url": "https://vnexpress.net/nhom-nao-duoc-dong-bhxh-mot-lan-cho-thoi-gian-thieu-de-huong-luong-huu-5152209.html",
+    "published": "2026-12-05T06:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5151750",
     "source": "vnexpress",
     "title": "'Hà Nội cần phối hợp liên vùng để giảm ô nhiễm không khí'",
@@ -8,6 +30,18 @@
     "published": "2026-12-05T05:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128970863181807934",
+    "source": "x",
+    "title": "Postgres 19 có REPACK CONCURRENTLY: nhanh gấp 17 lần pg_repack nhưng cẩn thận khóa cuối",
+    "summary": "Postgres 19 đưa lệnh REPACK (CONCURRENTLY) vào lõi để thu gọn bảng phình mà không chặn ghi suốt quá trình. Trong 35 bài stress test của Postgres.FM, REPACK thu gọn một bảng 24 GiB đang chịu 30.000 TPS trong 61 giây, còn pg_repack mất 17 phút; độ trễ cũng thấp hơn pg_squeeze 336 lần. Nhưng lệnh chưa hỗ trợ giới hạn tốc độ nên ghi đĩa và WAL có thể tăng vọt, và ở bước cuối nó cần khóa độc quyền để tráo bảng. Nếu đang có một SELECT dài 60 giây: không đặt lock_timeout thì ứng dụng treo khoảng 57 giây, đặt lock_timeout=2s thì REPACK bỏ cuộc và mất trắng công việc đã làm.",
+    "url": "https://x.com/PostgresFM/status/2128970863181807934",
+    "published": "2026-12-05T04:53:02+07:00",
+    "tags": [
+      "dev",
+      "opensource"
     ]
   },
   {
@@ -67,6 +101,17 @@
     ]
   },
   {
+    "id": "x-2128925302676238615",
+    "source": "x",
+    "title": "Google huấn luyện mô hình suy luận không cần lời giải mẫu, gộp SFT và RL vào một tham số",
+    "summary": "Một bài báo của Google Research nhắm vào lĩnh vực không có sẵn chuỗi suy luận mẫu, như waypoint robot, thao tác ứng dụng hay hóa học. Thông thường phải SFT trên lời giải sạch trước vì RL khởi động lạnh bị kẹt ở 0: GRPO không gợi ý đạt 0% trên mọi mô hình và benchmark. Phương pháp GARL gộp hai giai đoạn thành một tham số q từ 0 đến 1; với q = 0,75 gradient được khuếch đại khoảng 5,6 triệu lần, và trên Gemma 4 E4B tăng tới 29,7 điểm so với GRPO có gợi ý. Đáng chú ý, khi tráo 20% đáp án FinQA thành sai, q = 0,75 vẫn đạt 29,6% pass@1, hơn q = 1 trên dữ liệu sạch (21,9%); tuy vậy thí nghiệm chỉ tới 8B và phần lớn một seed.",
+    "url": "https://x.com/TekonBurns/status/2128925302676238615",
+    "published": "2026-12-05T01:52:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5152243",
     "source": "vnexpress",
     "title": "Bốn công trình thắng giải VinFuture 2026",
@@ -102,6 +147,18 @@
     ]
   },
   {
+    "id": "x-2128865801180745967",
+    "source": "x",
+    "title": "Chuyển vị ma trận trên CUDA: vì sao tile 32×33 nhanh gần gấp đôi bản ngây thơ",
+    "summary": "Một dev đo bốn kernel FP32 chuyển vị ma trận 8192×8192 trên RTX 4060 Laptop để minh họa việc GPU đọc ghi bộ nhớ. Bản ngây thơ đọc theo hàng nhưng ghi theo cột, khiến các luồng cạnh nhau ghi vào các hàng khác nhau, nên chỉ đạt 123,1 GB/s so với 220,2 GB/s của phép copy tham chiếu. Bản tiled nạp từng ô 32×32 vào shared memory, đồng bộ rồi đọc với chỉ số đảo, nên các luồng ghi các phần tử liền kề cùng lúc và đạt 224,5 GB/s. Đệm ô thành 32×33 để tránh xung đột bank đẩy lên 230,1 GB/s, tức khoảng 90% băng thông đỉnh 256 GB/s, nên dư địa còn lại rất nhỏ.",
+    "url": "https://x.com/tatavishnurao/status/2128865801180745967",
+    "published": "2026-12-04T21:55:34+07:00",
+    "tags": [
+      "dev",
+      "hardware"
+    ]
+  },
+  {
     "id": "x-2128856577385910628",
     "source": "x",
     "title": "Crawlee v4: giao dịch khi ghi dữ liệu, session gói proxy, cookie và fingerprint",
@@ -110,6 +167,18 @@
     "published": "2026-12-04T21:18:54+07:00",
     "tags": [
       "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128852158095179959",
+    "source": "x",
+    "title": "Mistral ra Clipstral 1.2B: nhúng ảnh, video và văn bản đa ngôn ngữ chung một không gian",
+    "summary": "Mistral phát hành Clipstral, mô hình dual encoder 1,2 tỷ tham số, trọng số mở Apache 2.0, đưa ảnh, video và văn bản nhiều ngôn ngữ vào cùng một không gian vector. Nhờ vậy có thể tìm kiếm chéo, ví dụ gõ câu tiếng Việt để tìm đoạn video, chỉ với một mô hình nhỏ đủ chạy trên kho media thực tế. Kèm theo là V*-classification, benchmark zero-shot về chi tiết nhỏ trong ảnh độ phân giải cao: trên ảnh đầy đủ, mọi mô hình được thử đều chỉ hơn mức đoán ngẫu nhiên không quá 10 điểm. Kết quả này cho thấy các bộ mã hóa ảnh kiểu CLIP vẫn yếu ở chi tiết nhỏ.",
+    "url": "https://x.com/paperswithcodee/status/2128852158095179959",
+    "published": "2026-12-04T21:01:21+07:00",
+    "tags": [
+      "ai",
       "opensource"
     ]
   },
