@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5152201",
+    "source": "vnexpress",
+    "title": "Startup AI của 'quái kiệt' Lê Viết Quốc gọi vốn 1,2 tỷ USD",
+    "summary": "Discovery Loop, startup AI thành lập tháng 8 bởi Jeff Dean, Sanjay Ghemawat, Oriol Vinyals và nhà khoa học gốc Huế Lê Viết Quốc, vừa huy động 1,2 tỷ USD ở vòng hạt giống chỉ sau bốn tháng. Vòng vốn do Radical Ventures và Khosla Ventures dẫn đầu, có Alphabet cùng hơn 200 nhà đầu tư cá nhân như Geoffrey Hinton, Yann LeCun, Fei-Fei Li. Mục tiêu của công ty là tự động hóa nghiên cứu máy học, kỹ thuật và khoa học: AI tự chạy thí nghiệm, phân tích kết quả rồi cải tiến mô hình. Theo Jeff Dean, đội 39 người đã tự dựng hạ tầng riêng gồm hệ thống quản lý phiên bản, hệ tệp phân tán và bộ lập lịch cụm ngay những ngày đầu.",
+    "url": "https://vnexpress.net/startup-ai-cua-quai-kiet-le-viet-quoc-goi-von-1-2-ty-usd-5152201.html",
+    "published": "2026-12-04T11:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "x-2128698884457402507",
     "source": "x",
     "title": "Tencent Hunyuan: Hy4 giải 52 bài toán mở, mở mã agent HyProver",
@@ -9,6 +20,17 @@
     "tags": [
       "ai",
       "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152158",
+    "source": "vnexpress",
+    "title": "Moskva phóng thêm loạt vệ tinh cho mạng lưới 'Starlink của Nga'",
+    "summary": "Ngày 3/12, công ty Bureau 1440 của Nga thông báo phóng thành công lô vệ tinh Rassvet thứ ba bằng tên lửa Soyuz-2.1b từ Plesetsk, không nêu số lượng. Rassvet là mạng Internet vệ tinh quỹ đạo thấp được thiết kế cho tốc độ tới 1 Gbps, độ trễ dưới 70 ms, kèm thiết bị đầu cuối nội địa đạt 700 Mbps. Trước đó Nga đã phóng 32 vệ tinh Rassvet-3 trong năm nay, phần lớn đạt độ cao khoảng 500 km, chỉ hai chiếc rơi lại khí quyển. Kế hoạch là 292 vệ tinh vào năm 2027 và 900 vào năm 2035. Vụ phóng diễn ra một ngày sau khi Anh trừng phạt 5 công ty tham gia dự án.",
+    "url": "https://vnexpress.net/moskva-phong-them-loat-ve-tinh-cho-mang-luoi-starlink-cua-nga-5152158.html",
+    "published": "2026-12-04T10:13:33+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
@@ -194,6 +216,18 @@
     ]
   },
   {
+    "id": "x-2128573482417967556",
+    "source": "x",
+    "title": "Paper: agent AI lập hồ sơ cá nhân rẻ hơn thám tử 18 lần",
+    "summary": "Bài báo 'AI Agents Enable Mass Profiling' thử cho agent AI điều tra người tham gia từ dữ liệu công khai. Trong một phép thử, agent thắng điều tra viên chuyên nghiệp với chi phí thấp hơn 18 lần; hồ sơ giá 100 USD được người tham gia ước tính cần trung bình 30 giờ công người làm. Agent biết nối các mảnh rời rạc: ghép ảnh và bài cũ, đoán subdomain theo họ để lần ra người thân, hay duyệt bạn chung rồi so ảnh để nhận diện người yêu dù tài khoản để riêng tư. Khoảng 3% thông tin bị đánh dấu sai. Bài học chính: quyền riêng tư xưa nay được bảo vệ nhờ chi phí điều tra cao, và AI đang xóa rào cản đó.",
+    "url": "https://x.com/SimonLermenAI/status/2128573482417967556",
+    "published": "2026-12-04T02:33:59+07:00",
+    "tags": [
+      "ai",
+      "security"
+    ]
+  },
+  {
     "id": "vnexpress-5151867",
     "source": "vnexpress",
     "title": "Tăng tuổi nghỉ hưu, lương hưu được tính thế nào?",
@@ -237,6 +271,18 @@
       "ai",
       "hardware",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2128548119159984575",
+    "source": "x",
+    "title": "llm.asm trên CPU: nhanh hơn llama.cpp, nhưng chỉ ở chế độ int8 gần đúng",
+    "summary": "llm.asm chạy Qwen3-0.6B bằng một binary 33,2 KB viết thuần assembly x86-64, không cần libc, và README nói decode trên CPU nhanh hơn llama.cpp 18–36%. Đọc kỹ bảng benchmark thì chế độ khớp chính xác q8_0 (FAST_Q8=0) lại chậm hơn llama.cpp ở mọi số luồng: 7,18 so với 16,63 tok/s ở 1 luồng, 98,50 so với 105,08 ở 40 luồng. Phần thắng đến từ FAST_Q8=1, kernel AVX2 nhân int8 x int8, vẫn đúng 64/64 token greedy nhưng cosine tụt còn 0,99965. Lợi thế cũng co lại khi tăng luồng (+35,6% ở 4 luồng, +18% ở 32), nhiều khả năng do băng thông bộ nhớ thành nút cổ chai. Bài học: công bố tốc độ nên kèm con số ở chế độ chính xác.",
+    "url": "https://x.com/jatingargiitk/status/2128548119159984575",
+    "published": "2026-12-04T00:53:12+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
@@ -407,6 +453,19 @@
     ]
   },
   {
+    "id": "x-2128480628484272542",
+    "source": "x",
+    "title": "Entity3R: một lượt suy luận ra tư thế camera, độ sâu và mặt nạ vật thể 3D/4D",
+    "summary": "Entity3R là mô hình nền hình học 3D/4D nhận ảnh nhiều góc hoặc video và chỉ trong một lượt feed-forward dự đoán cùng lúc tư thế camera, bản đồ độ sâu và mặt nạ thực thể nhất quán theo góc nhìn lẫn thời gian. Kiến trúc dùng backbone hai nhánh trích đặc trưng hình học và thực thể độ phân giải cao, còn các 'object query' học được giải mã thẳng ra mặt nạ, bỏ bước gom cụm vốn nhạy với siêu tham số. Mẹo giải mã theo từng đoạn không cần huấn luyện lại giúp nâng giới hạn từ 80 lên 180 khung hình trên GPU 24 GB. Nhóm còn công bố bộ EntityWorld 360 nghìn chuỗi, 84,8 triệu khung, kèm paper và code.",
+    "url": "https://x.com/danxuhk/status/2128480628484272542",
+    "published": "2026-12-03T20:25:01+07:00",
+    "tags": [
+      "ai",
+      "3d",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5152081",
     "source": "vnexpress",
     "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm soát toàn bộ chuỗi cung ứng thực phẩm",
@@ -415,6 +474,18 @@
     "published": "2026-12-03T19:53:33+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128472503559274779",
+    "source": "x",
+    "title": "So sánh 3 bộ tăng tốc RISC-V mở: PULP, Snitch và Spatz",
+    "summary": "Nhóm PULP công bố bài báo so sánh ba mô hình thực thi cho điện toán nhúng tiết kiệm năng lượng: đa lõi vô hướng (PULP Cluster), đa lõi streaming (Snitch Cluster) và xử lý vector (Spatz), đều là phần cứng RISC-V mã nguồn mở, tổng hợp trên cùng tiến trình 12 nm và chạy chung bộ benchmark. Kết luận là không có kiến trúc thắng mọi tải. Spatz mạnh nhất với tác vụ đều đặn, vector hóa tốt (tới 4,29 lần hiệu năng, 5,17 lần hiệu suất năng lượng) nhưng nhạy nhất với kiểu truy cập bộ nhớ. Snitch hợp với tải ít song song nhưng truy cập dạng luồng (tới 5,53 lần), còn PULP thắng ở mã rẽ nhánh nhiều, bất quy tắc (tới 5,66 lần), đổi lại tốn diện tích và điện hơn.",
+    "url": "https://x.com/pulp_platform/status/2128472503559274779",
+    "published": "2026-12-03T19:52:44+07:00",
+    "tags": [
+      "hardware",
+      "opensource"
     ]
   },
   {
