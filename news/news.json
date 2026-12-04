@@ -1,5 +1,61 @@
 [
   {
+    "id": "vnexpress-5152572",
+    "source": "vnexpress",
+    "title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
+    "summary": "Ngày 4/12, Phó thủ tướng Hồ Quốc Dũng tiếp ông Ryan Goodnight, Phó chủ tịch phát triển thị trường của SpaceX, người cho biết tập đoàn muốn biến Việt Nam thành trung tâm sản xuất thiết bị Starlink cho khu vực và thế giới. Phía Việt Nam đề nghị SpaceX lập lộ trình tăng tỷ lệ nội địa hóa, hàm lượng công nghệ và kéo doanh nghiệp trong nước vào chuỗi cung ứng. SpaceX cũng muốn dùng Internet vệ tinh để phủ sóng vùng sâu, biên giới, hải đảo và giữ liên lạc khi thiên tai, đồng thời mở rộng hợp tác về AI và kinh tế không gian. Điều này đáng chú ý vì từ tháng 3/2025 SpaceX mới chỉ được thí điểm có kiểm soát dịch vụ vệ tinh quỹ đạo thấp tại Việt Nam.",
+    "url": "https://vnexpress.net/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-5152572.html",
+    "published": "2026-12-05T03:41:33+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128945025480597656",
+    "source": "x",
+    "title": "Goedel-Prover-V3: agent Lean 27B giải 99% PutnamBench, chạy trên một GPU",
+    "summary": "Nhóm Goedel-Prover (Princeton) công bố V3, một agent chứng minh định lý bằng Lean với 27 tỷ tham số, đủ nhỏ để chạy trên một GPU. Cách làm đáng chú ý: họ dùng một harness agent tối giản (mini-Lean-agent) để cho DeepSeek-V4.1-Flash sinh quỹ đạo chứng minh trên kho đề từ toán thi đến định lý nghiên cứu, rồi fine-tune Qwen3.8-27B qua hai vòng SFT trên dữ liệu đó. Kết quả: 95–99% trên PutnamBench và FATE-H gần như bão hòa, 59% trên FATE-X cấp tiến sĩ (đứng đầu nhóm open-weights) và 37% trên ArXivLean. Bản FP8 chỉ tốn khoảng 2 USD mỗi bài; mô hình, dữ liệu và code sẽ mở.",
+    "url": "https://x.com/parksimon0808/status/2128945025480597656",
+    "published": "2026-12-05T03:10:22+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128941118272537009",
+    "source": "x",
+    "title": "FLUNG 8B: mô hình ngôn ngữ kiểu flow của Black Forest Labs sinh 128 token song song",
+    "summary": "Black Forest Labs, đội làm FLUX, ra mắt FLUNG 8B (7,9 tỷ tham số), mô hình ngôn ngữ đầu tiên của họ. Khác với LLM tự hồi quy sinh từng token, FLUNG là mô hình flow: nó khởi tạo một bản nháp 128 token dưới dạng nhiễu rồi tinh chỉnh cả khối song song, đạt tới 6,5 token mỗi lượt forward, nên có thể giải mã nhanh hơn nhiều. Mô hình được huấn luyện từ đầu trên khoảng 1 nghìn tỷ token dữ liệu mở, và BFL cho biết nó ngang các mô hình discrete diffusion mã nguồn mở về toán, code và làm theo chỉ dẫn. Giấy phép là CC BY-NC 4.0, nghĩa là không dùng thương mại.",
+    "url": "https://x.com/NeoAIForecast/status/2128941118272537009",
+    "published": "2026-12-05T02:54:51+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5152579",
+    "source": "vnexpress",
+    "title": "Nghi nổ khí gas gây sập nhà ở TP HCM, 5 người bị thương",
+    "summary": "Khoảng 1h30 sáng 5/12, một căn nhà hai tầng rộng khoảng 60 m2 dùng làm quán ăn trong hẻm 294 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, gần vòng xoay Hàng Xanh, phát nổ rồi sập mái, nghi do rò rỉ khí gas. Sức ép làm cửa cuốn văng xa hơn 5 m, hai nhà ba tầng liền kề bị thủng tường. Ba xe chữa cháy được điều đến, khoảng 2h lực lượng chức năng đưa ba người ra khỏi đống đổ nát; tổng cộng 5 người bị thương được chuyển tới Bệnh viện Gia Định. Vụ việc là lời nhắc về an toàn bình gas ở các quán ăn trong hẻm đông dân.",
+    "url": "https://vnexpress.net/nghi-no-khi-gas-gay-sap-nha-o-tp-hcm-5-nguoi-bi-thuong-5152579.html",
+    "published": "2026-12-05T02:35:51+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128872532161814638",
+    "source": "x",
+    "title": "Agent tự sửa mình giỏi hơn, nhưng có giỏi hơn ở việc tự cải thiện không?",
+    "summary": "Bài báo \"Waiting for Gödel\" của Inherent Labs đề xuất cách đo trực tiếp tự cải thiện đệ quy (RSI), vì điểm benchmark tăng nhanh dần vừa không cần vừa không đủ để chứng minh RSI. Vấn đề cốt lõi là mỗi lần tự sửa thay đổi cả \"người sửa\" lẫn \"vật bị sửa\", nên họ cho các phiên bản agent cùng sửa một mục tiêu và đo chênh lệch, gọi là editor advantage. Thử trên agent tự sửa harness với trọng số cố định: mọi mô hình đều tiến bộ, nhưng bản đã tiến hóa không sửa tốt hơn đáng kể, chủ yếu chỉ tốn ít token hơn. Họ còn cho thấy khoảng cách trong nghiên cứu Hyperagents thu hẹp mạnh chỉ nhờ thêm một câu chỉ chỗ log đánh giá.",
+    "url": "https://x.com/AnjaSurina/status/2128872532161814638",
+    "published": "2026-12-04T22:22:18+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5152540",
     "source": "vnexpress",
     "title": "Gia Lai công bố khẩn cấp sạt lở núi đe dọa người dân",
@@ -127,6 +183,18 @@
     "tags": [
       "công-nghệ",
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128806410524000403",
+    "source": "x",
+    "title": "Tự viết engine BitNet 1,58-bit bằng C/AVX2: nút thắt là LM head F16",
+    "summary": "Một dev tự viết engine inference cho BitNet b1.58 (2 tỷ tham số) bằng C và AVX2, không dùng PyTorch hay ggml, để tìm nút thắt thật trên CPU laptop. Trọng số ba giá trị (-1, 0, +1) lưu 2 bit theo định dạng I2_S, nên phép nhân ma trận-vector chỉ còn cộng, bỏ qua hoặc trừ. Trên i7-9750H 6 nhân, engine đạt 13,79 tok/s, mỗi token đọc 1,18 GB, tức khoảng 85% băng thông DRAM đo được. Điểm bất ngờ: 56% lưu lượng đến từ LM head F16 chưa lượng tử hóa, chỉ 44% từ ma trận 2-bit, và sau 4 luồng hệ thống đã nghẽn bộ nhớ. Bài học: lượng tử hóa nốt các phần xung quanh mô hình.",
+    "url": "https://x.com/YuvrajInfer/status/2128806410524000403",
+    "published": "2026-12-04T17:59:34+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
