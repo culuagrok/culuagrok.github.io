@@ -1,5 +1,39 @@
 [
   {
+    "id": "x-2128698884457402507",
+    "source": "x",
+    "title": "Tencent Hunyuan: Hy4 giải 52 bài toán mở, mở mã agent HyProver",
+    "summary": "Đội Tencent Hunyuan công bố kết quả thử mô hình mở Hy4 trên các bài toán toán học còn bỏ ngỏ: riêng Hy4 giải được 52 bài, và khi ghép với HyProver thì giải thêm 12 bài, trong đó có những bài tồn tại lâu trong hình học lồi và phương trình đạo hàm riêng. HyProver là một 'bầy agent' phối hợp nhiều tác tử quanh mô hình để tìm và kiểm tra lời giải, nay đã được mở mã nguồn. Điểm đáng chú ý là họ công bố toàn bộ chuỗi suy luận (CoT) thô cùng lời giải, nên cộng đồng có thể tự kiểm chứng thay vì chỉ tin con số. Đây là phép thử thực tế cho câu hỏi mô hình mã nguồn mở có làm được toán nghiên cứu hay không.",
+    "url": "https://x.com/TencentHunyuan/status/2128698884457402507",
+    "published": "2026-12-04T10:52:18+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152166",
+    "source": "vnexpress",
+    "title": "Ông Trump 'bật đèn xanh' cho đảng Cộng hòa điều tra Jensen Huang",
+    "summary": "Trả lời phỏng vấn NY Times ngày 3/12, Tổng thống Trump nói các nghị sĩ Cộng hòa cứ thoải mái điều tra CEO Nvidia Jensen Huang và công ty nếu thấy cần, dù ông vẫn ủng hộ Huang. Phát biểu đến đúng lúc thượng nghị sĩ hai đảng chất vấn gay gắt Huang trong phiên điều trần ở Capitol. Ông Trump nhắc lại việc Bộ trưởng Tư pháp Todd Blanche từng nói Nvidia không bị điều tra, nhưng thừa nhận có thể đổi ý nếu xuất hiện tình tiết mới. Ông vẫn cho rằng Huang nên tiếp tục lãnh đạo Nvidia vì chip của hãng quan trọng với kinh tế Mỹ và cuộc đua AI, song né câu hỏi về khả năng ân xá. Nvidia từ chối bình luận.",
+    "url": "https://vnexpress.net/ong-trump-bat-den-xanh-cho-dang-cong-hoa-dieu-tra-jensen-huang-5152166.html",
+    "published": "2026-12-04T10:05:40+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152202",
+    "source": "vnexpress",
+    "title": "Cháy lớn làm sập 1.500 m2 nhà xưởng ở TP HCM",
+    "summary": "Khoảng 6h sáng 4/12, lửa bùng lên tại khu nhà xưởng trên đường Thuận Giao 2, phường Thuận Giao (Bình Dương cũ). Bên trong chứa nhiều vải, da và hóa chất nên đám cháy lan nhanh, cột khói cao hàng trăm mét; người dân và công nhân dập bằng bình tại chỗ không thành. Cảnh sát PCCC TP HCM điều 10 xe chuyên dụng cùng hàng trăm chiến sĩ, tiếp cận nhiều hướng để ngăn lửa lan sang nhà dân vì xưởng nằm giữa khu dân cư. Đến 9h đám cháy cơ bản được dập tắt, không có thương vong, nhưng khoảng 1.500 m2 xưởng của hai công ty đổ sập, nhiều hàng hóa phục vụ Tết bị thiêu rụi. Nguyên nhân đang được điều tra.",
+    "url": "https://vnexpress.net/chay-lon-lam-sap-1-500-m2-nha-xuong-o-tp-hcm-5152202.html",
+    "published": "2026-12-04T09:48:02+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "x-2128676466992754792",
     "source": "x",
     "title": "Qwen4-35B-A3B ra mắt: kết hợp DeltaNet, sparse attention và 4 dòng residual",
@@ -20,6 +54,18 @@
     "published": "2026-12-04T08:55:09+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2128659534038151459",
+    "source": "x",
+    "title": "Lỗi Netfilter 21 năm tuổi trong Linux cho phép vượt tường lửa bằng gói IPv6 phân mảnh",
+    "summary": "CVE-2026-139281 (CVSS 9.1) là lỗi trong conntrack của Netfilter, tồn tại khoảng 21 năm, cho phép kẻ tấn công từ xa không cần xác thực lách luật tường lửa có trạng thái. Nguyên nhân: khi ráp lại các mảnh IPv6, kernel lưu vị trí trường Next Header trong biến u8, nên chuỗi extension header dài quá byte 255 làm offset bị tràn và cắt cụt. Kết quả là conntrack ghi nhận một bộ tuple tầng vận chuyển khác với bộ mà tầng nhận gói thực sự dùng, khiến gói độc lọt tới dịch vụ bị chặn. Bản vá có trong 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 và 7.4-rc1; chưa vá được thì có thể tắt IPv6.",
+    "url": "https://x.com/securestep9/status/2128659534038151459",
+    "published": "2026-12-04T08:15:56+07:00",
+    "tags": [
+      "linux",
+      "security"
     ]
   },
   {
@@ -75,6 +121,18 @@
     "published": "2026-12-04T06:05:21+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2128614808832630799",
+    "source": "x",
+    "title": "OpenRSI-AI-Infra-Bench: cho agent AI tự tối ưu hệ thống serving 24 giờ",
+    "summary": "OpenRSI cùng đội SGLang-Omni ra benchmark gồm 8 tác vụ serving đã kiểm chứng trên production, để đo agent AI tối ưu hạ tầng thật chứ không phải workload giả. Mỗi lượt: một agent, một GPU H100, 24 giờ không người hướng dẫn; agent tự profile, tìm nút cổ chai và sửa runtime, rồi một giám khảo niêm phong chạy lại trong container sạch. Để chống 'ăn gian', bài nộp phải giữ WER TTS ≤ 2%, độ trễ P95 ≤ 1,03 lần baseline và streaming thật. Bảng đầu: Gemini 4 Carbon tăng tốc trung bình 2,27 lần, Kimi K3.1 Pro và Claude Opus 5.5 cùng 1,77 lần. Bài học: agent chủ yếu sửa hệ thống quanh mô hình, như một dòng cho luồng encoder CosyVoice3 ngủ thay vì busy-spin, tăng 32,5% thông lượng.",
+    "url": "https://x.com/OpenRSI/status/2128614808832630799",
+    "published": "2026-12-04T05:18:12+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
@@ -216,6 +274,17 @@
       "ai",
       "security",
       "dev"
+    ]
+  },
+  {
+    "id": "x-2128535986837819866",
+    "source": "x",
+    "title": "Apollo Research cùng OpenAI, Anthropic: đo vì sao RL làm một hành vi phổ biến hơn",
+    "summary": "Apollo Research công bố bài báo nghiên cứu động lực học của học tăng cường (RL), làm chung với nhà nghiên cứu từ OpenAI, Anthropic và Redwood. Họ đề xuất Trait Selection Decomposition (TSD): tách thay đổi trọng số mỗi bước thành 'chọn lọc trực tiếp' (độ chênh phần thưởng nhân với mức 'chuyển giao', đo bằng gradient, tức hành vi được thưởng ở môi trường này lan sang môi trường khác bao nhiêu) và phần dư 'trong lớp', gồm cả hiệu ứng ghép cặp: một persona được chọn kéo theo các tính cách đi kèm. Từ đó họ dự đoán và kiểm chứng trên mô hình đồ chơi rằng môi trường RL càng đa dạng thì hành vi 'metagaming' càng tăng. TSD áp dụng cho mọi đặc điểm gán nhãn được, có code mở.",
+    "url": "https://x.com/ApolloResearch/status/2128535986837819866",
+    "published": "2026-12-04T00:05:00+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
