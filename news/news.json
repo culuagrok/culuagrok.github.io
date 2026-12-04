@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152274",
+    "source": "vnexpress",
+    "title": "Jensen Huang: Tôi từ chức CEO Nvidia vì ngoại tình với cấp dưới",
+    "summary": "Tại phiên điều trần của Ủy ban Ngân hàng Thượng viện Mỹ ngày 3/12, CEO Nvidia Jensen Huang lần đầu thừa nhận từng có quan hệ ngoài hôn nhân với một nhân viên cấp cao, vi phạm quy tắc ứng xử của công ty, và cho biết đó là lý do ông từ chức ngày 12/11. Ông nhấn mạnh quyết định này không liên quan Alice Huang, nữ doanh nhân từng quan hệ với ông và bị nghi là gián điệp Trung Quốc. Thượng nghị sĩ John Kennedy chỉ trích việc Huang được phục chức ngày 23/11 trong khi nhân viên liên quan đã nghỉ, gọi đó là tiêu chuẩn kép. Phiên chất vấn kéo dài khoảng 3 giờ với 24 thành viên ủy ban.",
+    "url": "https://vnexpress.net/jensen-huang-toi-tu-chuc-ceo-nvidia-vi-ngoai-tinh-voi-cap-duoi-5152274.html",
+    "published": "2026-12-04T11:43:16+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152293",
+    "source": "vnexpress",
+    "title": "Đề xuất chừa 6 m giữa quốc lộ 22 để bố trí metro",
+    "summary": "Sở Xây dựng TP HCM đề xuất khi mở rộng hơn 8 km quốc lộ 22 (từ nút An Sương đến Vành đai 3) lên 60 m sẽ chừa dải giữa rộng 6 m cho metro số 2 đoạn Tham Lương - An Hạ và metro 2S đến Khu đô thị Tây Bắc. Mỗi bên vẫn có 5 làn xe, hai làn sát tim đường chạy 80 km/h; tại hai nút giao lớn dải metro thu còn 3 m. Để nhường chỗ, cầu vượt ở 7 nút giao được tách thành hai kết cấu độc lập, khiến phần BOT tăng 1.030 tỷ lên khoảng 5.137 tỷ đồng. Tổng vốn dự án khoảng 11.371 tỷ, mục tiêu xong năm 2029, còn hai đoạn metro dự kiến hoàn thành năm 2030.",
+    "url": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-bo-tri-metro-5152293.html",
+    "published": "2026-12-04T11:11:24+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5152201",
     "source": "vnexpress",
     "title": "Startup AI của 'quái kiệt' Lê Viết Quốc gọi vốn 1,2 tỷ USD",
@@ -216,6 +238,30 @@
     ]
   },
   {
+    "id": "x-2128576391713300964",
+    "source": "x",
+    "title": "Render Attribution: truy từng pixel về dòng code đã vẽ nó để huấn luyện RL",
+    "summary": "Bài báo 'Who Drew That Pixel?' giải quyết vấn đề khi mô hình sinh code vẽ hình (SVG, TikZ, HTML): GRPO chấm một điểm chung cho cả đoạn code, nên mũi tên đúng và hộp sai bị thưởng phạt như nhau. Nhóm vẽ lại code với mỗi phần tử một màu riêng để biết pixel nào do dòng nào vẽ, ghép từng phần tử với phần tương ứng trong ảnh mẫu rồi chấm điểm riêng cho code của nó (RA-GRPO). Cùng reward và số bước, RA-GRPO thắng ở cả 5 benchmark, LPIPS tốt hơn 23% trên VFIG-Bench, chỉ tốn thêm tối đa 1,3% thời gian huấn luyện. Bộ công cụ who_draws(), fit(), findings() còn giúp Qwen3.8-27B sửa hình trong 4 lượt tốt hơn 16 lượt trước, ít hơn 84% token.",
+    "url": "https://x.com/HexuanMattWang/status/2128576391713300964",
+    "published": "2026-12-04T02:45:33+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
+    "id": "x-2128574509032804832",
+    "source": "x",
+    "title": "Vì sao inference LLM đang vượt khỏi PagedAttention",
+    "summary": "Một kỹ sư inference giải thích PagedAttention của vLLM mượn ý tưởng bộ nhớ ảo từ hệ điều hành: chia KV cache thành các block nhỏ cấp phát động, xóa bỏ phân mảnh do cấp phát liền khối. Nhưng cấp phát hiệu quả không có nghĩa là dùng ít bộ nhớ hay chạy nhanh hơn, vì lượng KV phải lưu và đọc vẫn vậy. Các nút cổ chai mới nằm ở băng thông bộ nhớ khi decode ngữ cảnh dài, kernel attention (FlashAttention), kích thước KV (GQA, MQA, MLA) và lập lịch (continuous batching, prefix caching, speculative decoding). Những kỹ thuật này hoạt động ở các tầng khác nhau chứ không thay thế nhau, nên tối ưu serving phải nhìn cả hệ thống để tìm đúng chỗ nghẽn.",
+    "url": "https://x.com/GonnabeNikhil/status/2128574509032804832",
+    "published": "2026-12-04T02:38:04+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
     "id": "x-2128573482417967556",
     "source": "x",
     "title": "Paper: agent AI lập hồ sơ cá nhân rẻ hơn thám tử 18 lần",
@@ -320,6 +366,18 @@
       "ai",
       "security",
       "dev"
+    ]
+  },
+  {
+    "id": "x-2128537219384389723",
+    "source": "x",
+    "title": "kaiLLM chạy Inkling 2 Mini trên RTX 3050 6 GB bằng cách chia expert GPU/CPU",
+    "summary": "Benjamin Marie cho thấy engine kaiLLM chạy được mô hình MoE Inkling 2 Mini trên card RTX 3050 6 GB, cắm PCIe x4 với RAM DDR4. Mẹo chính: các lớp 'looped' của mô hình chạy 3 lần mỗi token, nên expert của chúng được giữ trên GPU, còn expert khác tính trên CPU, giúp giảm truyền dữ liệu qua bus chậm mà decode vẫn chính xác với KV cache BF16. Với bản lượng tử Q2_K_XXS 6,5 GB, prefill đạt 408 tok/s cho prompt 8 nghìn token, decode 17,6 tok/s với văn xuôi và 19,6 với code, còn 8,2 tok/s khi ngữ cảnh 57 nghìn token. Ngay cả bản Q4_K_M 16 GB cũng chạy được ở 6,4 tok/s.",
+    "url": "https://x.com/bnjmn_marie/status/2128537219384389723",
+    "published": "2026-12-04T00:09:54+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
@@ -485,6 +543,18 @@
     "published": "2026-12-03T19:52:44+07:00",
     "tags": [
       "hardware",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128472111513784533",
+    "source": "x",
+    "title": "oMLX 0.8.5rc1: chạy mọi mô hình Transformers trên Mac, decode nhanh hơn tới 46%",
+    "summary": "Server suy luận oMLX cho Mac vừa thêm engine chạy bằng PyTorch MPS bên cạnh MLX, nên mọi kiến trúc mà Hugging Face Transformers hỗ trợ đều chạy ngay ngày đầu, dùng thẳng trọng số gốc mà không cần chờ ai port sang MLX hay chuyển đổi. Tác giả cho biết điều này khả thi nhờ các cải tiến tốc độ MPS trong PyTorch 2.15. Bản 0.8.5rc1 cũng tăng tốc decode trên M5 Ultra: Qwen3.6 35B-A3B với DFlash từ 282 lên 337 tok/s, DeepSeek V4.1 Flash khi viết lại file từ 191 lên 279 tok/s (+46%). Ngoài ra Inkling 2 có thể lưu KV cache 8 bit, bốn phiên khoảng 245 nghìn token chỉ tốn 41,4 GB thay vì 57,1 GB.",
+    "url": "https://x.com/jundotkim/status/2128472111513784533",
+    "published": "2026-12-03T19:51:11+07:00",
+    "tags": [
+      "ai",
       "opensource"
     ]
   },
