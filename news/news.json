@@ -1,5 +1,41 @@
 [
   {
+    "id": "vnexpress-5152494",
+    "source": "vnexpress",
+    "title": "'Không hợp thức hóa sai phạm' ở 12 dự án Mường Thanh",
+    "summary": "Tại họp báo trước kỳ họp HĐND TP Hà Nội chiều 4/12, Trưởng Ban Đô thị Trần Hợp Dũng khẳng định việc xử lý vi phạm ở 12 dự án liên quan Tập đoàn Mường Thanh phải bảo đảm quyền lợi người dân nhưng thượng tôn pháp luật, không hợp thức hóa sai phạm. Việc thực hiện dựa trên Nghị quyết 96 về cơ chế đặc thù xử lý vi phạm đất đai, trật tự xây dựng, và UBND thành phố đã ban hành kế hoạch triển khai. Phiên xử vụ án liên quan Công ty Bemes tại dự án CT6 Kiến Hưng được coi là tiền đề để tính bồi thường, hỗ trợ. Mỗi dự án sẽ có cách xử lý riêng: tòa nhà không bảo đảm phòng cháy chữa cháy bắt buộc phải di dời, còn nơi thiếu trường học, tiện ích công cộng cũng phải được khắc phục.",
+    "url": "https://vnexpress.net/khong-hop-thuc-hoa-sai-pham-o-12-du-an-muong-thanh-5152494.html",
+    "published": "2026-12-04T18:01:19+07:00",
+    "tags": [
+      "thời-sự"
+    ]
+  },
+  {
+    "id": "vnexpress-5152407",
+    "source": "vnexpress",
+    "title": "Jensen Huang coi hành vi 'chưng cất' AI là cạnh tranh",
+    "summary": "Tại phiên điều trần ở Thượng viện Mỹ ngày 3/12, CEO Nvidia Jensen Huang cho rằng hầu hết công ty làm mô hình AI đều \"chưng cất\" sản phẩm của đối thủ ở mức độ nào đó. Khi Thượng nghị sĩ Andy Kim dẫn trường hợp Claude bị khai thác qua hơn 160 triệu lượt trao đổi từ 24.000 tài khoản gian lận, ông Huang nói không nắm rõ và đề nghị hỏi Anthropic, đồng thời coi đây là việc nghiên cứu sản phẩm đối thủ nhưng có thể ngăn chặn được. Chưng cất (distillation) là kỹ thuật chuyển kiến thức từ một mô hình lớn (thầy) sang mô hình nhỏ hơn (trò) để đạt chất lượng gần tương đương với chi phí suy luận thấp hơn. Tranh cãi nằm ở chỗ dùng đầu ra của mô hình đối thủ để huấn luyện có phải là đánh cắp hay không.",
+    "url": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
+    "published": "2026-12-04T18:00:00+07:00",
+    "tags": [
+      "công-nghệ",
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2128792626782445697",
+    "source": "x",
+    "title": "Xbox dùng trình biên dịch shader ACO của Mesa: biên dịch nhanh gấp 4-5 lần",
+    "summary": "Microsoft đưa vào GDK tháng 10/2026 một trình biên dịch shader thử nghiệm cho Xbox Series X|S dựa trên ACO, compiler của dự án mã nguồn mở Mesa do kỹ sư Valve khởi xướng cho driver AMD trên Linux. Compiler này dịch shader, các chương trình nhỏ quyết định ánh sáng, bóng và texture, sang mã máy của GPU. Theo thông tin chia sẻ, thời gian biên dịch nhanh hơn 4-5 lần, hiệu năng shader tăng trung bình 8% và tới 20% trong một số thử nghiệm, nhưng không đồng nghĩa FPS tăng tương ứng. Cùng lúc, AMD FSR 4.1.2 và bản Lite cũng có cho dev Xbox. Đây là ví dụ hiếm hoi một compiler sinh ra từ cộng đồng Linux được đưa vào bộ công cụ console thương mại, dù từng studio phải tự tích hợp.",
+    "url": "https://x.com/We_are_XBOX/status/2128792626782445697",
+    "published": "2026-12-04T17:04:47+07:00",
+    "tags": [
+      "opensource",
+      "linux",
+      "3d"
+    ]
+  },
+  {
     "id": "vnexpress-5152440",
     "source": "vnexpress",
     "title": "Nepal chứng tử cho gần 4.000 người mất tích trong thảm họa lũ quét",
@@ -8,6 +44,18 @@
     "published": "2026-12-04T17:00:32+07:00",
     "tags": [
       "thế-giới"
+    ]
+  },
+  {
+    "id": "x-2128790949241176259",
+    "source": "x",
+    "title": "Tự viết engine inference LLM từ đầu: từ 150 lên 2.143 tok/s trên RTX 3060",
+    "summary": "Theo @wangyafang6, dev @GuyOnWifi tự viết một engine suy luận LLM từ đầu để hiểu tốc độ của vLLM và SGLang đến từ đâu, nâng tổng thông lượng trên RTX 3060 từ 150 lên 2.143 tok/s. Mức tăng lớn nhất không đến từ kernel nhanh hơn mà từ quản lý bộ nhớ: Paged KV Cache đẩy thông lượng từ 577 lên 1.315 tok/s. Continuous batching giảm thời gian ra token đầu nhưng có thể làm luồng sinh token kém đều. Prefix caching cắt TTFT trung vị từ 47 xuống 17,8 ms với các prompt chung tiền tố, rất hữu ích cho agent và hội thoại nhiều lượt. Bài học: khi GPU đã đủ nhanh, nút thắt tiếp theo chuyển sang bộ lập lịch phía CPU.",
+    "url": "https://x.com/wangyafang6/status/2128790949241176259",
+    "published": "2026-12-04T16:58:07+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
@@ -77,6 +125,18 @@
     ]
   },
   {
+    "id": "x-2128759174896955876",
+    "source": "x",
+    "title": "RAG: xử lý tài liệu mâu thuẫn ngay lúc nạp thay vì lúc truy vấn",
+    "summary": "@yeemio tóm tắt một benchmark trên arXiv (2611.41367) kiểm tra pipeline RAG khi kho vector chứa nhiều phiên bản mâu thuẫn của cùng tài liệu. Nếu không kiểm tra xung đột lúc nạp, đoạn văn lỗi thời lọt vào context ở 85% câu hỏi bị ảnh hưởng, kéo độ chính xác từ 62,5% xuống 51% và tỷ lệ từ chối trả lời tăng từ 32% lên 42,5%. Dùng LLM làm giám khảo lúc truy vấn tốn trung bình 9,7 lần gọi mỗi câu hỏi mà chỉ đạt precision 69,2% và recall 65,3% trên 2.902 cặp đoạn. Chuyển việc giải quyết xung đột sang lúc nạp, loại bỏ phát biểu đã bị thay thế, giảm context bị nhiễm xuống còn 18%. Bài học cho dev: đừng trông chờ reranker hay mô hình mạnh tự đoán đâu là bản mới nhất.",
+    "url": "https://x.com/yeemio/status/2128759174896955876",
+    "published": "2026-12-04T14:51:52+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
     "id": "vnexpress-5152350",
     "source": "vnexpress",
     "title": "Giá USD ngân hàng biến động mạnh",
@@ -134,6 +194,18 @@
     "tags": [
       "kinh-doanh",
       "cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2128739008419398065",
+    "source": "x",
+    "title": "Kimi K3.1 Pro chạy tới 90 tok/s trên 4 Mac Studio M5 Ultra nối RDMA",
+    "summary": "Theo @bebuu_ai, Kimi K3.1 Pro chạy được bằng trọng số gốc không lượng tử hóa trên bốn Mac Studio M5 Ultra 512 GB nối với nhau qua Thunderbolt 5 RDMA. Hệ thống dùng một server suy luận MLX tự viết kèm mô hình nháp DSpark cho speculative decoding, trong khi mlx-lm gốc chỉ đạt 2,9 tok/s trên cùng phần cứng. Kết quả: viết code 32-48 tok/s, toán 51-56 tok/s, sửa file nhiều đoạn chép lại 72-90 tok/s. Với context 119K token, prefill giảm từ khoảng 270 xuống 115 giây và decode vẫn giữ khoảng 30 tok/s; 8 người dùng đồng thời đạt tổng 76 tok/s. Điểm đáng học là RDMA giữa các máy cộng speculative decoding có thể biến cụm Mac thành nền tảng chạy mô hình lớn khả dụng.",
+    "url": "https://x.com/bebuu_ai/status/2128739008419398065",
+    "published": "2026-12-04T13:31:44+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
