@@ -1,5 +1,38 @@
 [
   {
+    "id": "x-2128736085123666120",
+    "source": "x",
+    "title": "GameDojo: benchmark agent thời gian thực qua 120 trận đánh boss",
+    "summary": "GameDojo là benchmark mới đo agent tương tác thời gian thực: model phải điều khiển bàn phím và chuột để đánh 120 boss nổi tiếng từ nhiều thể loại game, chia 3 mức khó, kèm khoảng 600 giờ dữ liệu gameplay. Kết quả cho thấy khoảng cách giữa giỏi suy luận và phản xạ: Claude Opus bị The Radiance (Hollow Knight) hạ sau 19 giây khi boss còn 97% máu, GPT thua Genichiro (Sekiro) sau 40 giây. Ngược lại, model GameDojo-4B nhỏ của nhóm, huấn luyện chuyên cho tác vụ này, gây sát thương cao hơn các model frontier trong các trận cùng seed. Bài học là độ trễ và vòng lặp quan sát-hành động liên tục vẫn là điểm yếu của LLM lớn, nơi model nhỏ chuyên biệt có lợi thế; paper, code, dataset và model đều được công bố.",
+    "url": "https://x.com/kuanzhang2004/status/2128736085123666120",
+    "published": "2026-12-04T13:20:07+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151886",
+    "source": "vnexpress",
+    "title": "Vì sao Hà Nội chưa thoát khỏi ô nhiễm không khí?",
+    "summary": "Sáng 1/12, chỉ số AQI tại công viên Nhân Chính lên 165, mức xấu, dù số liệu Cục Môi trường cho thấy 73,28% số ngày ở Hà Nội đạt mức tốt và trung bình, nhỉnh hơn cùng kỳ 2025. PM2.5 trung bình vẫn ở khoảng 41 µg/m3, cao hơn hẳn giới hạn quốc gia 25 µg/m3. Nguồn lớn nhất (27%) là bụi thứ cấp, sinh ra khi khí thải giao thông, công nghiệp, nông nghiệp phản ứng hóa học trong khí quyển, cộng với nghịch nhiệt và gió yếu mùa đông. Thành phố đã chuyển 44,3% xe buýt sang điện và CNG, thí điểm vùng phát thải thấp ở Hoàn Kiếm, nhưng xe máy xăng vẫn chiếm 94-97% trong vành đai 1. Chuyên gia nhấn mạnh ô nhiễm vượt địa giới nên cần phối hợp kiểm soát phát thải cả vùng.",
+    "url": "https://vnexpress.net/vi-sao-ha-noi-chua-thoat-khoi-o-nhiem-khong-khi-5151886.html",
+    "published": "2026-12-04T13:00:39+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5152107",
+    "source": "vnexpress",
+    "title": "Giá smartphone có thể tăng 30% năm 2027",
+    "summary": "IDC dự báo khủng hoảng chip nhớ sẽ kéo doanh số smartphone toàn cầu giảm 14% năm 2026 và thêm 12,6% năm 2027, xuống khoảng 953 triệu máy, lần đầu dưới một tỷ kể từ 2012. Nguyên nhân là các đơn hàng cho trung tâm dữ liệu AI đang chiếm khoảng một nửa công suất DRAM và NAND toàn cầu, đẩy giá linh kiện cho điện tử tiêu dùng tăng vọt. Giá bán trung bình smartphone có thể lên 682 USD, các hãng lớn tăng giá 10-30%; máy dưới 200 USD và điện thoại Android chịu thiệt nặng nhất, còn iPhone chỉ giảm nhẹ. PC cũng dự kiến xuống 227 triệu máy năm 2027, thấp nhất từ 2005, và nguồn cung bộ nhớ khó hạ nhiệt trước nửa cuối 2028.",
+    "url": "https://vnexpress.net/gia-smartphone-co-the-tang-30-nam-2027-5152107.html",
+    "published": "2026-12-04T12:00:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5152274",
     "source": "vnexpress",
     "title": "Jensen Huang: Tôi từ chức CEO Nvidia vì ngoại tình với cấp dưới",
@@ -193,6 +226,18 @@
     ]
   },
   {
+    "id": "x-2128613366604124272",
+    "source": "x",
+    "title": "FrontierCS 2: xoá phần đóng góp của paper, bắt agent viết lại tốt hơn tác giả",
+    "summary": "Nhóm BAIR (UC Berkeley) ra benchmark FrontierCS 2 gồm 48 tác vụ từ 48 bài báo khoa học máy tính thuộc 13 lĩnh vực như ML systems, HPC, cơ sở dữ liệu, mật mã, robot. Cách dựng rất gọn: lấy repo gốc của tác giả, xoá đúng đoạn code hiện thực đóng góp chính, giữ nguyên phần còn lại; code bị xoá trở thành đáp án ẩn. Agent có 5 giờ, được chấm điểm từng patch trên bộ workload phát triển, nhưng chỉ đậu nếu bản cuối thắng code tác giả trên mọi chỉ số và mọi workload ẩn. Claude Opus 5.5 trong Claude Code đậu 28/48, Gemini 4 Carbon và Argon 26, GPT-6 Astra 22; một phần ba số bài chưa model nào làm được. Điểm đáng chú ý cho dev: harness cũng là một phần năng lực, và chi phí mỗi lượt chênh tới 400 lần giữa các model.",
+    "url": "https://x.com/kaivornxbt/status/2128613366604124272",
+    "published": "2026-12-04T05:12:28+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
     "id": "x-2128613072969281543",
     "source": "x",
     "title": "Alpine Linux 3.25: lên kernel 7.3 LTS, PostgreSQL 19 mặc định",
@@ -271,6 +316,18 @@
     "tags": [
       "ai",
       "security"
+    ]
+  },
+  {
+    "id": "x-2128568480337383857",
+    "source": "x",
+    "title": "JAZ: biến LLM thành hàm invoke trong ngôn ngữ, bỏ hẳn harness",
+    "summary": "Nhóm JAZ đề xuất xem LLM như một primitive `invoke` gắn thẳng vào ngôn ngữ lập trình: nhận đối tượng Python và trả về đối tượng Python, thân hàm do model tự viết code mỗi lần gọi, nên không cần parse chuỗi. Vì đầu vào là đối tượng bất kỳ, tool chỉ là các hàm Python truyền vào; code sinh ra lại có thể gọi `invoke` đệ quy, nên subagent có sẵn, và gọi đệ quy đuôi kèm lịch sử chính là vòng lặp agent. Compaction và bộ nhớ cũng làm ngay trong vòng lặp: khi context gần đầy, agent tự giao việc cho subagent kèm bản tóm tắt và toàn bộ lịch sử dưới dạng biến. Trên benchmark StuLife, cách này vượt cửa sổ context hơn 50 lần mà vẫn nhớ chính xác chi tiết cũ, tốt hơn CodeAct+subagent và Letta/MemGPT.",
+    "url": "https://x.com/jaz_lang_ai/status/2128568480337383857",
+    "published": "2026-12-04T02:14:07+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
@@ -508,6 +565,18 @@
     "published": "2026-12-03T20:39:42+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2128481966773452987",
+    "source": "x",
+    "title": "MiniCPM5-15B-A2.5B: MoE mở cho agent chạy trên thiết bị",
+    "summary": "OpenBMB mở mã MiniCPM5-15B-A2.5B, mô hình MoE 15 tỷ tham số nhưng mỗi token chỉ kích hoạt 2,5 tỷ, nhắm tới agent chạy cục bộ trên điện thoại và máy yếu. Thiết kế thưa này giúp model đạt tới 52 token/giây trên iPhone 18 Pro Max và vẫn khoảng 30 token/giây khi chỉ dùng chừng 3 GB bộ nhớ. Theo nhóm phát triển, nó đứng đầu nhóm dưới 20B trên Artificial Analysis Intelligence Index v5.0.2 và đạt mức huy chương vàng IMO, CMO 2026. Model tương thích các harness như Codex, Claude Code, opencode, chạy được với vLLM, SGLang, llama.cpp, Ollama, hỗ trợ ngay từ đầu chip AMD, Arm, Intel, Qualcomm, Rockchip, nên dễ thử làm agent coding riêng tư không cần cloud.",
+    "url": "https://x.com/OpenBMB/status/2128481966773452987",
+    "published": "2026-12-03T20:30:20+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
