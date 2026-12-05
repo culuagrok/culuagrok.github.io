@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5152501",
+    "source": "vnexpress",
+    "title": "Thế khó khi thu BHXH bắt buộc với tài xế ôtô chạy dịch vụ",
+    "summary": "Hơn 324.000 tài xế ôtô chạy dịch vụ ở TP HCM thuộc diện đóng BHXH bắt buộc, nhưng sau hơn một năm triển khai, việc thu vẫn vướng nhiều rào cản. Theo Nghị định 158, xe kinh doanh phải thuộc một đơn vị có giấy phép vận tải, còn Luật BHXH 2024 coi mọi thỏa thuận có trả công và có quản lý là quan hệ lao động. Tuy vậy, các hợp tác xã như Xe Ngọc hay Gia An chỉ lo hồ sơ, phù hiệu, không trả lương nên khó đứng ra đóng; tài xế tự đóng thì mất gần 1,7 triệu đồng mỗi tháng (32% lương tối thiểu vùng I). Gia An có gần 300 tài xế nhưng mới vận động được khoảng 20 người, cho thấy chính sách cần cách làm phù hợp hơn với lao động tự do.",
+    "url": "https://vnexpress.net/the-kho-khi-thu-bhxh-bat-buoc-voi-tai-xe-oto-chay-dich-vu-5152501.html",
+    "published": "2026-12-06T06:00:00+07:00",
+    "tags": [
+      "xa-hoi"
+    ]
+  },
+  {
     "id": "x-2129342611609854458",
     "source": "x",
     "title": "Lỗi Xen XSA-543 cho phép thoát VM, chiếm dom0 trên Qubes OS",
@@ -20,6 +31,18 @@
     "published": "2026-12-06T05:00:00+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129326167068926106",
+    "source": "x",
+    "title": "Underkeel: engine GGUF 2 MB vượt llama.cpp trên Gemma-4-12B",
+    "summary": "Underkeel là engine suy luận mã nguồn mở dạng một file nhị phân khoảng 2 MB, chạy cùng file GGUF gốc trên Mac (Metal), Windows (CUDA) và Linux. Kết quả mới nhất trên laptop RTX 3080 Ti: Gemma-4-12B đạt 57,4 tok/s, so với 52,2 của llama.cpp và 49,7 của Ollama ở ngữ cảnh ngắn và trung bình, nhưng ở ngữ cảnh sâu nhất llama.cpp vẫn dẫn (53,9 so với 51,1). Trên M4 Max, nó giữ kỷ lục decode Qwen3-MoE 124,83 tok/s, còn gpt-oss chậm hơn llama.cpp khoảng 1%. Điều đáng học là cách đo: cùng máy, cùng file mô hình, đối đầu trực tiếp, công bố cả trận thua, và bản merge chỉ coi là xong khi cho output giống hệt từng byte trên các nền tảng khác.",
+    "url": "https://x.com/Cloudtheboi/status/2129326167068926106",
+    "published": "2026-12-06T04:24:53+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
@@ -134,6 +157,17 @@
     ]
   },
   {
+    "id": "vnexpress-5152838",
+    "source": "vnexpress",
+    "title": "Iran bắt xuồng không người lái 'Mỹ triển khai để cứu phi công F-16'",
+    "summary": "Hải quân IRGC ngày 5/12 tuyên bố đã cắt liên lạc vệ tinh và vô tuyến của xuồng không người lái Corsair mà Mỹ dùng để cứu phi công F-16 rơi gần Oman, rồi kéo nó vào vùng biển Iran và tịch thu. Phía Iran nói chiếc xuồng có giá hơn 1,5 triệu USD; CENTCOM chưa bình luận, trước đó chỉ xác nhận phi công đã được cứu an toàn hôm 4/12. Corsair do Saronic sản xuất, dài hơn 7 m, tầm hoạt động trên 1.800 km, tốc độ khoảng 65 km/h, tải 450 kg và có thể hoạt động theo bầy với rất ít can thiệp của con người. Vụ việc, nếu đúng, cho thấy phương tiện tự hành vẫn dễ tổn thương khi đường truyền dữ liệu bị gây nhiễu.",
+    "url": "https://vnexpress.net/iran-bat-xuong-khong-nguoi-lai-my-trien-khai-de-cuu-phi-cong-f-16-5152838.html",
+    "published": "2026-12-05T23:29:13+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151154",
     "source": "vnexpress",
     "title": "Nữ giáo sư Cambridge đặt nền móng công nghệ pin sạc siêu tốc",
@@ -143,6 +177,42 @@
     "tags": [
       "khoa-hoc",
       "energy"
+    ]
+  },
+  {
+    "id": "x-2129229313622839667",
+    "source": "x",
+    "title": "Chrome bỏ tin CA khóa P-256 từ 15/3/2027, GTS chuyển mặc định sang RSA",
+    "summary": "Chrome sẽ ngừng tin chuỗi chứng chỉ TLS có bất kỳ khóa CA nào dùng ECDSA P-256 từ ngày 15/3/2027, và Google Trust Services (GTS) phản ứng ngay ngày 3/12. GTS chuyển chuỗi ACME mặc định sang RSA (GTS Root R1), tạm dừng cấp ECDSA cho đến khi có intermediate P-384 trở lên, và sẽ thu hồi mọi intermediate P-256 trong 90 ngày. Điểm dễ nhầm là tiêu chí xét cả khóa của CA trong chuỗi, không phải khóa máy chủ của bạn, nên site dùng khóa riêng P-256 vẫn có thể bị ảnh hưởng qua intermediate. Bài học cho dev: kiểm tra toàn bộ chuỗi, đừng pin intermediate, và đảm bảo client, ACME hỗ trợ cả RSA lẫn P-384/P-521; GTS cũng đẩy nhanh Merkle Tree Certificates, có endpoint thử từ tháng 1/2027.",
+    "url": "https://x.com/wifeydoteth/status/2129229313622839667",
+    "published": "2026-12-05T22:00:02+07:00",
+    "tags": [
+      "security",
+      "dev"
+    ]
+  },
+  {
+    "id": "x-2129224263412625512",
+    "source": "x",
+    "title": "DC-Bench: bộ nhớ agent nhớ được nhưng chưa chắc hành động đúng",
+    "summary": "Bài báo DC-Bench (Cal Poly, UC Berkeley, Xero) kiểm tra bộ nhớ agent bằng 800 cặp lịch sử giống hệt nhau trừ một chi tiết trước đó làm đổi hành động kế tiếp; chỉ tính điểm khi agent đúng cả hai. Cách chấm này lộ ra lỗi ẩn: bộ nhớ chỉ giữ màn hình hiện tại cộng hành động cũ đúng 46,4% từng lịch sử nhưng chỉ 4,1% theo cặp, vì thường chọn cùng một hành động. Nhớ được cũng chưa đủ: dù reader model khôi phục được chi tiết, agent vẫn sai ít nhất một hành động trong hơn nửa số cặp. Giải pháp DC-Ledger giữ một bảng các trường quyết định, log ngắn và 8 bước gần nhất, đạt 37,5% với khoảng 5,7k token, gần mức 41,7% của full history 17,6k token, còn BM25 và Mem0 chỉ khoảng 7–8%.",
+    "url": "https://x.com/arkyyang/status/2129224263412625512",
+    "published": "2026-12-05T21:39:58+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
+    "id": "x-2129213679837024431",
+    "source": "x",
+    "title": "Freehand (Microsoft): harness chỉ có bash, thắng Codex, Claude Code",
+    "summary": "Nhóm nghiên cứu Microsoft công bố Freehand (arXiv 2612.02442), một harness cho agent chỉ gồm một công cụ bash, phần mô tả runtime khoảng 200 từ, bộ nhớ do mô hình tự quản và một “đồng hồ” chi phí. Khác với harness phổ biến vốn áp sẵn quy trình, bộ công cụ, timeout và cơ chế nén ngữ cảnh theo ngưỡng, Freehand để mô hình tự quyết mọi thứ. Trên 5 lĩnh vực và 3 họ mô hình, nó thắng harness chính chủ (Codex, Claude Code, Gemini CLI) ở cả 11 cấu hình, trung bình hơn 5,1 điểm với chi phí thấp hơn 49%, và các harness khác chạy lâu hơn 17–62%. Điểm đáng chú ý: với mô hình yếu hơn, harness chính chủ lại thắng, tức quy tắc cài sẵn là chỗ dựa cho mô hình nhỏ nhưng thành rào cản với mô hình mạnh.",
+    "url": "https://x.com/Joshua_WD/status/2129213679837024431",
+    "published": "2026-12-05T20:57:54+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
