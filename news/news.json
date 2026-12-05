@@ -1,5 +1,38 @@
 [
   {
+    "id": "vnexpress-5151552",
+    "source": "vnexpress",
+    "title": "Hành trình đến giải VinFuture 2026 của 'cha đẻ' ngành nghiên cứu hệ vi sinh vật",
+    "summary": "Tối 4/12 tại Hà Nội, GS Jeffrey I. Gordon (79 tuổi, Đại học Washington tại St. Louis) nhận giải đặc biệt lĩnh vực mới VinFuture 2026 trị giá 500.000 USD. Ông được xem là người mở đường cho ngành nghiên cứu hệ vi sinh vật đường ruột, bắt đầu từ việc nghiên cứu vi khuẩn Bacteroides thetaiotaomicron, loài giúp con người tiêu hóa chất xơ thực vật mà cơ thể không tự xử lý được. Phương pháp then chốt của ông là cấy quần thể vi khuẩn đã giải mã gene, hoặc toàn bộ hệ vi sinh từ người khỏe và người bệnh, vào chuột nuôi vô trùng rồi cho ăn theo chế độ của người để xem đặc điểm sinh học nào được truyền sang. Cách tiếp cận này biến hệ vi sinh thành đối tượng thí nghiệm có kiểm soát, mở đường cho nhiều hướng điều trị mới.",
+    "url": "https://vnexpress.net/hanh-trinh-den-giai-vinfuture-2026-cua-cha-de-nganh-nghien-cuu-he-vi-sinh-vat-5151552.html",
+    "published": "2026-12-05T10:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "vnexpress-5152628",
+    "source": "vnexpress",
+    "title": "Cháy xe trong đường hầm ở Trung Quốc, ít nhất 26 người chết",
+    "summary": "Khoảng 23h50 ngày 4/12, một xe sơmi rơmoóc bốc cháy trong đường hầm Cát Khanh trên cao tốc Thẩm Dương – Hải Khẩu, tỉnh Phúc Kiến (Trung Quốc). Chiếc xe chắn ngang lòng hầm khiến nhiều người và phương tiện phía sau không thể thoát ra. Theo CCTV, lực lượng cứu hộ tìm thấy 26 người mắc kẹt, ban đầu 22 người tử vong và 4 người được đưa đi viện; sau đó số người chết được nâng lên 26. Cơ quan ứng phó khẩn cấp cho biết đám cháy tạo ra lượng khói rất dày, nhiều đoạn cao tốc gần hầm bị phong tỏa sáng 5/12. Nguyên nhân vụ cháy đang được điều tra; đây là lời nhắc về rủi ro khói độc khi cháy xe trong hầm kín.",
+    "url": "https://vnexpress.net/chay-xe-trong-duong-ham-o-trung-quoc-it-nhat-22-nguoi-chet-5152628.html",
+    "published": "2026-12-05T09:55:12+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129042828642627957",
+    "source": "x",
+    "title": "Latent Merger: gộp latent tài liệu trong hypernetwork thay vì gộp LoRA",
+    "summary": "Yanlai Yang và cộng sự giới thiệu Latent Merger, nghiên cứu về việc nạp nhiều tài liệu vào một adapter LoRA duy nhất. Hypernetwork có thể biến một tài liệu thành LoRA mà không cần cập nhật gradient lúc suy luận; câu hỏi là nên gộp nhiều tài liệu ở đâu. Thay vì cộng trọng số LoRA, nhóm gộp ở bước trước đó: kết hợp latent của từng tài liệu bên trong hypernetwork rồi giải mã ra một LoRA có hạng cố định, nên hạng không tăng khi thêm tài liệu và mô hình trả lời mà không cần đưa đoạn nguồn vào prompt. Ngay cả lấy trung bình latent đã là baseline mạnh, bộ gộp học được còn tốt hơn, dù vẫn kém dùng đúng adapter đơn tài liệu và càng gộp nhiều càng khó giữ thông tin.",
+    "url": "https://x.com/YanlaiYang/status/2129042828642627957",
+    "published": "2026-12-05T09:39:00+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2129041270865564074",
     "source": "x",
     "title": "Quail: chạy LLM judge ngay trong SQL, rẻ hơn GPT-5 nano 4,7 lần",
@@ -10,6 +43,18 @@
       "ai",
       "dev",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129039489129652655",
+    "source": "x",
+    "title": "AI phá kỷ lục phân tích RSA-896, nhưng RSA-2048 và mật mã lưới vẫn an toàn",
+    "summary": "Tháng 9/2026, hai kỷ lục phân tích thừa số RSA bị phá: agent Devin giúp Eric Lu phân tích RSA-260 (862 bit) với khoảng 13,5 năm GPU, còn Steve Weis dùng Claude phân tích RSA-896 trong 10 ngày trên tới 2.048 H100. Cả hai vẫn dùng thuật toán sàng trường số tổng quát (GNFS); AI không đổi thuật toán mà chỉ giảm khoảng 10 lần chi phí bước sàng nhờ tối ưu kernel GPU. Theo ước tính, RSA-1024 giờ tốn khoảng 30 triệu USD mỗi khóa nên nên bỏ ngay, nhưng RSA-2048 khó hơn cỡ một tỷ lần. Kết quả lượng tử của Anthropic với bài toán lưới module chỉ cải thiện theo bậc vòng n, trong khi ML-KEM cố định n=256, chi phí vẫn trên 2^1000 phép toán. Bài học: AI hạ hằng số, chưa hạ số mũ.",
+    "url": "https://x.com/Fintech03/status/2129039489129652655",
+    "published": "2026-12-05T09:25:44+07:00",
+    "tags": [
+      "security",
+      "ai"
     ]
   },
   {
@@ -251,6 +296,18 @@
     ]
   },
   {
+    "id": "x-2128912538481877493",
+    "source": "x",
+    "title": "IBM Granite Docling V2: mô hình 500M và 2B chuyển ảnh trang thành markup có cấu trúc",
+    "summary": "IBM Research công bố Granite Docling V2 cùng báo cáo kỹ thuật, gồm hai mô hình thị giác–ngôn ngữ nhỏ 500M và 2B chuyển ảnh trang tài liệu thẳng thành DocLang, một dạng markup giữ loại phần tử, vị trí trên trang và thứ tự đọc thay vì chỉ trích văn bản phẳng. DocLang được thiết kế cho mô hình: tọa độ ánh xạ thành một token, bảng tốn ít token hơn HTML. Mô hình huấn luyện qua bốn giai đoạn từ captioning tới RL với phần thưởng kiểm chứng được; bản 2B được tỉa và chưng cất, bản 500M có router chỉ thêm token ảnh cho trang dày đặc. Theo báo cáo, bản 2B đạt 95,8 content NED, bản 500M đạt 94,0 với 18,5 trang/giây, hữu ích cho pipeline RAG và agent đọc tài liệu.",
+    "url": "https://x.com/paperswithcodee/status/2128912538481877493",
+    "published": "2026-12-05T01:01:17+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
     "id": "x-2128912217202442702",
     "source": "x",
     "title": "Thoát sandbox failfs của Linux 7.3 không cần quyền, chỉ bằng setns() trên pidfd",
@@ -272,6 +329,19 @@
     "tags": [
       "ai",
       "hardware"
+    ]
+  },
+  {
+    "id": "x-2128891790367588756",
+    "source": "x",
+    "title": "Anthropic mở mã honeytokens: chặn agent AI ngay khi nó đọc bí mật mồi ngoài sandbox",
+    "summary": "Đội Frontier Red Team của Anthropic công bố kỹ thuật dùng honeytokens để giữ agent AI trong phạm vi được giao, kèm bản cài đặt tham chiếu viết bằng Rust trên GitHub (anthropics/honeytokens). Cách làm: rải các chuỗi bí mật giả ngẫu nhiên ở những nơi agent không được phép đọc; tích hợp với Inference Hooks của Claude Enterprise, nếu một yêu cầu tới mô hình chứa honeytoken thì hook trả về deny và phản hồi bị hủy trước khi agent kịp hành động. Khác honeytoken truyền thống chỉ phát hiện khi kẻ tấn công dùng token, ở đây việc đọc thôi đã bị chặn. Theo bài đăng, trên bộ đánh giá Siren, cơ chế này sẽ chặn khoảng 93% vụ thoát sandbox (1.209/1.294) và không báo nhầm khi mô hình làm đúng phạm vi.",
+    "url": "https://x.com/SahilExec/status/2128891790367588756",
+    "published": "2026-12-04T23:38:50+07:00",
+    "tags": [
+      "security",
+      "ai",
+      "opensource"
     ]
   },
   {
