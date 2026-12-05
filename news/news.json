@@ -1,5 +1,39 @@
 [
   {
+    "id": "x-2129152298538746043",
+    "source": "x",
+    "title": "EKA-1 của Soket Labs: Mamba-2 + MLA, phiên 64K chỉ tốn 0,257 GiB",
+    "summary": "Soket Labs phát hành EKA-1 (Apache-2.0), dựa trên kiến trúc RASLNet 26,3B tham số với 3,6B hoạt động, sửa 52 lớp của Nemotron-3-Nano thành 23 lớp Mamba-2, 23 lớp Latent MoE nửa độ rộng và chỉ 6 lớp Multi-Latent Attention. Vì chỉ 6 lớp MLA cần KV cache (3,75 KiB/token) còn Mamba-2 giữ trạng thái cố định khoảng 23 MiB, một phiên 64K token BF16 chỉ tốn 0,257 GiB, nên một H100 80 GB có thể phục vụ khoảng 96 phiên cùng lúc. Với 100 yêu cầu đồng thời, vLLM đạt 3.087 tok/s và tokenizer 256K giảm 48,5% số token cho ngôn ngữ Ấn Độ. Hạn chế: mô hình mới chỉ SFT chưa RL, yếu ở IFEval, chậm hơn GPT-OSS-20B ở ngữ cảnh ngắn, cần bản vá vLLM chưa merge và giới hạn cứng 64K.",
+    "url": "https://x.com/ajeetkrup401/status/2129152298538746043",
+    "published": "2026-12-05T16:54:00+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152724",
+    "source": "vnexpress",
+    "title": "Hà Nội dự kiến xây cầu nối xã đảo Minh Châu với Phú Thọ",
+    "summary": "UBND TP Hà Nội đã trình HĐND dự án cầu Minh Châu 2, nối xã đảo Minh Châu với xã Vĩnh Phú của Phú Thọ, dùng ngân sách Hà Nội với tổng vốn sơ bộ hơn 300 tỷ đồng. Tuyến dài khoảng 690 m, cầu rộng 16,5 m với 4 làn xe, gồm cầu chính 318 m và cầu dẫn hai phía 280 m, dự kiến làm trong giai đoạn 2026–2027. Minh Châu là xã đảo duy nhất của Thủ đô, nằm trên bãi bồi sông Hồng gần nơi hợp lưu với sông Đà và sông Lô, có hơn 6.600 dân. Mùa lũ đường bộ bị ngập nên người dân phải đi thuyền, phà; cây cầu sẽ giúp đi lại quanh năm và mở đường cho nông nghiệp, du lịch sinh thái. Tờ trình sẽ được xem xét tại kỳ họp ngày 7–10/12.",
+    "url": "https://vnexpress.net/ha-noi-du-kien-xay-cau-noi-xa-dao-minh-chau-voi-phu-tho-5152724.html",
+    "published": "2026-12-05T16:06:48+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5152728",
+    "source": "vnexpress",
+    "title": "Iran nói tiêm kích F-16 Mỹ bị đồng đội bắn nhầm",
+    "summary": "Bộ tư lệnh Trung tâm Khatam al-Anbiya của Iran tuyên bố chiếc F-16 Mỹ rơi ở khu vực eo biển Hormuz ngày 4/12 đã trúng tên lửa do một chiếc F-16 Mỹ khác phóng, dựa trên dữ liệu từ hệ thống phòng không Iran. Phía Iran cho rằng nguyên nhân là sai sót nghiêm trọng trong tác chiến và nhận diện của CENTCOM; hải quân IRGC cũng nói đã bắt một xuồng không người lái của Mỹ trong eo biển. CENTCOM chưa bình luận, trước đó chỉ cho biết đã cứu được phi công phóng ghế gần bờ biển Oman và đang điều tra nguyên nhân. Tổng thống Trump nói ông không chắc máy bay bị bắn trúng hay gặp trục trặc kỹ thuật, khiến sự việc vẫn chưa rõ ràng.",
+    "url": "https://vnexpress.net/iran-noi-tiem-kich-f-16-my-bi-dong-doi-ban-nham-5152728.html",
+    "published": "2026-12-05T16:05:32+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5152408",
     "source": "vnexpress",
     "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
@@ -35,6 +69,17 @@
     ]
   },
   {
+    "id": "x-2129114743663186087",
+    "source": "x",
+    "title": "TRIP (Stanford): mô hình tự viết ghi chú mỗi 8 token, học hiệu quả gấp 2,36 lần",
+    "summary": "Paper TRIP của nhóm Hashimoto ở Stanford (arXiv, 3/12) thử cách vắt thêm kiến thức từ cùng một lượng văn bản. Mỗi tài liệu được chia thành các đoạn 8 token; trước mỗi đoạn, một mô hình thinker viết một ghi chú ngắn, rồi mô hình predictor dùng ghi chú đó để đoán đoạn tiếp theo. Phần thưởng RL chính là log-prob của đoạn thật, nên không cần bộ chấm hay verifier riêng. Trên 40 triệu token bài arXiv stat.ML, Qwen3-4B sau hai vòng đạt mức ngang continued pretraining được cho 2,36 lần dữ liệu, còn bản 8B đạt 3 lần chỉ sau một vòng. Cái giá là bước suy nghĩ vẫn phải chạy lúc inference nên mỗi token đắt hơn, và hiệu quả trên tác vụ downstream chưa được kiểm tra; cách này hợp với kho dữ liệu chuyên ngành nhỏ, khó mở rộng.",
+    "url": "https://x.com/MartinSzerment/status/2129114743663186087",
+    "published": "2026-12-05T14:24:46+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2129111758782812378",
     "source": "x",
     "title": "PoC giả cho CVE Telegram cài Epsilon Stealer qua gói PyPI nhái pyparsing",
@@ -56,6 +101,19 @@
     "published": "2026-12-05T14:10:10+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129105268688789862",
+    "source": "x",
+    "title": "Hermes merge 139 PR trong một ngày: MCP chờ kết nối lại, Chromium cài khi cần",
+    "summary": "Dự án agent Hermes merge 139 PR chỉ trong ngày 4/12, phần lớn là sửa lỗi độ ổn định đáng chú ý cho người làm agent. Lời gọi tool MCP trong lúc kết nối lại giờ chờ kết nối mới thay vì thất bại, có thêm bộ chọn /mcp tương tác và một công tắc bật/tắt MCP server từ plugin. Subagent tiếp tục chạy không còn treo hay mất kết quả sau khi chat bị nén ngữ cảnh, đĩa đầy thì lượt chat dừng với cảnh báo rõ ràng thay vì treo. Refresh token OAuth dùng một lần không còn bị đốt mất khi kho lưu không ghi được, và Chromium không còn đóng gói sẵn trong bản Windows/Linux mà chỉ tải khi dùng lần đầu, giúp bộ cài nhẹ hơn. Catalog cũng thêm MiniMax M4 và M3.1 Flash.",
+    "url": "https://x.com/iamlukethedev/status/2129105268688789862",
+    "published": "2026-12-05T13:47:07+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
     ]
   },
   {
