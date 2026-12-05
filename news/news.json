@@ -1,5 +1,30 @@
 [
   {
+    "id": "x-2129041270865564074",
+    "source": "x",
+    "title": "Quail: chạy LLM judge ngay trong SQL, rẻ hơn GPT-5 nano 4,7 lần",
+    "summary": "Shreya Shankar giới thiệu Quail, engine mã nguồn mở của Full Stack Data Lab (CMU) cho phép gọi mô hình AI như hàm SQL. Quail là extension của Apache DataFusion, thêm các hàm như AI.IF, AI.CLASSIFY, AI.SCORE, AI.EXTRACT, AI.MAP; ví dụ một câu SELECT lọc review có nói về đoạn kết rồi phân loại khen/chê bằng Qwen3 4B trên một H100. Điểm hay là engine tối ưu cả truy vấn: đọc mỗi dòng một lần cho nhiều hàm và chỉ phân loại những dòng đã qua bộ lọc. Theo tác giả, chạy 2 LLM judge trên 100.000 review chỉ tốn 0,37 USD, rẻ hơn GPT-5 nano 4,7 lần và có truy vấn nhanh hơn vLLM tới 14 lần. Bài học: phần lớn việc chấm điểm eval là phân loại, mô hình mở nhỏ đã đủ dùng.",
+    "url": "https://x.com/sh_reya/status/2129041270865564074",
+    "published": "2026-12-05T09:32:49+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152545",
+    "source": "vnexpress",
+    "title": "'Cơn địa chấn' đe dọa đánh sập lá chắn bảo mật Internet",
+    "summary": "Ngày 30/11, Anthropic công bố mô hình AI của họ tìm ra cách giải một bài toán liên quan đến hệ mã hóa tiên tiến, làm dấy lên lo ngại các hệ mật mã dựa trên lưới (lattice), vốn được kỳ vọng là nền tảng hậu lượng tử, có thể bị phá. Ngày 2/12, NSA phát cảnh báo khẩn, cho rằng các phát hiện từ công ty AI là mối đe dọa đáng kể và kêu gọi gấp rút chuyển sang mật mã hậu lượng tử; liên minh Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle cùng Anthropic lên tiếng ủng hộ. Giới an ninh mạng đang quá tải: CrowdStrike ghi nhận khoảng 17.000 lỗ hổng năm nay so với 4.000 năm ngoái, gần một nửa số được theo dõi tháng qua có AI hỗ trợ. Điều này cho thấy việc nâng cấp giao thức mã hóa không còn là chuyện xa vời.",
+    "url": "https://vnexpress.net/con-dia-chan-de-doa-danh-sap-la-chan-bao-mat-internet-5152545.html",
+    "published": "2026-12-05T09:00:00+07:00",
+    "tags": [
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5152597",
     "source": "vnexpress",
     "title": "Ông Putin không dự G20 tại Mỹ",
@@ -22,6 +47,17 @@
     ]
   },
   {
+    "id": "vnexpress-5152600",
+    "source": "vnexpress",
+    "title": "Nhà nứt toác, mái đổ sập sau vụ cháy nổ ở TP HCM",
+    "summary": "Khoảng 1h20 ngày 5/12, một căn nhà rộng chừng 60 m² kinh doanh cơm văn phòng trong hẻm đường Xô Viết Nghệ Tĩnh, gần vòng xoay Hàng Xanh (phường Thạnh Mỹ Tây, TP HCM), phát nổ nghi do rò rỉ khí gas rồi bốc cháy. Sức ép làm 6 người bị thương, trong đó 3 người nặng đang điều trị hồi sức tại Bệnh viện Gia Định, đồng thời làm hư hại 5 căn nhà xung quanh; rung chấn lan khoảng 50 m, làm vỡ kính, hỏng la phông. Phần sau căn nhà ba tầng đổ sập, vật liệu chất cao hơn 5 m, vùi lấp ba xe máy. Bảy xe chữa cháy cùng gần 50 chiến sĩ được điều đến, di chuyển 5 bình gas ra ngoài. Vụ việc là lời nhắc về an toàn khi dùng bình gas lớn trong nhà ở kết hợp kinh doanh.",
+    "url": "https://vnexpress.net/nha-nut-toac-mai-do-sap-sau-vu-chay-no-o-tp-hcm-5152600.html",
+    "published": "2026-12-05T08:01:08+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5152586",
     "source": "vnexpress",
     "title": "Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ",
@@ -41,6 +77,18 @@
     "published": "2026-12-05T07:27:05+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128991450822008841",
+    "source": "x",
+    "title": "Horizon3 dùng Mythos tìm lỗi RCE trong Rejetto HFS chỉ trong 72 giờ",
+    "summary": "Horizon3 cho biết CVE-2026-61500 trong Rejetto HTTP File Server là lỗ hổng đầu tiên tìm qua Project Glasswing (dùng mô hình Mythos của Anthropic) được CISA đưa vào danh mục KEV. Họ chọn mục tiêu bằng phân tích “placement-and-access”: dựa trên dữ liệu pentest để tìm phần mềm phổ biến, lộ ra mạng mà kẻ tấn công hay nhắm tới. Nhà nghiên cứu Zach Hanley cùng Mythos tìm ra chuỗi lỗi cho phép kẻ tấn công không cần đăng nhập giả mạo cookie phiên admin rồi thực thi mã từ xa. Việc ước tính mất 2–3 tháng nghiên cứu thủ công xong trong khoảng 72 giờ, tốn chừng 5.000 USD token. Bản vá có ở HFS 3.2.1 từ tháng 7, trước khi GreyNoise thấy khai thác thật vào tháng 10.",
+    "url": "https://x.com/Horizon3ai/status/2128991450822008841",
+    "published": "2026-12-05T06:14:51+07:00",
+    "tags": [
+      "security",
+      "ai"
     ]
   },
   {
@@ -224,6 +272,18 @@
     "tags": [
       "ai",
       "hardware"
+    ]
+  },
+  {
+    "id": "x-2128881892032446925",
+    "source": "x",
+    "title": "WDDQ: huấn luyện world model Minecraft chơi được trên một GPU dưới 50 giờ",
+    "summary": "Nhóm PLAN Lab (UIUC) giới thiệu WDDQ (World Diffusion Done Quick), một world model Minecraft chơi được, huấn luyện từ đầu chỉ từ video gameplay và hành động, không cần mô hình video tiền huấn luyện hay trạng thái game engine. Toàn bộ autoencoder và world model huấn luyện dưới 50 giờ trên một GPU GH200 nhờ ba thủ thuật: nén 4 khung hình thành một latent 12×20 (nén 384 lần); predictor nhân quả tính dự đoán một lần còn bộ diffuser nhỏ chạy qua các bước khử nhiễu; và tube masking bỏ một nửa token đầu vào khi huấn luyện. Kết quả FVD 63,4, tốt hơn MineWorld (104,9) và Oasis (365,1), Action F1 0,812. Paper, code và weights đều công khai, cho thấy nghiên cứu world model không còn là đặc quyền của lab lớn.",
+    "url": "https://x.com/Ismini_L/status/2128881892032446925",
+    "published": "2026-12-04T22:59:30+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
