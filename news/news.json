@@ -1,5 +1,65 @@
 [
   {
+    "id": "x-2129202609181409660",
+    "source": "x",
+    "title": "Dùng diffusion model để ước lượng drift của SDE, kèm cận sai số chứng minh được",
+    "summary": "Bài báo đăng trên TMLR (Error Bounds for a Denoiser-Based Drift Estimator) phân tích một hướng dùng diffusion model ngoài việc sinh dữ liệu: ước lượng drift của phương trình vi phân ngẫu nhiên (SDE) từ quỹ đạo quan sát rời rạc. Thay vì hồi quy drift trực tiếp, cách này huấn luyện một denoiser có điều kiện rồi suy ra drift từ nó. Kết quả chính là một cận sai số tường minh, tách thành bốn phần: sai số rời rạc hóa Euler–Maruyama, sai số của denoiser, sai số khởi tạo bằng nhiễu Gauss và sai số Monte Carlo. Phát hiện đáng chú ý là quan sát dày hơn không tự động cho ước lượng tốt hơn, vì nó có thể khuếch đại sai số của denoiser.",
+    "url": "https://x.com/OmarRivasplata/status/2129202609181409660",
+    "published": "2026-12-05T20:13:55+07:00",
+    "tags": [
+      "ai",
+      "research"
+    ]
+  },
+  {
+    "id": "x-2129199671327514670",
+    "source": "x",
+    "title": "IBM: agent bị crash nên lưu snapshot phiên 100 KB, không cần snapshot VM 1,6 GB",
+    "summary": "Nghiên cứu của IBM Research (arXiv 2612.00477) cố tình làm agent crash ở 25%, 50% và 75% tiến độ trên TauBench và AppWorld để so các cách khôi phục. Chạy lại từ đầu khi không có snapshot làm tỷ lệ đạt trên TauBench giảm còn 78%, tốn thêm 22-25% token (tới 46,6% khi crash muộn) và 32-38% lượt gọi LLM chỉ để làm lại. Mẹo then chốt là ghi lại kết quả tool trước khi trả về cho agent: snapshot phiên chỉ 58-105 KB, khôi phục dưới 2 ms và đạt mức không mất dữ liệu như snapshot VM 1,6 GB. Nhưng cả hai đều không xử lý được lúc một lệnh ghi ra ngoài đã thành công mà phản hồi chưa về; khe hở đó cần idempotency key và kiểm tra trước khi thử lại.",
+    "url": "https://x.com/yeemio/status/2129199671327514670",
+    "published": "2026-12-05T20:02:14+07:00",
+    "tags": [
+      "ai",
+      "agents",
+      "dev"
+    ]
+  },
+  {
+    "id": "x-2129192548262416649",
+    "source": "x",
+    "title": "Parrot OS 7.5: bản Hyprland chính thức, kernel 7.2.11, Zed thay VSCodium",
+    "summary": "Parrot OS 7.5, bản phân phối Debian dành cho kiểm thử xâm nhập và điều tra số, chạy Linux kernel 7.2.11 và lần đầu có bản Hyprland chính thức. Bản này dùng phiên Wayland tiling tên Cyberpunk với Hyprland 0.57.2, Waybar, Kitty, Fuzzel và Neovim. Cấu hình kho APT chuyển sang định dạng deb822 trong /etc/apt/sources.list.d/parrot.sources, còn cấu hình mirror cũ được giữ ở parrot.list.old. Zed 1.30.2 thay VSCodium làm trình soạn thảo mặc định. Bộ công cụ bảo mật được cập nhật (Metasploit 6.5.8, Burp Suite, Nuclei 3.11.1, Wireshark) và có thêm RustScan, Chainsaw, anew; hỗ trợ USB Wi-Fi cũng tốt hơn.",
+    "url": "https://x.com/linuxiac/status/2129192548262416649",
+    "published": "2026-12-05T19:33:56+07:00",
+    "tags": [
+      "linux",
+      "security",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152798",
+    "source": "vnexpress",
+    "title": "Chủ tịch Quốc hội sắp thăm Kazakhstan và Nga",
+    "summary": "Từ ngày 8 đến 13/12, Chủ tịch Quốc hội Trần Thanh Mẫn và phu nhân sẽ thăm chính thức Kazakhstan và Nga, đồng thời đồng chủ trì phiên họp lần thứ 5 của Ủy ban hợp tác liên nghị viện Việt Nam - Nga. Việt Nam và Kazakhstan là Đối tác Chiến lược từ tháng 5/2025; trong 10 tháng đầu năm 2026, thương mại hai nước đạt 614,8 triệu USD, tăng 41,2%. Kazakhstan là đối tác lớn thứ hai của Việt Nam trong Liên minh Kinh tế Á - Âu, sau Nga. Với Nga, đối tác chiến lược toàn diện từ 2012, thương mại 10 tháng đạt 4,46 tỷ USD, bằng 93,5% cả năm 2025.",
+    "url": "https://vnexpress.net/chu-tich-quoc-hoi-sap-tham-kazakhstan-va-nga-5152798.html",
+    "published": "2026-12-05T19:27:36+07:00",
+    "tags": [
+      "thoisu"
+    ]
+  },
+  {
+    "id": "vnexpress-5152797",
+    "source": "vnexpress",
+    "title": "Hải cẩu trôi dạt vào bờ biển Đăk Lăk",
+    "summary": "Khoảng 17h30 chiều 5/12, một người tắm biển ở phường Hòa Hiệp (Đăk Lăk) phát hiện xác một con hải cẩu màu đen dài hơn một mét, nặng khoảng 45 kg, trôi dạt vào bờ. Chính quyền phường cùng Đồn Biên phòng Hòa Hiệp Nam đã chôn xác con vật theo quy định. Biên phòng cho biết đây là lần đầu hải cẩu được ghi nhận ở vùng biển địa phương, và loài này không nằm trong danh mục nguy cấp của Việt Nam. Theo PGS.TS Nguyễn Tác An, nguyên viện trưởng Viện Hải dương học Nha Trang, hải cẩu sống ở Bắc bán cầu nhưng có thể bị thời tiết và sóng gió đẩy lệch hướng, nên việc chúng trôi vào biển Việt Nam không quá hiếm.",
+    "url": "https://vnexpress.net/hai-cau-troi-dat-vao-bo-bien-dak-lak-5152797.html",
+    "published": "2026-12-05T19:23:32+07:00",
+    "tags": [
+      "thoisu"
+    ]
+  },
+  {
     "id": "vnexpress-5152739",
     "source": "vnexpress",
     "title": "Xuất bản khoa học cần thấu hiểu 'mạch đập' thị trường",
@@ -8,6 +68,19 @@
     "published": "2026-12-05T19:00:00+07:00",
     "tags": [
       "khoahoc"
+    ]
+  },
+  {
+    "id": "x-2129183826341474515",
+    "source": "x",
+    "title": "Firecrawl: công cụ mở biến website thành Markdown và dữ liệu có cấu trúc cho LLM",
+    "summary": "Firecrawl (github.com/firecrawl/firecrawl) là công cụ mã nguồn mở giải quyết khâu khó nhất khi cho agent đọc web: biến trang HTML lộn xộn thành dữ liệu sạch mà LLM dùng được. Nó crawl cả website, chuyển từng trang thành Markdown gọn và trích xuất dữ liệu có cấu trúc theo yêu cầu. Nhờ vậy, đầu vào cho hệ thống RAG hay công cụ nghiên cứu tự động ít nhiễu hơn và tốn ít token hơn so với đưa HTML thô vào mô hình. Đây là lựa chọn đáng xem nếu bạn đang làm pipeline tìm kiếm, thu thập dữ liệu hoặc agent cần truy cập web.",
+    "url": "https://x.com/OTWAICOMMUNITY/status/2129183826341474515",
+    "published": "2026-12-05T18:59:17+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
     ]
   },
   {
