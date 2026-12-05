@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5152699",
+    "source": "vnexpress",
+    "title": "Đầu bếp gốc Á qua đời sau khi bị nhóm thiếu niên hành hung",
+    "summary": "Jie Cai Liang, đầu bếp nhập cư người Trung Quốc 42 tuổi, đã tử vong chiều 4/12 sau gần mười ngày hôn mê vì bị đánh trên tàu điện ngầm ở Brooklyn, New York, tối 25/11. Ba nghi phạm đều là trẻ vị thành niên, 12, 15 và 17 tuổi; hai em nam đuổi theo anh ra sân ga và tiếp tục đá, giẫm vào đầu khi anh đã bất tỉnh, gây vỡ xương sọ và xuất huyết não. Cả ba đã bị bắt, động cơ chưa rõ; nghi phạm 17 tuổi sẽ bị truy tố tội giết người cấp độ hai. Gia đình cho biết anh làm việc 11 tiếng mỗi ngày để nuôi vợ bệnh, đã quyết định hiến tạng, còn thị trưởng Zohran Mamdani gọi vụ tấn công là kinh hoàng và đê hèn.",
+    "url": "https://vnexpress.net/dau-bep-goc-a-qua-doi-sau-khi-bi-nhom-thieu-nien-hanh-hung-5152699.html",
+    "published": "2026-12-05T14:10:10+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5152698",
     "source": "vnexpress",
     "title": "Starlink giảm một nửa giá thiết bị tại Việt Nam",
@@ -43,6 +54,31 @@
     "tags": [
       "the-gioi",
       "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5152666",
+    "source": "vnexpress",
+    "title": "Campuchia tính chi 300 triệu USD mua vũ khí cho 'tình huống xấu nhất'",
+    "summary": "Ngày 4/12, Chủ tịch Thượng viện Campuchia Hun Sen cho biết ông đang thúc đẩy các đơn hàng khí tài trị giá khoảng 300 triệu USD, gồm vũ khí, xe tăng, UAV và đạn dược, để chuẩn bị cho kịch bản xấu nhất. Theo ông, Thủ tướng Hun Manet trực tiếp lo các thương vụ mua sắm khác, còn việc công khai là cần thiết vì phía bên kia cũng đang mua sắm và tự sản xuất UAV, dù ông không nêu tên quốc gia nào. Ông Hun Sen khẳng định Campuchia có thể huy động ngay 1 tỷ USD cho quốc phòng mà không phải vay hay rút dự trữ, và kêu gọi dân chúng không lo về tài chính quốc gia. Phát biểu này cho thấy căng thẳng khu vực vẫn đang đẩy chi tiêu quân sự của Phnom Penh lên cao.",
+    "url": "https://vnexpress.net/campuchia-tinh-chi-300-trieu-usd-mua-vu-khi-cho-tinh-huong-xau-nhat-5152666.html",
+    "published": "2026-12-05T11:39:39+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129069811904708813",
+    "source": "x",
+    "title": "OpenAI mcpfs: gắn MCP server thành filesystem Linux chỉ đọc",
+    "summary": "OpenAI đăng repo mcpfs, công cụ viết bằng Rust biến một hay nhiều MCP server thành một filesystem chỉ đọc, mount qua FUSE trên Linux hoặc cấp cho máy ảo khách qua virtio-fs (vhost-user). Resource và skill hiện ra dưới dạng file đọc được bằng cat, grep; mỗi tool là một script Bash, chạy với --help để xem schema hoặc truyền tham số dạng tên hay JSON để gọi thật. Ý tưởng là agent vốn giỏi dùng shell có thể khám phá và gọi MCP bằng lệnh Unix quen thuộc thay vì client riêng. Lưu ý: mount chỉ đọc nhưng tool vẫn thực thi hành động, hỗ trợ cả HTTP streamable lẫn stdio, token bearer nên đi qua https, và OpenAI ghi rõ đây là bản demo chưa dùng cho production.",
+    "url": "https://x.com/prathamesh2_/status/2129069811904708813",
+    "published": "2026-12-05T11:26:14+07:00",
+    "tags": [
+      "ai",
+      "linux",
+      "opensource",
+      "dev"
     ]
   },
   {
@@ -165,6 +201,19 @@
     ]
   },
   {
+    "id": "x-2129033589861822512",
+    "source": "x",
+    "title": "llama.cpp giảm tới 91% bộ nhớ cho speculative decoding nhiều luồng",
+    "summary": "Một tối ưu mới trong llama.cpp cắt mạnh phần bộ nhớ dùng để giữ trạng thái speculative decoding: với 32 chuỗi chạy đồng thời, mức dùng giảm từ 37,4 GiB xuống 5,5 GiB (khoảng 85%), tối đa tới 91%. Speculative decoding cho một mô hình nháp nhỏ đoán trước vài token, rồi mô hình lớn kiểm tra một lượt và nhận những token khớp, nhờ đó giảm số vòng sinh tuần tự. Vấn đề là mỗi chuỗi cần trạng thái riêng cho token đề xuất và dữ liệu kiểm tra, nên khi phục vụ nhiều agent trên một GPU, phần phụ này có thể chiếm hết VRAM dù trọng số vẫn vừa. Bản tối ưu không nén hay đổi mô hình, chỉ quản lý lại bộ nhớ đó, và bước kiểm tra theo lô còn nhanh hơn 34,5% trên RTX PRO 6000; tốc độ thực tế vẫn tùy tỉ lệ token được chấp nhận và mô hình nháp.",
+    "url": "https://x.com/Oluwaphilemon1/status/2129033589861822512",
+    "published": "2026-12-05T09:02:18+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
+    ]
+  },
+  {
     "id": "vnexpress-5152545",
     "source": "vnexpress",
     "title": "'Cơn địa chấn' đe dọa đánh sập lá chắn bảo mật Internet",
@@ -254,6 +303,19 @@
     "published": "2026-12-05T07:27:05+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2129003710517063989",
+    "source": "x",
+    "title": "SGLang 1.0: cam kết tương thích, router mới và tới 59% throughput",
+    "summary": "Dự án serving LLM SGLang phát hành bản ổn định v1.0.0, với 1.835 PR từ 418 người đóng góp. Điểm đáng chú ý nhất là bộ luật tương thích: cấu hình nào SGLang không thực hiện được thì phải báo lỗi chứ không âm thầm ghi đè, các flag, biến môi trường, route và API đã có tài liệu sẽ có cảnh báo deprecate trước khi bị gỡ, còn tính năng mới chỉ là experimental cho tới khi có test. Về kỹ thuật, sgl-router 0.1.0 thay sgl-model-gateway, có frontend server viết bằng Rust (thử nghiệm), plugin có thể thêm kernel và backend mà không phải vá mã nguồn, và memory pool hợp nhất cho mô hình lai. Throughput mỗi GPU tăng tới 59% với DeepSeek-V4.1-Flash trên GB300, thêm 12 mô hình và hỗ trợ chip Cambricon MLU.",
+    "url": "https://x.com/sgl_project/status/2129003710517063989",
+    "published": "2026-12-05T07:03:34+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
     ]
   },
   {
