@@ -1,5 +1,53 @@
 [
   {
+    "id": "vnexpress-5152408",
+    "source": "vnexpress",
+    "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
+    "summary": "Trong 11 tháng, xuất khẩu nông, lâm, thủy sản sang Trung Quốc đạt khoảng 17,7 tỷ USD, tăng 19,4% và chiếm hơn một phần tư tổng kim ngạch, vượt xa mức tăng sang Mỹ (2,9%) và Nhật (5,7%). Trong 10 tháng, gạo sang Trung Quốc tăng 79%, cà phê tăng 52,5%, thủy sản tăng 30,6%, trong khi các thị trường truyền thống như Philippines, Mỹ, Đức lại giảm. Lợi thế lớn là khoảng cách gần giúp giảm chi phí logistics và giữ hàng tươi, cộng với giá cạnh tranh: sầu riêng Việt rẻ hơn hàng Thái khoảng 14–15%, Trung Quốc mua gần 3,3 tỷ USD trong 9 tháng, chiếm hơn 95% xuất khẩu mặt hàng này. Điều đó giúp bù đắp sức mua yếu ở nơi khác, nhưng cũng cho thấy rủi ro phụ thuộc vào một thị trường.",
+    "url": "https://vnexpress.net/vi-sao-trung-quoc-tang-manh-nhap-nong-san-viet-5152408.html",
+    "published": "2026-12-05T15:34:11+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5152717",
+    "source": "vnexpress",
+    "title": "Cựu cố vấn an ninh quốc gia của ông Trump lĩnh án tù",
+    "summary": "Ngày 4/12, tòa án ở Greenbelt, Maryland tuyên phạt John Bolton, cố vấn an ninh quốc gia trong nhiệm kỳ đầu của ông Trump, 6 tháng tù vì xử lý sai tài liệu mật. Ông bị truy tố hồi tháng 10/2025 với 18 cáo buộc liên quan việc ghi chép thông tin quốc phòng tối mật dạng nhật ký và chia sẻ với vợ, con gái; tháng 6 ông đã nhận tội, đồng ý nộp phạt 2,25 triệu USD và bỏ lương hưu liên bang. Công tố đề nghị 5 năm tù, luật sư xin án treo, nhưng thẩm phán Theodore Chuang nói không thể có hai bộ luật cho quan chức và người thường. Ông Bolton xin lỗi trước tòa và phải trình diện nhà tù ngày 8/2/2027, còn ông Trump hoan nghênh bản án.",
+    "url": "https://vnexpress.net/cuu-co-van-an-ninh-quoc-gia-cua-ong-trump-linh-an-tu-5152717.html",
+    "published": "2026-12-05T15:21:56+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129124952330662077",
+    "source": "x",
+    "title": "EwokOS: một kỹ sư viết OS, driver GPU và KUDA nhanh hơn TensorRT Edge-LLM",
+    "summary": "Kỹ sư Misa Zhu mất 8 năm viết khoảng 600.000 dòng mã cho EwokOS, một microkernel OS theo giấy phép Apache-2.0, kèm driver mở cho GPU NVIDIA GA10B (Jetson Orin), Qualcomm Adreno 690 và Broadcom VideoCore VII. Lớp KUDA tương thích CUDA Driver API ở mức mã nguồn, và repo có cả trình biên dịch viết tay bằng C dịch từ NIR sang mã máy SASS sm_87, nên cùng mã LLM và file GGUF chạy được trên cả chip NVIDIA lẫn Qualcomm. Trên Jetson Orin Nano Super 8 GB với lượng tử 4-bit, KUDA giải mã Llama-3.2-1B và Qwen3-4B nhanh hơn llama.cpp CUDA 1,46–1,53 lần và hơn TensorRT Edge-LLM 0.12 từ 1,10–1,48 lần. Vì OS khởi động chỉ tốn khoảng 330 MB RAM thay vì khoảng 1,5 GB như Linux, máy còn đủ chỗ chạy Gemma4-E4B 4,6 GB; driver được tách ra user space nên sửa lỗi không làm sập kernel.",
+    "url": "https://x.com/superalesha/status/2129124952330662077",
+    "published": "2026-12-05T15:05:20+07:00",
+    "tags": [
+      "opensource",
+      "hardware",
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2129111758782812378",
+    "source": "x",
+    "title": "PoC giả cho CVE Telegram cài Epsilon Stealer qua gói PyPI nhái pyparsing",
+    "summary": "SafeDep phân tích một repo GitHub tự nhận là PoC cho lỗi RCE trong Telegram Desktop (CVE-2026-148392), nhưng CVE này không tồn tại. Mã độc không nằm trong exploit mà ở requirements.txt: gói pyparserdecode==3.3.4 trên PyPI tự cài dưới tên pyparsing, nên mỗi khi Python import pyparsing, nó đọc một lệnh PowerShell giấu trong file JPEG rồi tải về Epsilon Stealer để lấy mật khẩu, cookie trình duyệt, ví crypto và phiên Discord, Telegram trên Windows. PyPI đã cách ly gói, nhưng vài giờ sau kẻ tấn công đưa lại đúng mã đó dưới tên py-parsedecode. Cùng nhóm này đã đăng ít nhất 25 gói độc trên npm và PyPI từ tháng 5. Bài học: đừng chạy PoC lạ trên máy thật, và hãy kiểm tra cả dependency chứ không chỉ mã exploit.",
+    "url": "https://x.com/safedepio/status/2129111758782812378",
+    "published": "2026-12-05T14:12:54+07:00",
+    "tags": [
+      "security",
+      "opensource",
+      "dev"
+    ]
+  },
+  {
     "id": "vnexpress-5152699",
     "source": "vnexpress",
     "title": "Đầu bếp gốc Á qua đời sau khi bị nhóm thiếu niên hành hung",
@@ -82,6 +130,19 @@
     ]
   },
   {
+    "id": "x-2129068487436013662",
+    "source": "x",
+    "title": "MiniMax M4 trên KernelBench-Mega: tự viết megakernel CUDA nhanh 17,7 lần",
+    "summary": "KernelBench-Mega yêu cầu mô hình thay toàn bộ một bước decode 4 lớp của Kimi-Linear (ba lớp linear-attention MoE và một lớp multi-head latent attention) bằng một megakernel GPU duy nhất. MiniMax M4 tạo được một kernel CUDA persistent chỉ cần một lần launch mỗi bước, nhanh 17,7 lần so với bản PyTorch đã tối ưu. Điểm đáng học là quy trình: mô hình đo băng thông thực tế với các kiểu truy cập trọng số int4 trước khi viết kernel, và tự rollback khi tối ưu làm chậm đi, ví dụ thay broadcast bằng warp shuffle tốn ngang lệnh MUFU nên chuyển phép exp vào bước tính score. Bản này qua cả 12 kiểm tra một bước, nhưng audit sau đó phát hiện lỗi cắt cache khi decode nhiều bước, và nó vẫn chậm hơn Gemini 4 Neon và Claude Opus 5.5.",
+    "url": "https://x.com/elliotarledge/status/2129068487436013662",
+    "published": "2026-12-05T11:20:58+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "hardware"
+    ]
+  },
+  {
     "id": "vnexpress-5152366",
     "source": "vnexpress",
     "title": "Áo giáp sắt 2.200 năm trong khu lăng mộ Tần Thủy Hoàng",
@@ -101,6 +162,18 @@
     "published": "2026-12-05T10:21:40+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129048127982170467",
+    "source": "x",
+    "title": "CHALICE: lượng tử 4-bit theo từng khối 16 trọng số bỏ sót lỗi chung",
+    "summary": "Bài phân tích paper CHALICE (arXiv 2612.04850) về lượng tử NVFP4 và MXFP4, nơi mỗi khối 16 hoặc 32 trọng số có một scale riêng. Ý chính: mục tiêu thật là sai số đầu ra của cả lớp ‖ŴX − Y‖², trong đó ma trận Gram tạo từ dữ liệu hiệu chỉnh khiến sai số giữa các khối cộng dồn hoặc triệt tiêu nhau, còn tối ưu từng khối riêng chỉ nhìn đường chéo. Trên Qwen3.5-35B-A3B, cách tối ưu từng khối có loss lớp gấp 1,71–11,92 lần lời giải chung. CHALICE tính hệ số α tối ưu bằng công thức đóng, chấm chính xác mọi thay đổi scale/mã rồi quét 3 lượt; perplexity của Qwen3.5-9B giảm từ 9,283 xuống 8,805 trong thí nghiệm ablation. Tuy vậy, trên benchmark nó chỉ thắng 4/10 cấu hình, chậm hơn GPTQ 3–5 lần, và thua trên mô hình MoE.",
+    "url": "https://x.com/Propriocetive/status/2129048127982170467",
+    "published": "2026-12-05T10:00:04+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
