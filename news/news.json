@@ -1,5 +1,41 @@
 [
   {
+    "id": "vnexpress-5152739",
+    "source": "vnexpress",
+    "title": "Xuất bản khoa học cần thấu hiểu 'mạch đập' thị trường",
+    "summary": "Tại Hội nghị Cộng tác viên khu vực phía Nam ngày 5/12 ở Học viện Công nghệ Bưu chính Viễn thông TP HCM, Thứ trưởng Khoa học và Công nghệ Trần Trung Tính cho rằng xuất bản khoa học phải chuyển từ in những gì sẵn có sang đáp ứng đúng nhu cầu bạn đọc. Theo ông, trong thời đại số, người đọc chủ động tìm nội dung thiết thực, cập nhật và hợp với nghề nghiệp, việc học của mình. Nhà xuất bản Khoa học - Công nghệ - Truyền thông được yêu cầu bớt chạy theo số đầu sách, tập trung vào giá trị học thuật, khả năng ứng dụng và độ lan tỏa. Đề tài cần bám sát các vấn đề thực tiễn, nhất là ở các lĩnh vực công nghệ chiến lược.",
+    "url": "https://vnexpress.net/xuat-ban-khoa-hoc-can-thau-hieu-mach-dap-thi-truong-5152739.html",
+    "published": "2026-12-05T19:00:00+07:00",
+    "tags": [
+      "khoahoc"
+    ]
+  },
+  {
+    "id": "x-2129182473108234551",
+    "source": "x",
+    "title": "Recurloop Transformer: dùng lại trọng số theo cả chiều sâu lẫn theo token",
+    "summary": "Bài báo Recurloop Transformer (arXiv 2612.03907) kết hợp hai cách tái sử dụng trọng số: lặp lại các lớp nhiều lần cho cùng một token (looped model) và truyền hidden state ngang qua các token. Gộp hai thứ vào một luồng thường cho kết quả tệ hơn mô hình lặp thường, vì phần lịch sử mang theo làm nhòe danh tính của token hiện tại. Nhóm tác giả tách thành hai luồng bất đối xứng: một luồng giữ nguyên cho token hiện tại, luồng kia lo trí nhớ giữa các token, kèm phản hồi có cổng được chuẩn hóa RMS và lịch chạy nhiều lượt định kỳ. Kết quả là hiệu quả FLOP cao hơn tới 2,39 lần, nhanh hơn 1,85 lần trên H100, và bản 1,3B vượt Qwen3.5-2B-Base về toán và code. Trọng số, dữ liệu và mã đều được mở.",
+    "url": "https://x.com/gurtej__gill_/status/2129182473108234551",
+    "published": "2026-12-05T18:53:54+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129174637577912472",
+    "source": "x",
+    "title": "txtai: một stack mã nguồn mở gộp vector, graph và SQL cho RAG và agent",
+    "summary": "txtai là framework mã nguồn mở cho tìm kiếm ngữ nghĩa, RAG và agent, xoay quanh một cơ sở dữ liệu embeddings. Điểm đáng chú ý là nó kết hợp chỉ mục vector dày và thưa với mạng đồ thị và cơ sở dữ liệu quan hệ, nên việc truy xuất không chỉ dừng ở tìm láng giềng gần nhất. Bạn có thể vừa tìm theo nghĩa, vừa truy vấn dữ liệu có cấu trúc bằng SQL, vừa đi theo các quan hệ trong đồ thị, rồi dùng cùng lớp tri thức đó bên trong agent. Lớp agent dựa trên smolagents, hỗ trợ model qua Hugging Face, llama.cpp, LiteLLM và các API lớn, đọc được agents.md và skill.md, có API web và MCP và chạy được cục bộ với mô hình mở.",
+    "url": "https://x.com/Sumanth_077/status/2129174637577912472",
+    "published": "2026-12-05T18:22:46+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
+    ]
+  },
+  {
     "id": "x-2129174608310161777",
     "source": "x",
     "title": "Vì sao suy luận LLM là hai khối việc tranh nhau một GPU: prefill và decode",
@@ -24,6 +60,17 @@
     ]
   },
   {
+    "id": "vnexpress-5152685",
+    "source": "vnexpress",
+    "title": "Tìm ý tưởng ứng dụng 5G từ sinh viên cả nước",
+    "summary": "Sáng 5/12, Cục Tần số vô tuyến điện và Hội Vô tuyến - Điện tử Việt Nam phát động cuộc thi WIC 2026 với thông điệp \"Đánh thức tiềm năng 5G\", dành cho sinh viên đại học, cao đẳng cả nước. Các đội được khuyến khích đưa 5G vào các bài toán sản xuất công nghiệp, giao thông và cảnh báo sớm thiên tai; hơn 40 đội đã đăng ký từ khi cổng mở ngày 1/12. Bộ trưởng Vũ Hải Quân kêu gọi doanh nghiệp viễn thông hỗ trợ để các ý tưởng sớm được thử nghiệm. Cục trưởng Lê Văn Tuấn cho biết tốc độ tải xuống di động của Việt Nam đã tăng từ khoảng 50 Mbps lúc mới thương mại hóa 5G lên hơn 230 Mbps vào tháng 9.",
+    "url": "https://vnexpress.net/tim-y-tuong-ung-dung-5g-tu-sinh-vien-ca-nuoc-5152685.html",
+    "published": "2026-12-05T17:37:45+07:00",
+    "tags": [
+      "congnghe"
+    ]
+  },
+  {
     "id": "vnexpress-5152768",
     "source": "vnexpress",
     "title": "Elon Musk: Phiên điều trần Jensen Huang là trò giả dối",
@@ -32,6 +79,18 @@
     "published": "2026-12-05T17:26:06+07:00",
     "tags": [
       "congnghe"
+    ]
+  },
+  {
+    "id": "x-2129154365151666202",
+    "source": "x",
+    "title": "Vì sao kết nối tắt của ResNet khiến học sâu thực sự 'sâu' được",
+    "summary": "Bài viết kèm video 17 phút giải thích ResNet, bài báo được trích dẫn nhiều nhất thế kỷ 21, chỉ với một thay đổi: cộng đầu vào của khối vào đầu ra của nó. Trước đó, mạng càng sâu càng tệ ngay trên dữ liệu huấn luyện; đây không phải overfitting mà là suy thoái, ví dụ mạng 74 lớp thua mạng 8 lớp. Lý do là lan truyền ngược nhân một hệ số ở mỗi lớp: 0,94 qua 150 lớp thì gradient gần như biến mất, 1,025 thì bùng nổ. Kết nối tắt cho gradient một đường đi thẳng qua phép đồng nhất, nên tỷ lệ gradient giữa lớp đầu và lớp cuối giảm từ khoảng 7.000 lần xuống dưới 10 lần. Chính dòng residual này nay chạy trong mọi transformer và LLM.",
+    "url": "https://x.com/0xEronn/status/2129154365151666202",
+    "published": "2026-12-05T17:02:13+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
