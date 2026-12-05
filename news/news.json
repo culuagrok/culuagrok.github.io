@@ -34,6 +34,28 @@
     ]
   },
   {
+    "id": "vnexpress-5152714",
+    "source": "vnexpress",
+    "title": "Xây mới công trình tưởng niệm lớn phải báo cáo Bộ Chính trị, Ban Bí thư",
+    "summary": "Chỉ thị 19 ngày 2/12 của Bộ Chính trị yêu cầu các công trình kỷ niệm, tưởng niệm xây mới có quy mô lớn, ý nghĩa quốc gia phải xin chủ trương của Bộ Chính trị, Ban Bí thư. Hướng ưu tiên là bảo tồn, tu bổ các công trình hiện có thay vì xây mới. Mọi dự án phải nêu rõ mục tiêu, quy mô, nguồn vốn, chi phí vận hành và phương án khai thác sau đầu tư để tránh phô trương, lãng phí. Chỉ thị cũng phân định quy mô lễ kỷ niệm: cấp quốc gia dành cho ngày lễ lớn, dấu mốc lịch sử đặc biệt và các mốc gắn với Chủ tịch Hồ Chí Minh; cấp bộ, ngành, tỉnh dành cho các sự kiện hẹp hơn.",
+    "url": "https://vnexpress.net/xay-moi-cong-trinh-tuong-niem-lon-phai-bao-cao-bo-chinh-tri-ban-bi-thu-5152714.html",
+    "published": "2026-12-05T15:52:19+07:00",
+    "tags": [
+      "thoisu"
+    ]
+  },
+  {
+    "id": "vnexpress-5152733",
+    "source": "vnexpress",
+    "title": "Nhiều nơi ở Miền Bắc trên 30 độ C giữa mùa đông",
+    "summary": "Đầu giờ chiều 5/12, nhiều trạm ở miền Bắc đo được trên 30 độ C dù đang giữa mùa đông; cao nhất là Yên Châu (Sơn La) 31,6 độ, Hòa Bình 31,1 độ, còn Hà Đông (Hà Nội) 30,1 độ. Nguyên nhân là không khí lạnh suy yếu, trời ít mây và nắng mạnh nên ban ngày nóng lên. Ngay cả vùng núi cao như Sa Pa cũng lên 20,1 độ, Tam Đảo 21,1 độ C. Cơ quan khí tượng dự báo kiểu thời tiết ấm kéo dài đến 8/12, nhiệt độ cao nhất phổ biến 29-32 độ C, và cả tháng 12 có thể cao hơn trung bình nhiều năm 2-3 độ C. Đêm và sáng sớm vẫn se lạnh nên chênh lệch nhiệt ngày đêm khá lớn, cần chú ý sức khỏe.",
+    "url": "https://vnexpress.net/nhieu-noi-o-mien-bac-tren-30-do-c-giua-mua-dong-5152733.html",
+    "published": "2026-12-05T15:52:05+07:00",
+    "tags": [
+      "thoitiet"
+    ]
+  },
+  {
     "id": "vnexpress-5152408",
     "source": "vnexpress",
     "title": "Vì sao Trung Quốc tăng mạnh nhập nông sản Việt?",
@@ -104,6 +126,19 @@
     ]
   },
   {
+    "id": "x-2129108022421344568",
+    "source": "x",
+    "title": "SGLang: đổi một tham số 0,9 → 0,4, Qwen4-35B-A3B tăng 42,5% throughput",
+    "summary": "Với Qwen4-35B-A3B (mô hình lai có lớp Mamba/GDN), SGLang đã cấp quá nhiều bộ nhớ GPU cho trạng thái Mamba, làm phần còn lại cho KV cache bị thiếu. Giảm tỷ lệ cấp phát từ 0,9 xuống 0,4 (PR #55441) khiến bộ nhớ trạng thái Mamba trên B300 giảm từ 86,18 GB xuống 51,74 GB. Nhờ vậy KV cache tăng 35,7%, tỷ lệ trúng prefix cache lên từ 82,9% thành 92,2%, throughput tổng tăng 42,5%. Một sửa lỗi khác cho Qwen-VL rất đáng chú ý: tiền xử lý ảnh trên GPU cho ra giá trị khác Hugging Face ở 20-26% số pixel. Kernel mới cho kết quả trùng khớp và giảm VRAM xử lý ảnh 4K từ 215 MiB xuống 25 MiB, có thể giải thích vì sao cùng mô hình đạt điểm khác nhau trên các engine.",
+    "url": "https://x.com/bebuu_ai/status/2129108022421344568",
+    "published": "2026-12-05T13:58:04+07:00",
+    "tags": [
+      "ai",
+      "inference",
+      "opensource"
+    ]
+  },
+  {
     "id": "x-2129105268688789862",
     "source": "x",
     "title": "Hermes merge 139 PR trong một ngày: MCP chờ kết nối lại, Chromium cài khi cần",
@@ -114,6 +149,32 @@
       "ai",
       "opensource",
       "dev"
+    ]
+  },
+  {
+    "id": "x-2129104649370124541",
+    "source": "x",
+    "title": "Lemma: chứng minh kernel CUDA do LLM viết là đúng trước khi chạy",
+    "summary": "Lemma giải bài toán niềm tin với mã GPU do LLM sinh ra: bạn viết code kiểu PyTorch, LLM viết bản CUDA nhanh, rồi Lemma dịch cả hai về cùng một ngôn ngữ phương trình nhỏ. Một bộ kiểm chứng viết bằng Bend chứng minh hai bên tính cùng một hàm với các shape đã biên dịch; không có chứng minh thì kernel không được cài. Trong benchmark huấn luyện giả lập trên một RTX 5090, mỗi bước mất 0,060 ms, so với 0,130 ms của jax.jit và 0,188 ms của torch.compile. Hạn chế là chứng minh dùng số thực nên sai số dấu phẩy động nằm ngoài phạm vi, và Clang, NVRTC, driver vẫn phải được tin tưởng. Đây mới là bản thử nghiệm, chưa hỗ trợ nhiều GPU.",
+    "url": "https://x.com/_gaurav_pathak_/status/2129104649370124541",
+    "published": "2026-12-05T13:44:39+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "gpu"
+    ]
+  },
+  {
+    "id": "x-2129098143786566042",
+    "source": "x",
+    "title": "Magnitude: chạy mô hình MoE lớn bằng cách chia lớp qua VRAM, RAM và SSD",
+    "summary": "Magnitude là engine suy luận mã nguồn mở (magnitudedev/magnitude) cho phép chạy mô hình lớn hơn VRAM trên máy cá nhân, vừa vượt 9.700 sao GitHub. Cách làm là chia mô hình MoE thành ba tầng: VRAM giữ các lớp dùng chung và các expert hay được gọi, RAM giữ expert ấm, SSD NVMe giữ phần còn lại. Engine đoán trước expert sắp được chọn và nạp sẵn từ SSD bằng đọc trực tiếp không qua cache, thay vì dựa vào swap của hệ điều hành. Nhà phát triển tự công bố tốc độ decode khoảng 2,19 lần so với Ollama trên Mac và 2,17 lần trên NVIDIA, chưa được kiểm chứng độc lập. Hỗ trợ CUDA, Vulkan, Metal và chạy chỉ bằng CPU.",
+    "url": "https://x.com/WuBistro2/status/2129098143786566042",
+    "published": "2026-12-05T13:18:48+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "hardware"
     ]
   },
   {
@@ -136,6 +197,18 @@
     "published": "2026-12-05T12:12:16+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129079869665677451",
+    "source": "x",
+    "title": "XPool (Tencent): biến HBM của GPU thành dung lượng KV cache thật, không trùng lặp",
+    "summary": "Nhóm Tencent công bố XPool (arXiv 2612.05921), một kho KV cache nhiều tầng cho phục vụ LLM ngữ cảnh dài. Cách offload truyền thống coi HBM của GPU chỉ là cache: mỗi mục KV trên GPU đều có bản sao trong RAM máy chủ, nên dung lượng thực chỉ bằng RAM. XPool cho mỗi mục KV chỉ nằm ở một tầng, nên dung lượng thành C + G và tăng tuyến tính theo HBM. Mục nóng được giữ trên GPU, việc chuyển dữ liệu được nhúng trong CUDA Graph để khỏi đồng bộ CPU, còn bộ quản lý PCIe chia nhỏ và ưu tiên các lượt ghi khẩn. Trên máy 8 GPU với HY4 và DeepSeek-V3.2, batch decode lớn hơn tới 3,44 lần và throughput cao hơn 62,6% so với chỉ dùng GPU.",
+    "url": "https://x.com/crazyMLguy/status/2129079869665677451",
+    "published": "2026-12-05T12:06:11+07:00",
+    "tags": [
+      "ai",
+      "inference"
     ]
   },
   {
