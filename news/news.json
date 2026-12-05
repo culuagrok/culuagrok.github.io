@@ -1,5 +1,40 @@
 [
   {
+    "id": "x-2129174608310161777",
+    "source": "x",
+    "title": "Vì sao suy luận LLM là hai khối việc tranh nhau một GPU: prefill và decode",
+    "summary": "Bài giải thích gọn cách các engine phục vụ LLM hiện đại hoạt động. Prefill xử lý cả prompt song song nên bị giới hạn bởi sức tính toán, còn decode sinh từng token và phải nạp lại trọng số cùng KV cache mỗi bước nên bị giới hạn bởi băng thông bộ nhớ. Xếp lịch hai việc này ngây thơ thì một prompt dài có thể làm khựng việc sinh token của mọi người dùng khác. Các cách xử lý gồm chia prefill thành từng khúc xen kẽ với decode, tách hai pha ra hai nhóm GPU rồi chuyển KV cache, PagedAttention lưu KV theo khối như trang bộ nhớ, và continuous batching cho request vào ra batch ở mỗi vòng. Các chỉ số cần theo dõi là TTFT, độ trễ giữa các token, throughput và goodput.",
+    "url": "https://x.com/ratishtwts/status/2129174608310161777",
+    "published": "2026-12-05T18:22:39+07:00",
+    "tags": [
+      "ai",
+      "inference",
+      "dev"
+    ]
+  },
+  {
+    "id": "vnexpress-5152682",
+    "source": "vnexpress",
+    "title": "Hài cốt 6 thổ dân trong 'sở thú người' được hồi hương sau 134 năm",
+    "summary": "Ngày 3/12, tại Bảo tàng Nhân loại ở Paris, Tổng thống Pháp Emmanuel Macron chủ trì lễ trao trả hài cốt của 6 thổ dân thuộc bộ tộc Kali'na và Arawak vùng Amazon. Năm 1892, 33 người của hai bộ tộc được đưa từ Guiana sang Pháp với lời hứa về tiền bạc và cuộc sống tốt hơn. Thực tế họ bị trưng bày gần như khỏa thân cho khách mua vé xem tại công viên Jardin d'Acclimatation, và 8 người từ 18 đến 25 tuổi đã chết vì viêm phổi, cúm giữa mùa đông. Ông Macron gọi đây là hành động của sự thật và thừa nhận một chương đen tối của nước Pháp; hiện mới tìm thấy hài cốt của 6 trong 8 người.",
+    "url": "https://vnexpress.net/hai-cot-6-tho-dan-trong-so-thu-nguoi-duoc-hoi-huong-sau-134-nam-5152682.html",
+    "published": "2026-12-05T17:48:34+07:00",
+    "tags": [
+      "thegioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152768",
+    "source": "vnexpress",
+    "title": "Elon Musk: Phiên điều trần Jensen Huang là trò giả dối",
+    "summary": "Ngày 4/12, Elon Musk viết trên X rằng các phiên điều trần như buổi chất vấn CEO Nvidia Jensen Huang chỉ là trò giả dối, và nếu là ông thì ông sẽ biến nó thành một màn trình diễn thú vị. Musk đang đáp lại bài đăng của Benji Taylor, người chỉ trích phiên điều trần ngày 3/12 tại Ủy ban Ngân hàng Thượng viện Mỹ, nơi Huang liên tục bị thượng nghị sĩ Elizabeth Warren ngắt lời. CEO Epic Games Tim Sweeney và Shaun Maguire của Sequoia Capital cũng lên tiếng chê cách chất vấn. Phản ứng này cho thấy giới công nghệ đang dồn sự chú ý vào cách Quốc hội Mỹ đối xử với các lãnh đạo ngành chip.",
+    "url": "https://vnexpress.net/elon-musk-phien-dieu-tran-jensen-huang-la-tro-gia-doi-5152768.html",
+    "published": "2026-12-05T17:26:06+07:00",
+    "tags": [
+      "congnghe"
+    ]
+  },
+  {
     "id": "x-2129152298538746043",
     "source": "x",
     "title": "EKA-1 của Soket Labs: Mamba-2 + MLA, phiên 64K chỉ tốn 0,257 GiB",
@@ -31,6 +66,19 @@
     "published": "2026-12-05T16:05:32+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129138675300581866",
+    "source": "x",
+    "title": "HarnessTax (Berkeley): bật subagent cho Codex tốn gấp 3 lần mà không giải tốt hơn",
+    "summary": "Bài báo HarnessTax (Berkeley, arXiv 2612.05657) đo cái giá của việc cho agent lập trình gọi subagent. Khi bật subagent trong Codex với GPT-5.6 Sol ở mức high effort trên Terminal-Bench 2.0, trung bình mỗi lần chạy sinh khoảng 3 subagent, chi phí tăng 3 lần và thời gian dài hơn 24% (5,4 so với 4,4 phút). Tỷ lệ thành công 60,0% so với 63,3% của Codex gốc, chênh lệch không có ý nghĩa thống kê. Ở mức max effort trên Terminal-Bench Science, số subagent lên 60,8 mỗi lần chạy và chi phí gấp 14,2 lần, trong khi thành công chỉ nhích từ 26,7% lên 31,1%, cũng không đáng kể. Bài học: trước khi chia việc cho nhiều agent, hãy đo chi phí cho mỗi tác vụ giải được.",
+    "url": "https://x.com/RobotsTJ500/status/2129138675300581866",
+    "published": "2026-12-05T15:59:52+07:00",
+    "tags": [
+      "ai",
+      "agents",
+      "dev"
     ]
   },
   {
@@ -91,6 +139,19 @@
     ]
   },
   {
+    "id": "x-2129123923836993869",
+    "source": "x",
+    "title": "AgentDoG2: mô hình guard nhỏ 0,8B-9B bắt rủi ro trong phiên agent dài",
+    "summary": "Shanghai AI Laboratory phát hành AgentDoG2, một họ mô hình guard mở trọng số từ 0,8B đến 9B để phát hiện rủi ro an toàn khi agent LLM làm các tác vụ dài nhiều bước. Ý chính là rủi ro trong agent thường âm thầm, xuất hiện dần qua chuỗi hành động chứ không lộ ra ở một câu lệnh. Vì vậy mô hình chấm điểm ở cả mức toàn bộ trajectory lẫn từng bước. Bài báo kèm bộ đánh giá ATBench-Pro với phân loại rủi ro mới và ManipulationArena để thử các kiểu tấn công thao túng mục tiêu của agent. Nhóm tác giả cho biết các mô hình nhỏ này vượt GPT-6.1-Sol trong việc phát hiện rủi ro và nhanh gần 100 lần so với AgentDoG1.5.",
+    "url": "https://x.com/paperswithcodee/status/2129123923836993869",
+    "published": "2026-12-05T15:01:15+07:00",
+    "tags": [
+      "ai",
+      "security",
+      "agents"
+    ]
+  },
+  {
     "id": "x-2129114743663186087",
     "source": "x",
     "title": "TRIP (Stanford): mô hình tự viết ghi chú mỗi 8 token, học hiệu quả gấp 2,36 lần",
@@ -112,6 +173,19 @@
       "security",
       "opensource",
       "dev"
+    ]
+  },
+  {
+    "id": "x-2129111529945743591",
+    "source": "x",
+    "title": "AKV: để agent tự quản lý KV cache, giảm 27,7% chi phí mà điểm còn tăng",
+    "summary": "Nhóm Thanh Hoa và CUHK đề xuất \"cache engineering\" cho agent và công bố engine AKV (mã nguồn tại thu-nics/AKV). Thay vì tóm tắt lại hội thoại khi gần đầy context rồi phải prefill lại toàn bộ, agent được trực tiếp xoá các mục KV đã chọn và dời vị trí của các key còn giữ. Lịch sử văn bản vẫn nguyên vẹn, phần còn lại dùng tiếp được mà không phải tính lại. Cái khó là cùng một đoạn văn bản có thể ứng với các trạng thái cache khác nhau, nên AKV phải lưu lịch sử thao tác cache để tái sử dụng, loại bỏ và khôi phục cho đúng. Một chính sách đơn giản là bỏ dần các phản hồi tool cũ đã giảm trung bình 27,7% chi phí và tăng 1,7 điểm phần trăm trên 4 benchmark agent, với 3 mô hình.",
+    "url": "https://x.com/jiqizhixin/status/2129111529945743591",
+    "published": "2026-12-05T14:12:00+07:00",
+    "tags": [
+      "ai",
+      "inference",
+      "opensource"
     ]
   },
   {
