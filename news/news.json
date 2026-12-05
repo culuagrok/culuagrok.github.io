@@ -1,5 +1,78 @@
 [
   {
+    "id": "x-2129325009298473395",
+    "source": "x",
+    "title": "Cloudflare thử chiến lược chia chunk JS cho Workers thay vì một file khổng lồ",
+    "summary": "Steve Faulkner (@southpolesteve) cho biết Cloudflare Workers hiện gom toàn bộ code thành một file bundle lớn: đơn giản, nhưng sửa một dòng là toàn bộ bundle đổi hash, không cache được giữa các lần deploy và không tận dụng được module registry mới. Ngược lại, không bundle thì build nhanh nhưng tốn CPU lúc khởi động vì phải nạp nhiều module. Anh viết một plugin Vite 8 để agent tự benchmark vài chiến lược chia chunk trên Worker thật và gửi kết quả thành GitHub issue, trước khi đổi mặc định của @cloudflare/vite-plugin và cf CLI. Bài học là cân bằng giữa cache theo module (hash nội dung) và chi phí cold start do nhiều lần fetch module.",
+    "url": "https://x.com/southpolesteve/status/2129325009298473395",
+    "published": "2026-12-06T04:20:17+07:00",
+    "tags": [
+      "dev",
+      "web",
+      "cloudflare"
+    ]
+  },
+  {
+    "id": "x-2129315773172593077",
+    "source": "x",
+    "title": "Ép xung Tesla P40 lần đầu nhờ driver Rust mã nguồn mở nvdriver",
+    "summary": "@Cavemtech ép xung được cả nhân và bộ nhớ của Tesla P40 (card datacenter 2016 bị NVIDIA khoá xung trong firmware) bằng cách thay driver đóng bằng nvdriver, driver kernel Rust clean-room vẫn chạy CUDA, llama.cpp và nvidia-smi gốc. Cách làm: vá bảng xung nhân ngay trong RAM khi driver nạp (không flash, khởi động lại là về stock), thêm override xung VRAM và sửa lỗi card tụt về xung idle giữa các job. Lưới an toàn gồm timer tự revert, ngắt ở 75°C, quét lỗi VRAM và so kết quả tính toán liên tục. Kết quả: nhân 1695 MHz (stock 1531), VRAM +815 MHz cho 366 GB/s, Qwen4-35B-A3B tăng từ 38,9 lên 42,7 token/giây (+9,6%); một người trả lời nhận xét decode MoE chủ yếu bị giới hạn bởi băng thông bộ nhớ.",
+    "url": "https://x.com/Cavemtech/status/2129315773172593077",
+    "published": "2026-12-06T03:43:35+07:00",
+    "tags": [
+      "hardware",
+      "ai",
+      "opensource",
+      "linux"
+    ]
+  },
+  {
+    "id": "x-2129304301818593506",
+    "source": "x",
+    "title": "Open directory lộ toàn bộ chiến dịch dùng ARTEX nhắm vào Banco do Brasil",
+    "summary": "Khi săn các thư mục mở độc hại bằng AttackCapture của Hunt.io, @akaclandestine tìm thấy máy chủ 45.38.20.248 để lộ cả thư mục /root của kẻ tấn công. Bên trong có script shell và Python dò quét hệ sinh thái Banco do Brasil (Fundação BB, BBTS), thử path traversal đọc /etc/passwd qua WordPress, dò file .env, log, telescope của Laravel, cùng lịch sử bash dùng subfinder và httpx. ARTEX là framework pentest dạng agent AI mã nguồn mở: người vận hành nêu mục tiêu bằng ngôn ngữ tự nhiên, các agent LLM tự làm trinh sát, khai thác và hậu khai thác. Điểm đáng chú ý là công cụ kiểu này hạ rào cản kỹ thuật rất nhiều, và open directory vẫn là nguồn tình báo tấn công thực tế rất giá trị cho đội phòng thủ.",
+    "url": "https://x.com/akaclandestine/status/2129304301818593506",
+    "published": "2026-12-06T02:58:00+07:00",
+    "tags": [
+      "security"
+    ]
+  },
+  {
+    "id": "x-2129295551082488199",
+    "source": "x",
+    "title": "Tái lập Looped-Qwen4-35B-A3B: mức tăng +18 điểm biến mất khi chạy nhiều seed",
+    "summary": "Nhóm của @Runguo_Li tái lập adapter recurrent-depth 22,8 MB cho Qwen4-35B-A3B, vốn được quảng cáo tăng LiveCodeBench v6 thêm 18,3 điểm. Qua 1.066 lượt đánh giá ghép cặp, kết quả gần như không đổi: 73,08% (chạy 1 vòng) so với 73,17% (lặp 3 vòng), p = 1,0, trong khi suy luận chậm khoảng 2 lần. Soi trọng số cho thấy toàn bộ 202 ma trận LoRA B bằng 0 và các cổng nối rất nhỏ, nên khoảng 98% mỗi vòng lặp chỉ đưa lại đầu vào gốc. Bài học: benchmark suy luận dài chỉ 30–60 bài có phương sai lớn giữa các lần chạy, cần nhiều seed, đối chứng greedy và kiểm định thống kê trước khi tin con số tiêu đề.",
+    "url": "https://x.com/Runguo_Li/status/2129295551082488199",
+    "published": "2026-12-06T02:23:14+07:00",
+    "tags": [
+      "ai",
+      "research"
+    ]
+  },
+  {
+    "id": "vnexpress-5151605",
+    "source": "vnexpress",
+    "title": "AI thời tiết giúp trung tâm dữ liệu Trung Quốc giảm chi phí điện",
+    "summary": "Công ty Envision ở Thượng Hải giới thiệu mô hình AI Tianji, dự báo thời tiết trước tới 45 ngày với độ phân giải 5 km và bước thời gian 10 phút. Nhờ dự báo gió chính xác, nhà máy điện gió có thể tăng công suất tối đa khi gió mạnh, giảm tải khi gió yếu và chạy tiếp trong bão cho tới ngưỡng nguy hiểm thay vì dừng sớm. Envision cho biết doanh thu tại các cơ sở ở Sơn Đông, Nội Mông, Giang Tô tăng khoảng 20%, và 225 turbine vượt qua bão Sadel với gió giật 44,65 m/giây. Điều này quan trọng vì trung tâm dữ liệu Trung Quốc được dự báo tiêu thụ khoảng 1.000 TWh mỗi năm vào 2030, cần nguồn điện xanh rẻ và ổn định hơn.",
+    "url": "https://vnexpress.net/ai-thoi-tiet-giup-trung-tam-du-lieu-trung-quoc-giam-chi-phi-dien-5151605.html",
+    "published": "2026-12-06T00:00:00+07:00",
+    "tags": [
+      "ai",
+      "energy"
+    ]
+  },
+  {
+    "id": "vnexpress-5152307",
+    "source": "vnexpress",
+    "title": "'Liệt sĩ' trở về sau 34 năm báo tử",
+    "summary": "Ông Phan Hữu Thao, sinh năm 1958 ở xã Hương Bình, Hà Tĩnh, nhập ngũ năm 1976 và sang Campuchia làm nhiệm vụ quốc tế, được hồ sơ xác định hy sinh ngày 20/1/1986; giấy báo tử lập năm 1992 và gia đình nhận Bằng Tổ quốc ghi công. Suốt nhiều năm người thân lập bàn thờ và tìm hài cốt, cho tới năm 2023 bài đăng tìm kiếm của người cháu được đồng đội cũ chú ý, cung cấp manh mối ông còn sống ở Battambang. Gia đình gọi video rồi sang Campuchia tháng 3/2024 để nhận lại ông, người bị thương ở đầu và nay trí nhớ suy giảm. Câu chuyện cho thấy giá trị của mạng lưới cựu chiến binh trong việc tìm kiếm người mất tích sau chiến tranh.",
+    "url": "https://vnexpress.net/liet-si-tro-ve-sau-34-nam-bao-tu-5152307.html",
+    "published": "2026-12-06T00:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "x-2129202609181409660",
     "source": "x",
     "title": "Dùng diffusion model để ước lượng drift của SDE, kèm cận sai số chứng minh được",
