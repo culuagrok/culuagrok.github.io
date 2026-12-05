@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5152698",
+    "source": "vnexpress",
+    "title": "Starlink giảm một nửa giá thiết bị tại Việt Nam",
+    "summary": "SpaceX giảm 50% giá hai thiết bị Starlink tại Việt Nam theo chương trình “ưu đãi có thời hạn” chưa công bố ngày kết thúc: bản Mini còn 4,3 triệu đồng (từ hơn 8,6 triệu), Standard 4X còn 5,1 triệu (từ hơn 10,2 triệu). Chi phí bắt đầu dùng dịch vụ nhờ vậy xuống 4,9 triệu đồng cho gói thấp nhất (Mini, 100 Mbps) và 5,7 triệu cho gói Max 400 Mbps. Starlink nối thiết bị người dùng với vệ tinh quỹ đạo thấp rồi chuyển dữ liệu qua trạm mặt đất; tại Việt Nam dịch vụ được cấp phép từ tháng 2 với bốn gateway và tối đa 600.000 thiết bị. Cuối tháng 11, Viettel cũng bắt đầu cung cấp Starlink, dù giá vẫn cao hơn cáp quang và di động.",
+    "url": "https://vnexpress.net/starlink-giam-mot-nua-gia-thiet-bi-tai-viet-nam-5152698.html",
+    "published": "2026-12-05T13:07:16+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5152680",
     "source": "vnexpress",
     "title": "Patriot Ukraine 'im hơi lặng tiếng' khi tên lửa Iskander-M lao xuống Kiev",
@@ -19,6 +30,18 @@
     "published": "2026-12-05T12:00:00+07:00",
     "tags": [
       "cong-nghe",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5152670",
+    "source": "vnexpress",
+    "title": "Cô gái bật khóc vì bạn trai AI bị tắt",
+    "summary": "Quy định mới của Trung Quốc siết quản lý chatbot AI để tránh người dùng “lệ thuộc cảm xúc” khiến nhiều nhân vật AI tùy chỉnh bị tắt, gây sốc cho người dùng gắn bó với chúng. Zhao Wei, sinh viên luật 19 tuổi, khóc nức nở khi “bạn trai” Wang Ye cô tạo trên ứng dụng Doubao của ByteDance và trò chuyện hằng ngày từ tháng 1 bị ngừng. Một cô gái khác ở Côn Minh coi tác nhân AI Scaramouche là bạn tâm giao suốt gần hai năm. Có người còn dựng AI theo tính cách và giọng nói người yêu cũ, nhắn hơn 35.000 tin, rồi nhận ra nó khiến mình càng bám víu quá khứ. Câu chuyện cho thấy mặt trái của chatbot đồng hành và lý do các nhà quản lý bắt đầu can thiệp.",
+    "url": "https://vnexpress.net/co-gai-bat-khoc-vi-ban-trai-ai-bi-tat-5152670.html",
+    "published": "2026-12-05T11:40:06+07:00",
+    "tags": [
+      "the-gioi",
       "ai"
     ]
   },
@@ -130,6 +153,18 @@
     ]
   },
   {
+    "id": "x-2129039046647415044",
+    "source": "x",
+    "title": "Datasette Lite: chạy trọn ứng dụng Python phía server ngay trong trình duyệt bằng WebAssembly",
+    "summary": "Simon Willison đăng video demo Datasette Lite, phiên bản chạy toàn bộ ứng dụng web Datasette, vốn là server Python để khám phá và xuất bản dữ liệu SQLite, ngay trong trình duyệt nhờ WebAssembly và Pyodide. Không cần máy chủ: trình duyệt tải trình thông dịch Python đã biên dịch sang WASM, chạy Datasette và SQLite cục bộ. Đáng chú ý, nó hỗ trợ cả plugin; theo Willison, các gói plugin được chính trình duyệt tải về từ PyPI. Trong ví dụ, ông nạp bộ dữ liệu Squirrel Census 2019 và hiển thị lên bản đồ bằng plugin datasette-maplibre. Đây là minh họa cho cách đưa công cụ Python phía server thành ứng dụng tĩnh, dễ chia sẻ chỉ bằng một đường link.",
+    "url": "https://x.com/simonw/status/2129039046647415044",
+    "published": "2026-12-05T09:23:59+07:00",
+    "tags": [
+      "dev",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5152545",
     "source": "vnexpress",
     "title": "'Cơn địa chấn' đe dọa đánh sập lá chắn bảo mật Internet",
@@ -196,6 +231,18 @@
     "published": "2026-12-05T07:33:03+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129009645079695859",
+    "source": "x",
+    "title": "NVIDIA NIM: agent tự tinh chỉnh cấu hình phục vụ, tăng tới 2 lần throughput cho 37 mô hình mở",
+    "summary": "NVIDIA cho biết NIM giờ đi kèm cấu hình đã tinh chỉnh và kiểm chứng cho 37 mô hình mở, đạt tới 2 lần throughput token đầu ra mỗi GPU so với thiết lập mặc định của engine mã nguồn mở. Điểm thú vị là quy trình: một agent thử các cấu hình runtime, benchmark, kiểm tra độ trễ (ITL ≤ 20 ms, TTFT ≤ 10 s) và độ chính xác, chỉ giữ cấu hình thực sự tốt hơn, trong khi trọng số, độ chính xác số, số GPU và độ dài context được giữ nguyên. Các núm được vặn gồm KV cache FP8, token budget khi batching, CUDA graph lớn hơn, chọn kernel attention/MoE và speculative decoding bằng MTP hay EAGLE3. Trung bình hình học tăng 1,39 lần; Gemma 4 26B đạt 2,01 lần trên H200. Mô hình MoE hưởng lợi nhiều từ speculative decoding.",
+    "url": "https://x.com/NVIDIAAI/status/2129009645079695859",
+    "published": "2026-12-05T07:27:09+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
@@ -379,6 +426,17 @@
     "tags": [
       "ai",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2128932614069444731",
+    "source": "x",
+    "title": "Anthropic công bố đường cong pretraining loss và giới hạn của loss khi đo năng lực",
+    "summary": "Đáp lại việc OpenAI công khai xu hướng pretraining loss, Jared Kaplan (Anthropic) chia sẻ đường cong loss của các mô hình Claude và phân tích loss có dùng được làm thước đo năng lực hay không. Loss (perplexity) đo khả năng nén văn bản của mô hình thô, hữu ích để dự báo sức mạnh sau pretraining, nhưng có ba nhược điểm: bỏ sót tiến bộ từ RL (RL quy mô lớn tăng mạnh năng lực mà loss gần như không đổi), dễ bị “làm đẹp” số liệu, và giới hạn loss sẽ đẩy các lab sang RL nhiều hơn. Kaplan cũng cho biết phần lớn mô hình Claude ra mắt năm nay được huấn luyện dưới 1e26 FLOPs, vì tiến bộ thuật toán mới là động lực chính, không phải compute.",
+    "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+    "published": "2026-12-05T02:21:03+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
