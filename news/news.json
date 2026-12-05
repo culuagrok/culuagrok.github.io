@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152586",
+    "source": "vnexpress",
+    "title": "Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ",
+    "summary": "Một tiêm kích F-16 của Mỹ rơi xuống eo biển Hormuz khi đang tuần tra ngày 4/12, theo các quan chức Mỹ giấu tên được Washington Post và Wall Street Journal dẫn lời. Nguyên nhân chưa rõ, nhưng Lầu Năm Góc đang xem xét khả năng máy bay trúng tên lửa phòng không Iran; một tài khoản theo dõi chiến sự đăng video cho thấy vật thể phát nổ và rơi trong đêm. Phi công đã phóng ghế thoát hiểm và được cứu với sự tham gia của xuồng không người lái, còn Tổng thống Trump nói chưa chắc máy bay bị bắn hay trục trặc. Vụ việc xảy ra khi căng thẳng Mỹ - Iran có nguy cơ leo thang sau các đợt không kích gần đảo Qeshm.",
+    "url": "https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html",
+    "published": "2026-12-05T07:33:03+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152592",
+    "source": "vnexpress",
+    "title": "Giá vàng thế giới tiếp tục tăng, lên sát 3.800 USD",
+    "summary": "Chốt phiên 4/12, vàng giao ngay tăng 61 USD lên 3.794 USD/ounce, phiên tăng thứ ba liên tiếp và cả tuần tăng gần 4%. Động lực chính là báo cáo việc làm Mỹ: tháng 11 số việc làm phi nông nghiệp giảm 6.000, trái với dự báo, làm giảm kỳ vọng lãi suất neo cao lâu. Vàng còn được hưởng lợi khi tiền số bị bán tháo sau lời kêu gọi đẩy nhanh chuyển sang mật mã hậu lượng tử, gợi lo ngại máy tính lượng tử phá được mã hóa bảo vệ tài sản số. Tuần tới Fed họp và gần như chắc chắn nâng thêm 0,25 điểm phần trăm, nhưng thị trường dự báo năm sau chỉ nâng 2 lần thay vì 3.",
+    "url": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
+    "published": "2026-12-05T07:27:05+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5150543",
     "source": "vnexpress",
     "title": "Hà Nội tính lấy vốn từ đâu để phát triển mạng lưới metro?",
@@ -109,6 +131,42 @@
     "published": "2026-12-05T01:52:00+07:00",
     "tags": [
       "ai"
+    ]
+  },
+  {
+    "id": "x-2128921789572993309",
+    "source": "x",
+    "title": "Lỗi Turso: đọc thiếu byte khi phục hồi WAL làm mất âm thầm dữ liệu đã commit",
+    "summary": "Turso, bản viết lại SQLite bằng Rust, vừa merge PR #12272 sửa lỗi do công cụ Perfloop tìm ra trong bước phục hồi write-ahead log. Khi mở database, nếu một lần đọc header 32 byte hoặc frame WAL trả về ít byte hơn yêu cầu, Turso coi đó là hết log và bỏ qua các giao dịch đã commit phía sau mà không báo lỗi. Tệ hơn, lần ghi kế tiếp thấy WAL như chưa khởi tạo, ghi header mới và cắt file còn 32 byte, xóa hẳn các frame cũ. Bản sửa giờ trả lỗi ShortReadWalFrame như các đường đọc khác; bài học là short read không đồng nghĩa với EOF.",
+    "url": "https://x.com/tsenart/status/2128921789572993309",
+    "published": "2026-12-05T01:38:02+07:00",
+    "tags": [
+      "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128912217202442702",
+    "source": "x",
+    "title": "Thoát sandbox failfs của Linux 7.3 không cần quyền, chỉ bằng setns() trên pidfd",
+    "summary": "Linux 7.3 thêm failfs, cho phép một tiến trình thường tự khóa mình khỏi hệ thống file: sau khi fchroot vào failfs, mọi đường dẫn tuyệt đối đều lỗi, chỉ còn truy cập tương đối qua các file descriptor đang giữ. Tiến trình không cần quyền được vào nếu đã bật no_new_privs, chưa bị chroot và không chia sẻ fs_struct. Tài liệu nói muốn ra phải có quyền hoặc fd namespace sẵn, nhưng nhóm NullSecurityX phát hiện chỉ cần một lệnh setns() trên pidfd là thoát, đã xác nhận trên v7.3 và gửi bản vá lên mailing list kernel. Bài học: sandbox tự áp đặt phải tính hết các đường đổi namespace.",
+    "url": "https://x.com/theXSSrat/status/2128912217202442702",
+    "published": "2026-12-05T01:00:00+07:00",
+    "tags": [
+      "linux",
+      "security"
+    ]
+  },
+  {
+    "id": "x-2128911827002110344",
+    "source": "x",
+    "title": "UltraSim: mô phỏng mức gói tin một bước huấn luyện 2.048 GPU trên chỉ một GPU",
+    "summary": "Bài báo UltraSim (Đại học Edinburgh và Tencent) mô phỏng mạng cụm AI ở mức từng gói tin ngay trên GPU. Ý chính: với LLM, mọi luồng dữ liệu (đầu cuối, kích thước, thứ tự gửi trên mỗi NIC) đã biết trước, nên có thể lên kế hoạch bộ nhớ, lưu trạng thái theo luồng thay vì theo gói, chạy đồng bộ theo vòng để giữ nhân quả và gói cả bước huấn luyện trong một kernel GPU duy nhất. Một bước Qwen3-32B trên 2.048 GPU chỉ mất 7,2 phút so với 13 giờ của SimAI (109 lần), sai lệch so với ns-3 dưới 0,1%. Điểm yếu là phần mạng chưa được kiểm chứng trên cụm thật, chỉ trong một máy 8 GPU.",
+    "url": "https://x.com/Runguo_Li/status/2128911827002110344",
+    "published": "2026-12-05T00:58:27+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
