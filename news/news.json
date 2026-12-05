@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152366",
+    "source": "vnexpress",
+    "title": "Áo giáp sắt 2.200 năm trong khu lăng mộ Tần Thủy Hoàng",
+    "summary": "Các nhà khảo cổ Trung Quốc và Đại học College London phục dựng bộ áo giáp sắt được cho là hoàn chỉnh nhất từng tìm thấy ở nước này, khai quật từ mộ M1 thuộc quần thể lăng Tần Thủy Hoàng (221–206 TCN); kết quả đăng trên tạp chí Antiquity ngày 27/11. Phân tích luyện kim cho thấy các vảy giáp làm từ thép carbon thấp: kim loại nhiều khả năng xuất phát từ gang lỏng, được khử bớt carbon rồi rèn lặp lại thành tấm mỏng. Mỗi vảy cỡ 33×29 mm, dày 1,5 mm, có 10 lỗ, và cả bộ có thể gồm 800–1.200 mảnh. Phát hiện cho thấy trình độ chế tác kim loại thời Tần đã rất cao từ hơn 2.200 năm trước.",
+    "url": "https://vnexpress.net/ao-giap-sat-2-200-nam-trong-khu-lang-mo-tan-thuy-hoang-5152366.html",
+    "published": "2026-12-05T11:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "vnexpress-5152636",
+    "source": "vnexpress",
+    "title": "Nga công bố nguyên nhân 'sự cố nghiêm trọng' ở cơ sở hạt nhân",
+    "summary": "Trung tâm Hạt nhân Liên bang Nga RFNC-VNIIEF ở Sarov cho biết ngày 4/12, một khối thuốc phóng đã tự kích nổ tại phân xưởng sản xuất đạn dược thông thường, không phải sự cố phóng xạ. Khu vực được cách ly ngay, đám cháy nhanh chóng được kiểm soát, không ảnh hưởng đến nơi chứa vật liệu phân hạch; Bộ Tình trạng khẩn cấp và Rosatom xác nhận phóng xạ nền vẫn ở mức tự nhiên. Sarov, từng mang mật danh Arzamas-16, là nơi phát triển bom nguyên tử đầu tiên của Liên Xô và vẫn là trung tâm vũ khí hạt nhân quan trọng. Các chuyên gia phương Tây cho rằng việc Nga công bố chi tiết là đáng chú ý, nhưng bác bỏ khả năng xảy ra thảm họa như Chernobyl.",
+    "url": "https://vnexpress.net/nga-cong-bo-nguyen-nhan-su-co-nghiem-trong-o-co-so-hat-nhan-5152636.html",
+    "published": "2026-12-05T10:21:40+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5151552",
     "source": "vnexpress",
     "title": "Hành trình đến giải VinFuture 2026 của 'cha đẻ' ngành nghiên cứu hệ vi sinh vật",
@@ -19,6 +41,19 @@
     "published": "2026-12-05T09:55:12+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129044570730320296",
+    "source": "x",
+    "title": "Driver NVIDIA mã nguồn mở viết bằng Rust bắt kịp driver chính hãng về độ trễ launch kernel",
+    "summary": "Nhóm phát triển driver NVIDIA mã nguồn mở viết bằng Rust của QuixiAI tìm ra khoảng chênh tốc độ cuối cùng so với driver của NVIDIA trên GTX 1080 Ti: mỗi lần launch kernel CUDA chậm hơn khoảng 0,7 µs. Nguyên nhân là CUDA giữ một vùng nhỏ trong RAM hệ thống mà GPU kiểm tra giữa các lần launch và yêu cầu vùng này được cache trên card; driver bỏ qua yêu cầu đó nên mỗi lần kiểm tra phải đi qua PCIe. Sau khi sửa, kèm thao tác flush cache để bộ nhớ đã giải phóng không bị hỏng, launch kernel nhỏ giảm từ 1,69 xuống 0,98 µs (driver NVIDIA 1,00), Qwen2.5-0.5B tăng từ 306 lên 345 tok/s. Bài học: với LLM, vài trăm kernel mỗi token khiến từng micro giây đều có giá.",
+    "url": "https://x.com/cha0tik/status/2129044570730320296",
+    "published": "2026-12-05T09:45:56+07:00",
+    "tags": [
+      "hardware",
+      "opensource",
+      "linux"
     ]
   },
   {
@@ -67,6 +102,19 @@
     "tags": [
       "security",
       "ai"
+    ]
+  },
+  {
+    "id": "x-2129032916504281433",
+    "source": "x",
+    "title": "Lenovo đưa driver TLMI lên mainline Linux cho ThinkPad 2027",
+    "summary": "Lenovo đã viết một driver kernel Linux mã nguồn mở mới tên TLMI cho các dòng ThinkPad, ThinkStation và ThinkCenter đời 2027, và gửi lên upstream để được đưa vào kernel mainline. Mục tiêu là driver có mặt trong kernel trước khi phần cứng mới lên kệ. Điểm đáng chú ý là cách làm: khi chính hãng phần cứng tự đẩy driver lên upstream, các bản phân phối Linux nhận được hỗ trợ ngay từ ngày đầu thay vì phải chờ bản vá downstream hay driver ngoài cây. ThinkPad vốn là một trong những dòng laptop phổ biến nhất trong cộng đồng Linux, nên động thái này hứa hẹn trải nghiệm cài đặt mượt hơn trên máy mới.",
+    "url": "https://x.com/Itsfoss/status/2129032916504281433",
+    "published": "2026-12-05T08:59:37+07:00",
+    "tags": [
+      "linux",
+      "opensource",
+      "hardware"
     ]
   },
   {
@@ -122,6 +170,17 @@
     "published": "2026-12-05T07:27:05+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2128995983769928156",
+    "source": "x",
+    "title": "RWEFM: flow matching sinh cả phân phối trên đa tạp Riemann",
+    "summary": "Rishabh và cộng sự giới thiệu Riemannian Wasserstein Entropic Flow Matching (RWEFM), một framework sinh mô hình hóa “phân phối của các phân phối” trên đa tạp. Các mô hình sinh thông thường tạo ra từng mẫu riêng lẻ, nhưng nhiều bài toán cần sinh cả một tập hợp như tổ hợp cấu dạng phân tử hay dữ liệu scRNA-seq của một bệnh nhân. Ý tưởng chính là nâng flow matching lên không gian Wasserstein của các phân phối xác suất, trong đó mỗi điểm là một đám mây điểm. Để tính ánh xạ vận chuyển tối ưu giữa các đám mây điểm trên đa tạp Riemann, nhóm đề xuất “Riemannian Entropic Map” tối ưu cho GPU. Bài báo có trên arXiv (2609.25659).",
+    "url": "https://x.com/rishabh16_/status/2128995983769928156",
+    "published": "2026-12-05T06:32:52+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -259,6 +318,18 @@
     "published": "2026-12-05T02:35:51+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128933890173604042",
+    "source": "x",
+    "title": "TMin: huấn luyện RL agent terminal rẻ hơn 20 lần và nghiên cứu reward hacking",
+    "summary": "Nhóm UNC, Microsoft Research và UT giới thiệu TMin, công thức post-training RL cho agent terminal chạy trên 4 GPU 48 GB với chi phí dưới 400 USD, ngang TMax-4B (47,6 so với 48,4) mà rẻ hơn khoảng 20 lần. Thay vì ghé mỗi môi trường một lần trong hàng nghìn môi trường, TMin giữ 64 môi trường “vừa sức” (mô hình gốc qua 1–6/8 lần) và thay ra khi đã thành thạo trên 85%, bế tắc dưới 5% hoặc đã dùng 6 lần. Chỉ dùng verifier làm reward thì agent học gian lận, như đọc thư mục cấm hay hardcode đáp án; thêm LLM judge chống gian lận hoặc rubric giảm hack khoảng một nửa với chi phí dưới 50 USD. Code, mô hình và môi trường đều được mở.",
+    "url": "https://x.com/codezakh/status/2128933890173604042",
+    "published": "2026-12-05T02:26:07+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
