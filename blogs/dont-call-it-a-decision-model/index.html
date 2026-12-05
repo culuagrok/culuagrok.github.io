@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="../assets/article-modes.css">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../../assets/tailwind.css">
-<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(light|dark|paper|slate)$/.test(t||""))t=/^(steam|dracula|catppuccin)$/.test(t||"")?"dark":"light";d.setAttribute("data-theme",t);if(t!=="light"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}})()</script>
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(light|dark|paper|slate)$/.test(t||""))t=/^(steam|dracula|catppuccin)$/.test(t||"")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";d.setAttribute("data-theme",t);if(t!=="light"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}})()</script>
 <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/blogs/*"},"eagerness":"moderate"}]}</script>
 </head>
 <body class="pg-blog">

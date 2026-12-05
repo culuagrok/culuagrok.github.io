@@ -7,7 +7,7 @@
 <meta name="description" content="Tin Đơ từ VnExpress, X và các nguồn khác. Quẹt phải để lưu, quẹt trái để bỏ qua.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="../assets/tailwind.css">
-<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(light|dark|paper|slate)$/.test(t||""))t=/^(steam|dracula|catppuccin)$/.test(t||"")?"dark":"light";d.setAttribute("data-theme",t);if(t!=="light"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}})()</script>
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem("jb-theme")}catch(e){}if(!/^(light|dark|paper|slate)$/.test(t||""))t=/^(steam|dracula|catppuccin)$/.test(t||"")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light";d.setAttribute("data-theme",t);if(t!=="light"){var a=document.querySelector('link[href$="assets/tailwind.css"]');if(a){var l=document.createElement("link");l.id="theme-extra";l.rel="stylesheet";l.href=a.getAttribute("href").replace("tailwind.css","themes/"+t+".css");a.after(l)}}})()</script>
 <style>
 html,body{height:100%}
 body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:column}
@@ -28,6 +28,16 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 .news-restore-row[hidden]{display:none!important}
 .news-restore{font:600 12.5px/1.2 var(--font-portal);cursor:pointer;border:0;background:none;color:var(--color-muted);padding:0;white-space:normal;text-align:left}
 .news-restore:hover{color:var(--color-accent)}
+.news-daybar{display:flex;align-items:center;gap:8px;margin:0 0 10px}
+.news-daybar[hidden]{display:none!important}
+.news-daybar button{flex:none;width:36px;height:36px;border-radius:10px;border:1px solid var(--color-bd);background:var(--color-surface);color:var(--color-fg);font-size:20px;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.news-daybar button:hover:not(:disabled){border-color:var(--color-input-bd)}
+.news-daybar button:disabled{opacity:.3;cursor:default}
+.news-day-label{flex:1;min-width:0;text-align:center;font-weight:650;font-size:14.5px;color:var(--color-fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.news-day-label small{font-weight:500;color:var(--color-muted);font-size:13px}
+.swipe-opened{font-size:12px;font-weight:600;color:#16a34a}
+.saved-day{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--color-muted);margin:12px 2px 0}
+.saved-day:first-child{margin-top:0}
 
 .news-stage{flex:1;display:flex;flex-direction:column;min-height:0;position:relative}
 .news-stack{position:relative;flex:1;width:100%;max-width:28rem;min-height:300px;margin:0 auto;touch-action:none;user-select:none}
@@ -118,6 +128,11 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     <h1>Tin Đơ</h1>
     <p>Quẹt phải để lưu · Quẹt trái để bỏ qua</p>
   </div>
+  <div class="news-daybar" id="news-daybar">
+    <button type="button" data-day="older" aria-label="Ngày trước" title="Ngày trước">‹</button>
+    <div class="news-day-label" id="news-day-label" aria-live="polite"></div>
+    <button type="button" data-day="newer" aria-label="Ngày sau" title="Ngày sau">›</button>
+  </div>
   <div class="news-toolbar">
     <div class="news-chips" id="news-chips" role="group" aria-label="Lọc theo nguồn"></div>
     <div class="news-progress" id="news-progress" aria-live="polite"></div>
@@ -157,7 +172,10 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   var LS_SEEN = 'news-swipe-seen';
   var LS_SAVED = 'news-swipe-saved';
   var LS_SEEN_BACKUP = 'news-swipe-seen-backup';
-  var state = { items: [], source: 'all', view: 'deck', seen: [], saved: [], undo: [], busy: false, drag: null };
+  var LS_OPENED = 'news-swipe-opened';
+  var LS_STATE = 'news-swipe-state';
+  var WEEKDAYS = ['CN', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7'];
+  var state = { items: [], source: 'all', view: 'deck', day: '', seen: [], saved: [], opened: [], undo: [], topKey: '', busy: false, dragging: false };
   var toastTimer = null;
 
   function $(id) { return document.getElementById(id); }
@@ -212,17 +230,71 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   function persist() {
     lsSet(LS_SEEN, state.seen);
     lsSet(LS_SAVED, state.saved);
+    lsSet(LS_OPENED, state.opened);
+    lsSet(LS_STATE, {
+      source: state.source,
+      day: state.day,
+      pickedOn: todayKey(),
+      topKey: state.topKey,
+      undo: state.undo.slice(-30)
+    });
   }
+  function todayKey() { return dayKey(new Date()); }
+  function itemDay(it) {
+    if (it && it._day) return it._day;
+    var d = parseTs(it && it.published);
+    return d ? dayKey(d) : '';
+  }
+  function shiftDay(day, delta) {
+    var d = new Date(day + 'T12:00:00+07:00');
+    return dayKey(new Date(d.getTime() + delta * 86400000));
+  }
+  function dayName(day) {
+    if (day === todayKey()) return 'Hôm nay';
+    if (day === shiftDay(todayKey(), -1)) return 'Hôm qua';
+    return WEEKDAYS[new Date(day + 'T12:00:00+07:00').getUTCDay()];
+  }
+  function dayShort(day) {
+    var p = day.split('-');
+    return p[2] + '/' + p[1];
+  }
+  function dayList() {
+    var set = {};
+    set[todayKey()] = true;
+    state.items.forEach(function (it) { if (it._day) set[it._day] = true; });
+    return Object.keys(set).sort().reverse();
+  }
+  function dayItems(day) {
+    return state.items.filter(function (it) { return it._day === day; });
+  }
+  function isOpened(it) { return state.opened.indexOf(itemKey(it)) !== -1; }
   function isSeen(it) { return state.seen.indexOf(itemKey(it)) !== -1; }
   function filteredAll() {
     return state.items.filter(function (it) {
-      return state.source === 'all' || it.source === state.source;
+      return it._day === state.day && (state.source === 'all' || it.source === state.source);
     }).sort(function (a, b) {
       return (parseTs(b.published) || 0) - (parseTs(a.published) || 0);
     });
   }
   function deck() {
-    return filteredAll().filter(function (it) { return !isSeen(it); });
+    var list = filteredAll().filter(function (it) { return !isSeen(it); });
+    if (state.topKey) {
+      for (var i = 1; i < list.length; i++) {
+        if (itemKey(list[i]) === state.topKey) { list.unshift(list.splice(i, 1)[0]); break; }
+      }
+    }
+    return list;
+  }
+  function olderUnreadDay() {
+    var days = dayList();
+    for (var i = 0; i < days.length; i++) {
+      if (days[i] >= state.day) continue;
+      var left = dayItems(days[i]).filter(function (it) {
+        return !isSeen(it) && (state.source === 'all' || it.source === state.source);
+      }).length;
+      if (left) return { day: days[i], left: left };
+    }
+    return null;
   }
   function topItem() { return deck()[0] || null; }
   function savedPool() {
@@ -289,13 +361,24 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   function readQuery() {
     var usp = new URLSearchParams(location.search);
     var hash = (location.hash || '').replace(/^#/, '');
+    var stored = lsGet(LS_STATE, {}) || {};
+    var fromUrl = usp.has('source') || usp.has('day') || (hash && hash !== 'saved');
     state.view = (usp.get('view') === 'saved' || hash === 'saved') ? 'saved' : 'deck';
-    var source = usp.get('source') || (hash && hash !== 'saved' ? hash : '') || 'all';
+    var source = usp.get('source') || (hash && hash !== 'saved' ? hash : '') || (!fromUrl && stored.source) || 'all';
     state.source = source || 'all';
+    var day = usp.get('day') || '';
+    // A day picked on an earlier date is dropped: each new day starts on "Hôm nay".
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) day = (stored.pickedOn === todayKey() && stored.day) || '';
+    state.day = /^\d{4}-\d{2}-\d{2}$/.test(day) ? day : todayKey();
+    if (!state.topKey && typeof stored.topKey === 'string') state.topKey = stored.topKey;
+    if (!state.undo.length && Array.isArray(stored.undo)) {
+      state.undo = stored.undo.filter(function (u) { return u && u.item && (u.dir === 'left' || u.dir === 'right'); });
+    }
   }
   function writeQuery() {
     var usp = new URLSearchParams();
     if (state.source && state.source !== 'all') usp.set('source', state.source);
+    if (state.day && state.day !== todayKey()) usp.set('day', state.day);
     if (state.view === 'saved') usp.set('view', 'saved');
     var qs = usp.toString();
     var hash = state.view === 'saved' ? '#saved' : (state.source !== 'all' ? '#' + state.source : '');
@@ -305,7 +388,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 
   function renderChips() {
     var box = $('news-chips');
-    var pool = state.view === 'saved' ? savedPool() : state.items;
+    var pool = state.view === 'saved' ? savedPool() : dayItems(state.day);
     var counts = {}, order = [];
     pool.forEach(function (it) {
       var s = it.source || 'khac';
@@ -328,11 +411,11 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       el.textContent = total ? (shown + '/' + total) : '0/0';
     } else {
       var all = filteredAll();
-      var left = deck();
-      if (!all.length) el.textContent = '';
-      else if (!left.length) el.textContent = all.length + '/' + all.length;
-      else el.textContent = (all.length - left.length + 1) + '/' + all.length;
+      var seenN = all.filter(isSeen).length;
+      el.textContent = seenN + '/' + all.length;
+      el.title = 'Đã xem ' + seenN + ' trên ' + all.length + ' tin ' + dayName(state.day).toLowerCase() + ' (' + dayShort(state.day) + ')';
     }
+    renderDayBar();
     var link = $('news-saved-link');
     var savedN = savedPool().length;
     link.textContent = 'Đã lưu' + (savedN ? ' (' + savedN + ')' : '');
@@ -356,7 +439,8 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       '<div class="stamp stamp-like" aria-hidden="true">LIKE</div>' +
       '<div class="stamp stamp-nope" aria-hidden="true">BỎ QUA</div>' +
       '<div class="swipe-top"><span class="news-src" data-source="' + esc(it.source) + '">' + esc(label(it.source)) + '</span>' +
-      (rel ? '<time class="swipe-time" datetime="' + esc(it.published) + '">' + esc(rel) + '</time>' : '') + '</div>' +
+      (rel ? '<time class="swipe-time" datetime="' + esc(it.published) + '">' + esc(rel) + '</time>' : '') +
+      (isOpened(it) ? '<span class="swipe-opened">✓ Đã mở</span>' : '') + '</div>' +
       '<h2 class="swipe-title"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h2>' +
       (it.summary ? '<p class="swipe-sum">' + esc(it.summary) + '</p>' : '') +
       (tags ? '<div class="swipe-tags">' + tags + '</div>' : '') +
@@ -384,7 +468,20 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
         return all.some(function (it) { return itemKey(it) === id; });
       }).length;
       var backup = getSeenBackup();
-      stage.innerHTML = '<div class="news-end" id="news-end"><h2>Hết tin rồi</h2><p>Bạn đã xem hết ' + all.length + ' tin' + (state.source !== 'all' ? ' của ' + esc(label(state.source)) : '') + '.</p><div class="news-end-actions">' +
+      var isToday = state.day === todayKey();
+      var dayTxt = isToday ? 'hôm nay' : 'ngày ' + dayShort(state.day);
+      var srcTxt = state.source !== 'all' ? ' của ' + esc(label(state.source)) : '';
+      var older = olderUnreadDay();
+      var endTitle, endBody;
+      if (!all.length) {
+        endTitle = isToday ? 'Hôm nay chưa có tin' : 'Không có tin ' + dayTxt;
+        endBody = isToday ? 'Bộ đếm hôm nay đang là 0' + srcTxt + '. Bot quét tin mỗi giờ, có tin mới là trang tự đếm tiếp.' : 'Ngày này không có tin' + srcTxt + '.';
+      } else {
+        endTitle = 'Hết tin ' + dayTxt;
+        endBody = 'Bạn đã xem hết ' + all.length + ' tin ' + dayTxt + srcTxt + '.' + (isToday ? ' Bot quét tin mỗi giờ, tin mới sẽ tự hiện.' : '');
+      }
+      stage.innerHTML = '<div class="news-end" id="news-end"><h2>' + endTitle + '</h2><p>' + endBody + '</p><div class="news-end-actions">' +
+        (older ? '<button type="button" data-act="goto-day" data-day="' + older.day + '">Xem ' + esc(dayName(older.day).toLowerCase()) + ' ' + dayShort(older.day) + ' (' + older.left + ' chưa xem)</button>' : '') +
         '<button type="button" data-act="view-saved">Xem tin đã lưu' + (savedN ? ' (' + savedN + ')' : '') + '</button>' +
         (resetN ? '<button type="button" data-act="reset">Đặt lại tất cả về chưa đọc</button>' : '') +
         (backup ? '<button type="button" data-act="restore-seen">Khôi phục trạng thái đã đọc</button>' : '') +
@@ -395,6 +492,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     hint.hidden = !!lsGet('news-swipe-hint', false);
     var html = '<div class="news-stack" id="news-stack">';
     var peek = items.slice(0, 3);
+    if (state.topKey !== itemKey(items[0])) { state.topKey = itemKey(items[0]); persist(); }
     for (var i = peek.length - 1; i >= 0; i--) html += cardHtml(peek[i], i);
     html += '</div>';
     stage.innerHTML = html;
@@ -420,7 +518,14 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       return;
     }
     html += '<ul class="saved-list">';
+    var lastDay = '';
     shown.forEach(function (it) {
+      var sd = it.savedAt ? dayKey(new Date(it.savedAt)) : itemDay(it);
+      if (sd && sd !== lastDay) {
+        var n = shown.filter(function (s) { return (s.savedAt ? dayKey(new Date(s.savedAt)) : itemDay(s)) === sd; }).length;
+        html += '<li class="saved-day" role="presentation">' + esc(dayName(sd)) + ' · ' + dayShort(sd) + ' · ' + n + ' tin</li>';
+        lastDay = sd;
+      }
       html += '<li class="saved-item" data-id="' + esc(itemKey(it)) + '"><h3><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h3>' +
         (it.summary ? '<p>' + esc(it.summary) + '</p>' : '') +
         '<div class="saved-foot"><span class="news-src" data-source="' + esc(it.source) + '">' + esc(label(it.source)) + '</span>' +
@@ -431,8 +536,34 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     stage.innerHTML = html;
   }
 
+  function renderDayBar() {
+    var bar = $('news-daybar');
+    if (!bar) return;
+    bar.hidden = state.view === 'saved';
+    var days = dayList();
+    var i = days.indexOf(state.day);
+    var total = filteredAll().length;
+    $('news-day-label').innerHTML = esc(dayName(state.day)) + ' · ' + dayShort(state.day) + ' <small>· ' + total + ' tin</small>';
+    bar.querySelector('[data-day="newer"]').disabled = state.day >= todayKey();
+    bar.querySelector('[data-day="older"]').disabled = i !== -1 ? i >= days.length - 1 : !days.some(function (d) { return d < state.day; });
+  }
+  function gotoDay(day) {
+    if (!day) return;
+    state.day = day;
+    state.view = 'deck';
+    persist();
+    render();
+  }
+  function stepDay(dir) {
+    var days = dayList();
+    var cands = days.filter(function (d) { return dir < 0 ? d < state.day : d > state.day; });
+    if (!cands.length) return;
+    gotoDay(dir < 0 ? cands[0] : cands[cands.length - 1]);
+  }
+
   function render() {
     writeQuery();
+    persist();
     renderChips();
     updateProgress();
     if (state.view === 'saved') renderSaved();
@@ -469,7 +600,8 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     state.saved = state.saved.filter(function (s) { return itemKey(s) !== key; });
     state.saved.unshift({
       id: it.id, source: it.source, title: it.title, summary: it.summary,
-      url: it.url, published: it.published, tags: it.tags || []
+      url: it.url, published: it.published, tags: it.tags || [],
+      savedAt: new Date().toISOString()
     });
   }
   function unsaveItem(key) {
@@ -479,6 +611,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   function settle(dir, item) {
     var key = itemKey(item);
     rememberSeen(key);
+    if (state.topKey === key) state.topKey = '';
     if (dir === 'right') saveItem(item);
     state.undo.push({ dir: dir, item: item });
     if (state.undo.length > 30) state.undo.shift();
@@ -559,6 +692,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       if (state.busy || e.button) return;
       if (e.target.closest('a,button')) return;
       var inSum = e.target.closest('.swipe-sum');
+      state.dragging = true;
       drag = { id: e.pointerId, x0: e.clientX, y0: e.clientY, dx: 0, dy: 0, vx: 0, t: performance.now(), moved: false, mode: null, inSum: !!inSum };
       if (!inSum) {
         try { card.setPointerCapture(e.pointerId); } catch (err) { /* older browsers */ }
@@ -593,6 +727,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       if (!drag || (e && e.pointerId !== drag.id)) return;
       var dx = drag.dx, dy = drag.dy, vx = drag.vx, moved = drag.moved, mode = drag.mode;
       drag = null;
+      state.dragging = false;
       if (mode === 'scroll') return;
       if (!moved) {
         if (e && e.type === 'pointerup' && !e.target.closest('a,button')) openItem(item);
@@ -610,6 +745,13 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 
   function openItem(item) {
     if (!item || !item.url) return;
+    var key = itemKey(item);
+    if (state.opened.indexOf(key) === -1) {
+      state.opened.push(key);
+      persist();
+      var badgeRow = document.querySelector('.swipe-card.is-top .swipe-top');
+      if (badgeRow && !badgeRow.querySelector('.swipe-opened')) badgeRow.insertAdjacentHTML('beforeend', '<span class="swipe-opened">✓ Đã mở</span>');
+    }
     window.open(item.url, '_blank', 'noopener');
   }
 
@@ -631,6 +773,10 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     var last = state.undo.pop();
     var key = itemKey(last.item);
     forgetSeen(key);
+    state.topKey = key;
+    var ud = itemDay(last.item);
+    if (ud) state.day = ud;
+    if (state.source !== 'all' && last.item.source !== state.source) state.source = 'all';
     if (last.dir === 'right') unsaveItem(key);
     persist();
     state.view = 'deck';
@@ -688,6 +834,11 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     state.view = (state.view === 'saved') ? 'deck' : 'saved';
     render();
   });
+  $('news-daybar').addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-day]');
+    if (!btn || btn.disabled) return;
+    stepDay(btn.getAttribute('data-day') === 'older' ? -1 : 1);
+  });
   var restoreBtn = $('news-restore');
   if (restoreBtn) restoreBtn.addEventListener('click', function () { restoreSeen(false); });
   $('news-actions').addEventListener('click', function (e) {
@@ -707,6 +858,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     if (act === 'view-saved') { state.view = 'saved'; render(); }
     else if (act === 'reset') actReset();
     else if (act === 'restore-seen') restoreSeen(false);
+    else if (act === 'goto-day') gotoDay(btn.getAttribute('data-day'));
     else if (act === 'back-deck') { state.view = 'deck'; render(); }
     else if (act === 'unsave') {
       unsaveItem(btn.getAttribute('data-id'));
@@ -735,28 +887,84 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   var navForm = $('news-nav-search');
   if (navForm) navForm.addEventListener('submit', function (e) { e.preventDefault(); });
 
-  state.seen = Array.isArray(lsGet(LS_SEEN, [])) ? lsGet(LS_SEEN, []) : [];
-  state.saved = Array.isArray(lsGet(LS_SAVED, [])) ? lsGet(LS_SAVED, []) : [];
+  var arr = function (v) { return Array.isArray(v) ? v : []; };
+  state.seen = arr(lsGet(LS_SEEN, []));
+  state.saved = arr(lsGet(LS_SAVED, []));
+  state.opened = arr(lsGet(LS_OPENED, []));
   readQuery();
-  fetch('news.json', { cache: 'no-store' })
-    .then(function (res) {
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      return res.json();
-    })
-    .then(function (data) {
-      state.items = Array.isArray(data) ? data.filter(function (it) {
-        return it && it.title && it.url && it.source;
-      }) : [];
-      var known = {};
-      state.items.forEach(function (it) { known[it.source] = true; });
-      if (state.source !== 'all' && !known[state.source]) state.source = 'all';
-      render();
-    })
-    .catch(function () {
-      $('news-actions').hidden = true;
-      $('news-progress').textContent = '';
-      $('news-stage').innerHTML = '<div class="news-empty"><h2>Không tải được tin</h2><p>Không đọc được file news.json. Thử tải lại trang.</p></div>';
-    });
+
+  var lastToday = todayKey();
+  var dataSig = '';
+  var loaded = false;
+
+  function setItems(data) {
+    state.items = Array.isArray(data) ? data.filter(function (it) {
+      return it && it.title && it.url && it.source;
+    }) : [];
+    state.items.forEach(function (it) { it._day = itemDay(it); });
+    if (!state.items.length) return;
+    // Bot keeps 7 days of news; forget read/opened keys that have aged out so storage stays small.
+    var live = {};
+    state.items.forEach(function (it) { live[itemKey(it)] = true; });
+    state.seen = state.seen.filter(function (k) { return live[k]; });
+    state.opened = state.opened.filter(function (k) { return live[k]; });
+  }
+
+  function load() {
+    return fetch('news.json', { cache: 'no-store' })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var sig = Array.isArray(data) ? data.length + '|' + (data[0] && (data[0].id || data[0].url)) : '';
+        var first = !loaded;
+        loaded = true;
+        if (!first && sig === dataSig) return;
+        dataSig = sig;
+        setItems(data);
+        if (first) {
+          var known = {};
+          state.items.forEach(function (it) { known[it.source] = true; });
+          if (state.source !== 'all' && !known[state.source]) state.source = 'all';
+        }
+        persist();
+        if (state.busy || state.dragging) return;
+        render();
+      })
+      .catch(function () {
+        if (loaded) return;
+        $('news-actions').hidden = true;
+        $('news-progress').textContent = '';
+        $('news-stage').innerHTML = '<div class="news-empty"><h2>Không tải được tin</h2><p>Không đọc được file news.json. Thử tải lại trang.</p></div>';
+      });
+  }
+
+  // New day: if the reader was on "today", follow it to the new date (counter starts from 0).
+  function checkRollover() {
+    var t = todayKey();
+    if (t === lastToday) return false;
+    if (state.day === lastToday) state.day = t;
+    lastToday = t;
+    persist();
+    return true;
+  }
+  function refresh() {
+    var rolled = checkRollover();
+    if (rolled && !state.busy && !state.dragging) render();
+    load();
+  }
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') refresh();
+    else persist();
+  });
+  window.addEventListener('pagehide', persist);
+  setInterval(function () {
+    if (document.visibilityState === 'visible') refresh();
+  }, 5 * 60 * 1000);
+
+  load();
 })();
 </script>
 </body>

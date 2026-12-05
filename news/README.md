@@ -2,7 +2,10 @@
 
 Trang đọc tin tại [https://culuagrok.github.io/news/](https://culuagrok.github.io/news/).
 
-Giao diện đọc: một thẻ lớn kiểu flashcard, quẹt phải để lưu, quẹt trái để bỏ qua. Tin đã lưu và tin đã xem được nhớ trong `localStorage` trên máy người đọc.
+Giao diện đọc: một thẻ lớn kiểu flashcard, quẹt phải để lưu, quẹt trái để bỏ qua.
+
+- **Theo ngày (giờ VN):** thanh `‹ Hôm nay · 05/12 · N tin ›` chọn ngày; bộ đếm `đã xem/tổng` tính riêng từng ngày. Sang ngày mới trang tự về "Hôm nay" (đếm từ 0), bot quét thêm tin thì tổng tăng tiếp. Trang tự tải lại `news.json` khi mở lại tab và mỗi 5 phút.
+- **Nhớ trạng thái trên máy (`localStorage`):** tin đã xem (`news-swipe-seen`), đã lưu (`news-swipe-saved`, nhóm theo ngày lưu), đã mở bài gốc (`news-swipe-opened`), cùng ngày/bộ lọc/thẻ đang đọc dở/lịch sử hoàn tác (`news-swipe-state`). Tắt trình duyệt mở lại vẫn đúng chỗ cũ.
 
 Các bot tin (vnexpress, x-to-discord, …) **ghi tin vào `news/news.json`**, không bắn từng tin vào Discord. Discord chỉ nhận **một tóm tắt mỗi ngày** (lệnh `digest` ở dưới).
 

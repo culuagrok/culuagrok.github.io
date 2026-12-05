@@ -13,6 +13,10 @@
   var SUN_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
   var MOON_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
 
+  var PALETTE_SVG = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 2.8-2.2 4-4 4h-2.2a1.8 1.8 0 0 0-1.3 3.1A1.7 1.7 0 0 1 12 22Z"/><circle cx="7.5" cy="10.5" r="1.2" fill="currentColor"/><circle cx="12" cy="7" r="1.2" fill="currentColor"/><circle cx="16.5" cy="10.5" r="1.2" fill="currentColor"/></svg>';
+  var MENU_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
+  var CLOSE_SVG = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+
   var root = document.documentElement;
   var isMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
 
@@ -61,6 +65,10 @@
     var t = find(cur);
     $$('[data-theme-name]').forEach(function (el) { el.textContent = t.name; });
     $$('[data-kbd]').forEach(function (el) { el.textContent = isMac ? '⌘K' : 'Ctrl+K'; });
+    $$('.nav-theme-btn').forEach(function (btn) {
+      if (!$('.nav-theme-ico', btn)) btn.insertAdjacentHTML('afterbegin', '<span class="nav-theme-ico">' + PALETTE_SVG + '</span>');
+      btn.setAttribute('aria-label', 'Chọn giao diện (đang dùng: ' + t.name + ')');
+    });
     $$('[data-theme-quick]').forEach(function (btn) {
       var dark = isDark(cur);
       btn.innerHTML = dark ? SUN_SVG : MOON_SVG;
@@ -235,6 +243,57 @@
       draw();
     }).catch(function () { $('.yj-topics', latest).innerHTML = '<li>Không tải được dữ liệu.</li>'; });
   }
+
+  /* ---------- Follow the phone's light/dark mode until the user picks a theme ---------- */
+  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function picked() { try { return find(localStorage.getItem(KEY) || ''); } catch (e) { return null; } }
+  if (mq) {
+    var onScheme = function () {
+      if (picked()) return;
+      root.setAttribute('data-theme', mq.matches ? 'dark' : 'light');
+      syncThemeLink(current());
+      updateLabels();
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onScheme);
+    else if (mq.addListener) mq.addListener(onScheme);
+  }
+
+  /* ---------- Mobile nav: hamburger opens a vertical menu ---------- */
+  (function () {
+    var nav = $('.site-nav');
+    var links = nav && $('.site-links', nav);
+    var actions = nav && $('.site-actions', nav);
+    if (!links || !actions || $('.nav-menu-btn', nav)) return;
+    if (!links.id) links.id = 'site-links';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'nav-icon-btn nav-menu-btn';
+    btn.setAttribute('aria-controls', links.id);
+    function set(open) {
+      nav.classList.toggle('menu-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+      btn.innerHTML = open ? CLOSE_SVG : MENU_SVG;
+    }
+    set(false);
+    actions.appendChild(btn);
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      set(!nav.classList.contains('menu-open'));
+    });
+    links.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('menu-open') && !nav.contains(e.target)) set(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('menu-open')) { set(false); btn.focus(); }
+    });
+    if (window.matchMedia) {
+      var wide = window.matchMedia('(min-width: 701px)');
+      var onWide = function () { if (wide.matches) set(false); };
+      if (wide.addEventListener) wide.addEventListener('change', onWide);
+    }
+  })();
 
   syncThemeLink(current());
   updateLabels();

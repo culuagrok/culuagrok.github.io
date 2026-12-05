@@ -141,6 +141,45 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   padding: 2px 5px;
 }
 
+/* Tell the browser which scheme each theme is, so Chrome's auto dark mode
+   does not repaint a light theme (it made the nav buttons look blank). */
+:root { color-scheme: only light; }
+[data-theme="dark"], [data-theme="slate"] { color-scheme: only dark; }
+
+.nav-icon-btn svg, .nav-theme-btn svg { display: block; flex: none; }
+.nav-theme-ico { display: none; }
+
+/* Mobile menu button (injected by theme.js) */
+.nav-menu-btn { display: none; }
+@media (max-width: 700px) {
+  .nav-menu-btn { display: inline-flex; }
+  .site-brand { margin-right: auto; }
+  .site-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    margin: 0;
+    padding: 8px 12px 14px;
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-bd);
+    box-shadow: 0 18px 32px -18px rgb(0 0 0 / .35);
+    max-height: calc(100dvh - 56px);
+    overflow-y: auto;
+  }
+  .site-nav.menu-open .site-links { display: flex; }
+  .site-links a {
+    padding: 13px 14px;
+    font-size: 15.5px;
+    border-radius: 10px;
+    color: var(--color-fg2);
+  }
+}
+
 /* Reading progress bar (active on article pages) */
 .read-progress {
   position: absolute;
@@ -1264,6 +1303,7 @@ html[data-theme="slate"] .site-main .tag.c { color: #fbbf24; }
   .pg-home .home-grid { grid-template-columns: 1fr; }
   .pg-home .home-lower { grid-template-columns: 1fr; }
   .nav-theme-btn .nav-theme-label, .nav-theme-btn kbd { display: none; }
+  .nav-theme-btn .nav-theme-ico { display: inline-flex; }
   .nav-theme-btn { width: 34px; padding: 0; }
 }
 @media (max-width: 600px) {
