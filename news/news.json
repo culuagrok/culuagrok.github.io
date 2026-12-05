@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152597",
+    "source": "vnexpress",
+    "title": "Ông Putin không dự G20 tại Mỹ",
+    "summary": "Tổng thống Nga Vladimir Putin sẽ không tới Florida dự hội nghị thượng đỉnh G20 ngày 14-15/12 dù được Tổng thống Trump mời; Điện Kremlin xác nhận Ngoại trưởng Sergei Lavrov sẽ dẫn đầu phái đoàn. Ông Putin chưa dự G20 nào kể từ năm 2019, và các đồng minh châu Âu của Mỹ từng hoài nghi quyết định mời ông. Hai lãnh đạo đã gặp tại APEC ở Trung Quốc hồi tháng 11, nhưng các cuộc đàm phán, kể cả thượng đỉnh Alaska tháng 8/2025, chưa đem lại tiến triển thực chất để chấm dứt chiến sự Ukraine. Ông Trump dự kiến tiếp các lãnh đạo G20 tại Mar-a-Lago, cách địa điểm hội nghị ở Miami hơn 100 km.",
+    "url": "https://vnexpress.net/ong-putin-khong-du-g20-tai-my-5152597.html",
+    "published": "2026-12-05T08:23:59+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152601",
+    "source": "vnexpress",
+    "title": "Jensen Huang mất 10 tỷ USD sau phiên điều trần",
+    "summary": "Theo Forbes, tài sản CEO Nvidia Jensen Huang giảm 10 tỷ USD trong phiên 4/12, còn 121,4 tỷ USD, xếp thứ 14 thế giới. Nguyên nhân là cổ phiếu Nvidia giảm gần 8% sau phiên điều trần của ông trước Thượng viện Mỹ ngày 3/12, kéo vốn hóa về 3.340 tỷ USD; tính từ khi bê bối cá nhân nổ ra, cổ phiếu đã mất gần 40%. Các thượng nghị sĩ chỉ trích ông về an ninh quốc gia sau khi ông thừa nhận chip Nvidia bị buôn lậu ra nước ngoài. Nvidia còn hoãn nộp báo cáo quý III lên SEC để điều tra các mối quan hệ của Huang với cựu lãnh đạo Megaspeed Alice Huang.",
+    "url": "https://vnexpress.net/jensen-huang-mat-10-ty-usd-sau-phien-dieu-tran-5152601.html",
+    "published": "2026-12-05T08:05:43+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5152586",
     "source": "vnexpress",
     "title": "Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ",
@@ -44,6 +66,18 @@
     ]
   },
   {
+    "id": "x-2128977838825242788",
+    "source": "x",
+    "title": "PandaProbe: agent tự đọc trace lỗi của mình để sửa luật hoạt động, không cần train lại",
+    "summary": "Báo cáo kỹ thuật PandaProbe thử hỏi: nếu cho agent công cụ để hiểu thất bại của chính nó, nó có tiến bộ được không. Hệ thống ghi trace và chấm điểm mọi lần chạy; khi thất bại, bằng chứng được trả lại cho chính agent để nó đào trace, tìm nguyên nhân và đề xuất sửa bộ luật vận hành. Agent không tự duyệt được thay đổi: luật mới chỉ áp dụng sau khi qua replay hoặc chạy thử, không cập nhật trọng số. Trên 4 mô hình open-weight với τ²-bench và Terminal-Bench, nó thắng cả 16 cặp so sánh; Kimi K2.5 ở retail tăng tỷ lệ giải được cả 4 lần thử từ 7,9% lên 21,1%, đổi lại tốn khoảng 2,8 lần chi phí và chậm 7 lần.",
+    "url": "https://x.com/sinatayebat/status/2128977838825242788",
+    "published": "2026-12-05T05:20:45+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5151750",
     "source": "vnexpress",
     "title": "'Hà Nội cần phối hợp liên vùng để giảm ô nhiễm không khí'",
@@ -63,6 +97,18 @@
     "published": "2026-12-05T04:53:02+07:00",
     "tags": [
       "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2128953499480158380",
+    "source": "x",
+    "title": "CellGemma: mô hình mở dự đoán tế bào người phản ứng với thuốc, chạy trên một GPU",
+    "summary": "Google DeepMind ra mắt CellGemma, mô hình mở dựa trên Gemma 4 E4B, dự đoán biểu hiện gen của tế bào thay đổi thế nào khi gặp thuốc, cytokine, chỉnh sửa CRISPR hay phác đồ điều trị thật. Thay vì để tokenizer cắt nhỏ tên gen, họ thêm khoảng 20.000 token, mỗi gen người là một token, và biểu diễn tế bào thành \"câu tế bào\" gồm các gen hoạt động mạnh nhất. Mô hình chỉ dự đoán phần dư so với phản ứng trung bình chung, xuất danh sách gen +/- theo mức độ, rồi một MLP riêng cho từng bộ dữ liệu dựng lại biểu hiện liên tục. Huấn luyện trên hơn 564 triệu trạng thái tế bào, nó bắt được nhiều hơn khoảng 50% tín hiệu sinh học so với mức trung bình thống kê.",
+    "url": "https://x.com/NewsFromGoogle/status/2128953499480158380",
+    "published": "2026-12-05T03:44:02+07:00",
+    "tags": [
+      "ai",
       "opensource"
     ]
   },
@@ -120,6 +166,17 @@
     "published": "2026-12-05T02:35:51+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2128929835808661922",
+    "source": "x",
+    "title": "TypeScript 7.1 RC: build nhanh hơn 25%, thêm content mapper và import attribute cho ambient module",
+    "summary": "Microsoft phát hành TypeScript 7.1 RC, hứa hẹn build dự án nhanh hơn 25% và dùng ít hơn 25% bộ nhớ. Điểm mới đáng chú ý là ambient module giờ khớp được theo import attribute: thay vì khai báo riêng *.md, *.txt, bạn có thể gán kiểu theo with { type: \"text\" }, \"bytes\" hay \"css\", đúng với cách runtime thực sự quyết định nội dung import. Bản này cũng thêm content mapper, cơ chế chính thức để công cụ như Volar ánh xạ file component Vue, Svelte, Astro về TypeScript, cùng API mới, cờ --disableDynamicImportExtensionRewriting và gói WebAssembly thử nghiệm để chạy compiler trong trình duyệt hoặc WASI.",
+    "url": "https://x.com/typescript/status/2128929835808661922",
+    "published": "2026-12-05T02:10:01+07:00",
+    "tags": [
+      "dev"
     ]
   },
   {
