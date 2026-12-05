@@ -1,5 +1,28 @@
 [
   {
+    "id": "x-2129342611609854458",
+    "source": "x",
+    "title": "Lỗi Xen XSA-543 cho phép thoát VM, chiếm dom0 trên Qubes OS",
+    "summary": "Một lỗ hổng quản lý bộ nhớ trong hypervisor Xen (CVE-2026-142564, công bố trong advisory XSA-543) có thể cho phép mã trong máy ảo thoát khỏi cách ly và chiếm dom0, miền quản trị đặc quyền của Qubes OS. Vì Qubes dựa hoàn toàn vào Xen để tách các 'qube' với nhau, lỗi này đánh thẳng vào mô hình bảo mật của hệ điều hành, có thể dẫn tới leo thang đặc quyền, lộ dữ liệu và từ chối dịch vụ toàn máy. Mọi bản Qubes đang hỗ trợ đều bị ảnh hưởng; bản vá QSB-126 có trong gói Xen 4.19.6-7 cho Qubes 4.3. Không có cách giảm thiểu nào khác, người dùng cần cập nhật rồi khởi động lại.",
+    "url": "https://x.com/DarkWebInformer/status/2129342611609854458",
+    "published": "2026-12-06T05:30:14+07:00",
+    "tags": [
+      "security",
+      "linux"
+    ]
+  },
+  {
+    "id": "vnexpress-5152089",
+    "source": "vnexpress",
+    "title": "Mũ đội đầu giúp tăng 10% tốc độ học tập",
+    "summary": "Viện Hàn lâm Khoa học Trung Quốc phát triển một loại mũ kích thích não không xâm lấn, kết quả đăng trên Science Translational Medicine. Điểm mấu chốt là kỹ thuật kích thích giao thoa xuyên sọ: hai dòng điện tần số cao lệch nhau một chút, riêng từng dòng thì quá nhanh để kích hoạt nơ-ron, nhưng khi giao thoa sâu trong não lại tạo ra nhịp thấp khoảng 10 Hz đúng vùng đích. Nhóm nhắm vào vmPFC và thể vân bụng, hai vùng liên quan học tập dựa trên phần thưởng; chỉ 20 phút kích thích giúp tốc độ học tăng khoảng 10%. Thử nghiệm với 69 người trầm cảm nhẹ cũng cho thấy điểm Beck giảm nhiều hơn nhóm giả dược, chưa ghi nhận tác dụng phụ đáng kể.",
+    "url": "https://vnexpress.net/mu-doi-dau-giup-tang-10-toc-do-hoc-tap-5152089.html",
+    "published": "2026-12-06T05:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "x-2129325009298473395",
     "source": "x",
     "title": "Cloudflare thử chiến lược chia chunk JS cho Workers thay vì một file khổng lồ",
@@ -10,6 +33,18 @@
       "dev",
       "web",
       "cloudflare"
+    ]
+  },
+  {
+    "id": "x-2129319910450905162",
+    "source": "x",
+    "title": "PocketRL: huấn luyện RL cho model 7B trên một RTX 5090 với 4,71 USD",
+    "summary": "PocketRL là dự án mã nguồn mở (dualverse-ai/pocketrl) đưa việc học tăng cường cho model 7B, vốn cần khoảng 113 GiB bộ nhớ, xuống vừa một card RTX 5090. Hai mẹo do một agent nghiên cứu tự động tìm ra: ActGRA cho Adam chạy trong một cơ sở nhỏ khớp với activation đầu vào từng lớp nên trạng thái optimizer co lại mạnh, và dùng chung một bản trọng số 16-bit cho cả sinh và huấn luyện, kèm phần dư 4-bit để các cập nhật nhỏ không bị làm tròn mất. Kết quả: bộ nhớ huấn luyện còn 18 GiB, Qwen2.5-Math-7B đạt 79,9% MATH-500 sau 7,3 giờ. Hạn chế là mới kiểm chứng với toán, nơi đáp án chấm tự động được.",
+    "url": "https://x.com/OwnYourCompute/status/2129319910450905162",
+    "published": "2026-12-06T04:00:02+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
@@ -27,6 +62,19 @@
     ]
   },
   {
+    "id": "x-2129310087428833610",
+    "source": "x",
+    "title": "LookAtMyQuant: Qwen4-35B-A3B chạy với 3,5 GB RAM nhờ stream expert từ flash",
+    "summary": "ShinMegamiBoson phát hành họ lượng tử hóa LookAtMyQuant cho Qwen4-35B-A3B, cho phép chạy với đỉnh RAM chỉ 3,5 GB. Bí quyết nằm ở kiến trúc MoE: các expert hay dùng được giữ trong RAM, expert ít dùng được đọc dần từ bộ nhớ flash qua một cache 256 MB, n-gram embedding cũng để trên ổ, kết hợp lượng tử hóa hỗn hợp độ chính xác và chưng cất thêm. Trên 263 câu hỏi suy luận, bản 3,5 GB đạt 85,17% so với 87,07% của BF16 69 GB; chế độ router Fast giảm lượng đọc flash từ 141 MB xuống 59,3 MB mỗi token nhưng độ chính xác tụt còn 74,9%. Runtime hỗ trợ MLX trên Apple Silicon và CUDA.",
+    "url": "https://x.com/TeksEdge/status/2129310087428833610",
+    "published": "2026-12-06T03:21:00+07:00",
+    "tags": [
+      "ai",
+      "inference",
+      "opensource"
+    ]
+  },
+  {
     "id": "x-2129304301818593506",
     "source": "x",
     "title": "Open directory lộ toàn bộ chiến dịch dùng ARTEX nhắm vào Banco do Brasil",
@@ -35,6 +83,19 @@
     "published": "2026-12-06T02:58:00+07:00",
     "tags": [
       "security"
+    ]
+  },
+  {
+    "id": "x-2129298963119694110",
+    "source": "x",
+    "title": "DeepMind công bố Formal Papers: gần 28.000 bài báo được AI chuyển sang Lean 4",
+    "summary": "Google DeepMind phát hành Formal Papers (Apache 2.0), gồm 42 repo chứa bản hình thức hóa bằng Lean 4 do AI tạo ra cho gần 28.000 bài báo toán và khoa học máy tính, cùng thư viện chung PaperLib xây trên Mathlib. Mọi chứng minh đều được kernel Lean kiểm tra, không còn chỗ 'sorry' bỏ trống. Khi Mathlib thiếu lý thuyết nền để chứng minh một định lý nổi tiếng, PaperLib phát biểu nó thành 'megatheorem' dựa trên tiên đề và theo dõi bài nào phụ thuộc vào nó, giúp giảm công dựng lại kiến thức nền. DeepMind cảnh báo vẫn có thể có lỗi vì định nghĩa hoặc phát biểu định lý có thể lệch so với bài gốc.",
+    "url": "https://x.com/aitoolboxnews/status/2129298963119694110",
+    "published": "2026-12-06T02:36:47+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "research"
     ]
   },
   {
@@ -70,6 +131,18 @@
     "published": "2026-12-06T00:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5151154",
+    "source": "vnexpress",
+    "title": "Nữ giáo sư Cambridge đặt nền móng công nghệ pin sạc siêu tốc",
+    "summary": "Giáo sư Clare Grey của Đại học Cambridge vừa nhận giải đặc biệt VinFuture 2026 trị giá 500.000 USD cho các nghiên cứu nền tảng về pin. Đóng góp lớn của bà là dùng quang phổ cộng hưởng từ hạt nhân (NMR) đo trực tiếp ngay khi pin đang sạc và xả, nhờ loại pin lithium-ion vỏ nhựa cho sóng vô tuyến xuyên qua. Cách này cho phép nhìn thấy các phản ứng hóa học phức tạp bên trong pin theo thời gian thực, thay vì phải mổ pin sau khi dùng. Hiện nhóm của bà phát triển vật liệu niobi-vonfram, hướng tới sạc từ 10% lên 80% chỉ trong vài phút.",
+    "url": "https://vnexpress.net/nu-giao-su-cambridge-dat-nen-mong-cong-nghe-pin-sac-sieu-toc-5151154.html",
+    "published": "2026-12-05T22:29:00+07:00",
+    "tags": [
+      "khoa-hoc",
+      "energy"
     ]
   },
   {
