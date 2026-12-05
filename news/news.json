@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5152680",
+    "source": "vnexpress",
+    "title": "Patriot Ukraine 'im hơi lặng tiếng' khi tên lửa Iskander-M lao xuống Kiev",
+    "summary": "Rạng sáng 5/12, Nga tập kích Kiev bằng ít nhất 5 tên lửa đạn đạo Iskander-M, trong đó 4 quả mang đầu đạn chùm, cùng 8 đạn huấn luyện RM-48U của S-400 được hoán cải để đánh mục tiêu mặt đất, theo tài khoản theo dõi chiến sự AMK Mapping. Tài khoản này cho rằng phòng không Ukraine không chặn được quả nào vì đang cạn tên lửa Patriot, mục tiêu có vẻ là hai doanh nghiệp quốc phòng ở ngoại ô phía đông. Giới chức Ukraine cho biết đòn tập kích bằng tên lửa và UAV làm 2 người chết, 12 người bị thương. Tổng thống Zelensky trước đó cảnh báo Nga chuẩn bị các đợt tấn công lớn và kêu gọi phương Tây gửi thêm tên lửa cho Patriot, NASAMS.",
+    "url": "https://vnexpress.net/patriot-ukraine-im-hoi-lang-tieng-khi-ten-lua-iskander-m-lao-xuong-kiev-5152680.html",
+    "published": "2026-12-05T12:12:16+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152555",
+    "source": "vnexpress",
+    "title": "Meta dự định tạo thiết bị 'giống smartphone'",
+    "summary": "Giám đốc công nghệ Meta Andrew Bosworth cho biết trên podcast của Bloomberg rằng công ty đang nghiêm túc cân nhắc một thiết bị màn hình cảm ứng hình chữ nhật cỡ lớn giống smartphone. Thay vì đi theo thiết kế điện thoại truyền thống, sản phẩm sẽ xoay quanh tác nhân AI, làm trung tâm truy cập trợ lý Muse và đồng bộ với đồng hồ, kính thông minh của hãng. Bosworth cũng tỏ ra quan tâm tới màn hình rộng của iPhone Duo gập, làm dấy lên đồn đoán về thiết bị gập. Đầu tháng 12, Meta đã bán Muse Charm giá 299 USD với màn OLED 2 inch, pin 24 giờ; giới phân tích cho rằng các thử nghiệm này nhằm thăm dò thói quen dùng AI trước khi Meta vào sân chơi di động lớn hơn.",
+    "url": "https://vnexpress.net/meta-du-dinh-tao-thiet-bi-giong-smartphone-5152555.html",
+    "published": "2026-12-05T12:00:00+07:00",
+    "tags": [
+      "cong-nghe",
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5152366",
     "source": "vnexpress",
     "title": "Áo giáp sắt 2.200 năm trong khu lăng mộ Tần Thủy Hoàng",
@@ -64,6 +87,20 @@
     "url": "https://x.com/YanlaiYang/status/2129042828642627957",
     "published": "2026-12-05T09:39:00+07:00",
     "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2129041322766180649",
+    "source": "x",
+    "title": "Forma: engine dựng hình 3D bằng Rust cho agent AI, thay headless Blender",
+    "summary": "Forma là engine dựng hình 3D mã nguồn mở viết thuần Rust, thiết kế cho agent AI thay cho việc viết script bpy chạy Blender headless. Agent mô tả vật thể bằng ngôn ngữ pipe ngắn như box | bevel | shell | cut, dùng bộ chọn ngữ nghĩa (top_rim, sides…) thay vì chỉ số đỉnh dễ vỡ, nhận về lưới kín (watertight) cùng ảnh xem trước 4 góc render không cần GPU, rồi xuất GLB, STL, 3MF hay STEP. Engine chạy dạng CLI, WASM hoặc MCP server, file chỉ khoảng 1,7 MB so với 953 MB của Blender. Theo số liệu tự đo của dự án, khởi động và xuất GLB nhanh hơn khoảng 80 lần, agent tốn ít token hơn 3,5 lần và tỉ lệ thành công 95–100% so với 79% khi dùng bpy.",
+    "url": "https://x.com/Axylusion/status/2129041322766180649",
+    "published": "2026-12-05T09:33:01+07:00",
+    "tags": [
+      "3d",
+      "opensource",
+      "dev",
       "ai"
     ]
   },
@@ -253,6 +290,18 @@
     ]
   },
   {
+    "id": "x-2128967597127238056",
+    "source": "x",
+    "title": "Tự viết engine suy luận bằng C trong 4 ngày, nhanh gấp 23 lần bản đầu",
+    "summary": "Một lập trình viên tự viết engine suy luận bằng C trong 4 ngày để công cụ vlog cá nhân làm mờ phông nền phía sau mình, dùng trọng số pretrained của mô hình RVM. Phiên bản chạy được đầu tiên chỉ đạt 0,28 fps với video 1080p, tức gần 1 giờ 45 phút cho một phút video. Sau khi tối ưu phép tích chập bằng AVX2 và chia việc ra cả 8 luồng của CPU i5, tốc độ lên 6,36 fps, nhanh gấp 23 lần. Toàn bộ khoảng 4.000 dòng C, tự định dạng mô hình, không phụ thuộc gì ngoài libc, libm và pthreads; kết quả ngang OpenVINO trên CPU, còn onnxruntime nhanh hơn 10–20%. Bước tiếp theo là chuyển sang GPU bằng Vulkan.",
+    "url": "https://x.com/mewset/status/2128967597127238056",
+    "published": "2026-12-05T04:40:04+07:00",
+    "tags": [
+      "dev",
+      "ai"
+    ]
+  },
+  {
     "id": "x-2128953499480158380",
     "source": "x",
     "title": "CellGemma: mô hình mở dự đoán tế bào người phản ứng với thuốc, chạy trên một GPU",
@@ -400,6 +449,18 @@
     "tags": [
       "ai",
       "hardware"
+    ]
+  },
+  {
+    "id": "x-2128897324437143576",
+    "source": "x",
+    "title": "SparTrack3D: theo dõi điểm 3D xuyên qua vật che khuất bằng attention có prior Gauss",
+    "summary": "Mingqi Jiang và nhóm Amazon cùng cố vấn Fuxin Li giới thiệu SparTrack3D, giúp bộ theo dõi điểm 3D có “tính thường tồn của vật thể”: vẫn bám được điểm khi nó bị che khuất lâu. Cách làm: với mỗi điểm, mô hình dự đoán đồng thời vị trí 3D và một phân phối attention không gian dạng Gauss 3D quanh ước lượng đó, dùng để định hướng neighborhood attention ở vòng lặp kế tiếp. Ý tưởng lấy cảm hứng từ bộ lọc Kalman nhưng đưa prior vào attention thay vì dùng Kalman trực tiếp. Nhóm mở rộng chỉ số TAPVid-3D để chấm cả khung bị che và đạt SOTA, đồng thời xây benchmark trên BEHAVIOR-1K, nơi robot cất đồ vào hộp kín, và dẫn đầu mọi chỉ số.",
+    "url": "https://x.com/MingqiJiang9/status/2128897324437143576",
+    "published": "2026-12-05T00:00:49+07:00",
+    "tags": [
+      "ai",
+      "3d"
     ]
   },
   {
