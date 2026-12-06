@@ -1,5 +1,39 @@
 [
   {
+    "id": "vnexpress-5153069",
+    "source": "vnexpress",
+    "title": "Houthi đánh trúng nhà chọc trời ở trung tâm thủ đô Arab Saudi",
+    "summary": "Ngày 6/12, lực lượng Houthi ở Yemen tuyên bố tập kích tháp Al Faisaliah cao 267 m ở trung tâm Riyadh, gọi đây là đòn trả đũa việc Arab Saudi không kích thủ đô Sanaa một ngày trước. Người dân nghe tiếng nổ lớn khắp khu trung tâm, phòng vệ dân sự cho biết đang đánh chặn UAV nhắm vào một tòa văn phòng, còn phía liên quân khẳng định không có thương vong. Đây là lần đầu tòa tháp biểu tượng xây năm 1997–2000 bị đánh trực tiếp, sau nhiều vụ nhắm vào trụ sở quỹ PIF hồi tháng 11 khiến 11 người bị thương. Xung đột Yemen bùng phát lại từ tháng 7 sau thời gian ngừng bắn từ 2022, và Houthi giờ gần như tấn công Arab Saudi mỗi ngày.",
+    "url": "https://vnexpress.net/houthi-danh-trung-nha-choc-troi-o-trung-tam-thu-do-arab-saudi-5153069.html",
+    "published": "2026-12-07T06:24:33+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152114",
+    "source": "vnexpress",
+    "title": "Nhân công 'đắt đỏ khó tìm'",
+    "summary": "Tại một sàn việc làm ở TP HCM hồi tháng 10, công ty xây dựng Tacons cần 15 người với mức lương 12–18 triệu đồng, nhưng một kỹ sư cầu đường gần 5 năm kinh nghiệm đòi thực nhận 70 triệu mỗi tháng, cao hơn cả lương giám đốc. Một ứng viên cao đẳng cơ điện trước đó chỉ nhận 8 triệu nay đề xuất 20 triệu, còn người ứng tuyển kế toán muốn 35 triệu nhưng ngại làm kế toán trưởng. Cả buổi sáng chỉ một người chấp nhận mức lương doanh nghiệp đưa ra, kèm điều kiện không đi công trình ở tỉnh. Khảo sát của Adecco Việt Nam 2024–2026 cho thấy gần 40% người lao động kỳ vọng lương tăng trên 20% khi chuyển việc, khiến khoảng cách giữa khả năng chi trả và kỳ vọng ngày càng rộng.",
+    "url": "https://vnexpress.net/nhan-cong-dat-do-kho-tim-5152114.html",
+    "published": "2026-12-07T06:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129702925412794587",
+    "source": "x",
+    "title": "Săn CVE bằng LLM: pipeline với bốn cổng kiểm chứng",
+    "summary": "Nhà nghiên cứu Andy Gill (blog zsec) mô tả pipeline dùng LLM, các MCP server và fuzzing giúp ông tăng từ 4 lên 16 CVE, phần lớn là lỗi cạn bộ nhớ trong thư viện Go và chuỗi lỗi dẫn tới RCE trên thiết bị UniFi của Ubiquiti. Mỗi giai đoạn chọn mục tiêu, recon, hunt có prompt riêng và chuyển artefact có cấu trúc cho giai đoạn sau; phần hunt tốn nhiều compute nhất với fuzzing, phân tích tĩnh và agent kiểm từng giả thuyết hẹp. Bài học chính: mọi phát hiện đều bị coi là ảo giác cho tới khi qua bốn cổng gồm PoC biên dịch được, tái hiện trên snapshot sạch, khai thác được thật và kích hoạt được từ quyền người dùng thường. Báo cáo không bao giờ gửi tự động vì AI có xu hướng bịa bước tái hiện.",
+    "url": "https://x.com/AlAssaf_H/status/2129702925412794587",
+    "published": "2026-12-07T05:22:00+07:00",
+    "tags": [
+      "security",
+      "ai"
+    ]
+  },
+  {
     "id": "vnexpress-5152846",
     "source": "vnexpress",
     "title": "Robot hình người 'quản gia' phô diễn khả năng lộn ngược",
@@ -8,6 +42,19 @@
     "published": "2026-12-07T05:00:00+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2129681270213152951",
+    "source": "x",
+    "title": "inkling-metal4: engine Metal 4 chạy Inkling 2 Mini 147 tok/s trên M5 Max",
+    "summary": "Kỹ sư Taha Rafiq công bố inkling-metal4 (MIT), engine suy luận C++20/Objective-C++ không phụ thuộc thư viện ngoài, viết riêng cho mô hình MoE Inkling-2-Mini trên Apple M5 Max. Engine giải mã trung bình khoảng 147 tok/s, nhanh gấp 4,3 lần llama.cpp và 2,3 lần bản MLX 4-bit, prefill nguội 2.486 tok/s nhờ dùng bộ tăng tốc neural phần cứng của Metal 4 cho phép nhân ma trận. Điểm mấu chốt là bài toán MoE bị giới hạn bởi băng thông bộ nhớ: bằng cách xếp trọng số NVFP4 thẳng hàng 128 byte và đóng gói kín các làn, engine đạt 529,7 GB/s, tức 99,1% đỉnh DRAM đo được. Thêm cache KV tiền tố ba tầng giúp lượt hội thoại dài 49,5K token có TTFT chỉ 398 ms, và độ chính xác trên bộ 31 tác vụ vẫn cao hơn llama.cpp.",
+    "url": "https://x.com/taha_rafiq/status/2129681270213152951",
+    "published": "2026-12-07T03:55:57+07:00",
+    "tags": [
+      "ai",
+      "hardware",
+      "opensource"
     ]
   },
   {
@@ -103,6 +150,30 @@
     "tags": [
       "security",
       "ai"
+    ]
+  },
+  {
+    "id": "x-2129593145822454044",
+    "source": "x",
+    "title": "Rust gộp PR ổn định trait solver thế hệ mới",
+    "summary": "PR của lcnr nhằm ổn định trait solver thế hệ mới (-Znext-solver=globally) đã được merge vào rust-lang/rust, kết quả của khoảng bốn năm làm việc và được mô tả là thay đổi lớn nhất của Rust kể từ 1.0. Trait solver là phần của trình biên dịch quyết định một kiểu có thỏa trait hay không; bản mới xử lý tốt hơn các trường hợp biên của hệ kiểu và mở đường cho TAIT và RTN vốn bị chặn bởi việc làm lại opaque type. Lộ trình là lên beta rồi stable từ 1.102, solver cũ bị gỡ sau đợt cắt beta kế tiếp. Đổi lại, hiệu năng trung bình còn kém hơn: số lệnh gần như không đổi nhưng cycles tệ hơn khoảng 2% và bộ nhớ đỉnh tăng 5%, crater ghi nhận dưới 500 crate bị vỡ. Lý do ổn định ngay là duy trì hai solver làm tăng độ phức tạp và chia đôi độ phủ test.",
+    "url": "https://x.com/ayushagarwal027/status/2129593145822454044",
+    "published": "2026-12-06T22:05:46+07:00",
+    "tags": [
+      "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129578859360084319",
+    "source": "x",
+    "title": "Chronos-3: mô hình dự báo chuỗi thời gian 25M tham số của Amazon",
+    "summary": "Amazon Science phát hành Chronos-3 ngày 4/12, mô hình nền cho dự báo chuỗi thời gian với trọng số mở Apache 2.0, gồm 5 kích cỡ từ 25M đến 1,5B tham số và ngữ cảnh 32.768 bước, gấp 4 lần Chronos-2. Bản Tiny chỉ 49,5MB, chạy được trên CPU nhưng theo Amazon vẫn vượt bản 120M cũ trên mọi benchmark; bản Large đạt 53,5 trên fev-bench so với 47,3 của Chronos-2. Điểm lạ là có thể điều khiển dự báo bằng một câu tiếng Anh mô tả sự kiện sắp tới, giúp giảm sai số khoảng 30% trên bộ fev-text. Lưu ý mọi số liệu đều do Amazon tự công bố, GIFT-Eval có lẫn dữ liệu huấn luyện, và chưa hỗ trợ fine-tune; cài bằng pip install chronos-forecasting>=3.0.",
+    "url": "https://x.com/lis1091fu/status/2129578859360084319",
+    "published": "2026-12-06T21:09:00+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
