@@ -1,5 +1,18 @@
 [
   {
+    "id": "x-2129489763203957063",
+    "source": "x",
+    "title": "llama.cpp trên Mac M1: tham số Metal chỉnh cho M3 Ultra lại làm chậm",
+    "summary": "Một dev chạy MiniCPM5-2B và Qwen3-1.7B 8-bit bằng llama.cpp trên MacBook M1 và phát hiện hai tham số GPU mặc định được tinh chỉnh trên M3 Ultra (60 lõi GPU). Khi có từ 2 request đồng thời, llama.cpp chuyển sang kernel batch riêng; trên M3 Ultra nó nhanh hơn khoảng 14%, nhưng trên M1 lại chậm hơn khoảng 20%. Đổi ngưỡng lên 3 request giúp trường hợp 2 request tăng từ 39 lên 43 token/s. Tham số thứ hai là kích thước nhóm chia việc: nhóm nhỏ hơn hợp M1 8 lõi, nhanh hơn 3-5% với model 8-bit, nhưng làm chậm model 4-bit. Bài học: tham số kernel phụ thuộc chip và định dạng lượng tử, không có một con số đúng cho mọi máy.",
+    "url": "https://x.com/say_lee_x/status/2129489763203957063",
+    "published": "2026-12-06T15:14:58+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "hardware"
+    ]
+  },
+  {
     "id": "vnexpress-5152890",
     "source": "vnexpress",
     "title": "Người dân sẽ lần đầu trải nghiệm ‘lái’ MiG-21 tại triển lãm quốc phòng",
@@ -44,6 +57,17 @@
     ]
   },
   {
+    "id": "x-2129457457650880966",
+    "source": "x",
+    "title": "Khoảng 40 lỗ hổng CODESYS đe dọa hàng triệu PLC công nghiệp",
+    "summary": "Limes Security tìm ra khoảng 40 lỗ hổng trong CODESYS, runtime lập trình PLC được hơn 500 nhà sản xuất nhúng vào thiết bị, dùng trên hơn 10 triệu máy, gồm cả bản đổi tên của Schneider Electric và ABB. Nặng nhất là CVE-2026-127148 (CVSS 9.8), lỗi hỏng bộ nhớ khai thác được khi chưa xác thực; nhóm đã viết exploit ổn định vượt qua cả ASLR. Ba lỗi khác (CVSS 8.8) nằm ở module Visualization do không giới hạn đủ dữ liệu và lệnh từ runtime, cho phép chạy mã trên PLC; ngay add-on an toàn Safety SIL2 cũng bị ảnh hưởng. Bài học: bản vá phải đi qua từng OEM nên chậm, trong khi hơn 1.000 thiết bị đang lộ ra Internet.",
+    "url": "https://x.com/pbssubhash/status/2129457457650880966",
+    "published": "2026-12-06T13:06:35+07:00",
+    "tags": [
+      "security"
+    ]
+  },
+  {
     "id": "vnexpress-5152938",
     "source": "vnexpress",
     "title": "Áp thấp nhiệt đới hình thành trên Biển Đông",
@@ -52,6 +76,17 @@
     "published": "2026-12-06T12:21:39+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5152937",
+    "source": "vnexpress",
+    "title": "F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran",
+    "summary": "CNN dẫn lời ba quan chức Mỹ cho biết quân đội đang điều tra vụ một tiêm kích F-16 rơi trên eo biển Hormuz ngày 4/12 theo hướng bị đồng đội bắn nhầm. Phi công phóng dù ngoài khơi Oman và được xuồng không người lái cứu sau khoảng một giờ. Giả thuyết là một F-16 khác khi nhắm tên lửa hành trình Iran đã khóa nhầm máy bay đồng đội; cảm biến cảnh báo bị khóa mục tiêu không kích hoạt, và tình báo không thấy dấu hiệu Iran phóng tên lửa phòng không. Vụ việc cho thấy nguy cơ nhận diện nhầm trong môi trường dày đặc tên lửa và UAV ở Hormuz.",
+    "url": "https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html",
+    "published": "2026-12-06T12:16:26+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
@@ -170,6 +205,18 @@
     "tags": [
       "dev",
       "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152892",
+    "source": "vnexpress",
+    "title": "Jensen Huang: Chính quyền ông Trump từng muốn 50% tiền bán chip cho Trung Quốc",
+    "summary": "Hạ viện Mỹ công bố 253 trang biên bản buổi điều trần kín hơn 11 giờ với CEO Nvidia Jensen Huang ngày 1/12. Huang kể Tổng thống Trump ban đầu muốn Nvidia nộp 50% doanh thu bán chip sang Trung Quốc; ông đề xuất 15% và chấp nhận khi mức được chốt ở 25%, vì 50% thì gần như không còn lãi. Bối cảnh: tháng 8/2025 Mỹ cho Nvidia và AMD bán lại chip H20, MI308 với mức chia 15%, rồi cho bán H200, chip mạnh thứ hai của Nvidia, với mức 25%. Chi tiết này cho thấy chính sách xuất khẩu chip AI đang được định giá trực tiếp, ảnh hưởng tới lợi nhuận và chiến lược thị trường của các hãng.",
+    "url": "https://vnexpress.net/jensen-huang-chinh-quyen-ong-trump-tung-muon-50-tien-ban-chip-cho-trung-quoc-5152892.html",
+    "published": "2026-12-06T10:33:56+07:00",
+    "tags": [
+      "kinh-doanh",
+      "cong-nghe"
     ]
   },
   {
