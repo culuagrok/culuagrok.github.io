@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152955",
+    "source": "vnexpress",
+    "title": "Vietjet mở đường bay TP HCM - Maldives qua Colombo",
+    "summary": "Vietjet khai trương đường bay TP HCM - Maldives từ ngày 5/12, ba chuyến khứ hồi mỗi tuần vào thứ 3, 5, 7, quá cảnh ở Colombo (Sri Lanka) khoảng 1-1,5 giờ. Chuyến đầu VJ1815 hạ cánh sân bay Velana và chuyến VJ1816 đưa khách về TP HCM cùng ngày; khách có thể mua trọn hành trình hoặc riêng chặng Colombo - Maldives. Đây là lựa chọn bay thẳng hiếm hoi cho du khách Việt muốn tới quần đảo nghỉ dưỡng này. Hãng dự kiến mở tiếp đường Hà Nội - Colombo - Maldives vào tháng 2/2027, cùng các tuyến Nha Trang - Singapore, Đà Nẵng - Jakarta, Đà Nẵng - Osaka và TP HCM - Western Sydney.",
+    "url": "https://vnexpress.net/vietjet-mo-duong-bay-tp-hcm-maldives-qua-colombo-5152955.html",
+    "published": "2026-12-06T13:30:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2129460348243906912",
+    "source": "x",
+    "title": "Mổ xẻ khai thác lỗ hổng WP Rocket CVE-2026-125812 ngoài thực tế",
+    "summary": "Daniel Cid (NOC.org) phân tích các vụ khai thác thật lỗ hổng CVE-2026-125812 của plugin WordPress WP Rocket, ảnh hưởng bản 3.15 đến 3.24.1 khi bật LazyLoad nền CSS hoặc tự host Google Fonts. Script đo trang của plugin gửi báo cáo qua admin-ajax với action rocket_beacon, rồi server tải các URL trong báo cáo về lưu; do kiểm tra lỏng, kẻ tấn công khai URL tới file .php trên máy mình, giả dạng stylesheet, và WP Rocket lưu nguyên file PHP vào thư mục cache. Sau đó chúng liên tục tải trang với tham số tìm kiếm mới để ép dựng lại cache rồi gọi file để thực thi dropper cài backdoor. Nonce in sẵn trong trang nên không bảo vệ được gì; cần nâng lên 3.24.2.",
+    "url": "https://x.com/danielcid/status/2129460348243906912",
+    "published": "2026-12-06T13:18:05+07:00",
+    "tags": [
+      "security"
+    ]
+  },
+  {
     "id": "vnexpress-5152938",
     "source": "vnexpress",
     "title": "Áp thấp nhiệt đới hình thành trên Biển Đông",
@@ -55,6 +77,30 @@
     "published": "2026-12-06T11:27:08+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129431225995771907",
+    "source": "x",
+    "title": "vphone-windows 0.1.1: chạy iOS 27 trong cửa sổ trên PC Windows",
+    "summary": "Dự án mã nguồn mở vphone-windows 0.1.1 cho chạy iOS 27 thật trong một cửa sổ trên PC Windows, không cần Mac hay Hyper-V. Nền tảng là “virtual research iPhone” Apple cung cấp cho giới nghiên cứu bảo mật, được giả lập bằng một bản fork QEMU; vì host x86 còn guest ARM nên mọi lệnh ARM được dịch sang x86 lúc chạy, không có ảo hóa phần cứng. iOS gửi lệnh Metal tới một GPU ảo, phía host phát lại và dịch sang Vulkan để card thật vẽ, còn RAM khách là vùng nhớ dùng chung nên đồ họa đọc texture không cần sao chép. Hiện còn chậm: mở app lần đầu 10-15 giây, khoảng 16 fps, và tạo image vẫn cần WSL2 vài giờ.",
+    "url": "https://x.com/everettjf/status/2129431225995771907",
+    "published": "2026-12-06T11:22:21+07:00",
+    "tags": [
+      "opensource",
+      "dev",
+      "security"
+    ]
+  },
+  {
+    "id": "vnexpress-5152896",
+    "source": "vnexpress",
+    "title": "Qatar mất hàng tỷ USD vì eo biển Hormuz",
+    "summary": "Bộ trưởng Năng lượng kiêm CEO QatarEnergy Saad Sherida Al Kaabi nói với CNBC rằng 2026 là năm tồi tệ, khi vận tải qua eo Hormuz bị gián đoạn khiến Qatar mất hàng tỷ USD và chậm các dự án mở rộng mỏ khí North Field do thiết bị không qua được eo biển. Hồi tháng 3, tên lửa đánh trúng khu Ras Laffan làm ngừng 2 trong 14 tổ hợp LNG, ảnh hưởng 17% công suất xuất khẩu, tương đương khoảng 20 tỷ USD doanh thu mỗi năm; hai tổ hợp này dự kiến chạy lại giữa đến cuối 2029. Qatar có thể lại tuyên bố bất khả kháng với lô hàng LNG, điều tác động trực tiếp tới nguồn cung khí cho châu Á và châu Âu.",
+    "url": "https://vnexpress.net/qatar-mat-hang-ty-usd-vi-eo-bien-hormuz-5152896.html",
+    "published": "2026-12-06T11:13:30+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
