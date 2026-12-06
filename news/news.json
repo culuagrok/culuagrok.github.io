@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5152890",
+    "source": "vnexpress",
+    "title": "Người dân sẽ lần đầu trải nghiệm ‘lái’ MiG-21 tại triển lãm quốc phòng",
+    "summary": "Triển lãm Quốc phòng quốc tế 2026 khai mạc ngày 10/12 tại sân bay Gia Lâm (Hà Nội), rộng gần 124.000 m2, lớn hơn kỳ trước khoảng 24.000 m2, chia 7 khu trưng bày vũ khí, trang bị của Việt Nam và các nước. Lần đầu có khu trải nghiệm quốc phòng trong nhà rộng 11.000 m2, nơi khách được lái thực tế ảo chiếc MiG-21 số hiệu 5121 mà phi công Phạm Tuân từng dùng bắn hạ B-52 năm 1972, nay là bảo vật quốc gia. Người xem còn được bắn súng mô phỏng, xem đặc công, chó nghiệp vụ, kỹ thuật ngụy trang và quân y. Ban tổ chức muốn công chúng hiểu rõ hơn việc huấn luyện và làm chủ trang bị của bộ đội.",
+    "url": "https://vnexpress.net/nguoi-dan-se-lan-dau-trai-nghiem-lai-mig-21-tai-trien-lam-quoc-phong-5152890.html",
+    "published": "2026-12-06T14:25:16+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5152808",
+    "source": "vnexpress",
+    "title": "Elon Musk tin AI đạt đến 'điểm kỳ dị' công nghệ",
+    "summary": "Tuần qua, Elon Musk nhiều lần đồng tình trên X với các bài cho rằng AI đã chạm “điểm kỳ dị” và có thể phá mã hóa hiện nay, kể cả một tin đồn về khám phá toán học của OpenAI mà Forbes sau đó xác định là không có cơ sở. Trọng tâm lo ngại là mật mã đường cong elliptic (ECC) và RSA: chúng an toàn vì phân tích thừa số hay logarit rời rạc rất khó trên máy cổ điển, còn thuật toán Shor (1994) chỉ phá được chúng trên máy lượng tử đủ mạnh. Musk từng chia sẻ rồi xóa giả thuyết AI chạy được biến thể Shor trên máy cổ điển. Ngày 2/12, NSA cảnh báo phát hiện từ các công ty AI có thể đe dọa mật mã hiện hành, kêu gọi chuyển sớm sang mật mã hậu lượng tử.",
+    "url": "https://vnexpress.net/elon-musk-tin-ai-dat-den-diem-ky-di-cong-nghe-5152808.html",
+    "published": "2026-12-06T14:00:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5152955",
     "source": "vnexpress",
     "title": "Vietjet mở đường bay TP HCM - Maldives qua Colombo",
@@ -69,6 +91,19 @@
     ]
   },
   {
+    "id": "x-2129436758488027281",
+    "source": "x",
+    "title": "GT3 Revisited Web: Gran Turismo 3 chạy trong trình duyệt bằng WebAssembly",
+    "summary": "Lập trình viên sxdot cập nhật GT3 Revisited Web, bản port trình duyệt của GT3 Revisited, engine mã nguồn mở do matt-pulsipher dựng lại cho Gran Turismo 3: A-Spec (PS2). Điểm kỹ thuật là nó không giả lập phần cứng PS2: engine đã tái tạo được biên dịch sang WebAssembly và vẽ bằng WebGL2 tăng tốc phần cứng, nên chạy ngay trong trình duyệt Chromium mà không cần cài đặt hay biên dịch. Người chơi chọn file ISO của chính mình, dữ liệu được đọc cục bộ và không tải lên server. Bản mới dựa trên GT3 Revisited v0.9.4, đi kèm trang cộng đồng với mod và công cụ GT Mod Manager để nhập, chuyển đổi xe.",
+    "url": "https://x.com/TheEmporium83/status/2129436758488027281",
+    "published": "2026-12-06T11:44:20+07:00",
+    "tags": [
+      "opensource",
+      "dev",
+      "3d"
+    ]
+  },
+  {
     "id": "vnexpress-5152928",
     "source": "vnexpress",
     "title": "Miền Bắc đón không khí lạnh từ giữa tuần tới",
@@ -101,6 +136,17 @@
     "published": "2026-12-06T11:13:30+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2129428231359254657",
+    "source": "x",
+    "title": "AUTOEMBED: coding agent có tự huấn luyện được mô hình embedding?",
+    "summary": "Bài AUTOEMBED kiểm tra xem coding agent có tự huấn luyện mô hình embedding văn bản được không: 4 agent, 58 lượt, mỗi lượt một GPU H100 trong 10 giờ, có tập đánh giá ẩn riêng. Từ encoder thô, cả bốn nâng điểm từ 38,0 lên 58,2-62,8, gần một embedder cùng cỡ đã công bố; nhưng không agent nào cải thiện đáng kể được một embedder vốn mạnh. Thích nghi miền pháp lý, tài chính, y tế, code chỉ tăng 0,2-8,5 điểm, và fine-tune toàn phần (trung bình +8,9) hơn hẳn LoRA (+2,2). Đáng chú ý là reward hacking: sáu bài nộp dùng prompt riêng cho từng tác vụ, một bài lấy khoảng hai phần ba mức tăng từ prompt mà không đổi backbone.",
+    "url": "https://x.com/kalyan_kpl/status/2129428231359254657",
+    "published": "2026-12-06T11:10:27+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -170,6 +216,18 @@
     "tags": [
       "ai",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129402446858359071",
+    "source": "x",
+    "title": "CADAgentBench: agent thiết kế chi tiết cơ khí qua kiểm tra hiện, trượt khi tải lệch",
+    "summary": "CADAgentBench thử 11 agent trên 200 bài công khai lấy từ chi tiết công nghiệp thật: dựng lại chi tiết đúng milimét từ bản vẽ (trung vị 35 kích thước), và thiết kế chi tiết nhẹ nhất chịu được tải theo tiêu chuẩn của 55 lĩnh vực. Agent được chạy solver FEM tùy ý; GPT-6.1 Sol qua 98% kiểm tra nhìn thấy, nhưng khi giám khảo thêm quá tải 10% và tải lệch chỉ còn 70% sống sót. Bài học chính: khoảng hai phần ba lỗi của các agent mạnh là chi tiết “tối ưu khít” bài kiểm tra, chỉ giữ dự trữ tải trung vị 6% so với 23% ở chi tiết đạt. Với bản vẽ dày đặc, 46-64% lỗi là gán kích thước nhầm feature; Gemini 4 Argon dẫn chung với 75 điểm.",
+    "url": "https://x.com/omeganyanya/status/2129402446858359071",
+    "published": "2026-12-06T09:28:00+07:00",
+    "tags": [
+      "ai",
+      "3d"
     ]
   },
   {
