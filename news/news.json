@@ -1,5 +1,41 @@
 [
   {
+    "id": "x-2129532195089887632",
+    "source": "x",
+    "title": "443 hệ LangGraph: một nửa 'multi-agent' thực ra chỉ là workflow",
+    "summary": "Một nghiên cứu mở mã nguồn của 443 hệ thống LangGraph có file triển khai và so với README. Kết quả: 34,3% là workflow thuần, nơi code chứ không phải LLM quyết định bước tiếp theo; 33% là một agent lặp qua các tool; chỉ 21% có đội nhiều agent cố định (trung vị 4) và 11,7% tạo agent lúc chạy. README ghi 'multi-agent' chỉ đúng 49%, và 40,7% repo mô tả kiến trúc khai nhiều agent hơn thực tế. Tiêu chí đáng nhớ: agent là LLM mà output quyết định cái gì chạy tiếp; nếu một câu if quyết định thì đó là workflow. Đáng lo hơn, 78 trong 111 hệ chạy code do mô hình viết mà không sandbox, 59 trong số đó chạy quyền root.",
+    "url": "https://x.com/ChrisAIcoach/status/2129532195089887632",
+    "published": "2026-12-06T18:03:34+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "security"
+    ]
+  },
+  {
+    "id": "vnexpress-5152992",
+    "source": "vnexpress",
+    "title": "Chính phủ bổ sung điều kiện thu phí cao tốc",
+    "summary": "Nghị định 435 ban hành ngày 5/12 sửa quy định thu phí các cao tốc do Nhà nước quản lý, khai thác, nâng số điều kiện để được thu phí lên bốn. Điều kiện mới là tuyến phải có thiết bị tại điểm thu kết nối liên thông với hệ thống điều hành và trung tâm dữ liệu thanh toán phí do Bộ Xây dựng đầu tư, vận hành; các điều kiện cũ về chuẩn kỹ thuật, bàn giao khai thác và đề án khai thác tài sản vẫn giữ. Lý do là thời gian qua nhiều đoạn tuyến vận hành, thu phí lệch thời điểm và mỗi đoạn lại thuê nhà thầu thu phí riêng, gây khó quản lý. Toàn bộ tiền phí phải nộp ngân sách, nhà cung cấp dịch vụ chuyển tiền vào tài khoản tại Kho bạc trong vòng 48 giờ sau khi chốt số liệu.",
+    "url": "https://vnexpress.net/chinh-phu-bo-sung-dieu-kien-thu-phi-cao-toc-5152992.html",
+    "published": "2026-12-06T17:29:09+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129514468329566545",
+    "source": "x",
+    "title": "MoBack: thay nền video một mô hình, nhận text, ảnh hoặc khung tham chiếu",
+    "summary": "MoBack là mô hình end-to-end thay nền video với nhiều kiểu chỉ dẫn: lệnh văn bản, ảnh nền hoặc khung hình tham chiếu, trong khi giữ nguyên chuyển động và diễn xuất của chủ thể phía trước. Kiến trúc ghép một LLM đa phương thức để hiểu video và chỉ dẫn với một diffusion transformer để sinh kết quả. Mô hình dùng embedding học được để phân biệt ảnh nền tĩnh với khung tham chiếu, và giữ đúng thời điểm của tham chiếu theo khung. Nhóm tác giả còn công bố bộ dữ liệu MoBack-100K gồm 105.191 cặp nguồn–đích và benchmark MoBack-Bench 150 cặp, thay vì mỗi kiểu chỉ dẫn cần một công cụ riêng như trước.",
+    "url": "https://x.com/ai_bites/status/2129514468329566545",
+    "published": "2026-12-06T16:53:08+07:00",
+    "tags": [
+      "ai",
+      "3d"
+    ]
+  },
+  {
     "id": "vnexpress-5152995",
     "source": "vnexpress",
     "title": "Nhân chứng kể khoảnh khắc suýt chết trong đám cháy đường hầm Trung Quốc",
@@ -31,6 +67,18 @@
     "tags": [
       "ai",
       "dev"
+    ]
+  },
+  {
+    "id": "vnexpress-5152906",
+    "source": "vnexpress",
+    "title": "Cựu CEO GitHub tuyển một học sinh 14 tuổi",
+    "summary": "Thomas Dohmke, cựu CEO GitHub, cho biết công ty mới Entire của ông đã tuyển Suhan, một học sinh trung học, khi cậu mới 14 tuổi vào năm 2025. Suhan không đi xin việc mà chỉ muốn làm cùng đội kỹ sư; sau khi được giao vài bài toán, tốc độ và chất lượng công việc khiến Dohmke quyết định tuyển ngay, dù cậu chỉ làm được 18 giờ mỗi tuần vì còn đi học. Theo ông, công cụ AI giúp một thiếu niên đạt năng suất gần kỹ sư lâu năm, và những người quen đa nhiệm giữa nhiều ứng dụng đặc biệt hợp với việc điều phối nhiều trợ lý AI. Tuy vậy, ông nhấn mạnh sản lượng không đồng nghĩa năng lực: kỹ sư vẫn phải học thiết kế kiến trúc, ra quyết định kỹ thuật và xử lý vấn đề phức tạp.",
+    "url": "https://vnexpress.net/cuu-ceo-github-tuyen-mot-hoc-sinh-14-tuoi-5152906.html",
+    "published": "2026-12-06T16:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "ai"
     ]
   },
   {
@@ -67,6 +115,19 @@
       "ai",
       "dev",
       "hardware"
+    ]
+  },
+  {
+    "id": "x-2129489520370622759",
+    "source": "x",
+    "title": "Qwen4-35B-A3B 917K ngữ cảnh trên 2 RTX 3090 nhờ patch KV q8_0",
+    "summary": "Một người dùng chạy Qwen4-35B-A3B (GGUF UD-Q6_K của Unsloth) với ngữ cảnh 917K token trên hai RTX 3090 cũ, tổng 48 GB VRAM, vẫn đạt 52 token/s khi cửa sổ ngữ cảnh đã đầy. Chìa khóa là một patch llama.cpp chưa được merge của Miles Coviello cho KV cache q8_0: ở 688K token, q8_0 gốc chỉ 20 tok/s, bản vá đạt 61 tok/s, ngang baseline f16. Nghĩa là KV cache 8-bit trước đây tiết kiệm bộ nhớ nhưng chậm vì đường xử lý kém tối ưu, chứ không phải giới hạn vốn có của định dạng. Kết quả đo thêm: xử lý prompt 2.570 tok/s, truy xuất trên 913K token và gọi tool đều qua, chất lượng code nằm trong sai số so với f16.",
+    "url": "https://x.com/bokiko/status/2129489520370622759",
+    "published": "2026-12-06T15:14:00+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "opensource"
     ]
   },
   {
