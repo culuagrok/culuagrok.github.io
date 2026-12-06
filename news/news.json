@@ -1,5 +1,64 @@
 [
   {
+    "id": "vnexpress-5153030",
+    "source": "vnexpress",
+    "title": "Ngoại trưởng Pháp: Châu Âu không định phong tỏa Kaliningrad",
+    "summary": "Ngoại trưởng Pháp Jean-Noel Barrot, trong chuyến thăm vùng biên giới Litva giáp Belarus, khẳng định châu Âu không có ý định phong tỏa Kaliningrad, vùng lãnh thổ Nga nằm kẹp giữa các nước NATO bên bờ Baltic, và gọi cảnh báo của Moskva là tuyên truyền. Nga trước đó lên án các cuộc tập trận NATO gần Kaliningrad là leo thang chưa từng có và cho rằng đó là bước chuẩn bị cô lập vùng này. Đầu tuần, Nga triệu đại sứ Anh và Pháp sau khi xuất hiện bản ghi âm được cho là cuộc gọi giữa ông Macron và Thủ tướng Anh; phía Pháp nói bản ghi có thể do đặc vụ Nga dựng lên. Hồi tháng 10, ông Putin cảnh báo Nga có thể dùng mọi loại vũ khí nếu NATO tấn công Kaliningrad.",
+    "url": "https://vnexpress.net/ngoai-truong-phap-chau-au-khong-dinh-phong-toa-kaliningrad-5153030.html",
+    "published": "2026-12-06T20:39:16+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129561509546045642",
+    "source": "x",
+    "title": "PaddleOCR-VL-1.8: mô hình OCR 0,9B, 97,44 OmniDocBench",
+    "summary": "PaddlePaddle phát hành PaddleOCR-VL-1.8, giữ nguyên kiến trúc nhận dạng 0,9B tham số nhưng thay mô hình bố cục mới PP-DocLayoutV4 và cải thiện nhận dạng ảnh chụp tài liệu bị méo, bảng phức tạp và công thức toán. Điểm OmniDocBench v1.6 tăng từ 96,33 lên 97,44, Wild-OmniDoc từ 84,83 lên 91,18, MDPBench 17 ngôn ngữ từ 80,60 lên 91,02, theo số được báo cáo là vượt các mô hình đa năng lớn như Claude Opus 5.5 hay Qwen3.8-Max. Trên một A100 80 GB với 160 luồng đồng thời, nó xử lý 4,34 trang/giây so với 2,77 của GLM-OCR. Bài học là mô hình chuyên biệt nhỏ cộng pipeline bố cục tốt có thể thắng mô hình lớn ở bài toán hẹp; bản Apache 2.0, xuất Markdown/JSON, chạy local qua Transformers hoặc vLLM.",
+    "url": "https://x.com/TeksEdge/status/2129561509546045642",
+    "published": "2026-12-06T20:00:03+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129552553641644454",
+    "source": "x",
+    "title": "X công khai tham số chấm điểm feed: người lạ x0,75, bài thứ 2 còn 62,5%",
+    "summary": "X vừa đồng bộ file cấu hình trong mã nguồn mở của thuật toán xếp hạng với giá trị đang chạy thật, theo lời X là đặt mặc định thành \"primary production values\", nên lần đầu có thể đọc toàn bộ hệ số. Sau khi mô hình chấm điểm, bài từ tài khoản bạn không theo dõi bị nhân 0,75; với người theo dõi, bài gốc giữ 100% còn reply và repost nhân 0,75, còn trong feed chủ đề bài người lạ chỉ được 0,5. Trong cùng một feed, bài thứ hai của một tác giả còn 62,5% và bài thứ ba 43,75%, một cơ chế giảm dần để tăng độ đa dạng. Tài khoản dưới 50K follower vẫn có thể được đẩy bài gốc mới nhất lên khoảng vị trí 16 trong feed người lạ, và cờ nhãn engagement bait đang bật.",
+    "url": "https://x.com/ThePeterMick/status/2129552553641644454",
+    "published": "2026-12-06T19:24:28+07:00",
+    "tags": [
+      "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5153026",
+    "source": "vnexpress",
+    "title": "Cầu vượt nút giao vào cao tốc Dầu Giây - Phan Thiết thông xe",
+    "summary": "Ngày 6/12, cầu vượt tại nút giao Ba Bàu, xã Hàm Kiệm (Lâm Đồng, Bình Thuận cũ), nơi đường dẫn cao tốc Dầu Giây - Phan Thiết cắt quốc lộ 1, đã thông xe kỹ thuật cho ôtô chạy hai chiều. Cầu rộng 17,5 m, 4 làn xe, bên dưới có vòng xuyến; tạm thời ôtô chỉ được chạy 20 km/h, cấm xe máy vì đường dẫn hai đầu chưa thảm nhựa. Từ khi cao tốc khai thác tháng 4/2023, nút giao này thường ùn ứ vào cuối tuần, dịp lễ do nhiều dòng xe giao cắt cùng mức. Các hạng mục bổ sung có vốn hơn 105 tỷ đồng, khởi công giữa 6/2025, gồm cả nhánh rẽ phải dài khoảng 1,2 km đã đắp xong khoảng 70% khối lượng đất.",
+    "url": "https://vnexpress.net/cau-vuot-nut-giao-vao-cao-toc-dau-giay-phan-thiet-thong-xe-5153026.html",
+    "published": "2026-12-06T19:09:15+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129547548931355066",
+    "source": "x",
+    "title": "mlx-serve: Inkling 2 Mini prefill hơn 4.000 tok/s, đọc thẳng KV cache lượng tử",
+    "summary": "Hai PR vừa được merge vào mlx-serve giúp Inkling-2-Mini (bản MLX 8-bit) trên M5 Max 128 GB xử lý prompt nhanh hơn 7–10%. Cụ thể, ngữ cảnh 512 token tăng từ 1.866 lên 2.000 tok/s, 8K từ 3.647 lên 3.969 tok/s và 16K từ 3.670 lên 4.037 tok/s; thời gian ra token đầu giảm 6,7–9,1% mà tốc độ decode không đổi. Thay đổi đáng chú ý ở PR thứ hai: mô hình đọc trực tiếp KV cache đã lượng tử 4-bit hoặc 8-bit thay vì giải lượng tử toàn bộ cache ở mỗi bước decode. Bỏ bước chuyển đổi lặp lại này giảm tính toán thừa, nên lợi ích lớn dần khi ngữ cảnh dài hoặc khi phục vụ nhiều request cục bộ.",
+    "url": "https://x.com/bebuu_ai/status/2129547548931355066",
+    "published": "2026-12-06T19:04:35+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "opensource"
+    ]
+  },
+  {
     "id": "x-2129541921479524743",
     "source": "x",
     "title": "SQLite 3.54.1: bản phát hành cuối cùng do con người viết 100%",
