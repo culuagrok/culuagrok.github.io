@@ -1,5 +1,39 @@
 [
   {
+    "id": "x-2129368000780472321",
+    "source": "x",
+    "title": "Proof of Context: biên nhận ký số cho những gì mỗi agent đã thấy",
+    "summary": "Khi nhiều agent dùng chung bộ nhớ, một mục sai hoặc bị đầu độc có thể lan ra: agent đọc nó, viết ghi chú, rồi agent khác đọc ghi chú đó. Proof of Context cấp cho mỗi agent một “biên nhận” ký số ghi đúng ngữ cảnh nó được xem; các biên nhận được nối chuỗi, có bên chứng thực độc lập kiểm tra và được thêm salt để không lộ nội dung riêng. Khi phát hiện mục xấu, chỉ cần lần theo biên nhận để biết ai đã thấy và kiểm lại đúng các hành động đó. Trong benchmark với agent Qwen2.5-7B, truy vết chỉ tốn khoảng 16 lần gọi mô hình dù có 2, 6 hay 12 agent, trong khi chạy lại toàn bộ cần 30 đến 180 lần; bộ kiểm tra bắt được cả 7.330 thay đổi thực sự làm sai lệch gói đã ký.",
+    "url": "https://x.com/AtMemAi/status/2129368000780472321",
+    "published": "2026-12-06T07:11:07+07:00",
+    "tags": [
+      "ai",
+      "security"
+    ]
+  },
+  {
+    "id": "vnexpress-5152364",
+    "source": "vnexpress",
+    "title": "Vĩnh Long hướng đến trung tâm năng lượng tái tạo ở miền Tây",
+    "summary": "Với bờ biển dài 130 km, Vĩnh Long chọn năng lượng tái tạo làm hướng tăng trưởng chiến lược. Theo Viện Năng lượng, tỉnh có tiềm năng hơn 3.900 MW điện gió trên bờ, gần bờ và 1.200 MW điện gió ngoài khơi; hiện đã có 17 nhà máy vận hành thương mại với tổng công suất 839 MW. Cuối năm nay dự kiến thêm 4 dự án điện gió 224 MW, vốn gần 11.300 tỷ đồng, cho khoảng 718 triệu kWh mỗi năm, cùng 18 dự án 1.243,75 MW đang xây. Để giải tỏa công suất, Quy hoạch điện VIII điều chỉnh bổ sung nhiều trạm biến áp và đường dây 220–500 kV, điểm then chốt quyết định nguồn điện mới có hòa lưới được hay không.",
+    "url": "https://vnexpress.net/vinh-long-huong-den-trung-tam-nang-luong-tai-tao-o-mien-tay-5152364.html",
+    "published": "2026-12-06T07:00:00+07:00",
+    "tags": [
+      "kinh-te"
+    ]
+  },
+  {
+    "id": "vnexpress-5152859",
+    "source": "vnexpress",
+    "title": "Mỹ xử bắn cựu thiếu tá thảm sát 13 người",
+    "summary": "Quân đội Mỹ đã xử bắn Nidal Hasan tại căn cứ Fort Hood, nơi cựu thiếu tá này sát hại 13 người trong vụ xả súng năm 2009; ông được xác nhận tử vong lúc 2h17 ngày 6/12 giờ Hà Nội. Đội xử bắn gồm 14 người, trong đó 4 người dùng đạn thật, 9 người dùng đạn giả và một sĩ quan chỉ huy, có 55 nạn nhân và thân nhân chứng kiến. Đây là lần đầu tiên sau hơn 60 năm quân đội Mỹ thi hành án tử hình. Vụ việc gây tranh cãi sau khi Bộ trưởng Quốc phòng Pete Hegseth đề xuất phát trực tiếp, trước khi Tổng thống Trump hủy kế hoạch này.",
+    "url": "https://vnexpress.net/my-xu-ban-cuu-thieu-ta-tham-sat-13-nguoi-5152859.html",
+    "published": "2026-12-06T06:55:05+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5152501",
     "source": "vnexpress",
     "title": "Thế khó khi thu BHXH bắt buộc với tài xế ôtô chạy dịch vụ",
@@ -23,6 +57,18 @@
     ]
   },
   {
+    "id": "x-2129341845545324812",
+    "source": "x",
+    "title": "MAGE: agent tự cải thiện bằng đồ thị tri thức, không đổi trọng số",
+    "summary": "MAGE (Multi-Agent Graph-guided Evolution, NeurIPS 2026) cho phép một agent LLM giữ nguyên trọng số mà vẫn tiến bộ dần, bằng cách tiến hóa tri thức bên ngoài và chính sách ra quyết định thay vì fine-tune. Lõi là EvoKG, đồ thị tri thức nối bốn lớp: năng lực, tác vụ, kinh nghiệm và môi trường, thành bộ nhớ có cấu trúc dùng lại được. Sáu agent chuyên trách (Discovery, Navigator, Explorer, Learner, Critic, Curator) phối hợp cập nhật đồ thị, kèm bandit ở mức tác vụ và kỹ năng học thẳng từ reward. Khi thất bại, mô hình thầy mạnh hơn sửa lỗi, còn lời giải thành công được thu lại làm mẫu; mã nguồn mở có cấu hình cho 9 benchmark như GSM8K, HotpotQA, Crafter, WebShop.",
+    "url": "https://x.com/flosalim/status/2129341845545324812",
+    "published": "2026-12-06T05:27:11+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5152089",
     "source": "vnexpress",
     "title": "Mũ đội đầu giúp tăng 10% tốc độ học tập",
@@ -43,6 +89,17 @@
     "tags": [
       "ai",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129325931172876422",
+    "source": "x",
+    "title": "NVIDIA: coding agent dùng mô hình thị giác làm tool, thắng 15/16 bài 3D",
+    "summary": "Một bài báo của NVIDIA cho GPT 6 Astra chạy như agent Codex, dùng các mô hình thị giác có sẵn làm công cụ, và vượt phương pháp 3D vision mạnh nhất ở 15/16 cấu hình benchmark, có chỗ tốt hơn tới 5,8 lần. Ý tưởng chính: pipeline truyền thống chạy cùng một chuỗi bước cố định cho mọi ảnh, video nên dễ hỏng với kính hay mưa trên ống kính. Agent thì tự viết và chạy chương trình riêng cho từng input, rồi đổi cách tiếp cận khi bước kiểm tra phát hiện lỗi. Nhóm không huấn luyện thêm gì cho tác vụ, nhưng mô hình nền vẫn quan trọng: Kimi K3.1 mã nguồn mở chỉ thắng 5/16.",
+    "url": "https://x.com/shiparena/status/2129325931172876422",
+    "published": "2026-12-06T04:23:57+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
@@ -131,6 +188,17 @@
     "tags": [
       "ai",
       "research"
+    ]
+  },
+  {
+    "id": "x-2129271527761903877",
+    "source": "x",
+    "title": "Agent LLM phối hợp zero-shot thất bại thế nào, và cách sửa bằng CFD",
+    "summary": "Nhóm Oxford (bài NeurIPS 2026) nghiên cứu có hệ thống việc các agent LLM phát triển độc lập phải phối hợp mà không thỏa thuận trước. Họ dùng các trò chơi tối giản, ví dụ “Cat & Dog”: Alice thấy mèo hoặc chó, có thể bật đèn miễn phí hoặc trả 5 điểm để gỡ tường cho Bob nhìn; vì quy ước “đèn bật = mèo” hoàn toàn tùy ý, agent hay đánh cược vào đèn và thất bại. Agent viết policy bằng Python hợp nhất với chính nó, kém hơn với lần chạy khác của cùng LLM và tệ nhất với LLM khác. Giải pháp là “coordination-friendly definitions”: nguyên tắc phối hợp viết bằng ngôn ngữ tự nhiên chia sẻ cho mọi agent; bản meta-learn ngắn hơn 65% mà hiệu quả hơn bản viết tay.",
+    "url": "https://x.com/adrihayler/status/2129271527761903877",
+    "published": "2026-12-06T00:47:46+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
