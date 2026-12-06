@@ -1,5 +1,51 @@
 [
   {
+    "id": "x-2129419072798609684",
+    "source": "x",
+    "title": "Laravel Rust (beta): framework full-stack trên Axum/Tokio, một binary",
+    "summary": "Theo bài đăng, Laravel ra mắt bản beta Laravel Rust, framework full-stack dựng trên Axum và Tokio, biên dịch toàn bộ ứng dụng web thành một binary. Benchmark của Laravel Cloud trên bảy framework ghi nhận 1.774 req/s, nhỉnh hơn Rocket (1.623) và Beego (1.596), gấp khoảng 18 lần Laravel PHP (97). Ở tải 50 RPS, CPU đỉnh chỉ 4,2% so với 52,4% của bản PHP, thời gian đánh thức khi cold start 154 ms so với 712 ms. Đổi lại, build nguội mất khoảng 3 phút thay vì 27 giây, chưa có Blade (dùng Inertia với React/Vue/Svelte), bản 1.0 dự kiến sau 6–8 tuần; dự án kèm sẵn AGENTS.md, CLAUDE.md cho coding agent và khoảng 76% commit do agent Amp viết.",
+    "url": "https://x.com/DailyFactLab/status/2129419072798609684",
+    "published": "2026-12-06T10:34:04+07:00",
+    "tags": [
+      "dev",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129418567842140631",
+    "source": "x",
+    "title": "DreamCan: video model “mơ” vài keyframe, policy nhỏ thực thi",
+    "summary": "Chongkai Gao (Stanford SVL, NUS) trình bày hai bài báo thách thức hướng mở rộng một mô hình VLA end-to-end cho robot, vốn chưa đạt thao tác tổng quát: dữ liệu hành động robot chưa tới 0,1% kho dữ liệu của một LLM, và OpenVLA rơi từ 98% về 0% trên LIBERO-Goal khi tủ bị dời chỗ. DreamCan học khả năng với tới và giá trị nhiệm vụ từ video không có nhãn hành động, chọn keyframe bằng quy hoạch động và sinh cả kế hoạch thưa trong một lần gọi khoảng 3,4 giây. Với cùng policy cấp thấp chỉ 0,1B tham số, cách này đạt 91,2% trên LIBERO-Long, 86% trên Push-T và 40–65% ở ba tác vụ hai tay thật. Bài thứ hai, ManiLadder, là benchmark 112 tác vụ chia bốn mức độ khó đã hiệu chỉnh.",
+    "url": "https://x.com/junfanzhu98/status/2129418567842140631",
+    "published": "2026-12-06T10:32:03+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2129415605648318866",
+    "source": "x",
+    "title": "Rapid-MLX 1.1.5: kernel gộp, đẩy embedding ra SSD cho Qwen4 trên Mac",
+    "summary": "Rapid-MLX 1.1.5 gộp nhiều thao tác nhỏ thành ít kernel GPU lớn hơn để giảm chi phí khởi chạy kernel ở mỗi bước sinh token, đưa tốc độ Qwen4-35B-A3B tăng khoảng 35%: M3 Ultra từ 67 lên 90 tok/s, M4 Pro từ 58 lên 78 tok/s. Tùy chọn --ssd-offload tận dụng việc khoảng 10 GB bảng embedding theo lớp chỉ cần vài dòng cho mỗi token, nên đọc từ SSD khi cần, hạ bộ nhớ từ khoảng 31 GB xuống 20 GB để chạy được trên Mac 32–36 GB. Chế độ thử nghiệm --loop 3 cho các lớp lõi chạy lặp nhờ adapter đã huấn luyện, nâng điểm trung bình tám benchmark từ 75,4% lên 81,1% và LiveCodeBench từ 48% lên 67%, nhưng chậm gần gấp đôi, nên chỉ hợp cho bài code, toán khó.",
+    "url": "https://x.com/Oluwaphilemon1/status/2129415605648318866",
+    "published": "2026-12-06T10:20:17+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152887",
+    "source": "vnexpress",
+    "title": "Nỗi phẫn nộ sau khi đầu bếp gốc Hoa bị đánh đến chết ở Mỹ",
+    "summary": "Đầu bếp gốc Hoa Liang Jiecai, 42 tuổi, qua đời ngày 4/12, chín ngày sau khi bị nhóm ba thiếu niên hành hung trên tàu điện ngầm ở Brooklyn, New York. Theo cảnh sát, anh bỏ chạy khi tàu dừng nhưng bị hai nghi phạm đuổi theo ra sân ga tiếp tục tấn công, video cho thấy một người vẫn giẫm vào đầu khi anh đã bất tỉnh. Ba nghi phạm gồm các em 12, 15 và 17 tuổi đã bị bắt với cáo buộc hành hung và cố ý giết người, động cơ chưa được công bố. Vụ việc khiến cộng đồng người Hoa ở Bắc Mỹ phẫn nộ, lo ngại cho những lao động nhập cư gốc Á thường làm dịch vụ ca đêm.",
+    "url": "https://vnexpress.net/noi-phan-no-sau-khi-dau-bep-goc-hoa-bi-danh-den-chet-o-my-5152887.html",
+    "published": "2026-12-06T09:37:47+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "x-2129403900935459267",
     "source": "x",
     "title": "llama-voice.cpp: stack giọng nói local gói trong một binary 711 KB",
@@ -31,6 +77,17 @@
     "published": "2026-12-06T09:00:00+07:00",
     "tags": [
       "xa-hoi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152869",
+    "source": "vnexpress",
+    "title": "Trung Quốc lần đầu trưng bày chiến hạm ba thân bí ẩn",
+    "summary": "Tàu chiến ba thân không người lái của Trung Quốc, từng lộ diện trong ảnh vệ tinh chụp nhà máy Giang Nam ngày 29/11, đã xuất hiện tại cầu cảng Chu Hải để tham gia triển lãm hàng không và quốc phòng diễn ra từ 7 đến 13/12. Thân tàu có các mặt cắt góc cạnh để giảm diện tích phản xạ radar, đuôi có bộ phận giống động cơ phản lực nước, cho thấy tàu thiết kế cho hoạt động ven bờ và tốc độ cao. Theo biên tập viên Tyler Rogoway của War Zone, mô hình trưng bày có pháo tầm ngắn, khoang container chứa tên lửa, ống phóng thẳng đứng và drone, che bằng cửa cuốn. Cách thiết kế theo mô-đun này giúp một con tàu cỡ nhỏ đổi nhiệm vụ linh hoạt.",
+    "url": "https://vnexpress.net/trung-quoc-lan-dau-trung-bay-chien-ham-ba-than-bi-an-5152869.html",
+    "published": "2026-12-06T08:27:53+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
@@ -102,6 +159,18 @@
     "tags": [
       "ai",
       "security"
+    ]
+  },
+  {
+    "id": "x-2129367719149519309",
+    "source": "x",
+    "title": "Sửa setup AI local trong 1 giờ: tìm “bức tường” của máy",
+    "summary": "Bài viết kể việc chạy Qwen4-35B-A3B trên MacBook Pro M5 24 GB: hai công cụ phổ biến không khởi động được, llama.cpp build mới với flag mặc định chỉ 28,8 tok/s, bật MTP còn tụt xuống 10,1 tok/s. Nguyên nhân là “bức tường” bộ nhớ: macOS chỉ cho GPU dùng khoảng 18 GB, trong khi lõi bản 3-bit nặng 19,4 GB, nên llama.cpp lặng lẽ đẩy một phần sang CPU, còn đầu MTP 2 GB khiến máy swap. Cách sửa: nâng giới hạn GPU lên 20 GB, dùng quant lõi 17,2 GB, đầu MTP 4-bit 1,1 GB, KV cache 8-bit và để bảng Engram 11,5 GB nằm trên SSD; kết quả đạt trung bình 43,7 tok/s với ngữ cảnh 32K. Nguyên tắc chung: đo từng thay đổi một, coi swap là thất bại, vì tốc độ bị giới hạn bởi dung lượng và băng thông bộ nhớ.",
+    "url": "https://x.com/mfranz_on/status/2129367719149519309",
+    "published": "2026-12-06T07:10:00+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
