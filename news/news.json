@@ -1,5 +1,29 @@
 [
   {
+    "id": "x-2129541921479524743",
+    "source": "x",
+    "title": "SQLite 3.54.1: bản phát hành cuối cùng do con người viết 100%",
+    "summary": "D. Richard Hipp, tác giả SQLite, nói với HackerNoon rằng SQLite 3.54.1 là bản phát hành cuối cùng được viết hoàn toàn bởi con người. Từ giữa tháng 10, nhóm nhận dồn dập báo cáo lỗi phần lớn do máy tạo ra, có ngày hơn 40, so với 3–4 lỗi mỗi ngày trước đây; nhiều cái là lỗi vặt con người không bao giờ gặp hoặc do máy đọc sai tài liệu, nhưng vẫn phải phân loại từng cái. Để theo kịp, Hipp giao báo cáo cho AI agent đề xuất bản vá và test, rồi tranh luận qua lại nhiều vòng; một bản vá điển hình chỉ 1–2 dòng code kèm 30–40 dòng test mới, phần agent làm rất tốt. Tiêu chuẩn của ông: không thể phân biệt đoạn nào do người hay agent viết, và nhóm coi code do agent viết là public domain dù đây là vùng pháp lý chưa được kiểm chứng.",
+    "url": "https://x.com/slashdot/status/2129541921479524743",
+    "published": "2026-12-06T18:42:13+07:00",
+    "tags": [
+      "dev",
+      "opensource",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5153021",
+    "source": "vnexpress",
+    "title": "Cựu thứ trưởng công an Trung Quốc bị điều tra",
+    "summary": "Ủy ban Kiểm tra Kỷ luật Trung ương đảng Cộng sản Trung Quốc thông báo ông Mạnh Khánh Phong, 69 tuổi, cựu thứ trưởng công an đã nghỉ hưu sáu năm rưỡi, bị xem xét kỷ luật và điều tra vì nghi \"vi phạm nghiêm trọng kỷ luật và pháp luật\", cách nói thường dùng cho tội tham nhũng. Ông có 33 năm công tác ở Chiết Giang, năm 2009 lên làm cục trưởng Cục Điều tra tội phạm kinh tế và giữ chức thứ trưởng từ 6/2015 đến 6/2020. Ông từng dẫn nhóm công tác điều tra hoạt động bán khống, thao túng khi chứng khoán Trung Quốc lao dốc năm 2015. Ông cũng đứng đầu chiến dịch \"Săn cáo\" truy bắt nghi phạm kinh tế bỏ trốn, riêng năm 2015 bắt 857 người tại 66 quốc gia và vùng lãnh thổ.",
+    "url": "https://vnexpress.net/cuu-thu-truong-cong-an-trung-quoc-bi-dieu-tra-5153021.html",
+    "published": "2026-12-06T18:30:06+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "x-2129532195089887632",
     "source": "x",
     "title": "443 hệ LangGraph: một nửa 'multi-agent' thực ra chỉ là workflow",
@@ -102,6 +126,17 @@
     "tags": [
       "the-gioi",
       "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5152970",
+    "source": "vnexpress",
+    "title": "MBS: 'Lãi suất tiết kiệm khó giảm sâu'",
+    "summary": "Theo Chứng khoán MB (MBS), đến 30/11, tổng huy động vốn toàn hệ thống đạt 20,16 triệu tỷ đồng, tăng hơn 14% so với cuối năm trước, trong khi tín dụng tăng gần 14,7%. Riêng huy động tiền đồng đã tăng nhanh hơn tín dụng từ tháng 8 nhờ lãi suất hấp dẫn, giúp tỷ lệ cho vay trên tiền gửi (LDR) bình quân giảm còn 83,6% cuối quý III. Lãi suất liên ngân hàng qua đêm chủ yếu quanh 4-5% một năm nhờ Ngân hàng Nhà nước điều tiết qua thị trường mở và hoán đổi ngoại tệ. MBS dự báo áp lực thanh khoản hạ nhiệt trong 2027, nhưng nhu cầu tín dụng lớn khiến cạnh tranh huy động vẫn gắt, nên lãi suất tiết kiệm khó giảm sâu; hiện lãi ưu đãi ở nhiều ngân hàng quanh 9% một năm.",
+    "url": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html",
+    "published": "2026-12-06T15:42:07+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
