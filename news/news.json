@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5152846",
+    "source": "vnexpress",
+    "title": "Robot hình người 'quản gia' phô diễn khả năng lộn ngược",
+    "summary": "Robot giúp việc nhà NEO của 1X Technologies (Mỹ - Na Uy) vừa thực hiện cú lộn ngược rồi tiếp đất ngồi xổm trên sàn bê tông, theo đoạn video 4 giây do CEO Bernt Børnich đăng. Để lộn ngược, robot phải tạo đủ động lượng hướng lên và ra sau, giữ hướng thân khi ở trên không, rồi đặt chân đúng chỗ để tiếp đất ổn định, khó hơn nhiều so với đi bộ. NEO cao 1,68 m, nặng 36 kg, truyền động bằng gân nhân tạo. Tuy vậy, 1X chưa công bố cách huấn luyện, số lần thử hay mức độ con người can thiệp, nên chưa chứng minh được robot làm điều này ổn định trong môi trường lạ.",
+    "url": "https://vnexpress.net/robot-hinh-nguoi-quan-gia-pho-dien-kha-nang-lon-nguoc-5152846.html",
+    "published": "2026-12-07T05:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2129641585323245840",
+    "source": "x",
+    "title": "MFlashKV: đặt KV cache lên SSD mà vẫn nhanh như HBM",
+    "summary": "MiniMax mở nguồn (MIT) MFlashKV, engine I/O NVMe để giữ KV cache trên SSD thay vì HBM, vốn đắt gấp khoảng 175 lần mỗi GB. Điểm mấu chốt là thiết kế đi cùng mô hình M4: một bộ dự đoán hai lớp đã huấn luyện cho biết trước lớp attention kế tiếp cần khối KV nào, nên GPU bắn lệnh đọc NVMe 4 KiB sớm và giấu độ trễ sau phần tính toán đang chạy, mỗi khối đúng bằng một trang SSD. Trong phép replay 768 phiên, độ trễ trung vị 14,2 ms/token bằng cấu hình toàn HBM, đạt 99,3% thông lượng, và chỉ tầng SSD còn mở rộng tới 1.920 phiên. Yêu cầu GPU Hopper trở lên, NIC RoCEv2 hỗ trợ DOCA GPUNetIO và module kernel chiếm riêng ổ NVMe.",
+    "url": "https://x.com/OwnYourCompute/status/2129641585323245840",
+    "published": "2026-12-07T01:18:15+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "hardware"
+    ]
+  },
+  {
     "id": "vnexpress-5153048",
     "source": "vnexpress",
     "title": "Hà Nội có thể hạn chế đăng ký mới ôtô, xe máy cá nhân",
@@ -23,6 +47,17 @@
     ]
   },
   {
+    "id": "vnexpress-5152710",
+    "source": "vnexpress",
+    "title": "Vì sao cao nguyên đá Đồng Văn lại có hóa thạch sinh vật đáy biển?",
+    "summary": "Ngày 4/12, xã Lũng Phìn (Tuyên Quang) ghi nhận nhiều mẫu hóa thạch hình bông hoa, nhiều khả năng thuộc nhóm huệ biển sống dưới đáy biển hàng trăm triệu năm trước. TS Nguyễn Đức Phong (Viện Khoa học Địa chất và Khoáng sản) giải thích Đồng Văn từng là biển nông, ấm, dựa trên ba căn cứ: đá vôi phân bố rộng, hóa thạch toàn sinh vật biển và cấu trúc trầm tích còn dấu vết sóng, dòng chảy. Xác san hô, tảo vôi lắng xuống, bị nén thành đá vôi, rồi vận động tạo núi Indosini cuối kỷ Trias nâng vùng này lên thành đất liền. Sau đó nước mưa hòa tan đá vôi qua hàng triệu năm, tạo hang động và núi đá tai mèo đặc trưng.",
+    "url": "https://vnexpress.net/vi-sao-cao-nguyen-da-dong-van-lai-co-hoa-thach-sinh-vat-day-bien-5152710.html",
+    "published": "2026-12-07T00:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "vnexpress-5152326",
     "source": "vnexpress",
     "title": "Gấu nước có thể sống 1.000 năm trên Sao Hỏa",
@@ -31,6 +66,19 @@
     "published": "2026-12-07T00:00:00+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129608952698614183",
+    "source": "x",
+    "title": "spark-ds41f bỏ 744 patch vLLM: những nút chỉnh hiệu năng trên GB10",
+    "summary": "Dự án spark-ds41f đang chuyển từ bộ vLLM vá 744 patch sang vLLM upstream, tách runtime riêng, với luật mọi chỉ số (decode, prefill, TTFT, bộ nhớ) phải bằng hoặc vượt kỷ lục cũ. Tác giả chia sẻ các bài học cụ thể: buffer NCCL phải vừa L2 24 MiB của GB10, dùng 4 MiB thay vì 2 MiB làm chậm 17%; đẩy luồng proxy NCCL sang lõi tiết kiệm điện; đổi tile một GEMM tiết kiệm 36 µs nhưng làm luồng MoE bên cạnh chậm hơn 300 µs. Một chunk prefill đẩy khoảng 1.800 kernel vào hàng đợi CUDA sâu 1.024, khiến kernel chậm 1,3–1,7 lần, sửa bằng một điểm sync. Lỗi GPU tụt về 600 MHz hóa ra do kernel ghi đồng hồ phần cứng xung đột với bộ điều khiển nhúng.",
+    "url": "https://x.com/christopherowen/status/2129608952698614183",
+    "published": "2026-12-06T23:08:35+07:00",
+    "tags": [
+      "ai",
+      "dev",
+      "hardware"
     ]
   },
   {
@@ -43,6 +91,18 @@
     "tags": [
       "ai",
       "paper"
+    ]
+  },
+  {
+    "id": "x-2129597383583379839",
+    "source": "x",
+    "title": "LiteLLM CVE-2026-145672: đọc file không cần xác thực, CVSS 10",
+    "summary": "LiteLLM proxy bản enterprise dính lỗ hổng CVE-2026-145672, điểm CVSS tối đa 10.0, cho phép đọc file trên máy chủ mà không cần đăng nhập. Nguyên nhân là tham số callback trong request LLM để người ngoài điều khiển đường dẫn file, nên kẻ tấn công có thể bắt proxy đọc file cục bộ rồi gửi nội dung tới URL của chúng. Nguy hiểm nhất là đọc /proc/self/environ để lấy LITELLM_MASTER_KEY và khóa API của các nhà cung cấp mô hình, từ đó chiếm quyền quản trị proxy. Bản vá có ở 1.103.10, 1.104.8, 1.105.6 và 1.106.5; bài học là không bao giờ để input người dùng quyết định đường dẫn file.",
+    "url": "https://x.com/cat3lyst/status/2129597383583379839",
+    "published": "2026-12-06T22:22:36+07:00",
+    "tags": [
+      "security",
+      "ai"
     ]
   },
   {
