@@ -1,5 +1,39 @@
 [
   {
+    "id": "x-2129437679376855408",
+    "source": "x",
+    "title": "ToolSpace: tổng hợp môi trường huấn luyện agent từ cách tool thật nối với nhau",
+    "summary": "ToolSpace (Renmin, Fudan, Giao thông Thượng Hải) đảo ngược cách tổng hợp môi trường cho agent: thay vì dựng database trước, nó khai thác phụ thuộc dữ liệu, trạng thái và retry giữa các lời gọi tool liền nhau, rồi gom tool liên quan thành môi trường, chỉ sinh database khi thao tác thật sự cần trạng thái thay đổi. Chuỗi tool dài được ghép bằng các bước đi có ý thức trạng thái, rollback khi lỗi, và chỉ giữ task cùng script kiểm tra nếu chuỗi phát lại thành công từ snapshot ban đầu, nhờ đó task kiểm chứng được. Fine-tune trên dữ liệu này nâng điểm trung bình bảy benchmark của GLM-5.2 từ 44,6 lên 56,6, Qwen3.6-35B-A3B từ 23,0 lên 43,2 khi thêm RL.",
+    "url": "https://x.com/jiqizhixin/status/2129437679376855408",
+    "published": "2026-12-06T11:48:00+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
+    "id": "vnexpress-5152928",
+    "source": "vnexpress",
+    "title": "Miền Bắc đón không khí lạnh từ giữa tuần tới",
+    "summary": "Ngày 5/12, trạm Hà Đông (Hà Nội) đo được 30,7 độ C, ngang mức cao kỷ lục ghi nhận năm 1998 trong chuỗi số liệu từ 1973. Nguyên nhân là miền Bắc nằm ở rìa nam rãnh áp thấp trục 24-26 độ vĩ Bắc nên ít mưa, nắng nóng; ngày 6-7/12 vẫn nắng 29-32 độ. Từ 10/12, không khí lạnh tràn về gây mưa và rét về đêm, sáng; Hà Nội có thể chỉ còn 18-22 độ C. Miền Trung có mưa giông 10-12/12, còn Nam Bộ vẫn nắng 32-34 độ. Cơ quan khí tượng dự báo tháng 12 ở Bắc Bộ ấm hơn trung bình nhiều năm 2-3 độ, các đợt lạnh yếu hơn thường lệ.",
+    "url": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-tu-giua-tuan-toi-5152928.html",
+    "published": "2026-12-06T11:27:08+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5152839",
+    "source": "vnexpress",
+    "title": "Nvidia lập nhóm tình báo truy vết chip AI",
+    "summary": "Nvidia lập nhóm GINS (Tình báo Toàn cầu/An ninh Quốc gia), tuyển cựu quan chức tình báo Mỹ, do một phó chủ tịch dẫn dắt và báo cáo thẳng cho CEO Jensen Huang. Nhóm sẽ đánh giá rủi ro an ninh của sản phẩm, dịch vụ và khách hàng, đồng thời chia sẻ với chính phủ thông tin về hoạt động đáng ngờ trong chuỗi cung ứng; Huang cho biết đã tuyển người từ 18 tháng trước. Song song, Nvidia dùng phần mềm Fleet Intelligence để quản lý cụm GPU và xác minh tính chính hãng, vị trí vận hành của chip, chủ yếu nhắm tới các neocloud cho thuê sức tính toán. Động thái này cho thấy việc kiểm soát nơi chip AI thực sự chạy đang trở thành bài toán kỹ thuật lẫn tuân thủ.",
+    "url": "https://vnexpress.net/nvidia-lap-nhom-tinh-bao-truy-vet-chip-ai-5152839.html",
+    "published": "2026-12-06T11:00:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
     "id": "x-2129419072798609684",
     "source": "x",
     "title": "Laravel Rust (beta): framework full-stack trên Axum/Tokio, một binary",
@@ -103,6 +137,18 @@
     ]
   },
   {
+    "id": "x-2129380377995133418",
+    "source": "x",
+    "title": "Nucleo: mô hình dự đoán cấu trúc RNA mở, vượt AlphaFold 3",
+    "summary": "Lab Das (Stanford), HHMI Janelia và NVIDIA phát hành Nucleo, mô hình dự đoán cấu trúc RNA, mã và trọng số theo Apache-2.0. Nó dựng trên bản Protenix của kiến trúc AlphaFold 3, thêm alignment, template, ràng buộc tiếp xúc và dữ liệu phản ứng hóa học riêng cho RNA, huấn luyện với hơn 815.000 cấu trúc dự đoán đã lọc. Trên 60 cấu trúc mới, TM-score trung bình đạt 0,59 so với 0,49 của Protenix và 0,40 của AlphaFold 3, dù đây là kết quả best-of-five. Bản kết hợp chuyên gia đứng đầu 103 nhóm ở CASP17 phần RNA. Ứng dụng thực tế là xếp hạng thiết kế: trong 100 ribozyme được Nucleo chọn có 80 mẫu hoạt động, so với 64 của baseline tốt nhất.",
+    "url": "https://x.com/BioAIFrontier/status/2129380377995133418",
+    "published": "2026-12-06T08:00:18+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5151086",
     "source": "vnexpress",
     "title": "Nhà khoa học đi thuyền khắp thế giới thu 40 triệu gene vi sinh vật biển",
@@ -171,6 +217,18 @@
     "tags": [
       "ai",
       "dev"
+    ]
+  },
+  {
+    "id": "x-2129366459977724303",
+    "source": "x",
+    "title": "qe: engine suy luận chỉ CPU, gấp đôi tốc độ llama.cpp cho Qwen3.8-Flash-Next",
+    "summary": "Một lập trình viên viết qe, engine suy luận chỉ dùng CPU được tinh chỉnh riêng cho Qwen3.8-Flash-Next. Trên Intel Core Ultra 7 265, 128 GB DDR5-5600, Linux, không GPU, tốc độ sinh tăng từ 7,65 lên khoảng 15,5 token/s và xử lý prompt từ 51 lên 87-93 token/s so với llama.cpp. Điểm đáng học là lập lịch: CPU có lõi hiệu năng và lõi tiết kiệm, chia việc đều khiến lõi nhanh phải chờ lõi chậm; cho lõi nhanh nhận phần lớn hơn đã giảm thời gian chờ mỗi bước decode từ 32,5 ms còn 2,1 ms. Cần lưu ý cấu hình cần khoảng 95 GiB RAM, so với bản llama.cpp cũ và qe lượng tử hóa lại một số trọng số nên độ chính xác khác nhau.",
+    "url": "https://x.com/TeksEdge/status/2129366459977724303",
+    "published": "2026-12-06T07:05:00+07:00",
+    "tags": [
+      "ai",
+      "hardware"
     ]
   },
   {
@@ -307,6 +365,17 @@
     "summary": "Một bài báo của NVIDIA cho GPT 6 Astra chạy như agent Codex, dùng các mô hình thị giác có sẵn làm công cụ, và vượt phương pháp 3D vision mạnh nhất ở 15/16 cấu hình benchmark, có chỗ tốt hơn tới 5,8 lần. Ý tưởng chính: pipeline truyền thống chạy cùng một chuỗi bước cố định cho mọi ảnh, video nên dễ hỏng với kính hay mưa trên ống kính. Agent thì tự viết và chạy chương trình riêng cho từng input, rồi đổi cách tiếp cận khi bước kiểm tra phát hiện lỗi. Nhóm không huấn luyện thêm gì cho tác vụ, nhưng mô hình nền vẫn quan trọng: Kimi K3.1 mã nguồn mở chỉ thắng 5/16.",
     "url": "https://x.com/shiparena/status/2129325931172876422",
     "published": "2026-12-06T04:23:57+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
+    "id": "x-2129325459053944902",
+    "source": "x",
+    "title": "NoteBank: cho mô hình linear attention “ghi chú” để đọc lại ở 1 triệu token",
+    "summary": "Ali Hatamizadeh, đồng tác giả Gated DeltaNet, phân tích bài NoteBank (arXiv 2610.15715). Mô hình linear attention nén cả ngữ cảnh vào một trạng thái cố định nên rẻ nhưng quên nhiều. NoteBank chép vài token nổi bật nhất của mỗi đoạn khoảng 512 token ra kho phụ, đánh địa chỉ bằng chính query vector của mô hình; khi có câu hỏi, mỗi kênh layer-head bỏ phiếu chọn ghi chú, vài ghi chú thắng được “replay” lại như token thường cho mô hình đóng băng, không cần huấn luyện hay retriever. Trên RULER 1M token, mô hình 1,3B gần như 0% nay tăng 70% với GDN, 38% với Mamba-2; Qwen3.5-9B lai tăng LongBench-v2 từ 46,1% lên 49,3%. Kho chỉ tốn khoảng 24-37 MiB trên GPU, định tuyến mất 26 ms trên H100.",
+    "url": "https://x.com/ahatamiz1/status/2129325459053944902",
+    "published": "2026-12-06T04:22:05+07:00",
     "tags": [
       "ai"
     ]
