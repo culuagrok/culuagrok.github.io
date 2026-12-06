@@ -1,5 +1,40 @@
 [
   {
+    "id": "vnexpress-5152938",
+    "source": "vnexpress",
+    "title": "Áp thấp nhiệt đới hình thành trên Biển Đông",
+    "summary": "Trưa 6/12, một áp thấp nhiệt đới hình thành cách đặc khu Hoàng Sa khoảng 300 km về phía nam, gió mạnh nhất cấp 8 (49 km/h), giật cấp 10. Trong 24 giờ tới, nó đi theo hướng bắc tây bắc rồi suy yếu thành vùng áp thấp, chưa có dấu hiệu vào đất liền. Vùng biển từ Huế đến Gia Lai có gió cấp 6, giật cấp 8, sóng cao 2-4 m. Đáng chú ý, mùa mưa bão năm nay Biển Đông gần như vắng bão từ giữa tháng 9 đến hết tháng 11, trong khi trung bình tháng 10-11 có khoảng 3,4 cơn; cơ quan khí tượng cho rằng El Nino rất mạnh và áp cao cận nhiệt đới là nguyên nhân.",
+    "url": "https://vnexpress.net/ap-thap-nhiet-doi-hinh-thanh-tren-bien-dong-5152938.html",
+    "published": "2026-12-06T12:21:39+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5152934",
+    "source": "vnexpress",
+    "title": "Loạt công trình giao thông TP HCM sắp thông xe trong tháng 12",
+    "summary": "Đoạn Vành đai 3 trên cao dài 17 km, từ cao tốc TP HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn, dự kiến thông xe giữa tháng 12, là đoạn đầu tiên của dự án hơn 76 km (vốn gần 75.400 tỷ đồng) được khai thác. Tuyến 4 làn, tốc độ thiết kế 100 km/h, giúp giảm tải quốc lộ 1, 51 và xa lộ Hà Nội, tăng kết nối tới sân bay Long Thành. Cùng tháng, hai nhánh cầu N1.1 và N1.3 nút giao An Phú cho xe từ Mai Chí Thọ rẽ trái lên cao tốc không chờ đèn đỏ. Cầu Kỳ Hà ở nút Mỹ Thủy và dự án mở rộng 7 km quốc lộ 50 (gần 1.500 tỷ) cũng nhắm về đích cuối tháng.",
+    "url": "https://vnexpress.net/loat-cong-trinh-giao-thong-tp-hcm-sap-thong-xe-trong-thang-12-5152934.html",
+    "published": "2026-12-06T12:02:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129438376289837244",
+    "source": "x",
+    "title": "IRIS Engine: dịch ngược Jade Engine, đưa Beyond Good & Evil lên Linux 64-bit",
+    "summary": "Lập trình viên ka87 phát hành bản beta IRIS Engine, bản tái hiện bằng dịch ngược của Jade Engine mà Ubisoft dùng cho Beyond Good & Evil (2003), sau dự án kéo dài từ 2015. Engine chạy native 64-bit trên Windows và Linux, dùng SDL3 cho hiển thị, âm thanh và nhập liệu, có backend OpenGL bên cạnh Direct3D 9 gốc, hỗ trợ ultrawide tới 5120×1440 và camera tự do. Các script gameplay gốc đã được khôi phục thành mã nguồn sửa được, mở đường cho mod; tác giả cho biết dùng công cụ AI hỗ trợ ở giai đoạn cuối dịch ngược script. Mã theo GPL-3.0, cần bản GOG gốc, chưa có tay cầm và còn lỗi.",
+    "url": "https://x.com/TheEmporium83/status/2129438376289837244",
+    "published": "2026-12-06T11:50:46+07:00",
+    "tags": [
+      "opensource",
+      "linux",
+      "dev"
+    ]
+  },
+  {
     "id": "x-2129437679376855408",
     "source": "x",
     "title": "ToolSpace: tổng hợp môi trường huấn luyện agent từ cách tool thật nối với nhau",
@@ -273,6 +308,17 @@
     "published": "2026-12-06T06:55:05+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129352392072192130",
+    "source": "x",
+    "title": "FantasticML: agent AI vượt SOTA của con người ở 45/48 bài toán nghiên cứu ML",
+    "summary": "FantasticML (arXiv 2/12, nhóm Berkeley, Princeton, Stanford, CMU, MIT) gồm 48 câu hỏi nghiên cứu ML đang nóng; mỗi bài cài lại trung vị 10 phương pháp đã công bố và được ít nhất hai chuyên gia dựng, duyệt. Bảy mô hình chạy như coding agent, mỗi mô hình một lần, tốn khoảng 3.000 giờ H100 cho cả 48 bài. Claude Fable 5.2 đạt trung bình 34,7 điểm, vượt mức tốt nhất của con người (28,9) ở 34 bài; tính chung các agent vượt ở 45/48, chỉ thua ba bài robotics/RL. Điểm cần đọc kỹ: phần lớn lời giải thắng là phối lại kỹ thuật cũ, agent hiếm khi chẩn đoán vì sao phương pháp cũ thất bại, và đa số bài vẫn dưới 50/100.",
+    "url": "https://x.com/chirayu/status/2129352392072192130",
+    "published": "2026-12-06T06:09:06+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
