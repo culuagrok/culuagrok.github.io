@@ -1,5 +1,39 @@
 [
   {
+    "id": "x-2129403900935459267",
+    "source": "x",
+    "title": "llama-voice.cpp: stack giọng nói local gói trong một binary 711 KB",
+    "summary": "ArifiLabs mở mã llama-voice.cpp v0.1.0, gom cả stack giọng nói local vốn chạy rải rác trên bốn tiến trình Python, PyTorch, ONNX, Node.js và ffmpeg (tốn khoảng 3,6 GB RAM) vào một binary C++20 chỉ 711 KB, dùng ggml-vulkan cho iGPU AMD và AVX-512. Trên mini PC Beelink SER7 (Ryzen 7 7840HS, Radeon 780M), RAM khi sẵn sàng giảm từ 3.267 MiB xuống 471 MB, không chiếm VRAM khi rảnh. Nhân bản giọng nhanh hơn 2,49 lần (1.525 xuống 612 ms), TTS trên CPU nhanh hơn 5,39 lần (239 xuống 44 ms), STT Moonshine nhanh hơn 1,12–1,48 lần. Ý chính: với máy yếu, chi phí “audio tax” của runtime và daemon thường lớn hơn bản thân mô hình.",
+    "url": "https://x.com/ArifiLabs/status/2129403900935459267",
+    "published": "2026-12-06T09:33:47+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5152852",
+    "source": "vnexpress",
+    "title": "Trung Quốc hoàn thành thử nghiệm tàu viên đạn nhanh nhất thế giới",
+    "summary": "Tàu cao tốc CR450 của Trung Quốc đã hoàn tất thử nghiệm với tốc độ vận hành thương mại mục tiêu 400 km/h, có lúc chạm 453 km/h, sau 70 bài kiểm tra và hơn 600.000 km chạy đánh giá. Tàu tăng tốc từ 0 lên 350 km/h trong 4 phút 40 giây, nhanh hơn 100 giây so với dòng Fuxing hiện tại. Bí quyết nằm ở khí động học: mũi tàu dài thêm từ 12,5 lên 15 m, bánh xe được bọc kín, tàu thấp hơn 20 cm và nhẹ hơn 50 tấn, giúp tổng lực cản giảm 22%. Khi đưa vào khai thác, CR450 sẽ là tàu chở khách trên ray thông thường nhanh nhất thế giới, tiêu thụ khoảng 22 kWh mỗi km.",
+    "url": "https://vnexpress.net/trung-quoc-hoan-thanh-thu-nghiem-tau-vien-dan-nhanh-nhat-the-gioi-5152852.html",
+    "published": "2026-12-06T09:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "vnexpress-5152813",
+    "source": "vnexpress",
+    "title": "Ai được nghỉ hưu trước tuổi?",
+    "summary": "Tuổi nghỉ hưu đang tăng dần: năm 2027, lao động điều kiện bình thường nghỉ hưu khi nam đủ 61 tuổi 9 tháng, nữ đủ 57 tuổi 4 tháng, với ít nhất 15 năm đóng BHXH. Theo Luật BHXH 2024, người làm nghề nặng nhọc, độc hại hoặc ở vùng đặc biệt khó khăn được nghỉ sớm tối đa 5 năm mà không bị giảm tỷ lệ lương hưu; thợ mỏ hầm lò có đủ 15 năm làm nghề được nghỉ sớm tới 10 năm. Từ 2026, giáo viên mầm non cũng được nghỉ sớm tối đa 5 năm nếu có nguyện vọng. Riêng người suy giảm khả năng lao động từ 61% trở lên, cần ít nhất 20 năm đóng BHXH và bị trừ 2% tỷ lệ hưởng cho mỗi năm nghỉ trước tuổi.",
+    "url": "https://vnexpress.net/ai-duoc-nghi-huu-truoc-tuoi-5152813.html",
+    "published": "2026-12-06T09:00:00+07:00",
+    "tags": [
+      "xa-hoi"
+    ]
+  },
+  {
     "id": "x-2129382290409361453",
     "source": "x",
     "title": "LLM tối ưu assembly Arm64 kèm chứng minh Lean, nhanh hơn compiler 33%",
@@ -36,6 +70,29 @@
     ]
   },
   {
+    "id": "x-2129373090329370760",
+    "source": "x",
+    "title": "llama.cpp b13007: MTP nhanh hơn 10–19% cho Qwen4-35B-A3B trên RTX 5090",
+    "summary": "Benchmark cho thấy bản llama.cpp b13007 giúp Qwen4-35B-A3B chạy nhanh hơn 10–19% trên RTX 5090 khi bật MTP (multi-token prediction, dự đoán nhiều token mỗi bước rồi kiểm chứng), mà không làm chậm khi tắt. So với b13006, với file GGUF NVFP4+FP8 và ba lần chạy nguội: prompt ngắn tăng từ 171 lên 188 tok/s, tác vụ code 5,9k token từ 172 lên 205, decode 1.200 token từ 234 lên 259; decode thường giữ khoảng 161 tok/s. Đây là nâng cấp miễn phí, nhưng tác giả lưu ý llama.cpp vẫn chậm hơn Basalt (expert NVFP4 kèm DFlash2) 2,5–3,6 lần trên cùng card, và số liệu là benchmark chứ không phải trải nghiệm hằng ngày.",
+    "url": "https://x.com/fuzz_loop/status/2129373090329370760",
+    "published": "2026-12-06T07:31:21+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129371740518158420",
+    "source": "x",
+    "title": "Nhiều AI chấm bài cùng lúc: ý kiến thứ hai hay chỉ là tiếng vọng?",
+    "summary": "Bài báo “Second Opinions or Echoes?” của Georgia Tech, Handshake AI, Đại học Washington và UTHealth Houston kiểm tra xem nhiều mô hình phản biện cùng một bài báo có bổ sung cho nhau không. Nhóm cho tám mô hình từ các nhà cung cấp khác nhau chạy cùng quy trình trên 1.404 bài nộp ở sáu hội nghị; dù gộp tất cả nhận xét, chúng vẫn bỏ sót 33–47% điểm yếu mà người phản biện đã nêu. Khi được đọc nhận xét của nhau rồi chấm lại, điểm số các mô hình xích lại gần nhau nhưng không khớp với đánh giá của con người hơn ở bất kỳ hội nghị nào. Bài học khi dựng hội đồng AI: đừng đo mức đồng thuận, mà đo xem mỗi reviewer có bắt được lỗi người khác bỏ sót không.",
+    "url": "https://x.com/theaiplace/status/2129371740518158420",
+    "published": "2026-12-06T07:25:59+07:00",
+    "tags": [
+      "ai"
+    ]
+  },
+  {
     "id": "x-2129368000780472321",
     "source": "x",
     "title": "Proof of Context: biên nhận ký số cho những gì mỗi agent đã thấy",
@@ -67,6 +124,17 @@
     "published": "2026-12-06T07:00:00+07:00",
     "tags": [
       "kinh-te"
+    ]
+  },
+  {
+    "id": "x-2129365161781948846",
+    "source": "x",
+    "title": "GeneTuring chạy lại trên 24 mô hình: tiến bộ nằm ở hiệu chỉnh, không ở kiến thức",
+    "summary": "Ruslan Rust (USC) chạy lại benchmark gen học GeneTuring năm 2023 trên 24 mô hình ra từ 6/2023 đến 11/2026, không dùng web hay tool, và công bố toàn bộ câu trả lời. Tỷ lệ trả lời sai một cách tự tin giảm từ 46% ở GPT-3.5 Turbo xuống chỉ 0,2% ở tám mô hình frontier từ tháng 7/2026, chủ yếu vì mô hình biết nói “không biết” với câu cần tra cơ sở dữ liệu. Khi bị buộc trả lời lại những câu đó, mô hình frontier chỉ đúng 8,5%, có mô hình còn gán nhiễm sắc thể cho gene không tồn tại. Bài học: tiến bộ đến từ khả năng hiệu chỉnh (calibration) chứ không phải kiến thức nhớ được, nên benchmark chỉ chấm độ chính xác sẽ bỏ sót, và ứng dụng chuyên ngành vẫn cần tool tra cứu thật.",
+    "url": "https://x.com/notesbydev/status/2129365161781948846",
+    "published": "2026-12-06T06:59:50+07:00",
+    "tags": [
+      "ai"
     ]
   },
   {
