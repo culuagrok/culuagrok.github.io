@@ -1,5 +1,39 @@
 [
   {
+    "id": "vnexpress-5152995",
+    "source": "vnexpress",
+    "title": "Nhân chứng kể khoảnh khắc suýt chết trong đám cháy đường hầm Trung Quốc",
+    "summary": "Đêm 4/12, một sơmi rơmoóc bị cháy lốp trong đường hầm Cát Khanh dài khoảng 2,3 km trên cao tốc Thẩm Dương - Hải Khẩu, đoạn qua Ninh Đức, Phúc Kiến; lửa lan lên hàng hóa nhựa và bao tải. Tài xế đầu kéo tách rơmoóc bỏ lại giữa hầm rồi chạy, khiến dòng xe phía sau mắc kẹt trong khói và ít nhất 26 người thiệt mạng, phần lớn là hành khách xe khách. Tài xế xe tải họ Jiang kể anh đã bỏ xe, chạy ngược ra và hô hào người khác làm theo, giúp 7 người thoát nạn; anh cho rằng cửa thông giữa hai ống hầm có thể đã mở khiến khói tràn sang. Tài xế đầu kéo đã bị bắt, và vụ việc được coi là một trong những tai nạn giao thông thảm khốc nhất ở Trung Quốc nhiều năm qua.",
+    "url": "https://vnexpress.net/nhan-chung-ke-khoanh-khac-suyt-chet-trong-dam-chay-duong-ham-trung-quoc-5152995.html",
+    "published": "2026-12-06T16:48:45+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5152997",
+    "source": "vnexpress",
+    "title": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách",
+    "summary": "Cục Hàng không Việt Nam đã trình Bộ Xây dựng thẩm định đề cương lập quy hoạch chi tiết cảng hàng không quốc tế Ninh Bình thời kỳ 2021-2030, tầm nhìn 2050, với công suất dự kiến 5 triệu khách. Quy hoạch sẽ khảo sát địa hình, địa chất, khí hậu, thủy văn, chướng ngại vật hàng không và hiện trạng đất, rồi bố trí đồng bộ khu bay, nhà ga, giao thông kết nối cùng tổng mức đầu tư và lộ trình phân kỳ. Việc lập quy hoạch dự kiến bắt đầu từ quý II/2027 và xong vào quý I/2028, sau đó mới cắm mốc và công bố. Theo Cục Hàng không, Ninh Bình sau sáp nhập có đường bộ, đường sắt, đường biển khá đồng bộ nhưng chưa có sân bay, khiến kết nối du lịch và logistics còn hạn chế.",
+    "url": "https://vnexpress.net/de-xuat-lap-quy-hoach-san-bay-quoc-te-ninh-binh-cong-suat-5-trieu-khach-5152997.html",
+    "published": "2026-12-06T16:40:55+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129501962500456907",
+    "source": "x",
+    "title": "RSInfer: agent sửa engine suy luận, nạp lại 1–2 giây thay vì restart",
+    "summary": "Nhóm HKUST và Alibaba ghi nhận một coding agent tự tinh chỉnh engine suy luận trên server MoE 4 GPU sửa 95 lần trong 4 giờ, trong khi mỗi lần restart SGLang ấm mất 262 giây. Hot-patch tiến trình đang chạy lại hỏng âm thầm vì CUDA graph đóng băng con trỏ thiết bị và mã kernel, nên giải phóng buffer có thể khiến graph đọc bộ nhớ đã free mà không báo lỗi. RSInfer tách trạng thái (trọng số, KV cache, communicator) giữ nguyên trên GPU khỏi phần logic (code mô hình, kernel, scheduler) được nạp lại; một planner chọn hành động an toàn rẻ nhất trên thang 7 bậc, các rank cùng commit hai vòng đã kiểm chứng bằng TLA+, và một verifier khởi động lạnh bắt được bản sửa chỉ chạy được khi ấm. Kết quả: sửa trên 1 GPU commit trong 1,0–2,2 giây, nhanh hơn 32–99 lần so với restart SGLang/vLLM.",
+    "url": "https://x.com/guifav/status/2129501962500456907",
+    "published": "2026-12-06T16:03:26+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
     "id": "vnexpress-5152985",
     "source": "vnexpress",
     "title": "Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày",
@@ -33,6 +67,19 @@
       "ai",
       "dev",
       "hardware"
+    ]
+  },
+  {
+    "id": "x-2129485105454534739",
+    "source": "x",
+    "title": "basso: driver GPU Jetson viết bằng Rust, nhanh hơn driver NVIDIA 11%",
+    "summary": "Một kỹ sư XPENG Robotics giới thiệu basso, driver GPU tự viết bằng Rust cho NVIDIA Jetson. Khi chạy không cần driver kernel của NVIDIA hay thư viện CUDA driver: basso nạp nguyên bản firmware GPU đã ký của NVIDIA và nộp công việc trực tiếp từ user space. Chip Orin được chia thành hai nhân Linux chạy song song qua multikernel; nhân thứ hai giữ GPU và chạy Qwen3.5-0.8B 4-bit. So sánh cùng runtime, cùng GPU kernel, chỉ khác driver: 9,48 so với 10,55 ms/token (khoảng 105,5 so với 94,8 token/s), và cả 1.536 token, logit top-8 lẫn tensor prefill đều khớp từng bit. Điều này cho thấy lớp driver và đường nộp lệnh vẫn có overhead đáng kể có thể cắt bỏ trên thiết bị biên.",
+    "url": "https://x.com/cooloney/status/2129485105454534739",
+    "published": "2026-12-06T14:56:27+07:00",
+    "tags": [
+      "hardware",
+      "linux",
+      "dev"
     ]
   },
   {
@@ -82,6 +129,19 @@
     ]
   },
   {
+    "id": "x-2129466362720354553",
+    "source": "x",
+    "title": "boxfork: sandbox tự host cho agent, gVisor, snapshot và fork",
+    "summary": "boxfork là dự án mã nguồn mở Apache-2.0 vừa công khai, biến một máy Linux thành dịch vụ sandbox cho agent chạy code mà không phải thuê dịch vụ hosted. Nó là một binary Go; mỗi sandbox chạy dưới gVisor với kernel riêng, có thể snapshot rồi fork để agent thử mười cách sửa từ cùng một trạng thái, và gpu=1 gán nguyên một GPU NVIDIA. Có SDK Python, TypeScript, CLI và MCP server, không cần tài khoản hay telemetry. Tạo sandbox từ warm pool mất 1,5 ms trung vị (139,2 ms nếu không có pool), lệnh tiếp theo 4 ms. Tác giả nói rõ giới hạn: số liệu đo trên VM arm64 lồng nhau, chưa chạy GPU thật hay x86_64, snapshot chỉ giữ file chứ không giữ tiến trình, và Pod Runpod thường chặn namespace mà gVisor cần.",
+    "url": "https://x.com/deeponailabs/status/2129466362720354553",
+    "published": "2026-12-06T13:41:59+07:00",
+    "tags": [
+      "opensource",
+      "dev",
+      "security"
+    ]
+  },
+  {
     "id": "vnexpress-5152955",
     "source": "vnexpress",
     "title": "Vietjet mở đường bay TP HCM - Maldives qua Colombo",
@@ -112,6 +172,18 @@
     "published": "2026-12-06T13:06:35+07:00",
     "tags": [
       "security"
+    ]
+  },
+  {
+    "id": "x-2129452520414068970",
+    "source": "x",
+    "title": "FreeBSD 15.2-RC2: 9 bản vá bảo mật, 4 lỗi do OpenAI tìm ra",
+    "summary": "FreeBSD phát hành 15.2-RC2, gom các advisory SA-26:95 và SA-26:97 đến SA-26:104 công bố ngày 2/12. Các lỗi gồm leo thang đặc quyền do mapping large page cũ trên arm64 và race listen(2) trên socket TCP, DoS từ xa không cần xác thực trong bsnmpd, xóa file tùy ý qua race symlink của pam_xdg và vài lỗi use-after-free trong kernel. Bốn advisory (pam_xdg, setrlimit, race listen(2), tràn bộ đếm thế hệ tiến trình) ghi công nhóm nghiên cứu bảo mật của OpenAI. RC2 còn sửa lỗi hỏng dữ liệu ở virtio_net khi dùng nhiều queue và lỗi OpenZFS làm hỏng pool có bật dedup, đồng thời nâng zstd lên 1.6.0. Bản RELEASE dự kiến ngày 15/12; vì đa số lỗi ảnh hưởng mọi phiên bản đang hỗ trợ, admin nên vá ngay hệ thống hiện có.",
+    "url": "https://x.com/2logics/status/2129452520414068970",
+    "published": "2026-12-06T12:46:58+07:00",
+    "tags": [
+      "security",
+      "opensource"
     ]
   },
   {
