@@ -1,5 +1,51 @@
 [
   {
+    "id": "vnexpress-5153048",
+    "source": "vnexpress",
+    "title": "Hà Nội có thể hạn chế đăng ký mới ôtô, xe máy cá nhân",
+    "summary": "Hà Nội đang lấy ý kiến đồ án quy hoạch giao thông vận tải Thủ đô tầm nhìn 100 năm, trong đó có đề xuất nghiên cứu giới hạn số xe cá nhân được đăng ký mới mỗi năm. Thành phố cũng tính tăng lệ phí đăng ký, phí đỗ xe, thuế xăng dầu, thu phí xe vào vùng dễ ùn tắc, rồi trích tiền thu được đầu tư cho xe buýt, metro, người đi bộ và xe đạp. Song song là làn riêng cho xe buýt, xe từ 12 chỗ giờ cao điểm và trợ giá vé. Lý do: giao thông công cộng mới đáp ứng 19,5% nhu cầu, trong khi thành phố có hơn 8 triệu phương tiện. Đồ án nhấn mạnh phải có lộ trình và phương án đi lại thay thế, vì lệnh dừng đăng ký xe máy ở 7 quận đầu những năm 2000 từng phải bãi bỏ.",
+    "url": "https://vnexpress.net/ha-noi-co-the-han-che-dang-ky-moi-oto-xe-may-ca-nhan-5153048.html",
+    "published": "2026-12-07T00:49:39+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129630713553277198",
+    "source": "x",
+    "title": "Mini-Frontier-Lab: agent AI mới đạt 5/464 bài nghiên cứu ML",
+    "summary": "Theo bài đăng, Meta mở nguồn benchmark Mini-Frontier-Lab gồm 29 bài nghiên cứu và kỹ thuật ML thật, như huấn luyện mô hình từ đầu trong 12 giờ, RL cho MoE 35B, chưng cất agent 30B xuống 9B hay tối ưu suy luận mô hình 763B, nhằm đo khả năng tự cải tiến đệ quy. Mỗi agent có 8 GPU H100/H200 và 3–14 giờ; sau 3.390 giờ agent, chỉ 5/464 lượt đạt mục tiêu chuyên gia, cao nhất 3,4%. Thí nghiệm \"vòng kín\" cho 7 agent 54 giờ tự huấn luyện mô hình qua năm giai đoạn, kế thừa checkpoint và ghi chú: 5 agent ra được chat model 0,97B–2,14B, nhưng không mô hình nào giải nổi bài terminal nào trong 2.055 lần. Kết luận: còn khoảng cách lớn tới tự cải tiến hoàn toàn.",
+    "url": "https://x.com/choblin29/status/2129630713553277198",
+    "published": "2026-12-07T00:35:03+07:00",
+    "tags": [
+      "ai",
+      "benchmark"
+    ]
+  },
+  {
+    "id": "vnexpress-5152326",
+    "source": "vnexpress",
+    "title": "Gấu nước có thể sống 1.000 năm trên Sao Hỏa",
+    "summary": "Nhóm của giáo sư Corien Bakermans (Đại học Pennsylvania) công bố trên tạp chí Astrobiology rằng gấu nước ở trạng thái ngủ đông có thể tồn tại hơn 1.000 năm trên Sao Hỏa nếu được che chắn khỏi tia UV. Họ đặt gấu nước vào môi trường mô phỏng có đất, khí quyển và bức xạ giống Sao Hỏa trong 28 ngày, rồi cấp nước lại 24 giờ, và tỷ lệ sống không giảm so với nhóm đối chứng. Chỉ ít cá thể chịu được mức bức xạ cực đại 6.000 Gray, nhưng lượng đó tương đương hàng chục nghìn năm trên Sao Hỏa. Điểm yếu nằm ở đất bề mặt độc hại: rửa sạch đất trước khi đánh thức giúp giảm tổn thương. Kết quả giúp hiểu giới hạn sinh tồn để lên kế hoạch bảo vệ phi hành gia.",
+    "url": "https://vnexpress.net/gau-nuoc-co-the-song-1-000-nam-tren-sao-hoa-5152326.html",
+    "published": "2026-12-07T00:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129600753702690955",
+    "source": "x",
+    "title": "Ask-to-Distill: học cách đặt câu hỏi để chưng cất mô hình tốt hơn",
+    "summary": "Preprint A2D của UIUC, HKUST và Texas A&M đưa Qwen3-1.7B lên điểm trung bình 46,2 trên sáu benchmark toán, so với 43,0 khi chưng cất on-policy thường và 25,7 trước huấn luyện. Ý tưởng là không cải thiện câu trả lời mà chọn câu hỏi có ích cho đúng học trò đó. Một mô hình sinh câu hỏi được huấn luyện với cặp thầy–trò đóng băng; phần thưởng kết hợp độ bất đồng và độ tương thích, tức thầy phải gán xác suất cho những token mà trò thật sự đang cân nhắc, kèm ràng buộc độ dài và đa dạng để tránh gian lận. Ngân hàng câu hỏi sau lọc dùng để chưng cất bình thường, không cần đáp án mẫu. Tác giả lưu ý mức tăng chỉ đúng với thiết lập toán này.",
+    "url": "https://x.com/jiqizhixin/status/2129600753702690955",
+    "published": "2026-12-06T22:36:00+07:00",
+    "tags": [
+      "ai",
+      "paper"
+    ]
+  },
+  {
     "id": "vnexpress-5153030",
     "source": "vnexpress",
     "title": "Ngoại trưởng Pháp: Châu Âu không định phong tỏa Kaliningrad",
@@ -20,6 +66,19 @@
     "tags": [
       "ai",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129552974749790646",
+    "source": "x",
+    "title": "ydllama: Qwen4-35B-A3B 128K context trên RTX 3060 12GB",
+    "summary": "Một dev chạy Qwen4-35B-A3B (Q4_K_M, MoE 3B tham số hoạt động) với 128K context trên RTX 3060 12GB bằng engine tự viết ydllama (C++/CUDA), không dùng llama.cpp hay vLLM. Mẹo chính là chia expert thành tầng: 3.733 expert \"nóng\" nằm trong VRAM (6,15 GiB), 6.487 expert còn lại ở RAM page-locked (10,72 GiB), nên lúc decode ổn định không phải đọc SSD; GPU và CPU xử lý expert song song. KV cache cũng hai tầng, giữ đủ context không cắt. Kết quả đo: prefill 350–392 tok/s, decode 38–44 tok/s, khôi phục prefix cache 5,8K token trong 16 ms, và prompt-lookup speculative đạt 86% chấp nhận khi sửa code. Đây là ví dụ rõ cách tận dụng tính thưa của MoE trên GPU rẻ.",
+    "url": "https://x.com/renksizcocuk/status/2129552974749790646",
+    "published": "2026-12-06T19:26:09+07:00",
+    "tags": [
+      "ai",
+      "hardware",
+      "dev"
     ]
   },
   {
@@ -93,6 +152,18 @@
       "ai",
       "dev",
       "security"
+    ]
+  },
+  {
+    "id": "x-2129532173753471047",
+    "source": "x",
+    "title": "Search-ASR: nhận dạng giọng nói biết tra web để sửa tên riêng",
+    "summary": "Nhóm Qwen/FunAudioLLM mở nguồn Search-ASR, mô hình nhận dạng giọng nói xây trên Qwen3-Omni-30B-A3B nhằm sửa lỗi kinh niên của ASR: viết sai tên mới và tên hiếm. Thay vì chỉ đoán theo âm, mô hình học cách quyết định khi nào cần tra web, kiểm chứng một cái tên chưa chắc, rồi đưa bằng chứng vào bản ghi, ví dụ một truy vấn sửa \"Quin 3.8 Max\" thành \"Qwen 3.8-Max\". Trên bộ test tập trung vào thực thể (498 câu tiếng Anh, 395 câu tiếng Trung), WER tiếng Anh giảm 53,1% và CER tiếng Trung giảm 25,5% so với Qwen3-Omni. Code và trọng số theo Apache 2.0, chạy bằng vLLM kèm khóa tìm kiếm Serper; bài học là cho mô hình công cụ tra cứu hiệu quả hơn nhồi thêm dữ liệu.",
+    "url": "https://x.com/mswnlz/status/2129532173753471047",
+    "published": "2026-12-06T18:03:29+07:00",
+    "tags": [
+      "ai",
+      "opensource"
     ]
   },
   {
