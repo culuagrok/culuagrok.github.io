@@ -1,5 +1,41 @@
 [
   {
+    "id": "x-2129382290409361453",
+    "source": "x",
+    "title": "LLM tối ưu assembly Arm64 kèm chứng minh Lean, nhanh hơn compiler 33%",
+    "summary": "CompCert là compiler C có chứng minh máy rằng nó không bao giờ dịch sai, nhưng mã sinh ra chỉ nhanh cỡ gcc -O1, vì kiểm chứng một compiler tối ưu đầy đủ là bài toán chưa ai làm được. Nhóm nghiên cứu đề xuất hướng khác: để LLM viết lại các hàm nóng Arm64 riêng cho từng chương trình và từng con chip, điều mà heuristic tất định của compiler không làm được. Vì LLM là “compiler ngẫu nhiên”, họ mô hình hóa ngữ nghĩa mã máy trong Lean và buộc LLM chứng minh mỗi bản viết lại tương đương với binary gốc. Kết quả tăng tốc trung bình 33% so với bản build nhanh nhất; ghép với CompCert có thể cho ra một compiler C vừa được kiểm chứng toàn phần vừa nhanh hơn các bản tối ưu hiện nay.",
+    "url": "https://x.com/asherdfeldman/status/2129382290409361453",
+    "published": "2026-12-06T08:07:54+07:00",
+    "tags": [
+      "dev",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5151086",
+    "source": "vnexpress",
+    "title": "Nhà khoa học đi thuyền khắp thế giới thu 40 triệu gene vi sinh vật biển",
+    "summary": "TS Éric Karsenti, chủ nhân giải chính VinFuture 2026, kể tại Hà Nội về hành trình từ nghiên cứu thoi phân bào ở EMBL đến dự án thám hiểm Tara Oceans. Từ 2009 đến 2013, con tàu buồm dài 36 m thu hơn 35.000 mẫu tại 210 địa điểm, từ mặt biển xuống độ sâu 1.000 m, mỗi mẫu gắn mã vạch ghi vị trí, độ sâu và nhiệt độ. Năm 2015, nhóm công bố trên Science danh mục hơn 40 triệu gene vi sinh vật và virus biển, phần lớn chưa từng được biết, và cho thấy nhiệt độ là yếu tố gắn chặt nhất với khác biệt thành phần vi sinh vật ở tầng nước trên. Kho dữ liệu công khai này trở thành mốc tham chiếu để theo dõi đại dương biến đổi.",
+    "url": "https://vnexpress.net/nha-khoa-hoc-di-thuyen-khap-the-gioi-thu-40-trieu-gene-vi-sinh-vat-bien-5151086.html",
+    "published": "2026-12-06T08:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129380303240114608",
+    "source": "x",
+    "title": "AssetForge 0.44: pipeline asset mã nguồn mở cho Unreal Engine 5",
+    "summary": "AssetForge là app Windows mã nguồn mở (AGPL-3.0) của Hasan Erkan Uzun, biến một mô tả ngắn như “chiếc bán tải sa mạc tơi tả” thành mesh, âm thanh, hiệu ứng và animation dùng được ngay trong Unreal Engine 5. Pipeline chia thành các node: Meshy tạo model, texture và rig, NVIDIA Kimodo chạy local sinh motion, ComfyUI cho workflow tùy biến, còn Blender headless dọn mesh, chỉnh tỉ lệ và tạo LOD. Phía import có thể dựng Blend Space, Pose Search database và nối âm thanh vào MetaSound, thông qua Python Editor Script Plugin và remote execution (đã thử trên Unreal 5.8). Bản 0.44.0 thêm việc gom asset vào Content Browser collection theo dự án và loại, xem trước UI trên khung điện thoại, và có giao diện MCP để coding agent điều khiển.",
+    "url": "https://x.com/cutetoxicguy/status/2129380303240114608",
+    "published": "2026-12-06T08:00:00+07:00",
+    "tags": [
+      "3d",
+      "opensource",
+      "dev"
+    ]
+  },
+  {
     "id": "x-2129368000780472321",
     "source": "x",
     "title": "Proof of Context: biên nhận ký số cho những gì mỗi agent đã thấy",
@@ -9,6 +45,17 @@
     "tags": [
       "ai",
       "security"
+    ]
+  },
+  {
+    "id": "vnexpress-5152612",
+    "source": "vnexpress",
+    "title": "Màn đấu khẩu tại Thượng viện biến tỷ phú hàng không Mỹ thành 'người hùng'",
+    "summary": "Phiên điều trần căng thẳng của CEO Nvidia Jensen Huang trước Thượng viện Mỹ hôm 3/12 khiến dư luận nhắc lại vụ tỷ phú Howard Hughes năm 1947, nhưng với kết cục ngược lại. Khi đó Hughes bị điều tra vì 40 triệu USD ngân sách thời chiến cho thủy phi cơ gỗ khổng lồ và trinh sát cơ XF-11 chưa mang lại kết quả. Ông phản công bằng cáo buộc thượng nghị sĩ Owen Brewster đề nghị dừng điều tra nếu TWA chịu sáp nhập vào Pan American. Lối đáp trả sắc bén cùng tràng vỗ tay của khán phòng hơn 1.200 người đã biến Hughes từ bị cáo thành “người hùng” trong mắt công chúng.",
+    "url": "https://vnexpress.net/man-dau-khau-tai-thuong-vien-bien-ty-phu-hang-khong-my-thanh-nguoi-hung-5152612.html",
+    "published": "2026-12-06T07:01:09+07:00",
+    "tags": [
+      "the-gioi"
     ]
   },
   {
@@ -69,6 +116,18 @@
     ]
   },
   {
+    "id": "x-2129339221735522652",
+    "source": "x",
+    "title": "NVIDIA mở mã Kumo Engine: huấn luyện GNN trên bảng quan hệ từ NVMe",
+    "summary": "NVIDIA phát hành Kumo Engine theo giấy phép Apache 2.0, viết bằng Python và Rust, để huấn luyện mạng nơ-ron đồ thị (GNN) trực tiếp trên dữ liệu quan hệ. Engine chuyển các bảng thông thường thành đồ thị lưu trên đĩa, trong đó khóa ngoại trở thành cạnh, nên không phải di chuyển dữ liệu sang hệ thống khác. Để vượt giới hạn bộ nhớ, nó lấy mẫu các vùng lân cận “đúng thời gian” trực tiếp từ ổ NVMe trong lúc train, tránh rò rỉ dữ liệu tương lai và cho phép xử lý hàng tỷ dòng. Ý nghĩa thực tế: phần lớn dữ liệu doanh nghiệp nằm trong database quan hệ, và cách này giúp áp dụng GNN cho dự đoán, gợi ý mà không cần tự viết pipeline tạo đồ thị.",
+    "url": "https://x.com/GrafyAI/status/2129339221735522652",
+    "published": "2026-12-06T05:16:46+07:00",
+    "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5152089",
     "source": "vnexpress",
     "title": "Mũ đội đầu giúp tăng 10% tốc độ học tập",
@@ -77,6 +136,19 @@
     "published": "2026-12-06T05:00:00+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129328754795376965",
+    "source": "x",
+    "title": "FrankenTorch: API PyTorch viết lại bằng Rust, chạy cả trên WASM",
+    "summary": "FrankenTorch là bản tái hiện tensor, autograd, nn, optim và data loading của PyTorch bằng Rust thuần, giữ nguyên tên hàm và thứ tự tham số để port vòng lặp huấn luyện từng dòng. Điểm khác biệt là backward pass chạy theo thứ tự cố định và trả về báo cáo từng bước, nên cùng dữ liệu cho ra trọng số giống hệt đến từng bit, có “dấu vân tay” hash để kiểm chứng. Dự án có 3.158 phương thức, 122 module nn tới Transformer và MultiheadAttention, 7.009 test, 56 fuzz target và harness so sánh trực tiếp với PyTorch thật; 11/14 crate cấm unsafe. Toàn bộ biên dịch sang WebAssembly khoảng 4,7 MB, đủ để huấn luyện bộ đọc chữ số đạt 95,4% ngay trong tab trình duyệt.",
+    "url": "https://x.com/doodlestein/status/2129328754795376965",
+    "published": "2026-12-06T04:35:10+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
     ]
   },
   {
