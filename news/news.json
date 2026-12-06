@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5152985",
+    "source": "vnexpress",
+    "title": "Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày",
+    "summary": "Từ ngày 6/12, Nasdaq cùng Cboe EDGX, MEMX, 24X National Exchange và NYSE Arca chuyển sang mô hình 23/5: vẫn 5 ngày mỗi tuần nhưng mỗi ngày giao dịch tới 23 giờ. Nasdaq thêm phiên qua đêm từ 21h đến 3h55 sáng hôm sau (giờ Mỹ), tức khoảng 9h–15h55 giờ Việt Nam vào mùa đông, và chỉ nghỉ một giờ để bảo trì hệ thống. SEC đã duyệt thay đổi này từ tháng 4, phá vỡ phiên chính 6,5 tiếng tồn tại hàng chục năm. Mục tiêu là để nhà đầu tư phản ứng nhanh với tin tức ngoài giờ, nhưng Nasdaq dự báo thanh khoản vẫn dồn vào khung giờ truyền thống. Giới Phố Wall lo ngại áp lực về vận hành, công nghệ, nhân sự và quản trị rủi ro qua đêm.",
+    "url": "https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html",
+    "published": "2026-12-06T15:58:30+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5152990",
+    "source": "vnexpress",
+    "title": "Trùm tình báo Anh cảnh báo nguy cơ AI gây thảm họa",
+    "summary": "Bà Blaise Metreweli, Cục trưởng MI6 của Anh, phát biểu tại Diễn đàn Doha ngày 5/12 rằng AI đang bị lợi dụng để đẩy nhanh xung đột và có thể gây gián đoạn lớn trên không gian mạng. Các rủi ro được nêu cụ thể gồm AI hỗ trợ phát triển vũ khí hóa học, sinh học hay vũ khí tự hành, tấn công hạ tầng trọng yếu và đe dọa các hệ thống mã hóa. Bà đề nghị các nhà phát triển phải kiểm thử sản phẩm trước khi phát hành, giống quy trình của ngành hàng không và y tế. Đáng chú ý, lãnh đạo MI6 kêu gọi phương Tây hợp tác với Trung Quốc về đường dây xử lý khủng hoảng, cơ chế báo sự cố và nguyên tắc con người nắm quyền kiểm soát. Đây là lần xuất hiện công khai hiếm hoi của bà kể từ khi nhậm chức tháng 10/2025.",
+    "url": "https://vnexpress.net/trum-tinh-bao-anh-canh-bao-nguy-co-ai-gay-tham-hoa-5152990.html",
+    "published": "2026-12-06T15:53:34+07:00",
+    "tags": [
+      "the-gioi",
+      "ai"
+    ]
+  },
+  {
     "id": "x-2129489763203957063",
     "source": "x",
     "title": "llama.cpp trên Mac M1: tham số Metal chỉnh cho M3 Ultra lại làm chậm",
@@ -24,6 +47,18 @@
     ]
   },
   {
+    "id": "x-2129473383003783299",
+    "source": "x",
+    "title": "pnpm CVE-2026-145650: path traversal trong global virtual store",
+    "summary": "pnpm vừa vá lỗ hổng nghiêm trọng CVE-2026-145650 (GHSA-jg5c-8mvg-5wph) cho phép một dependency độc hại ghi đè file tùy ý và chạy mã khi cài gói. Nguyên nhân là khi bật enable-global-virtual-store, pnpm dựng đường dẫn thư mục trong store trực tiếp từ chuỗi version trong manifest mà không kiểm tra xem đường dẫn có nằm trong store hay không. Một version chứa ../ vì thế có thể thoát ra ngoài và ghi vào .git/hooks hoặc file thực thi, dẫn đến RCE trên máy dev hay CI runner. Lỗi ảnh hưởng pnpm 12.0.0 đến dưới 12.10.0 khi bật tùy chọn trên; cần nâng lên 12.10.0 hoặc tắt tùy chọn và kiểm tra version pnpm trong CI. Bài học: mọi chuỗi từ metadata gói phải được chuẩn hóa và kiểm tra containment trước khi dùng làm đường dẫn.",
+    "url": "https://x.com/UpwindMDR/status/2129473383003783299",
+    "published": "2026-12-06T14:09:52+07:00",
+    "tags": [
+      "security",
+      "dev"
+    ]
+  },
+  {
     "id": "vnexpress-5152808",
     "source": "vnexpress",
     "title": "Elon Musk tin AI đạt đến 'điểm kỳ dị' công nghệ",
@@ -32,6 +67,18 @@
     "published": "2026-12-06T14:00:00+07:00",
     "tags": [
       "cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2129468609282134266",
+    "source": "x",
+    "title": "KV cache NVFP4 ngang FP8 trên Qwen4-35B-A3B tới 480K token",
+    "summary": "Một thử nghiệm cộng đồng trên Qwen4-35B-A3B (checkpoint GPTQ-Int4, image vLLM day-0) chỉ đổi --kv-cache-dtype giữa FP8 và NVFP4 và thấy kết quả gần như y hệt tới ngữ cảnh 480K. Tra khóa JSON một bước cho kết quả trùng nhau, suy luận nối 3 bước giảm theo độ dài như nhau ở cả hai, tổng 112 so với 113 câu đúng trên 120 (McNemar p = 1,0). Lý do: chỉ 10/40 lớp giữ KV cache, và bộ chỉ mục QSA chọn tối đa khoảng 2K token từ key cache BF16 riêng, nên việc truy xuất đã được quyết định trước khi NVFP4 vào attention; mô hình cũng được huấn luyện QAT cho NVFP4 KV. Lợi ích là pool KV tăng 1,61 lần (563K lên 909K token) mà tốc độ decode gần như không đổi. Giới hạn: một checkpoint, một loại GPU sm_86, chỉ greedy.",
+    "url": "https://x.com/YuvrajInfer/status/2129468609282134266",
+    "published": "2026-12-06T13:50:54+07:00",
+    "tags": [
+      "ai",
+      "dev"
     ]
   },
   {
@@ -231,6 +278,18 @@
     ]
   },
   {
+    "id": "x-2129416831094132763",
+    "source": "x",
+    "title": "BiLoCo: hiệu chỉnh low-rank bằng dấu ±1 cho lượng tử hóa FP4",
+    "summary": "BiLoCo (NeurIPS 2026) xử lý việc lượng tử hóa trọng số LLM xuống FP4 trên GPU Blackwell làm giảm độ chính xác. Thay vì thêm một hiệu chỉnh low-rank BF16 kiểu SVDQuant, nhóm dùng các thừa số chỉ gồm dấu ±1: một dấu rẻ hơn 16 lần so với số BF16, nên cùng dung lượng của hạng 32 có thể mua được hạng 512. Vì phổ trọng số LLM khá phẳng, nhiều hướng quan trọng hơn độ chính xác từng hướng: hạng nhị phân 512 giữ 47–53% chuẩn của W so với 26–29% của BF16 hạng 32. Việc fit tách từng thành phần ±1, refit thang đo bằng bình phương tối thiểu và lưu phần dư ở NVFP4; mất khoảng 5 phút cho Qwen3-32B. Kernel B300 hợp nhất chạy GEMM FP4 trên tensor core, còn phần cộng trừ hiệu chỉnh chạy trên CUDA core, chỉ tốn thêm 6–11% ở batch 1.",
+    "url": "https://x.com/DaviJin/status/2129416831094132763",
+    "published": "2026-12-06T10:25:09+07:00",
+    "tags": [
+      "ai",
+      "dev"
+    ]
+  },
+  {
     "id": "x-2129415605648318866",
     "source": "x",
     "title": "Rapid-MLX 1.1.5: kernel gộp, đẩy embedding ra SSD cho Qwen4 trên Mac",
@@ -240,6 +299,19 @@
     "tags": [
       "ai",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129414048618061929",
+    "source": "x",
+    "title": "decodrs: engine suy luận Rust tự viết PTX, nhanh hơn llama.cpp",
+    "summary": "decodrs là engine suy luận LLM mã nguồn mở viết từ đầu bằng Rust, dùng kernel PTX viết tay và không phụ thuộc thư viện CUDA runtime. Theo số liệu dự án công bố (còn tạm thời) trên RTX 3090, Qwen4-35B-A3B tăng từ 110 lên 245 tok/s khi bật giải mã suy đoán DFlash2, Inkling-2-Mini giải mã nhanh hơn tới 50%, còn Qwen3-0.6B đạt throughput cao hơn vLLM tới 18%. Engine hỗ trợ speculative decoding, cache tiền tố dùng chung và chạy nhiều GPU. Điểm đáng học là phần lớn tốc độ đến từ kỹ thuật suy luận như kernel tự tối ưu và giải mã suy đoán chứ không phải phần cứng mới, nên GPU tiêu dùng vẫn còn dư địa đáng kể.",
+    "url": "https://x.com/crazyMLguy/status/2129414048618061929",
+    "published": "2026-12-06T10:14:06+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "dev"
     ]
   },
   {
