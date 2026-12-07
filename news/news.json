@@ -1,5 +1,54 @@
 [
   {
+    "id": "x-2129906519760335186",
+    "source": "x",
+    "title": "Peanuts Native: chơi hơn 150 game Switch trên điện thoại Android",
+    "summary": "Android Central đưa tin Peanuts Native, ứng dụng không chính thức vừa cập nhật lớn, cho chạy 153 game Nintendo Switch trên điện thoại và máy chơi game cầm tay Android. Khác giả lập, nó biên dịch lại mã ARM64 của game để chip điện thoại chạy trực tiếp và chuyển đồ họa sang Vulkan; mỗi game mất khoảng 5–40 phút để chuẩn bị. App không kèm game, firmware hay khóa: bạn phải tự dùng file game mua hợp pháp, và đây vẫn là vùng xám pháp lý. Danh sách có Mario Kart 8 Deluxe, Smash Bros. Ultimate, Hades; yêu cầu Android 13 trở lên, chip Snapdragon hỗ trợ Vulkan 1.3 và tối thiểu 12 GB RAM.",
+    "url": "https://x.com/androidcentral/status/2129906519760335186",
+    "published": "2026-12-07T18:51:00+07:00",
+    "tags": [
+      "app",
+      "android",
+      "gaming"
+    ]
+  },
+  {
+    "id": "x-2129893757566763028",
+    "source": "x",
+    "title": "WidgetVerse: hơn 4.000 widget miễn phí, không quảng cáo cho Android",
+    "summary": "Android Police giới thiệu WidgetVerse, ứng dụng widget miễn phí, không quảng cáo, tải trên Google Play. Ứng dụng có hơn 4.000 widget gồm công cụ, ghi chú, trò chơi, pin và thống kê, lịch…, với 11 phong cách như Glass, Material You, Neon, Dot Matrix hay màn LCD cổ, nhiều kích cỡ và 9 ngôn ngữ. Điểm hay là không phải đổi launcher: widget chạy trên mọi launcher, đặt cạnh icon app để dùng công cụ ngay ngoài màn hình chính. Tác giả thích các widget ghi chú kiểu 'Last time I' và 'Days without' để theo dõi thói quen như bỏ thuốc hay nhắc gọi điện cho người thân.",
+    "url": "https://x.com/AndroidPolice/status/2129893757566763028",
+    "published": "2026-12-07T18:00:17+07:00",
+    "tags": [
+      "app",
+      "android",
+      "productivity"
+    ]
+  },
+  {
+    "id": "vnexpress-5153229",
+    "source": "vnexpress",
+    "title": "Lĩnh án tù vì dùng AI ghép ảnh cá sấu",
+    "summary": "Một công nhân người Myanmar 30 tuổi làm cho nhà thầu của Cơ quan Nước quốc gia Singapore (PUB) bị phạt 5 tuần tù hôm 2/12 vì dùng Gemini ghép hình cá sấu vào ảnh chụp hồ chứa. Ảnh trông như thật, được chuyển lên nhóm chat của cán bộ PUB; các công cụ phát hiện ảnh AI không cho kết luận rõ, nên PUB và NParks phải đóng cửa hồ và mời chuyên gia đi tìm. Không thấy cá sấu, PUB báo cảnh sát và anh ta sau đó thừa nhận làm giả cho vui. Theo luật Singapore, gửi hình ảnh biết là giả có thể bị phạt tới 3 năm tù hoặc 10.000 SGD, lời nhắc rằng trò đùa bằng ảnh AI có thể gây hậu quả thật.",
+    "url": "https://vnexpress.net/linh-an-tu-vi-dung-ai-ghep-anh-ca-sau-5153229.html",
+    "published": "2026-12-07T18:00:04+07:00",
+    "tags": [
+      "the-gioi",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5153409",
+    "source": "vnexpress",
+    "title": "Thủ tướng Thái Lan đối mặt bỏ phiếu bất tín nhiệm",
+    "summary": "Quốc hội Thái Lan ngày 7/12 mở phiên tranh luận bất tín nhiệm nhắm vào Thủ tướng Anutin Charnvirakul cùng 17 nghị sĩ khác, trong đó có thành viên nội các. Cuộc tranh luận kéo dài bốn ngày, dự kiến bỏ phiếu với từng người vào 11/12. Lãnh đạo đảng Nhân dân Natthaphong Ruengpanyawut cáo buộc ông Anutin điều hành yếu kém, làm hại kinh tế và bổ nhiệm thiếu căn cứ; đảng Dân chủ của cựu thủ tướng Abhisit cũng tham gia chỉ trích. Đây là lần đầu ông Anutin, nhậm chức từ tháng 9/2025, đối mặt bỏ phiếu bất tín nhiệm, nhưng ông được dự đoán vượt qua nhờ liên minh cầm quyền nắm đa số ở Hạ viện.",
+    "url": "https://vnexpress.net/thu-tuong-thai-lan-doi-mat-bo-phieu-bat-tin-nhiem-5153409.html",
+    "published": "2026-12-07T17:47:53+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5153403",
     "source": "vnexpress",
     "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm sắp dự hội nghị G20 ở Mỹ",
@@ -8,6 +57,19 @@
     "published": "2026-12-07T17:01:53+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129878655236985200",
+    "source": "x",
+    "title": "Dùng Claude Code tự sửa lỗi app mã nguồn mở mình hay dùng",
+    "summary": "Một tác giả XDA kể cách tự sửa lỗi cho Kap, app quay màn hình macOS miễn phí, mã nguồn mở nhưng đã chậm phát triển và tồn hàng trăm lỗi trên GitHub. Anh tải mã nguồn về, nhờ Claude Code đọc toàn bộ dự án rồi đưa các báo lỗi có sẵn để AI tìm nguyên nhân và sửa. Kết quả: hết lỗi báo xuất xong dù đã hủy, thêm sao chép vào clipboard cho WebM, AV1, HEVC bằng cách gộp một pull request chưa được duyệt, và giữ đúng micro đã chọn. Mẹo đáng học là giữ bản fork riêng, mỗi bản sửa một commit để vẫn nhận cập nhật chính thức; người không chuyên lập trình cũng có thể thử với app nguồn mở mình dùng.",
+    "url": "https://x.com/xdadevelopers/status/2129878655236985200",
+    "published": "2026-12-07T17:00:17+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "tips"
     ]
   },
   {
