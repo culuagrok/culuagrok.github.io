@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5153403",
+    "source": "vnexpress",
+    "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm sắp dự hội nghị G20 ở Mỹ",
+    "summary": "Bộ Ngoại giao thông báo ngày 7/12 rằng Tổng Bí thư, Chủ tịch nước Tô Lâm sẽ sang Mỹ công tác từ 12 đến 15/12 theo lời mời của Tổng thống Donald Trump. Ông sẽ dự Hội nghị Thượng đỉnh G20 năm 2026, tổ chức tại khu nghỉ dưỡng Trump National Doral Miami, bang Florida, vào hai ngày 14-15/12. Đây là lần đầu ông tham dự thượng đỉnh G20; Mỹ giữ ghế chủ tịch G20 năm nay và mời thêm 16 nước ngoài nhóm, trong đó có Việt Nam. Việt Nam đã bảy lần được mời dự thượng đỉnh G20, và dịp này ông Tô Lâm dự kiến có thêm nhiều cuộc gặp song phương với lãnh đạo các nước.",
+    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-sap-du-hoi-nghi-g20-o-my-5153403.html",
+    "published": "2026-12-07T17:01:53+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5153230",
+    "source": "vnexpress",
+    "title": "Người dùng bất an trước nguy cơ AI phá vỡ 'lá chắn' thế giới số",
+    "summary": "Đầu tháng 12, NSA, CISA và văn phòng an ninh mạng của Nhà Trắng cảnh báo các công ty AI Mỹ đã tìm ra lỗ hổng có thể làm suy yếu một số hệ thống mã hóa bảo vệ ngân hàng, tin nhắn và phần mềm điện thoại. Trước đó, ngày 30/11 Anthropic cho biết mô hình AI của họ đã giải được một bài toán liên quan đến mã hóa tiên tiến; CEO Cloudflare Matthew Prince cũng kêu gọi không được xem nhẹ. Amazon, Apple, Google, Meta, Microsoft, OpenAI và nhiều hãng khác ra tuyên bố chung, thúc đẩy chuyển sang chuẩn mã hóa mới. Tin này gây hoang mang rộng, nhiều người lo dữ liệu và tài sản số của mình kém an toàn dù chưa có vụ tấn công thực tế nào.",
+    "url": "https://vnexpress.net/nguoi-dung-bat-an-truoc-nguy-co-ai-pha-vo-la-chan-the-gioi-so-5153230.html",
+    "published": "2026-12-07T16:57:13+07:00",
+    "tags": [
+      "cong-nghe",
+      "bao-mat"
+    ]
+  },
+  {
     "id": "vnexpress-5153295",
     "source": "vnexpress",
     "title": "Nguyên nhân gây tay cán vá ở trẻ em",
@@ -22,6 +45,19 @@
     ]
   },
   {
+    "id": "x-2129848452074889576",
+    "source": "x",
+    "title": "Undervolt GPU miễn phí: mát hơn, êm hơn, có khi còn tăng FPS",
+    "summary": "How-To Geek hướng dẫn mẹo undervolt card đồ họa, tức hạ điện áp GPU mà vẫn giữ xung nhịp, không tốn đồng nào. Nhà sản xuất thường đặt điện áp dư cho an toàn, nên card của bạn có thể chạy ổn ở mức thấp hơn, giúp giảm điện năng, nhiệt và tiếng quạt, đồng thời giữ xung boost lâu hơn nên FPS ổn định hơn. Với card Nvidia, dùng đường cong điện áp–xung trong MSI Afterburner; card AMD có sẵn mục tinh chỉnh, kể cả undervolt tự động, trong Radeon Software Adrenalin. Nên ghi lại nhiệt độ và hiệu năng gốc, giảm từng bước rất nhỏ và chạy game nặng để thử; nếu máy chập chờn thì tăng điện áp lại mức ổn định gần nhất.",
+    "url": "https://x.com/howtogeek/status/2129848452074889576",
+    "published": "2026-12-07T15:00:16+07:00",
+    "tags": [
+      "windows",
+      "tips",
+      "gaming"
+    ]
+  },
+  {
     "id": "vnexpress-5153308",
     "source": "vnexpress",
     "title": "'Phòng thí nghiệm' trên đĩa quay",
@@ -30,6 +66,19 @@
     "published": "2026-12-07T14:49:32+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129833345861210497",
+    "source": "x",
+    "title": "Gemini Task: gộp 5 app buổi sáng vào một câu lệnh",
+    "summary": "How-To Geek giới thiệu chế độ Task mới trong ứng dụng Gemini (trước gọi là Gemini Spark): khác với Chat chỉ trả lời, Task làm việc thay bạn và có thể đặt lịch chạy tự động. Trên Android, mở app Gemini hoặc giữ nút nguồn rồi gạt sang Task; cần bật kết nối Google Workspace trong Settings → Personal Intelligence → Connected Apps. Tác giả viết một câu lệnh để mỗi sáng ngày thường Gemini tổng hợp lịch, thời tiết, ba tin địa phương, email gấp chưa đọc và lập danh sách việc theo mức ưu tiên. Gemini còn tự tạo lịch tập 5 buổi, dời buổi bị lỡ sang hôm sau; các tác vụ nằm ở mục Scheduled để sửa hoặc dừng bất cứ lúc nào.",
+    "url": "https://x.com/howtogeek/status/2129833345861210497",
+    "published": "2026-12-07T14:00:14+07:00",
+    "tags": [
+      "ai",
+      "android",
+      "productivity"
     ]
   },
   {
@@ -322,6 +371,19 @@
     "published": "2026-12-07T06:24:33+07:00",
     "tags": [
       "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2129712545380364455",
+    "source": "x",
+    "title": "5 app chỉ có trên Android đáng cài: Stremio, Komikku, Morphe, Hermit, ColorNote",
+    "summary": "How-To Geek điểm năm ứng dụng Android không có bản iOS mà người dùng Android nên thử. Stremio là app xem video mã nguồn mở, miễn phí, gom nội dung từ nhiều nguồn qua add-on, đồng bộ nhiều thiết bị và cast lên TV. Komikku là app đọc truyện tranh mã nguồn mở kế thừa Tachiyomi, tải từ trang chính thức vì không có trên Play Store. Morphe cho cài bản vá để tùy biến app như YouTube, Gboard hay Google Photos; Hermit biến web thành 'lite app' nhẹ, ít tốn pin và bộ nhớ (một số tính năng trả phí). Cuối cùng là ColorNote, app ghi chú nhẹ, miễn phí, có widget, lịch và sao lưu đồng bộ.",
+    "url": "https://x.com/howtogeek/status/2129712545380364455",
+    "published": "2026-12-07T06:00:13+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
     ]
   },
   {
