@@ -1,5 +1,42 @@
 [
   {
+    "id": "x-2129821574567960820",
+    "source": "x",
+    "title": "Upscayl: phóng to ảnh mờ bằng AI, miễn phí, chạy trên máy",
+    "summary": "Upscayl là ứng dụng miễn phí, mã nguồn mở giúp làm nét và phóng to ảnh độ phân giải thấp bằng AI, ví dụ biến ảnh mờ thành ảnh sắc nét gấp 4 lần. Điểm đáng giá là mọi thứ xử lý ngay trên máy tính của bạn, ảnh không bị tải lên dịch vụ đám mây nào. App có bản cho Windows 10 trở lên, macOS 12 trở lên (cài được qua Homebrew) và Linux (AppImage, Flatpak, DEB, RPM), tải tại upscayl.org hoặc GitHub, bản mới là v2.15. Lưu ý cần card đồ họa hỗ trợ Vulkan; nhiều GPU tích hợp có thể không chạy được. Đây là lựa chọn tốt thay cho các web upscale thu phí.",
+    "url": "https://x.com/GetAIPulse/status/2129821574567960820",
+    "published": "2026-12-07T13:13:28+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "opensource",
+      "windows"
+    ]
+  },
+  {
+    "id": "x-2129809487490134164",
+    "source": "x",
+    "title": "Android Auto sắp có widget trên màn hình xe",
+    "summary": "Android Authority đã kích hoạt sớm tính năng widget cho Android Auto trong phiên bản 18.3.164954 và đăng ảnh cho thấy nó hoạt động. Người dùng có thể thêm tối đa sáu widget lên màn hình xe, và thiết lập ngay trên bảng điều khiển của ô tô hoặc từ điện thoại. Google đã công bố tính năng này từ hội nghị I/O 2026 nhưng phần lớn tài xế vẫn chưa nhận được. Khi phát hành rộng, đây là cách tiện để xem nhanh thông tin hay dùng mà không phải mở từng app khi lái xe; hãy giữ Android Auto ở bản mới nhất trên Google Play để nhận khi Google bật.",
+    "url": "https://x.com/AndroidAuth/status/2129809487490134164",
+    "published": "2026-12-07T12:25:26+07:00",
+    "tags": [
+      "android",
+      "app"
+    ]
+  },
+  {
+    "id": "vnexpress-5153199",
+    "source": "vnexpress",
+    "title": "Giá USD giảm mạnh",
+    "summary": "Giá USD tại ngân hàng giảm mạnh phiên thứ hai liên tiếp, lùi về quanh 26.150 đồng sau khi vượt 26.500 đồng hồi tuần trước. Vietcombank bán ra 26.150 đồng, thấp hơn 140 đồng so với cuối tuần, Techcombank niêm yết 25.746–26.156 đồng; tỷ giá trung tâm ở mức 25.695 đồng. Giá ở các điểm thu đổi tự do tại Hà Nội chỉ chênh vài chục đến 300 đồng so với ngân hàng. Biến động diễn ra sau khi Ngân hàng Nhà nước hai lần hoán đổi ngoại tệ tổng cộng 4 tỷ USD để bơm thanh khoản tiền đồng dịp cuối năm, và cơ quan này cam kết điều hành tỷ giá linh hoạt.",
+    "url": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
+    "published": "2026-12-07T12:04:31+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5153246",
     "source": "vnexpress",
     "title": "Giữa đông, miền Bắc nóng kỷ lục",
@@ -21,6 +58,17 @@
     "tags": [
       "thoi-su",
       "do-thi"
+    ]
+  },
+  {
+    "id": "vnexpress-5153212",
+    "source": "vnexpress",
+    "title": "Tổ chức lại giao thông ở nút giao lớn nhất TP HCM",
+    "summary": "Từ ngày 7/12, nút giao An Phú (TP HCM) đổi luồng xe để thi công nhịp giữa trụ T5–T6 của hai nhánh cầu N1.1 và N1.2. Ôtô từ cao tốc muốn vào Lương Định Của không đi thẳng được nữa mà phải rẽ phải vào Mai Chí Thọ, quay đầu ở chân cầu vượt ngã ba Cát Lái rồi quay lại. Một số hướng trên Mai Chí Thọ phải vòng bên phải rào chắn, còn hướng rẽ trái từ Mai Chí Thọ vào Lương Định Của tiếp tục cấm ôtô. Dự án ba tầng hơn 3.400 tỷ đồng này dự kiến xong nhánh N1.1 cuối tháng 12 và hoàn thành toàn bộ trong quý II/2027, nên tài xế đi cửa ngõ phía đông cần chú ý lộ trình mới.",
+    "url": "https://vnexpress.net/to-chuc-lai-giao-thong-o-nut-giao-lon-nhat-tp-hcm-5153212.html",
+    "published": "2026-12-07T11:45:48+07:00",
+    "tags": [
+      "thoi-su"
     ]
   },
   {
@@ -313,6 +361,19 @@
       "ai",
       "opensource",
       "hardware"
+    ]
+  },
+  {
+    "id": "x-2129637057186107577",
+    "source": "x",
+    "title": "Dùng mô hình AI 26B của PC ngay trên điện thoại với LM Studio",
+    "summary": "XDA hướng dẫn cách dùng một mô hình AI lớn chạy trên PC ở nhà ngay từ điện thoại, dù máy yếu như iPhone chip A14, 4GB RAM. Tác giả chạy Gemma 4 26B A4B bằng LM Studio trên card RTX 4070 Ti Super (khoảng 75 token/giây), rồi bật tính năng LM Link và dùng app miễn phí Locally của LM Studio trên điện thoại, cả hai đăng nhập cùng tài khoản và kết nối được mã hóa. Trong thử nghiệm, mô hình giải thích được thông số RAM từ sách hướng dẫn tiếng Trung và lọc chính xác các khoản trừ tiền định kỳ trong sao kê ngân hàng PDF. Cách này đáng thử vì dữ liệu nhạy cảm không đi qua dịch vụ AI đám mây nào.",
+    "url": "https://x.com/xdadevelopers/status/2129637057186107577",
+    "published": "2026-12-07T01:00:15+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "privacy"
     ]
   },
   {
