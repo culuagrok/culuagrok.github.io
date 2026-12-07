@@ -1,5 +1,16 @@
 [
   {
+    "id": "vnexpress-5153274",
+    "source": "vnexpress",
+    "title": "Một phần Vạn lý Trường thành đang sụt lún",
+    "summary": "Các nhà khoa học Trung Quốc dùng dữ liệu vệ tinh từ 7/2020 đến 12/2023 và phát hiện một số đoạn Vạn lý Trường thành thời Minh ở Thần Mộc, tỉnh Thiểm Tây đang lún, có tháp canh lún sâu tới 57,36 mm. Nghiên cứu đăng ngày 1/12 trên npj Heritage Science cho thấy khoảng 801 m tường thành nằm trên vùng đất lún ít nhất 10 mm mỗi năm, nơi nhanh nhất gần 38 mm/năm. Vùng lún lớn trùng khớp với các mỏ than ngầm, nên khai thác than được xác định là nguyên nhân chính. Nhóm nghiên cứu chỉ ra 10 công trình cần theo dõi sát, dù hơn 85% khu vực khảo sát vẫn ổn định.",
+    "url": "https://vnexpress.net/mot-phan-van-ly-truong-thanh-dang-sut-lun-5153274.html",
+    "published": "2026-12-07T13:46:09+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "x-2129821574567960820",
     "source": "x",
     "title": "Upscayl: phóng to ảnh mờ bằng AI, miễn phí, chạy trên máy",
@@ -72,6 +83,17 @@
     ]
   },
   {
+    "id": "vnexpress-5153164",
+    "source": "vnexpress",
+    "title": "VCCI: Doanh nghiệp làm đúng hướng dẫn vẫn bị truy thu thuế, chịu phạt",
+    "summary": "Tại Diễn đàn xây dựng pháp luật sáng 7/12, ông Đậu Anh Tuấn của VCCI cho biết nhiều doanh nghiệp làm theo hướng dẫn của cơ quan thuế nhưng sau đó vẫn bị truy thu và phạt, với tiền phạt chậm nộp khoảng 11% mỗi năm, cao hơn lãi vay ngân hàng. Nguyên nhân là cùng một quy định nhưng mỗi địa phương hiểu khác nhau, ví dụ tôm cá đông lạnh nơi không chịu thuế, nơi áp 8–10%. Khảo sát hơn 1.500 doanh nghiệp cho thấy gần 90% thấy thủ tục trực tuyến dễ làm, tăng từ 57% năm 2021, nhưng khoảng một phần ba vẫn tốn chi phí, thời gian cao hơn quy định. VCCI dẫn ví dụ hồ sơ nộp từ 2020 sau 6 năm vẫn chưa có kết quả.",
+    "url": "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html",
+    "published": "2026-12-07T11:40:41+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5153150",
     "source": "vnexpress",
     "title": "TP HCM lần đầu thu ngân sách vượt một triệu tỷ đồng",
@@ -81,6 +103,20 @@
     "tags": [
       "kinh-doanh",
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129776662472802726",
+    "source": "x",
+    "title": "Strata: chạy mô hình AI lớn trên máy tính của bạn, miễn phí",
+    "summary": "Strata là ứng dụng miễn phí, mã nguồn mở giúp chạy các mô hình AI lớn ngay trên máy tính cá nhân để chat, viết code hay xử lý ảnh mà không cần tài khoản hay dịch vụ đám mây. App có bộ cài một lần bấm cho Windows, Linux và Mac, hỗ trợ phần cứng Intel, AMD, Nvidia và Apple. Theo trang GitHub, các gói mô hình như Qwen4-35B-A3B có ba cỡ cho card 12, 24 và 32 GB, nhưng đều khởi động được trên card đồ họa 6 GB hoặc Mac 16 GB RAM, chỉ chậm hơn. Người hay dùng công cụ lập trình còn có thể nối Strata với Claude Code, Codex CLI hoặc OpenCode. Đáng thử nếu bạn muốn AI riêng tư, không trả phí thuê bao.",
+    "url": "https://x.com/RoundtableSpace/status/2129776662472802726",
+    "published": "2026-12-07T10:15:00+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "opensource",
+      "windows"
     ]
   },
   {
@@ -107,6 +143,20 @@
     "tags": [
       "bat-dong-san",
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2129767585654755390",
+    "source": "x",
+    "title": "OpenD2K: chơi lại Dune 2000 với đồ họa 3D, có cả trên Android",
+    "summary": "Sau 28 năm, game chiến thuật Dune 2000 của Westwood có engine mã nguồn mở mới tên OpenD2K, viết bằng C++20 và SDL3, chạy trực tiếp trên Windows, Linux, macOS, Android, iPhone và iPad. Người chơi chọn được ba chế độ: giữ nguyên đồ họa gốc 1998, bản 2D nâng cấp, hoặc 3D có địa hình nổi, bóng đổ động, HDR và camera xoay được. Dự án còn thêm chiến dịch mới chín màn và chơi co-op nhiều người giữa các nền tảng. OpenD2K không kèm dữ liệu game gốc; bạn cần nhập từ bản cài sẵn, đĩa CD hoặc bộ cài Gruntmods Edition, nên đây là cách hợp lệ để hồi sinh một tựa game cũ.",
+    "url": "https://x.com/PCMR_LATAM/status/2129767585654755390",
+    "published": "2026-12-07T09:38:56+07:00",
+    "tags": [
+      "game",
+      "opensource",
+      "android",
+      "windows"
     ]
   },
   {
@@ -444,6 +494,21 @@
     "published": "2026-12-07T00:00:00+07:00",
     "tags": [
       "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2129609790900855024",
+    "source": "x",
+    "title": "OpenUU: mở từng app của máy khác như cửa sổ trên máy mình",
+    "summary": "OpenUU là công cụ điều khiển từ xa miễn phí, mã nguồn mở, nhưng thay vì phát cả màn hình, nó có thể kéo riêng một cửa sổ ứng dụng từ máy khác sang màn hình của bạn, nằm cạnh các app trên máy như cửa sổ bình thường. Công cụ truyền hình ảnh tới 60 khung hình/giây kèm âm thanh, tự tìm thiết bị trong mạng nội bộ, hoặc kết nối qua Internet bằng mã thiết bị 9 chữ số, có mật khẩu và danh sách thiết bị tin cậy. Máy chủ có thể là macOS, Windows hoặc Android; máy điều khiển là macOS, Windows, iOS, Android hoặc trình duyệt web. App không quảng cáo, không giới hạn chất lượng, hợp với người làm việc trên nhiều máy.",
+    "url": "https://x.com/AKhomssi/status/2129609790900855024",
+    "published": "2026-12-06T23:11:55+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity",
+      "windows",
+      "android"
     ]
   },
   {
