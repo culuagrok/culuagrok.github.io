@@ -1,5 +1,55 @@
 [
   {
+    "id": "vnexpress-5153446",
+    "source": "vnexpress",
+    "title": "Bộ Chính trị đồng ý lập khu kinh tế đặc biệt Long Thành",
+    "summary": "Ngày 5/12, Bộ Chính trị đồng ý chủ trương thành lập khu kinh tế đặc biệt Long Thành thuộc thành phố Đồng Nai, theo đề xuất của Thành ủy Đồng Nai. Khu này được áp dụng cơ chế đặc thù, vượt trội với mức ưu đãi cao nhất theo Luật Phát triển đô thị. Định hướng là thành trung tâm khoa học công nghệ, đổi mới sáng tạo, công nghiệp hàng không vũ trụ, bán dẫn, AI và tài chính hàng không, cùng đô thị thông minh, bền vững. Sân bay quốc tế Long Thành được xem là hạt nhân, gắn với kinh tế hàng không và logistics, nhằm tạo hình mẫu cho các khu kinh tế đặc biệt và động lực tăng trưởng mới.",
+    "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html",
+    "published": "2026-12-07T19:33:28+07:00",
+    "tags": [
+      "thoi-su",
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5153445",
+    "source": "vnexpress",
+    "title": "Nhập khẩu điện thoại, máy tính cũ bị phạt đến 170 triệu đồng",
+    "summary": "Nghị định 401/2026 về xử phạt vi phạm hành chính trong lĩnh vực công nghiệp công nghệ số có hiệu lực từ 22/12. Theo đó, doanh nghiệp nhập khẩu trái phép sản phẩm công nghệ số đã qua sử dụng thuộc danh mục cấm, như điện thoại thông minh, máy tính hay camera, mà không được cơ quan có thẩm quyền cho phép, có thể bị phạt 140–170 triệu đồng. Thông tin được Cục Công nghệ số và Trí tuệ nhân tạo nêu tại họp báo Bộ Khoa học và Công nghệ chiều 7/12. Nghị định bám sát Luật Công nghiệp công nghệ số, nhằm hoàn thiện hành lang pháp lý và xử lý vi phạm, đáng chú ý với người kinh doanh hàng công nghệ cũ nhập khẩu.",
+    "url": "https://vnexpress.net/nhap-khau-dien-thoai-may-tinh-cu-bi-phat-den-170-trieu-dong-5153445.html",
+    "published": "2026-12-07T19:10:47+07:00",
+    "tags": [
+      "kinh-doanh",
+      "cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2129911332585476525",
+    "source": "x",
+    "title": "FluentCleaner: dọn rác, tinh chỉnh và gỡ bloat Windows miễn phí",
+    "summary": "Builtbybel, tác giả nhiều công cụ Windows, giới thiệu FluentCleaner, app dọn dẹp Windows 11 miễn phí, mã nguồn mở, giao diện WinUI 3 với chế độ tối và hiệu ứng acrylic. App tích hợp hơn 4.100 quy tắc dọn rác từ cơ sở dữ liệu Winapp2, dùng chính bộ Disk Cleanup của Windows để xóa Windows.old, file cập nhật thừa, thumbnail. Ngoài ra có mục tinh chỉnh quyền riêng tư, Explorer, taskbar (đa số khôi phục được một cú bấm) và trình gỡ app cài sẵn do bạn tự chọn. Không quảng cáo, không thu thập dữ liệu, không bản Pro; cài bằng winget install --id Builtbybel.FluentCleaner --exact hoặc dùng bản portable từ trang builtbybel.github.io/FluentCleaner.",
+    "url": "https://x.com/builtbybel/status/2129911332585476525",
+    "published": "2026-12-07T19:10:08+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129908887763472754",
+    "source": "x",
+    "title": "RAWmakase: trình sửa ảnh RAW miễn phí, nhanh, thay Lightroom",
+    "summary": "XDA giới thiệu RAWmakase, trình chỉnh ảnh RAW miễn phí, mã nguồn mở cho Windows, macOS và Linux, không có tính năng nào bị khóa sau tường phí. App viết bằng Rust, xử lý màu và tông trên GPU (DirectX 12 trên Windows) và chỉ dựng ảnh theo kích thước cửa sổ, nên kéo thanh trượt thường phản hồi dưới 25 ms. Cài trên Windows không cần quyền admin; bạn chỉ cần trỏ vào thư mục ảnh, app không sao chép hay sửa file gốc mà lưu chỉnh sửa vào catalog riêng. Người dùng Lightroom Classic còn nhập được catalog cũ kèm đánh giá, cờ, nhãn màu, nên đây là lựa chọn đáng thử khi Lightroom gói 1 TB đã lên 15 USD/tháng.",
+    "url": "https://x.com/xdadevelopers/status/2129908887763472754",
+    "published": "2026-12-07T19:00:25+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ]
+  },
+  {
     "id": "x-2129906519760335186",
     "source": "x",
     "title": "Peanuts Native: chơi hơn 150 game Switch trên điện thoại Android",
@@ -82,6 +132,19 @@
     "tags": [
       "cong-nghe",
       "bao-mat"
+    ]
+  },
+  {
+    "id": "x-2129863737477939247",
+    "source": "x",
+    "title": "AdGuard VPN 2.18: tự bật tắt VPN bằng Tasker, MacroDroid",
+    "summary": "AdGuard VPN vừa ra bản 2.18 cho Android và iOS, giúp việc bật VPN trên điện thoại bớt thao tác. Trên Android, các app tự động hóa như Tasker hay MacroDroid giờ có thể ra lệnh kết nối, ngắt hoặc chọn thành phố khi điều kiện bạn đặt xảy ra; bật ở Settings > General > Advanced > Automation, mỗi lệnh được bảo vệ bằng mật khẩu do VPN tạo. Khi chỉ cho một số app đi qua VPN, ứng dụng tự thêm các trình duyệt đã cài để lướt web không lọt ra ngoài. Trên iPhone, ai mua gói qua App Store có thể dùng ngay mà không cần tạo tài khoản AdGuard.",
+    "url": "https://x.com/techradar/status/2129863737477939247",
+    "published": "2026-12-07T16:01:00+07:00",
+    "tags": [
+      "app",
+      "android",
+      "privacy"
     ]
   },
   {
