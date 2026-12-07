@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5153246",
+    "source": "vnexpress",
+    "title": "Giữa đông, miền Bắc nóng kỷ lục",
+    "summary": "Trung tâm Dự báo Khí tượng Thủy văn quốc gia cho biết ngày 6/12 có 42 trạm ghi nhiệt độ cao nhất bằng hoặc vượt kỷ lục tháng 12, trong đó 39 trạm phá kỷ lục cũ, tập trung ở Bắc Bộ, Bắc và Trung Trung Bộ, Tây Nguyên. Trạm Hòa Bình (Phú Thọ) lên 34,6 độ C, vượt mức 33,2 độ lập năm 1998; tại Hà Nội, trạm Láng đạt 33,5 độ, cao hơn kỷ lục cũ 2 độ, Hà Đông vượt tới 2,5 độ. Đáng chú ý, 12 trạm có chuỗi số liệu từ năm 1961 cũng bị phá kỷ lục, và nhiệt độ ban đêm ở nhiều nơi vẫn quanh 24–25 độ. Đợt nóng bất thường giữa mùa đông này cho thấy thời tiết ngày càng cực đoan, người dân cần chú ý sức khỏe khi nhiệt độ thay đổi.",
+    "url": "https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html",
+    "published": "2026-12-07T11:53:19+07:00",
+    "tags": [
+      "thoi-su",
+      "thoi-tiet"
+    ]
+  },
+  {
+    "id": "vnexpress-5153180",
+    "source": "vnexpress",
+    "title": "Hà Nội thay gần 2.300 biển tên đường phố theo mẫu mới",
+    "summary": "Sở Xây dựng Hà Nội đang triển khai hai dự án thay 2.284 bộ cột và biển tên đường phố tại các phường thuộc 12 quận cũ theo mẫu thiết kế đồng bộ. Mẫu mới có tông xanh, cột thép mạ kẽm nhúng nóng, chân đế gang đúc chống gỉ, mặt biển dán màng phản quang hai mặt với kiểu chữ theo quy chuẩn, giúp đọc rõ cả ban đêm. Trước đó, năm 2025 thành phố đã lắp 83 bộ trên các phố như Hùng Vương, Điện Biên Phủ, Phan Đình Phùng. Do người dân phản ánh một số biển đặt chỗ bị che khuất, chưa căn chỉnh và biển cũ chậm thu hồi, Sở đã yêu cầu nhà thầu tạm dừng lắp mới để rà soát, khắc phục.",
+    "url": "https://vnexpress.net/ha-noi-thay-gan-2-300-bien-ten-duong-pho-theo-mau-moi-5153180.html",
+    "published": "2026-12-07T11:51:46+07:00",
+    "tags": [
+      "thoi-su",
+      "do-thi"
+    ]
+  },
+  {
     "id": "vnexpress-5153150",
     "source": "vnexpress",
     "title": "TP HCM lần đầu thu ngân sách vượt một triệu tỷ đồng",
@@ -9,6 +33,20 @@
     "tags": [
       "kinh-doanh",
       "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2129772965906510007",
+    "source": "x",
+    "title": "Webmini: dùng Gemini như app trên Android không có Google Play",
+    "summary": "How-To Geek giới thiệu Webmini, ứng dụng mã nguồn mở (giấy phép MIT) trên kho F-Droid giúp điện thoại không có dịch vụ Google, như máy chạy ROM thuần hoặc máy bán không kèm Google, dùng Gemini gần như ứng dụng gốc. Webmini thực chất là lớp vỏ WebView cho trang gemini.google.com, không cần khóa API hay tải mô hình về máy. Điểm hơn so với mở bằng trình duyệt là giữ phiên đăng nhập, bắt được file tài liệu Gemini tạo ra để tải về, giao diện Material 3 theo chế độ sáng tối của hệ thống, và cho phép chia sẻ nội dung từ app khác thẳng vào Gemini. Ứng dụng miễn phí, nhưng phần AI vẫn do Google vận hành, nên phù hợp với ai muốn bỏ Google Play mà vẫn dùng được chatbot này.",
+    "url": "https://x.com/howtogeek/status/2129772965906510007",
+    "published": "2026-12-07T10:00:18+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource",
+      "ai"
     ]
   },
   {
