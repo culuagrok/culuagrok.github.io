@@ -1,5 +1,31 @@
 [
   {
+    "id": "x-2130059902433243244",
+    "source": "x",
+    "title": "Chrome tự điền mã đơn hàng, vé máy bay lấy từ Gmail",
+    "summary": "Chrome có kiểu tự điền mới: khi gặp ô hỏi mã đơn hàng, mã đặt chỗ chuyến bay hay số theo dõi bưu kiện, trình duyệt nhờ Gemini tìm trong Gmail rồi gợi ý đúng chuỗi cần điền. Gợi ý hiện ra kèm biểu tượng Gemini để bạn xem trước, không tự điền thẳng. How-To Geek thử trên trang check-in hãng bay, tra đơn bán lẻ và theo dõi gói hàng, thấy chạy tốt. Hiện tính năng chỉ cho người dùng Mỹ từ 18 tuổi trên desktop, Android và iOS, cần bật Gemini in Chrome, Personal Intelligence và enhanced autofill. Đổi lại, Google được đọc hộp thư của bạn, nên hãy cân nhắc quyền riêng tư.",
+    "url": "https://x.com/howtogeek/status/2130059902433243244",
+    "published": "2026-12-08T05:00:00+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "productivity",
+      "privacy"
+    ]
+  },
+  {
+    "id": "x-2130059903385387421",
+    "source": "x",
+    "title": "Sonos có widget iPhone: bật nhạc một chạm không cần mở app",
+    "summary": "Sonos vừa thêm widget màn hình chính cho iPhone, giúp điều khiển loa mà không phải mở app. Có ba loại: Presets bật một playlist trên đúng loa với âm lượng định sẵn (widget nhỏ chứa 2, vừa 4, lớn 8 preset), Quick Play hiện 1, 4 hoặc 6 mục Sonos Favorites, và Recently Played hiện các bài, đài, playlist vừa nghe. Nhấn giữ widget để chọn phòng phát và có gộp nhóm loa hay không. ZDNET thấy Preset dạng widget tiện nhất vì tự chỉnh âm lượng, tránh lỡ mở quá to. Tính năng miễn phí, hiện mới có trên iOS.",
+    "url": "https://x.com/ZDNET/status/2130059903385387421",
+    "published": "2026-12-08T05:00:00+07:00",
+    "tags": [
+      "app",
+      "productivity"
+    ]
+  },
+  {
     "id": "x-2130023602065993946",
     "source": "x",
     "title": "Google Voice sắp có RCS: báo đang gõ, đã đọc, thả cảm xúc",
@@ -44,6 +70,17 @@
     "published": "2026-12-07T22:22:59+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "vnexpress-5153460",
+    "source": "vnexpress",
+    "title": "Lộ trình tránh ùn tắc dịp Triển lãm Quốc phòng quốc tế 2026",
+    "summary": "Từ ngày 8 đến 13/12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra tại sân bay Gia Lâm, Hà Nội, và cảnh sát giao thông khuyên người dân hạn chế đi qua các đường Cổ Linh, Nguyễn Văn Cừ, Đàm Quang Trung, Hồng Tiến. Lực lượng chức năng sẽ phân luồng từ xa tại 7 điểm trọng yếu. Để vào trung tâm, người đi đường có thể chọn cầu Đông Trù, đi Gia Thụy rồi đê Long Biên - Xuân Quan qua cầu Chương Dương, hoặc theo quốc lộ 5 - quốc lộ 1B qua cầu Thanh Trì. Ai thường đi qua khu Long Biên, Bồ Đề những ngày này nên tính trước lộ trình để tránh kẹt xe.",
+    "url": "https://vnexpress.net/lo-trinh-tranh-un-tac-dip-trien-lam-quoc-phong-quoc-te-2026-5153460.html",
+    "published": "2026-12-07T22:00:00+07:00",
+    "tags": [
+      "thoi-su"
     ]
   },
   {
@@ -254,6 +291,20 @@
     "tags": [
       "app",
       "android",
+      "privacy"
+    ]
+  },
+  {
+    "id": "x-2129863536163660204",
+    "source": "x",
+    "title": "Supernova Launcher: thay Nova Launcher, miễn phí, không quảng cáo",
+    "summary": "Từ khi Nova Launcher bị bán cho Instabridge và chèn quảng cáo vào bản miễn phí, nhiều người dùng Android tìm chỗ thay. MakeUseOf giới thiệu Supernova Launcher, launcher mã nguồn mở của tác giả OLauncher, cam kết miễn phí mãi mãi, không quảng cáo, không theo dõi, không cần tài khoản và thậm chí không xin quyền truy cập Internet. App cho chỉnh lưới màn hình, cỡ icon, widget chồng lên nhau, dock tới 5 trang, nhiều cử chỉ vuốt, chạm đúp, chụm và màu chủ đề. Tải từ GitHub, có thể nhập cài đặt từ Nova hoặc Lawnchair nên chuyển sang khá nhanh.",
+    "url": "https://x.com/MUO_official/status/2129863536163660204",
+    "published": "2026-12-07T16:00:00+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource",
       "privacy"
     ]
   },
@@ -501,6 +552,17 @@
       "opensource",
       "android",
       "windows"
+    ]
+  },
+  {
+    "id": "vnexpress-5153066",
+    "source": "vnexpress",
+    "title": "Trung Quốc lần đầu lấy mẫu tiểu hành tinh",
+    "summary": "Cơ quan Vũ trụ Trung Quốc cho biết tàu Thiên Vấn 2 đã lấy mẫu thành công trên tiểu hành tinh 2016 HO3 (Kamoʻoalewa), đưa nước này thành quốc gia thứ ba làm được việc này sau Nhật Bản và Mỹ. Tàu hạ thẳng xuống bề mặt, dùng chổi quét kết hợp luồng khí tốc độ cao để gom vật chất; khối lượng mẫu chưa được công bố. Thiên Vấn 2 phóng ngày 29/5/2025, bay khoảng 400 ngày và một tỷ km để tới đích. Kamoʻoalewa chỉ rộng khoảng 16–20 m, là thiên thể nhỏ nhất từng được lấy mẫu, và có thể là mảnh văng ra từ Mặt Trăng, nên mẫu vật sẽ giúp giải đáp tranh luận về nguồn gốc của nó.",
+    "url": "https://vnexpress.net/trung-quoc-lan-dau-lay-mau-tieu-hanh-tinh-5153066.html",
+    "published": "2026-12-07T09:22:39+07:00",
+    "tags": [
+      "khoa-hoc"
     ]
   },
   {
