@@ -1,5 +1,18 @@
 [
   {
+    "id": "x-2129757843490296282",
+    "source": "x",
+    "title": "Chơi game N64, GameCube, Wii bằng bản port PC thay cho giả lập",
+    "summary": "Một cây bút của XDA Developers cho biết anh ngày càng ít mở giả lập vì các dự án port game cổ chạy thẳng trên PC đã quá tốt. Những dự án này dựng lại logic game qua decompile hoặc recompile, nên game chạy như ứng dụng Windows bình thường, không phải chỉnh cấu hình giả lập, chọn backend đồ họa hay chờ shader cache. Ví dụ là Ship of Harkinian cho Ocarina of Time và Ghostship cho Super Mario 64, có khung hình không giới hạn, độ phân giải cao, màn hình rộng, hỗ trợ tay cầm hiện đại và gói mod. Với người mới chơi hoặc ai ngại cài đặt rườm rà, đây là cách đơn giản để chơi lại game tuổi thơ trên PC.",
+    "url": "https://x.com/xdadevelopers/status/2129757843490296282",
+    "published": "2026-12-07T09:00:13+07:00",
+    "tags": [
+      "windows",
+      "gaming",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5153074",
     "source": "vnexpress",
     "title": "Tư lệnh Ukraine: Tiền tuyến đã ổn định, không cần nhượng bộ Nga",
@@ -89,6 +102,19 @@
       "app",
       "windows",
       "opensource",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2129712537507692815",
+    "source": "x",
+    "title": "Tự làm nhắc sạc pin thông minh trên điện thoại Samsung bằng Routines",
+    "summary": "Samsung đang chuẩn bị trong One UI 9.5 tính năng nhắc sạc thông minh: học thói quen sạc của bạn trong bốn tuần rồi báo khi pin còn 20–30% đúng giờ hay sạc, và cảnh báo nếu pin không đủ cho sự kiện sắp tới trong lịch. Tính năng này dự kiến chỉ có bản chính thức cùng Galaxy S27 đầu 2027, nên Android Police hướng dẫn tự làm bằng Modes and Routines có sẵn trên máy Galaxy. Vào Settings > Modes and Routines > Routines, đặt điều kiện như khung giờ đi ngủ, pin dưới 30%, không đang sạc và tiết kiệm pin tắt, rồi cho máy hiện và đọc to thông báo 'Time to charge'. Có thể thêm điều kiện khi nhận thông báo từ ứng dụng lịch để nhắc trước cuộc hẹn; miễn phí và làm được ngay hôm nay.",
+    "url": "https://x.com/AndroidPolice/status/2129712537507692815",
+    "published": "2026-12-07T06:00:11+07:00",
+    "tags": [
+      "android",
+      "tips",
       "productivity"
     ]
   },
@@ -526,6 +552,17 @@
     ]
   },
   {
+    "id": "vnexpress-5151168",
+    "source": "vnexpress",
+    "title": "Chủ nhân giải chính VinFuture 2026: 'Nhiều loài hải sản quý đã tuyệt chủng'",
+    "summary": "GS William W. L. Cheung của Đại học British Columbia (Canada), một trong sáu nhà khoa học nhận giải chính VinFuture 2026 trị giá 3 triệu USD, kể về con đường đến với nghiên cứu biển. Công trình của ông dự báo nguồn cá biến động ra sao khi đại dương ấm lên: nếu giữ mức nóng lên toàn cầu ở 1,5 độ C, sản lượng thủy sản tiềm năng mỗi năm cao hơn khoảng 6 triệu tấn so với kịch bản 3,5 độ. Lớn lên ở làng chài Hong Kong, ông chứng kiến cá ngày càng hiếm và đắt, có loài như cá sủ vàng gần như biến mất tại chỗ do khai thác quá mức. Câu chuyện nhắc rằng biến đổi khí hậu và đánh bắt tận diệt đang đe dọa trực tiếp nguồn thực phẩm của nhiều thế hệ.",
+    "url": "https://vnexpress.net/chu-nhan-giai-chinh-vinfuture-2026-nhieu-loai-hai-san-quy-da-tuyet-chung-5151168.html",
+    "published": "2026-12-06T16:16:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "x-2129501962500456907",
     "source": "x",
     "title": "RSInfer: agent sửa engine suy luận, nạp lại 1–2 giây thay vì restart",
@@ -535,6 +572,18 @@
     "tags": [
       "ai",
       "dev"
+    ]
+  },
+  {
+    "id": "vnexpress-5152980",
+    "source": "vnexpress",
+    "title": "Bán tải điện đi 1.000 km của VinFast được vinh danh tại Mobility Awards 2026",
+    "summary": "VinFast VF Wild nhận danh hiệu 'Xe tiên phong công nghệ EREV của năm' tại Mobility Awards 2026, giải thưởng của VnExpress trao tối 5/12 tại Hà Nội, vốn là Car Awards nay mở rộng sang xe hai bánh và giải pháp di chuyển. Đây là mẫu bán tải đầu tiên ở Việt Nam dùng hệ EREV: mô-tơ điện kéo bánh xe, còn động cơ xăng chỉ làm máy phát sạc pin khi cần. Theo hãng, xe chạy thuần điện hơn 250 km mỗi lần sạc và tới 1.000 km khi kết hợp xăng, thân dài 5.376 mm với trục cơ sở 3.258 mm. Xe ra mắt tháng 9, đã bàn giao cho khách đặt cọc sớm, cho thấy một hướng điện hóa giảm nỗi lo hết pin trên đường dài.",
+    "url": "https://vnexpress.net/ban-tai-dien-di-1-000-km-cua-vinfast-duoc-vinh-danh-tai-mobility-awards-2026-5152980.html",
+    "published": "2026-12-06T16:00:00+07:00",
+    "tags": [
+      "xe",
+      "kinh-doanh"
     ]
   },
   {
