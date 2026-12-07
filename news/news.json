@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5153308",
+    "source": "vnexpress",
+    "title": "'Phòng thí nghiệm' trên đĩa quay",
+    "summary": "Tại sự kiện bên thềm Tuần lễ khoa học VinFuture 2026 sáng 7/12, GS Jens Ducrée (Đại học Dublin, Ireland) giới thiệu công nghệ \"phòng thí nghiệm trên đĩa quay\". Chiếc đĩa nhựa nhỏ đặt trên máy quay, dùng lực ly tâm đẩy mẫu chất lỏng qua các kênh và khoang vi lưu để tự loại hồng cầu, trộn hóa chất rồi đưa đến buồng phân tích bằng quang học hoặc điện hóa. Nhờ vậy nhiều bước xét nghiệm gói gọn trên một đĩa thay vì nhiều máy riêng. Điều này có ý nghĩa với các nước thu nhập thấp, nơi chỉ khoảng 19% cơ sở tuyến đầu tiếp cận được một số xét nghiệm thiết yếu; nhóm của ông dùng AI và bản sao số để rút ngắn thời gian thiết kế.",
+    "url": "https://vnexpress.net/phong-thi-nghiem-tren-dia-quay-5153308.html",
+    "published": "2026-12-07T14:49:32+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "vnexpress-5153006",
+    "source": "vnexpress",
+    "title": "Visit Vietnam trở thành ứng dụng đồng hành APEC 2027",
+    "summary": "Ứng dụng Visit Vietnam sẽ là trợ lý du lịch số phục vụ đại biểu, phóng viên và du khách từ 21 nền kinh tế dự APEC 2027 tại Phú Quốc, theo thông báo tại hội nghị ngành văn hóa, du lịch ngày 7/12. Nền tảng do Sun Group phát triển, phối hợp với Bộ Công an, Bộ Văn hóa, Thể thao và Du lịch, Hiệp hội Dữ liệu Quốc gia cùng Visa và NCB. Hiện app đã tích hợp thông tin khoảng 100.000 điểm đến với hàng nghìn đối tác, tỷ lệ hài lòng ở nhóm dùng thử sớm đạt 90%. Đây là một phần trong hệ sinh thái dữ liệu du lịch quốc gia mà Bộ đang xây dựng.",
+    "url": "https://vnexpress.net/visit-vietnam-tro-thanh-ung-dung-dong-hanh-apec-2027-5153006.html",
+    "published": "2026-12-07T14:00:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "du-lich"
+    ]
+  },
+  {
     "id": "vnexpress-5153274",
     "source": "vnexpress",
     "title": "Một phần Vạn lý Trường thành đang sụt lún",
@@ -45,6 +68,21 @@
     "published": "2026-12-07T12:04:31+07:00",
     "tags": [
       "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2129803964950757618",
+    "source": "x",
+    "title": "Stream Tube: app YouTube không quảng cáo cho Windows, Linux, Android",
+    "summary": "Stream Tube là ứng dụng xem YouTube miễn phí, mã nguồn mở (giấy phép MIT) chạy trực tiếp trên Windows, Linux và Android, không cần mở trình duyệt. App phát luồng video trực tiếp nên không tải quảng cáo, không có video quảng bá, không theo dõi người dùng, và tích hợp sẵn SponsorBlock để tự bỏ qua đoạn quảng cáo tài trợ trong video, cùng DeArrow và Return YouTube Dislike. Bạn có thể đăng nhập để đồng bộ trang chủ, kênh đăng ký và lịch sử, đồng thời tải video xem offline. Bản Android 1.2.0 có file APK trên GitHub (Avaneesh-Inamdar/Stream-Tube-Desktop), dự án đã có khoảng 2.400 sao.",
+    "url": "https://x.com/zskysharma/status/2129803964950757618",
+    "published": "2026-12-07T12:03:29+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "android",
+      "windows",
+      "privacy"
     ]
   },
   {
@@ -586,6 +624,20 @@
     ]
   },
   {
+    "id": "x-2129574112247111793",
+    "source": "x",
+    "title": "Hopdrop: gửi file thẳng giữa các máy, không cần tài khoản",
+    "summary": "Hopdrop là app miễn phí, mã nguồn mở cho Windows và macOS (bản iOS, Android đang làm) để gửi file, thư mục, ảnh trong clipboard hoặc đoạn văn bản cho người khác mà không cần tài khoản hay máy chủ trung gian. Máy cùng mạng tự hiện ra để bấm gửi; người ở xa thì nhận bằng mã ba từ, link hoặc QR, dùng một lần và hết hạn sau 10 phút. File đi thẳng giữa hai máy, mã hóa đầu cuối, và có thể tắt chế độ đi qua relay nếu muốn. App còn tương thích LocalSend nên trao đổi được với điện thoại đang dùng LocalSend; tải tại hopdropapp.github.io.",
+    "url": "https://x.com/0xnoahzhu/status/2129574112247111793",
+    "published": "2026-12-06T20:50:08+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "windows",
+      "privacy"
+    ]
+  },
+  {
     "id": "x-2129572981705715767",
     "source": "x",
     "title": "VoiceStudio: nhân bản giọng, lồng tiếng video chạy ngay trên máy",
@@ -668,6 +720,20 @@
       "ai",
       "dev",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129546407417614572",
+    "source": "x",
+    "title": "scrcpy: điều khiển điện thoại Android ngay trên máy tính",
+    "summary": "Nếu điện thoại cứ rung trên bàn khi đang làm việc, scrcpy cho phép hiển thị và điều khiển máy Android ngay trên màn hình máy tính qua cáp USB hoặc Wi-Fi. Bạn trả lời tin nhắn bằng bàn phím, chuột thật, sao chép dán qua lại hai chiều và ghi màn hình điện thoại ra file. Công cụ miễn phí, mã nguồn mở, chạy trên Windows, Mac và Linux, không cần root, không cần tài khoản và không cài app nào lên điện thoại. Đây là mẹo đơn giản giúp gom mọi thứ về một màn hình và đỡ phải cầm máy liên tục.",
+    "url": "https://x.com/TheMrTechKing/status/2129546407417614572",
+    "published": "2026-12-06T19:00:03+07:00",
+    "tags": [
+      "android",
+      "app",
+      "opensource",
+      "productivity"
     ]
   },
   {
