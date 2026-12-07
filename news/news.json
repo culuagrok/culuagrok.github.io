@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5153150",
+    "source": "vnexpress",
+    "title": "TP HCM lần đầu thu ngân sách vượt một triệu tỷ đồng",
+    "summary": "Tổng thu ngân sách trên địa bàn TP HCM năm 2026 ước đạt 1.000.109 tỷ đồng, lần đầu vượt mốc một triệu tỷ, tăng gần 25% so với năm trước và vượt dự toán Trung ương giao gần 196.600 tỷ. Bình quân mỗi ngày thành phố thu khoảng 2.700 tỷ đồng; riêng thu từ đất đạt 188.000 tỷ, chiếm khoảng 41% phần vượt dự toán. Phần ngân sách thành phố được hưởng hơn 451.100 tỷ, trong đó chi đầu tư phát triển khoảng 152.775 tỷ. Năm 2027 TP HCM dự kiến thu hơn 1,046 triệu tỷ, tăng 4,7%, cho thấy vai trò đầu tàu kinh tế sau khi hợp nhất với Bình Dương và Bà Rịa - Vũng Tàu.",
+    "url": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-vuot-mot-trieu-ty-dong-5153150.html",
+    "published": "2026-12-07T10:47:20+07:00",
+    "tags": [
+      "kinh-doanh",
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5153107",
+    "source": "vnexpress",
+    "title": "Hà Nội sẽ có tháp Trump Tower 86 tầng ở tây Hồ Tây",
+    "summary": "Sở Tài chính Hà Nội công bố dự án Trump Tower tại Khu Đoàn ngoại giao, phường Xuân Đỉnh, phía tây Hồ Tây, trên khu đất khoảng 3,4 ha với tổng vốn 23.866 tỷ đồng. Tòa tháp hỗn hợp cao 360 m, gồm 86 tầng nổi và 6 tầng hầm, tổng sàn khoảng 650.000 m2, kèm 30 biệt thự thấp tầng cho quy mô 3.590 dân. Nếu xây xong, nó sẽ vượt Landmark 72 (350 m) để thành một trong những tòa nhà cao nhất Thủ đô. Nhà đầu tư được chọn theo cơ chế đặc biệt của Nghị quyết 258/2025, tiến độ dự kiến từ quý III/2027 đến quý III/2033, góp phần định hình khu đô thị mới tây Hồ Tây.",
+    "url": "https://vnexpress.net/ha-noi-se-co-thap-trump-tower-86-tang-o-tay-ho-tay-5153107.html",
+    "published": "2026-12-07T09:55:21+07:00",
+    "tags": [
+      "bat-dong-san",
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "x-2129757843490296282",
     "source": "x",
     "title": "Chơi game N64, GameCube, Wii bằng bản port PC thay cho giả lập",
@@ -175,6 +199,31 @@
       "ai",
       "hardware",
       "opensource"
+    ]
+  },
+  {
+    "id": "x-2129667270762705085",
+    "source": "x",
+    "title": "Thu hẹp độ rộng kênh Wi-Fi có thể giúp mạng nhanh và ổn hơn",
+    "summary": "XDA Developers chia sẻ mẹo ngược đời: giảm độ rộng kênh Wi-Fi trên router, ví dụ từ 80 MHz xuống 40 hoặc 20 MHz, lại giúp mạng nhanh và ổn định hơn trong chung cư hay khu đông dân. Lý do là kênh rộng gấp đôi cũng hứng gấp đôi nhiễu nền, làm giảm tỷ lệ tín hiệu trên nhiễu, khiến thiết bị phải tụt xuống tốc độ mã hóa thấp hơn và dễ đụng với mạng của hàng xóm. Kênh hẹp hy sinh tốc độ tối đa trên giấy để đổi lấy tín hiệu sạch, tải trang đều và độ trễ ổn định hơn, nhất là ở phòng xa router. Nếu Wi-Fi nhà bạn chập chờn dù tốc độ báo cao, hãy thử đổi thiết lập channel width trong trang quản trị router, miễn phí và dễ hoàn tác.",
+    "url": "https://x.com/xdadevelopers/status/2129667270762705085",
+    "published": "2026-12-07T03:00:19+07:00",
+    "tags": [
+      "tips",
+      "wifi"
+    ]
+  },
+  {
+    "id": "x-2129667253821911206",
+    "source": "x",
+    "title": "5 cài đặt Google Maps để ẩn tên và vị trí của bạn",
+    "summary": "Android Police chỉ ra rằng mặc định Google Maps hiện tên thật và ảnh của bạn bên cạnh mọi đánh giá, còn Timeline có thể lưu lịch sử di chuyển mãi mãi. Để sửa, vào Your profile > Edit profile, chọn dùng tên hiển thị và ảnh tùy chỉnh khi đăng bài, rồi bật Restricted profile trong Settings > Location & privacy để người lạ không xem được các đánh giá cũ. Nên kiểm tra mục Location sharing và bấm Stop với link chia sẻ vị trí còn chạy, vì link này lộ cả mức pin và giờ bạn đến hoặc rời đi. Chạm vào chấm xanh vị trí để xem nhanh quyền truy cập vị trí và trạng thái Timeline; tất cả đều miễn phí, làm trong vài phút và không ảnh hưởng chỉ đường.",
+    "url": "https://x.com/AndroidPolice/status/2129667253821911206",
+    "published": "2026-12-07T03:00:15+07:00",
+    "tags": [
+      "privacy",
+      "android",
+      "tips"
     ]
   },
   {
