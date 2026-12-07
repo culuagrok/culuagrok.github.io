@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5153295",
+    "source": "vnexpress",
+    "title": "Nguyên nhân gây tay cán vá ở trẻ em",
+    "summary": "Tay cán vá là tình trạng khuỷu tay cong vẹo, khiến cánh tay lệch ra ngoài khi duỗi thẳng. Theo bác sĩ Nguyễn Xuân Trường (Bệnh viện Đa khoa Tâm Anh TP HCM), nguyên nhân có thể là bẩm sinh, hội chứng di truyền như Turner, Noonan, nhưng phổ biến nhất là chấn thương khi trẻ ngã chống tay mà gãy, nứt hay trật khớp khuỷu không được nắn chỉnh đúng. Bệnh không nguy hiểm ngay nhưng làm giảm vận động, lâu ngày có thể chèn ép dây thần kinh trụ gây tê ngón út, ngón áp út, teo cơ bàn tay và thoái hóa khớp sớm. Phụ huynh nên đưa trẻ đi khám khi thấy khuỷu lệch rõ hoặc khó duỗi, xoay tay; ca nặng có thể phẫu thuật đục xương chỉnh trục.",
+    "url": "https://vnexpress.net/nguyen-nhan-gay-tay-can-va-o-tre-em-5153295.html",
+    "published": "2026-12-07T15:30:00+07:00",
+    "tags": [
+      "suc-khoe"
+    ]
+  },
+  {
+    "id": "vnexpress-5153315",
+    "source": "vnexpress",
+    "title": "Bí thư Trần Lưu Quang: TP HCM phải chuyển đại học, bệnh viện khỏi trung tâm",
+    "summary": "Sáng 7/12, Bí thư Thành ủy TP HCM Trần Lưu Quang cho biết thành phố sẽ chuyển các trường đại học, cao đẳng, bệnh viện lớn và cư dân chung cư cũ ra ngoại vi, đồng thời hạn chế cao ốc ở nơi đông dân để giảm ùn tắc. Ông kể chính mình mất hơn một giờ để đi khoảng 8 km từ Gò Vấp vào quận 3 cũ, và cho rằng mở thêm đường hay đường trên cao cũng sẽ lại tắc nếu các nguồn phát sinh đi lại vẫn ở trung tâm. Người dân chung cư cũ có thể được bố trí căn rộng hơn ở khu ngoại vi gần giao thông công cộng, đất trống dùng làm công viên, bãi xe. Thành phố hiện có 75 cơ sở đại học và 474 chung cư xây trước 1975, trong đó 16 tòa nguy hiểm cấp D.",
+    "url": "https://vnexpress.net/bi-thu-tran-luu-quang-tp-hcm-phai-chuyen-dai-hoc-benh-vien-khoi-trung-tam-5153315.html",
+    "published": "2026-12-07T15:21:14+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5153308",
     "source": "vnexpress",
     "title": "'Phòng thí nghiệm' trên đĩa quay",
@@ -231,6 +253,19 @@
     "tags": [
       "suc-khoe",
       "cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2129734502343950378",
+    "source": "x",
+    "title": "RetroTick: chạy chương trình Windows, DOS cũ ngay trong trình duyệt",
+    "summary": "RetroTick là dự án mã nguồn mở cho phép kéo thả file .exe của Windows và DOS thời xưa vào trang retrotick.com để chạy ngay trong trình duyệt, không cần cài máy ảo hay hệ điều hành cũ. Thay vì giả lập cả Windows, nó giả lập CPU x86/ARM và viết lại các hàm hệ thống Win32, Win16, DOS bằng TypeScript. Danh sách chạy được gồm Minesweeper, Solitaire, FreeCell, SkiFree, Prince of Persia bản DOS, Calculator, Notepad Windows 3.1, QBasic và các trình bảo vệ màn hình như 3D Pipes, 3D Maze. Tác giả nói rõ nhiều chương trình còn lỗi hiển thị, nhưng đây là cách vui và nhanh để ôn lại phần mềm tuổi thơ.",
+    "url": "https://x.com/ChrisPirillo/status/2129734502343950378",
+    "published": "2026-12-07T07:27:28+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "windows"
     ]
   },
   {
@@ -535,6 +570,18 @@
     ]
   },
   {
+    "id": "x-2129618487551447500",
+    "source": "x",
+    "title": "silike: chạy app iPhone trên Android hoặc trong tab Chrome",
+    "summary": "silike là phần mềm mới từ nhóm làm Twoyi, cho phép chạy ứng dụng iPhone trên điện thoại Android hoặc ngay trong tab Chrome trên máy tính mà không cần iPhone hay tài khoản Apple. Thay vì giả lập cả iOS, nhóm viết lại từ đầu các thư viện mà app iOS cần, không dùng mã của Apple; bạn chỉ cần tải lên file IPA chưa mã hóa. Bản web tải khoảng 57 MB lần đầu và không cần tài khoản, còn bản Android mới ở phiên bản 0.1, cần Android 10 trở lên chip 64-bit và cài ngoài Play Store. Dự án chưa công bố mã nguồn hay giấy phép, vẫn nhiều giới hạn, nhưng đáng thử cho ai tò mò muốn dùng một app chỉ có trên iOS.",
+    "url": "https://x.com/pillitterip/status/2129618487551447500",
+    "published": "2026-12-06T23:46:28+07:00",
+    "tags": [
+      "app",
+      "android"
+    ]
+  },
+  {
     "id": "x-2129609790900855024",
     "source": "x",
     "title": "OpenUU: mở từng app của máy khác như cửa sổ trên máy mình",
@@ -620,6 +667,19 @@
     "published": "2026-12-06T21:09:00+07:00",
     "tags": [
       "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129576684575654300",
+    "source": "x",
+    "title": "Thay WinRAR, 7-Zip: NanaZip và PeaZip đáng thử nhất",
+    "summary": "XDA thử bốn trình nén file miễn phí thay cho WinRAR và 7-Zip trên Windows. NanaZip được chọn đầu tiên: vẫn dùng lõi 7-Zip nhưng có giao diện hiện đại, chế độ tối, hiển thị đúng trên màn hình độ phân giải cao và nằm sẵn trong menu chuột phải mới của Windows 11. PeaZip là lựa chọn cho ai dùng nhiều hệ điều hành hoặc cần bảo mật mạnh: mã nguồn mở, đọc hơn 200 định dạng, mã hóa bằng mật khẩu kèm keyfile. 7-Zip ZS thêm codec nhanh như Zstandard nhưng file tạo ra có thể không mở được bằng 7-Zip gốc, còn Bandizip bản miễn phí có quảng cáo. Nếu chỉ thỉnh thoảng giải nén RAR, 7Z thì File Explorer của Windows 11 đã làm được sẵn.",
+    "url": "https://x.com/xdadevelopers/status/2129576684575654300",
+    "published": "2026-12-06T21:00:21+07:00",
+    "tags": [
+      "app",
+      "windows",
       "opensource"
     ]
   },
