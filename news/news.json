@@ -79,6 +79,20 @@
     ]
   },
   {
+    "id": "x-2129712542855364844",
+    "source": "x",
+    "title": "Files: trình quản lý file miễn phí, mã nguồn mở thay File Explorer",
+    "summary": "XDA Developers giới thiệu Files, một ứng dụng quản lý tệp miễn phí và mã nguồn mở cho Windows, được tác giả bài viết đánh giá là khiến File Explorer gốc trông lỗi thời. Giao diện của Files hợp với Windows 11: nền trong mờ, góc bo tròn, biểu tượng hiện đại, phần cài đặt gọn gàng và gần như không cần học lại. Người dùng có thể đổi giao diện, chỉnh độ trong suốt, tô màu thư mục, gắn ảnh nền riêng và tùy biến thanh công cụ với các nút như sao chép đường dẫn, nén ZIP. Điểm đáng giá nhất là chia một tab thành hai khung độc lập để kéo thả file giữa hai thư mục mà không phải mở hai cửa sổ, rất tiện cho ai hay sắp xếp tài liệu.",
+    "url": "https://x.com/xdadevelopers/status/2129712542855364844",
+    "published": "2026-12-07T06:00:13+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource",
+      "productivity"
+    ]
+  },
+  {
     "id": "vnexpress-5152114",
     "source": "vnexpress",
     "title": "Nhân công 'đắt đỏ khó tìm'",
@@ -308,6 +322,19 @@
     ]
   },
   {
+    "id": "x-2129591707159482558",
+    "source": "x",
+    "title": "Kotatsu-Redo 9.8.7: app đọc manga Android tự cập nhật nguồn",
+    "summary": "Kotatsu-Redo, ứng dụng đọc manga miễn phí, mã nguồn mở cho Android, đã có bản 9.8.7 với thay đổi đáng chú ý: các nguồn truyện bị lỗi hoặc nguồn mới giờ tự cập nhật ngay sau khi được phát hành, không phải chờ cả bản cập nhật ứng dụng. Tính năng này bật sẵn và có công tắc trong Settings > Manga sources. Bản mới cũng phát được trang động GIF và WebP trong trình đọc (cần Android 9 trở lên), thêm nút 'Không quan tâm' để lọc gợi ý và tùy chọn kích thước lưới ở mục Explore. Người dùng có thể tải file APK từ trang Releases chính thức của dự án trên GitHub; đây là cập nhật đáng thử với ai hay gặp nguồn truyện hỏng.",
+    "url": "https://x.com/iiTachiyomi/status/2129591707159482558",
+    "published": "2026-12-06T22:00:03+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ]
+  },
+  {
     "id": "x-2129578859360084319",
     "source": "x",
     "title": "Chronos-3: mô hình dự báo chuỗi thời gian 25M tham số của Amazon",
@@ -315,6 +342,19 @@
     "url": "https://x.com/lis1091fu/status/2129578859360084319",
     "published": "2026-12-06T21:09:00+07:00",
     "tags": [
+      "ai",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2129572981705715767",
+    "source": "x",
+    "title": "VoiceStudio: nhân bản giọng, lồng tiếng video chạy ngay trên máy",
+    "summary": "VoiceStudio là ứng dụng mã nguồn mở (giấy phép AGPL-3.0) đang nổi trên GitHub, được giới thiệu như một lựa chọn thay ElevenLabs chạy hoàn toàn trên máy của bạn. Ứng dụng có thể nhân bản giọng từ một đoạn ghi âm sạch, tạo giọng mới bằng mô tả chữ, dịch và lồng tiếng video khớp thời gian, chép lời, đọc chính tả và làm sách nói, hỗ trợ 646 ngôn ngữ. Bản cài có cho Windows, macOS, Linux và Docker, chạy được bằng CPU và nhanh hơn nếu có GPU; trang chủ là voicestudio.sh. Ứng dụng miễn phí, nhưng mô hình giọng mặc định dùng giấy phép phi thương mại, nên cần kiểm tra trước khi dùng cho việc kiếm tiền.",
+    "url": "https://x.com/devtoolboxnews/status/2129572981705715767",
+    "published": "2026-12-06T20:45:39+07:00",
+    "tags": [
+      "app",
       "ai",
       "opensource"
     ]
@@ -580,6 +620,29 @@
       "hardware",
       "linux",
       "dev"
+    ]
+  },
+  {
+    "id": "vnexpress-5152935",
+    "source": "vnexpress",
+    "title": "Hà Nội, TP HCM công bố cấu trúc đề thi chung Toán, Văn",
+    "summary": "Sở Giáo dục Hà Nội và TP HCM đã công bố phạm vi, cấu trúc đề Toán, Văn, Tiếng Việt cho kỳ kiểm tra chung cuối kỳ của học sinh lớp 5, 9 và 12, lần đầu được tổ chức theo Thông tư 89 của Bộ. Bài làm trên giấy, đề phải được bảo mật, và sau khi chấm học sinh được xem lại bài cùng lời giải thích kết quả. TP HCM yêu cầu xếp phòng theo số báo danh, mỗi phòng không quá 24 em; học sinh thành phố thi ngày 21–22/12, còn Hà Nội thi ngày 18/12. Kết quả không dùng để xếp hạng hay thi đua, nên phụ huynh và học sinh nên nắm cấu trúc đề để ôn tập đúng trọng tâm.",
+    "url": "https://vnexpress.net/ha-noi-tp-hcm-cong-bo-cau-truc-de-thi-chung-toan-van-5152935.html",
+    "published": "2026-12-06T14:52:43+07:00",
+    "tags": [
+      "giao-duc"
+    ]
+  },
+  {
+    "id": "vnexpress-5152931",
+    "source": "vnexpress",
+    "title": "18 tấn thịt bò giả tuồn vào hàng quán ở TP HCM như thế nào",
+    "summary": "Theo cáo trạng của VKSND TP HCM, vợ chồng Hoàng Văn Tú và Nguyễn Thị Hương bị cáo buộc biến hơn 18,3 tấn thịt heo nái thành 'thịt bò tái' từ tháng 5 đến cuối tháng 8/2025, trung bình khoảng 200 kg mỗi ngày. Thịt thăn heo nái được thái mỏng, trộn huyết heo và hóa chất để có màu giống thịt bò, rồi chở từ Đồng Nai lên giao cho các đầu mối. Riêng một công ty do ông Võ Văn Hùng điều hành đã mua 13,6 tấn với giá 108.000 đồng/kg, bán lại cho nhiều quán bún, phở mà không báo đây là hàng giả. Vụ án cho thấy đường đi của thực phẩm gian lận vào bữa ăn hằng ngày và nhắc người tiêu dùng cảnh giác với thịt bò giá rẻ bất thường.",
+    "url": "https://vnexpress.net/18-tan-thit-bo-gia-tuon-vao-hang-quan-o-tp-hcm-nhu-the-nao-5152931.html",
+    "published": "2026-12-06T14:26:26+07:00",
+    "tags": [
+      "thoi-su",
+      "phap-luat"
     ]
   },
   {
