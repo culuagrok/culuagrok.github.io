@@ -1,5 +1,54 @@
 [
   {
+    "id": "vnexpress-5153488",
+    "source": "vnexpress",
+    "title": "Chính phủ yêu cầu hoàn thiện chế độ lương, phụ cấp công chức",
+    "summary": "Trong nghị quyết phiên họp tháng 11, Chính phủ giao Bộ Nội vụ hoàn thiện đề án tiền lương, giải quyết tổng thể chế độ lương và phụ cấp cho cán bộ, công chức, viên chức và lực lượng vũ trang. Trọng tâm là khắc phục bất cập về chính sách cho đội ngũ ở xã, phường, đặc khu trong mô hình chính quyền hai cấp, đồng thời rà soát tiêu chí xã, thôn đặc biệt khó khăn. Hệ thống vị trí việc làm và phương án biên chế 2027–2031 phải xong trong quý IV/2026, làm căn cứ cải cách tiền lương. Các bộ phải nộp dự thảo gỡ vướng trước 10/12 và trình Chính phủ trước 25/12.",
+    "url": "https://vnexpress.net/chinh-phu-yeu-cau-hoan-thien-che-do-luong-phu-cap-cong-chuc-5153488.html",
+    "published": "2026-12-08T06:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2130074953785463098",
+    "source": "x",
+    "title": "UniGetUI: cập nhật mọi phần mềm trên PC bằng một cú bấm",
+    "summary": "Cập nhật từng phần mềm trên Windows rất mất công vì mỗi app một kiểu: app tự cập nhật, app qua Microsoft Store, app phải lên web tải bản mới. How-To Geek giới thiệu UniGetUI, app miễn phí, mã nguồn mở gom nhiều trình quản lý gói vào một giao diện đồ họa. Mục Updates liệt kê các app có bản mới kèm phiên bản hiện tại, và nút Update All cập nhật tất cả cùng lúc; bạn vẫn có thể bỏ chọn app muốn giữ nguyên bản cũ. Ngoài ra còn tìm, cài và gỡ phần mềm mà không cần gõ lệnh. Lưu ý app cài riêng lẻ không qua trình quản lý gói có thể không hiện ra.",
+    "url": "https://x.com/howtogeek/status/2130074953785463098",
+    "published": "2026-12-08T06:00:00+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2130074986102599960",
+    "source": "x",
+    "title": "Thay 6 lối tắt màn hình chính bằng một widget Gemini",
+    "summary": "Một cây bút của Android Police dọn màn hình chính điện thoại Android bằng cách bỏ nửa tá lối tắt app và chỉ đặt một widget Gemini phía trên thanh tìm kiếm Google. Thay vì mở Lịch, Đồng hồ hay Reminders, anh gõ hoặc nói để Gemini thêm sự kiện, đặt báo thức, nhắc việc. Với Google Keep, Gemini tạo ghi chú mới và thêm món vào danh sách có sẵn như danh sách đi chợ. Nói 'drive me home' là Gemini mở dẫn đường Google Maps, còn tìm được quán cà phê hay thêm điểm dừng. Đây là mẹo miễn phí dễ thử: nhấn giữ màn hình chính, thêm widget Gemini và dùng thử vài ngày.",
+    "url": "https://x.com/AndroidPolice/status/2130074986102599960",
+    "published": "2026-12-08T06:00:00+07:00",
+    "tags": [
+      "android",
+      "ai",
+      "productivity"
+    ]
+  },
+  {
+    "id": "vnexpress-5153366",
+    "source": "vnexpress",
+    "title": "Người dân bớt để tiền trong tài khoản thanh toán",
+    "summary": "Theo Ngân hàng Nhà nước, tiền gửi thanh toán của cá nhân đến cuối quý III còn khoảng 1,176 triệu tỷ đồng, giảm 44.000 tỷ so với quý trước và tiếp tục xu hướng giảm từ đầu năm 2025. Trong khi đó số tài khoản vẫn lập kỷ lục, hơn 267,4 triệu, nên số dư bình quân chỉ khoảng 4,4 triệu đồng mỗi tài khoản. Lý do là tiền không kỳ hạn chỉ được trả lãi tối đa 0,5%/năm, còn nhiều ngân hàng đang trả quanh 9% cho tiền gửi có kỳ hạn. Tổng tiền gửi dân cư vì vậy vẫn tăng hơn 12,3% từ đầu năm, lên trên 11,61 triệu tỷ đồng, cho thấy người dân đang chuyển tiền nhàn rỗi sang gửi tiết kiệm.",
+    "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
+    "published": "2026-12-08T05:51:05+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "x-2130059902433243244",
     "source": "x",
     "title": "Chrome tự điền mã đơn hàng, vé máy bay lấy từ Gmail",
@@ -22,6 +71,19 @@
     "published": "2026-12-08T05:00:00+07:00",
     "tags": [
       "app",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2130045089191764059",
+    "source": "x",
+    "title": "Raycast 2.14: AI tự thao tác trình duyệt thay bạn",
+    "summary": "Raycast, launcher năng suất phổ biến trên Mac, vừa ra bản 2.14 với tính năng Browser Use: tiện ích trình duyệt của nó có thể tự điều khiển tab để điền form, bấm qua các bước, tìm kiếm hay đăng bài theo câu lệnh của bạn. AI lấy thêm ngữ cảnh từ Snippets, Quicklinks, Notes và lịch sử clipboard của bạn trong Raycast. Với việc nhạy cảm như gửi bài hay mua hàng, nó sẽ hỏi lại hoặc trả quyền cho bạn đăng nhập, nhập mã hai lớp. Tính năng chạy trên Safari, Firefox và trình duyệt nhân Chromium, cần tiện ích Raycast bản 2.0 trở lên.",
+    "url": "https://x.com/9to5mac/status/2130045089191764059",
+    "published": "2026-12-08T04:01:00+07:00",
+    "tags": [
+      "app",
+      "ai",
       "productivity"
     ]
   },
