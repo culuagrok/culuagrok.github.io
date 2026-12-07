@@ -1,5 +1,31 @@
 [
   {
+    "id": "x-2129935460684403140",
+    "source": "x",
+    "title": "App ChatGPT trên điện thoại đổi giao diện: 5 mẹo dùng ngay",
+    "summary": "OpenAI vừa thiết kế lại ứng dụng ChatGPT trên iPhone và Android, hiện dành cho gói Plus, Pro và Business; nếu thấy biểu tượng Home và More ở thanh dưới là đã có, chưa thì cập nhật app và bật 'New ChatGPT design' trong Settings. Điểm đáng dùng nhất là thanh điều hướng tùy biến: vào More, nhấn giữ tính năng hay dùng rồi chọn Pin to tab bar. TechRadar gợi ý ghim Projects để gom các cuộc trò chuyện cùng chủ đề, chọn chế độ Work cạnh nút dấu cộng cho việc lớn như nghiên cứu và lập bảng so sánh. Lịch sử chat vẫn ở menu góc trái và tìm kiếm được cả chat đã lưu trữ, tiện khi cần tra lại lúc đang ở ngoài.",
+    "url": "https://x.com/techradar/status/2129935460684403140",
+    "published": "2026-12-07T20:46:00+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "android"
+    ]
+  },
+  {
+    "id": "x-2129924006669148613",
+    "source": "x",
+    "title": "Nhờ Claude dò 2 giờ video camera an ninh trong 3 phút",
+    "summary": "Biên tập viên ZDNET David Gewirtz kể việc dùng Claude để tìm nhanh cảnh quan trọng trong video camera an ninh tại nhà. Sau khi cảnh sát nhờ trích xuất 48 đoạn clip (khoảng hai giờ từ bốn camera), anh chỉ gõ yêu cầu tìm 'hai người đàn ông cầm đèn pin đi qua đường', và Claude chỉ ra đúng đoạn clip sau ba phút. Lần khác, Claude quét 119 clip từ ba camera, tách 1.367 khung hình và chia việc cho bốn agent để chọn ra cảnh hươu đẹp nhất trong vườn, còn tình cờ phát hiện một con chồn hôi. Tác giả lưu ý AI chỉ giúp thu hẹp phạm vi, có thể bỏ sót do lấy mẫu khoảng hai giây một khung, nên vẫn phải tự xem lại.",
+    "url": "https://x.com/ZDNET/status/2129924006669148613",
+    "published": "2026-12-07T20:00:29+07:00",
+    "tags": [
+      "ai",
+      "tips",
+      "productivity"
+    ]
+  },
+  {
     "id": "vnexpress-5153446",
     "source": "vnexpress",
     "title": "Bộ Chính trị đồng ý lập khu kinh tế đặc biệt Long Thành",
@@ -21,6 +47,18 @@
     "tags": [
       "kinh-doanh",
       "cong-nghe"
+    ]
+  },
+  {
+    "id": "vnexpress-5153447",
+    "source": "vnexpress",
+    "title": "Thương vụ sáp nhập Tesla - SpaceX đổ bể",
+    "summary": "Ngày 7/12, Tesla thông báo chấm dứt đàm phán sáp nhập với SpaceX, hai công ty cùng do Elon Musk lãnh đạo, trong tài liệu nộp lên SEC. Lý do là hội đồng đặc biệt của hai bên không thống nhất được nhiều điều khoản, trong đó có định giá. Tin này khiến cổ phiếu Tesla giảm hơn 9% trong phiên ngoài giờ, còn cổ phiếu SpaceX tăng hơn 2%. Khả năng sáp nhập được đồn đoán từ lâu, nhất là sau đợt IPO kỷ lục của SpaceX hồi tháng 6; tháng 10 Musk xác nhận đã lập hội đồng xem xét, và vài ngày trước WSJ còn đưa tin hai bên đã tiến gần một thương vụ hoán đổi cổ phiếu.",
+    "url": "https://vnexpress.net/thuong-vu-sap-nhap-tesla-spacex-do-be-5153447.html",
+    "published": "2026-12-07T19:10:45+07:00",
+    "tags": [
+      "kinh-doanh",
+      "the-gioi"
     ]
   },
   {
@@ -60,6 +98,17 @@
       "app",
       "android",
       "gaming"
+    ]
+  },
+  {
+    "id": "vnexpress-5153419",
+    "source": "vnexpress",
+    "title": "Đề xuất miễn phí xe buýt toàn TP Hà Nội",
+    "summary": "Tại kỳ họp thứ 8 HĐND TP Hà Nội chiều 7/12, ông Đàm Văn Huân, nguyên Trưởng ban Đô thị, đề xuất miễn phí xe buýt trên toàn thành phố thay vì chỉ trong vành đai 1. Ông dẫn số liệu tỷ lệ vận tải hành khách công cộng của Hà Nội mới đạt 19,5%, thấp hơn chỉ tiêu 22% năm 2026 và gần như đứng yên nhiều năm. TP HCM thí điểm miễn phí xe buýt từ 1/7 đến 31/12/2026, sau bốn tháng đạt 43,3 triệu lượt khách, tăng 46% cùng kỳ. Hà Nội đang miễn phí trong vành đai 1 đến 30/6/2027, và ông Huân đề nghị đánh giá sớm, xây đề án mở rộng để giảm ùn tắc, ô nhiễm.",
+    "url": "https://vnexpress.net/de-xuat-mien-phi-xe-buyt-toan-tp-ha-noi-5153419.html",
+    "published": "2026-12-07T18:10:26+07:00",
+    "tags": [
+      "thoi-su"
     ]
   },
   {
