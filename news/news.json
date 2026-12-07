@@ -1,5 +1,52 @@
 [
   {
+    "id": "x-2130023602065993946",
+    "source": "x",
+    "title": "Google Voice sắp có RCS: báo đang gõ, đã đọc, thả cảm xúc",
+    "summary": "Google Voice, dịch vụ số điện thoại ảo miễn phí của Google, đến nay vẫn chỉ nhắn được SMS dù Android lẫn iPhone đều đã dùng RCS. Theo 9to5Google, các bản cập nhật Android gần đây (2026.11.08 và 2026.11.22) chứa mã cho chỉ báo đang gõ, xác nhận đã đọc, trả lời trích dẫn, thả cảm xúc, đặt tên và đổi ảnh nhóm, thêm hoặc xóa người khỏi nhóm. Đây là dấu hiệu RCS đang tới gần sau đợt làm mới giao diện, dù Google chưa công bố ngày ra mắt. Nếu bạn dùng Google Voice, hãy giữ app cập nhật để nhận tính năng nhắn tin hiện đại này khi nó được bật.",
+    "url": "https://x.com/9to5Google/status/2130023602065993946",
+    "published": "2026-12-08T02:36:15+07:00",
+    "tags": [
+      "app",
+      "android"
+    ]
+  },
+  {
+    "id": "x-2130014589945262200",
+    "source": "x",
+    "title": "Process Explorer: thay Task Manager, soi tiến trình Windows",
+    "summary": "How-To Geek thử dùng Process Explorer thay Task Manager trong một tuần và thấy người dùng thường cũng nên có nó. Đây là công cụ miễn phí của Microsoft Sysinternals, chỉ cần tải file zip, chạy procexp.exe, không cần cài, và có thể đặt làm trình mặc định khi bấm Ctrl+Shift+Esc. Nó hiện cây tiến trình cha–con, tô màu tiến trình mới, vừa tắt, dịch vụ hay bị treo, cho xem dòng lệnh khởi chạy và các dịch vụ bên trong svchost. Tính năng đáng thử: kiểm tra file chạy qua VirusTotal, tìm app nào đang giữ file không xóa được (Ctrl+F), và kéo biểu tượng ngắm vào cửa sổ lạ để biết nó thuộc tiến trình nào. Lưu ý trên máy công ty, driver của nó có thể bị chặn.",
+    "url": "https://x.com/howtogeek/status/2130014589945262200",
+    "published": "2026-12-08T02:00:26+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "privacy"
+    ]
+  },
+  {
+    "id": "vnexpress-5153378",
+    "source": "vnexpress",
+    "title": "Xe tăng T-1 do Việt Nam tự chủ nghiên cứu, sản xuất",
+    "summary": "T-1 là xe tăng hạng nhẹ do công nghiệp quốc phòng Việt Nam tự nghiên cứu và chế tạo. Xe nặng 18,3 tấn khi chiến đấu, dùng động cơ diesel 470 mã lực, chạy tối đa 70 km/h trên bộ với tầm hoạt động 500 km, và có thể bơi vượt sông, biển ở tốc độ 11,5 km/h. Hỏa lực chính là pháo rãnh xoắn 76,2 mm tự bắt bám mục tiêu, kèm súng máy phòng không 12,7 mm điều khiển từ trong khoang và đại liên 7,62 mm PKT. Xe đạt chuẩn STANAG-4569 với chống đạn cấp 4, kháng mìn cấp 2, có cụm cảm biến ảnh nhiệt và đo xa laser. Đây là bước tiến đáng chú ý về năng lực tự chủ vũ khí trong nước.",
+    "url": "https://vnexpress.net/xe-tang-t-1-do-viet-nam-tu-chu-nghien-cuu-san-xuat-5153378.html",
+    "published": "2026-12-08T00:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5153422",
+    "source": "vnexpress",
+    "title": "Thương mại điện tử Việt Nam dự kiến vượt 37 tỷ USD năm nay",
+    "summary": "Bộ Công Thương ước tính thị trường thương mại điện tử Việt Nam năm nay tăng khoảng 21%, lên hơn 37 tỷ USD, sau mức khoảng 31 tỷ USD của năm 2025. Thông tin được đưa ra tại Hội nghị Thương mại điện tử Việt Nam ngày 7/12. Luật Thương mại điện tử có hiệu lực từ 1/7 buộc sàn, người bán, người livestream và người làm tiếp thị liên kết chịu trách nhiệm rõ hơn; người bán cá nhân sẽ được xác thực qua VNeID, doanh nghiệp định danh bằng mã số thuế. Từ 2026, hộ kinh doanh bỏ thuế khoán, sàn khấu trừ thuế thay. Người bán online cần chuẩn bị đối chiếu doanh thu từng kênh để tránh bị phạt.",
+    "url": "https://vnexpress.net/thuong-mai-dien-tu-viet-nam-du-kien-vuot-37-ty-usd-nam-nay-5153422.html",
+    "published": "2026-12-07T22:22:59+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "x-2129935460684403140",
     "source": "x",
     "title": "App ChatGPT trên điện thoại đổi giao diện: 5 mẹo dùng ngay",
@@ -10,6 +57,20 @@
       "ai",
       "app",
       "android"
+    ]
+  },
+  {
+    "id": "x-2129930849508372608",
+    "source": "x",
+    "title": "Amical: gõ bằng giọng nói miễn phí, mã nguồn mở",
+    "summary": "Amical là app đọc chính tả bằng AI, miễn phí và mã nguồn mở, được giới thiệu như lựa chọn thay thế cho Wispr Flow trả phí. Bạn nói trong bất kỳ app nào, Amical biến lời nói thành văn bản gọn gàng, bỏ các từ đệm như ừm, à, và tự chỉnh giọng văn theo ngữ cảnh: tin nhắn chat ngắn, email có lời chào, ghi chú thành danh sách việc. App hỗ trợ hơn 100 ngôn ngữ, câu ngắn xử lý dưới 300 ms, có từ điển riêng cho tên và thuật ngữ, cùng lối tắt chèn sẵn đoạn văn. Có bản cho Mac, Windows, iPhone (dạng bàn phím) và Android (bong bóng nổi), tải tại amical.ai; bản desktop còn chạy được offline với Whisper.",
+    "url": "https://x.com/launch_llama/status/2129930849508372608",
+    "published": "2026-12-07T20:27:41+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "opensource",
+      "productivity"
     ]
   },
   {
