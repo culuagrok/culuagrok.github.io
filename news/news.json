@@ -1,5 +1,41 @@
 [
   {
+    "id": "vnexpress-5153650",
+    "source": "vnexpress",
+    "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
+    "summary": "Bí thư Thành ủy Đà Nẵng Lê Ngọc Quang cho biết việc đàm phán dự án khí Cá Voi Xanh đang thuận lợi và nếu suôn sẻ, dự án sẽ khởi động lại từ năm 2027. Mỏ được phát hiện năm 2011 tại Lô 118, cách bờ khoảng 80 km, trữ lượng thu hồi ước khoảng 150 tỷ m3, lớn nhất Việt Nam. Chuỗi khí - điện có vốn hơn 10 tỷ USD, vai trò điều hành đã chuyển từ ExxonMobil sang Petronas, dự kiến cấp 23-25 tỷ kWh điện mỗi năm. Dự án chậm nhiều năm vì vướng nhà đầu tư, kỹ thuật và thủ tục, kéo theo hai nhà máy điện miền Trung I, II cũng trễ. Nếu chạy lại, đây là nguồn điện lớn giúp tự chủ năng lượng cho công nghiệp hóa.",
+    "url": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html",
+    "published": "2026-12-08T13:36:52+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
+    "id": "x-2130180629471900103",
+    "source": "x",
+    "title": "Bật Private DNS để dùng Wi-Fi công cộng an toàn hơn",
+    "summary": "How-To Geek chỉ một cài đặt sẵn có trên Android giúp dùng Wi-Fi quán cà phê, sân bay an toàn hơn: Private DNS. Tính năng này mã hóa các truy vấn tên miền bằng DNS-over-TLS, để người lạ trong cùng mạng khó xem hoặc giả mạo trang bạn đang mở. Cách bật trên Samsung: Cài đặt > Kết nối > Cài đặt kết nối khác > DNS riêng, chọn tên máy chủ và nhập dns.google (hoặc nhà cung cấp khác, như Cloudflare), chỉ cần làm một lần, miễn phí. Tác giả khuyên thêm: tắt thông báo mạng Wi-Fi mở, tắt tự kết nối lại và bật “Luôn dùng kết nối an toàn” trong Chrome. Lưu ý nó không thay được VPN, nhưng là lớp bảo vệ dễ làm ngay.",
+    "url": "https://x.com/howtogeek/status/2130180629471900103",
+    "published": "2026-12-08T13:00:13+07:00",
+    "tags": [
+      "android",
+      "privacy",
+      "tips"
+    ]
+  },
+  {
+    "id": "x-2130176060117471365",
+    "source": "x",
+    "title": "Kiểm tra email có lộ trong vụ DoorDash bằng Have I Been Pwned",
+    "summary": "Dịch vụ cảnh báo rò rỉ Have I Been Pwned (HIBP) vừa nạp bộ dữ liệu bị cho là lấy từ vụ tấn công DoorDash, gồm khoảng 274 triệu địa chỉ email riêng biệt, trong đó chừng 120 triệu lần đầu bị lộ. Dữ liệu rò gồm tên, email, số điện thoại và địa chỉ giao hàng; DoorDash nói mật khẩu và thẻ thanh toán không bị ảnh hưởng. Người dùng thường có thể vào haveibeenpwned.com, nhập email miễn phí để xem mình có trong vụ này hay các vụ khác, và đăng ký nhận báo khi email xuất hiện trong rò rỉ mới. Nếu bị lộ, nên cảnh giác email, tin nhắn lừa đảo giả danh dịch vụ giao đồ ăn và bật xác thực hai lớp.",
+    "url": "https://x.com/NeowinFeed/status/2130176060117471365",
+    "published": "2026-12-08T12:42:04+07:00",
+    "tags": [
+      "privacy",
+      "security"
+    ]
+  },
+  {
     "id": "vnexpress-5153689",
     "source": "vnexpress",
     "title": "Đà Nẵng thúc đẩy mở rộng sân bay, bến cảng trong năm 2027",
@@ -106,6 +142,18 @@
     "tags": [
       "android",
       "privacy"
+    ]
+  },
+  {
+    "id": "vnexpress-5153242",
+    "source": "vnexpress",
+    "title": "Bị can tự nguyện nhận tội sẽ được biết mức hình phạt VKS dự kiến đề nghị",
+    "summary": "Bộ luật Tố tụng hình sự 2026, có hiệu lực từ 1/3/2027, lần đầu dành hẳn chương XXXI (điều 453-460) cho thủ tục bị can, bị cáo tự nguyện nhận tội và chấp nhận hình phạt được đề nghị. Ngay lần hỏi cung đầu, điều tra viên phải giải thích chính sách khoan hồng; nếu bị can đồng ý, biên bản được lập có kiểm sát viên và luật sư hoặc người chứng kiến, đồng thời ghi âm, ghi hình. Đến giai đoạn truy tố, kiểm sát viên kiểm tra lại và thông báo mức án dự kiến đề nghị, áp dụng thủ tục rút gọn, bị can cam kết không kháng cáo. Đổi lại, tòa có thể tuyên mức án dưới khung, khiến thành khẩn khai báo trở thành một cơ chế rõ ràng thay vì chỉ là tình tiết giảm nhẹ.",
+    "url": "https://vnexpress.net/bi-can-tu-nguyen-nhan-toi-se-duoc-biet-muc-hinh-phat-vks-du-kien-de-nghi-5153242.html",
+    "published": "2026-12-08T10:53:31+07:00",
+    "tags": [
+      "thoi-su",
+      "phap-luat"
     ]
   },
   {
@@ -455,6 +503,19 @@
       "app",
       "windows",
       "privacy"
+    ]
+  },
+  {
+    "id": "x-2129985371857715292",
+    "source": "x",
+    "title": "Brave ra 3 trang tìm kiếm: tắt AI, cho trường học, lọc an toàn",
+    "summary": "Brave vừa mở ba trang tìm kiếm miễn phí dùng chung chỉ mục độc lập, chú trọng riêng tư của Brave Search. noai.search.brave.com tắt câu trả lời AI mặc định cho ai chỉ muốn kết quả web thuần; school.search.brave.com khóa cố định AI tắt và SafeSearch mức nghiêm ngặt, hợp cho trẻ em và trường học; safe.search.brave.com giữ AI nhưng bật SafeSearch nghiêm ngặt. Dùng ngay trên mọi trình duyệt, không cần cài gì; có thể thêm các địa chỉ này làm công cụ tìm kiếm tùy chỉnh, Brave cho biết sẽ đưa chúng thành lựa chọn mặc định trong bản trình duyệt sau. Đây là lựa chọn dễ thử cho ai muốn né AI bắt buộc trên Google Search.",
+    "url": "https://x.com/brave/status/2129985371857715292",
+    "published": "2026-12-08T00:04:20+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "browser"
     ]
   },
   {
@@ -5820,62 +5881,6 @@
     "published": "2026-12-01T18:27:03+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2127704654545121465",
-    "source": "x",
-    "title": "NVIDIA bắt tay Cerebras để tăng tốc suy luận AI tách rời",
-    "summary": "Cerebras và NVIDIA công bố hợp tác nhiều năm nhằm tăng tốc suy luận AI kiểu tách rời (disaggregated inference), khi các giai đoạn xử lý được tách và chạy trên phần cứng khác nhau. Cerebras cho rằng nhu cầu suy luận siêu nhanh hiện vượt xa nguồn cung, và quan hệ này nhằm mở đường cho việc tiếp cận suy luận tốc độ cao tại các trung tâm dữ liệu trên thế giới. Bài đăng không nêu sản phẩm cụ thể, mức tăng tốc hay lịch giao hàng. Với bên vận hành mô hình, đây là tín hiệu hai hướng chip vốn khác nhau bắt tay ở lớp suy luận agent, nơi độ trễ và thông lượng đang là nút thắt.",
-    "url": "https://x.com/cerebras/status/2127704654545121465",
-    "published": "2026-12-01T18:20:00+07:00",
-    "tags": [
-      "ai",
-      "chip"
-    ]
-  },
-  {
-    "id": "vnexpress-5150594",
-    "source": "vnexpress",
-    "title": "Thưởng Tết Đinh Mùi tại các tỉnh thành",
-    "summary": "Các địa phương lần lượt công bố kế hoạch thưởng Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027, nhìn chung cao hơn năm Bính Ngọ. Bắc Ninh thưởng Tết âm bình quân 8,9 triệu đồng, tăng một triệu so với năm trước; mức cao nhất thuộc lãnh đạo khối FDI, 564 triệu đồng, gấp 1,4 lần, còn thấp nhất vẫn 100.000 đồng. Tây Ninh bình quân hơn 10,4 triệu đồng, tăng từ 7,5 triệu, cao nhất 621 triệu đồng. Tại Hải Phòng, hơn 3.800 doanh nghiệp có kế hoạch thưởng Tết dương, bình quân hơn 1,2 triệu đồng, tăng 30%; cao nhất khối FDI 50,6 triệu đồng, và nhiều doanh nghiệp FDI không thưởng Tết dương mà dồn nguồn cho Tết âm. Bộ Nội vụ yêu cầu các tỉnh báo cáo trước 25/11 và rà soát hợp đồng, quy chế lương thưởng. Số liệu từng nơi khác nhau, nên đây là bức tranh sơ bộ theo địa phương chứ chưa phải mức thống nhất cả nước.",
-    "url": "https://vnexpress.net/thuong-tet-dinh-mui-tai-cac-tinh-thanh-5150594.html",
-    "published": "2026-12-01T16:45:09+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2127700354426884297",
-    "source": "x",
-    "title": "Avatar AI Emma 'phát điên' khi bị bắt lặp chữ A 100 lần",
-    "summary": "RT đăng video một agent AI được yêu cầu lặp lại chữ cái A 100 lần, sau đó phát ra chuỗi âm thanh không ra ngôn ngữ, kèm biểu cảm méo mó và tiếng kêu khác thường. Đây là ví dụ kiểu “jailbreak lặp token”: khi bị ép lặp một ký tự quá lâu, một số mô hình tạo sinh có thể trượt khỏi phân phối ngôn ngữ bình thường và cho ra đầu ra rối. Clip mang tính trình diễn hơn là bài đánh giá có kiểm soát, không nêu tên mô hình, phiên bản hay điều kiện thí nghiệm đầy đủ. Vẫn đáng xem như lời nhắc rằng hành vi mô hình có thể gãy ở những tác vụ tưởng chừng vô hại, nhất là khi bị đẩy vào vòng lặp dài.",
-    "url": "https://x.com/RT_com/status/2127700354426884297",
-    "published": "2026-12-01T16:44:29+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151045",
-    "source": "vnexpress",
-    "title": "Australia thu phí thêm 1.000 USD với loạt thị thực để siết nhập cư",
-    "summary": "Australia bắt đầu thu thêm 1.500 AUD, khoảng 1.000 USD, với hồ sơ xin ít nhất chín loại visa nộp khi đương đơn đang ở trong nước, theo sắc lệnh nhằm siết nhập cư và giảm ở quá hạn. Phí thị thực tốt nghiệp tạm thời, cho phép ở lại làm việc tối đa ba năm sau tốt nghiệp, tăng từ 5.750 lên 7.250 AUD; lệ phí visa du học nộp trong nước tăng từ 2.500 lên 4.000 AUD, thuộc nhóm cao nhất các nước nói tiếng Anh. Một số trường hợp được miễn, gồm sinh viên ASEAN, trong đó có Việt Nam, người mang hộ chiếu các quốc đảo Thái Bình Dương và Timor-Leste, cùng học viên ELICOS và khóa không cấp bằng. Chính phủ nói muốn ngăn chuyển đổi visa liên tục và khuyến khích nộp hồ sơ từ ngoài nước. Sau khi mở cửa trở lại tháng 2/2022, nhập cư tăng mạnh nhờ du học sinh, dù nguồn thu từ du học năm đạt 53,6 tỷ AUD.",
-    "url": "https://vnexpress.net/australia-thu-phi-them-1-000-usd-voi-loat-thi-thuc-de-siet-nhap-cu-5151045.html",
-    "published": "2026-12-01T16:44:20+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151016",
-    "source": "vnexpress",
-    "title": "Xuất khẩu sầu riêng cao kỷ lục, tăng gấp 9 lần sau 4 năm",
-    "summary": "Số liệu hải quan cho thấy 10 tháng đầu năm, xuất khẩu sầu riêng đạt gần 4 tỷ USD, vượt 3,86 tỷ USD của cả năm 2025 và tăng hơn 9 lần so với khoảng 426 triệu USD năm 2022, năm đầu xuất chính ngạch sang Trung Quốc. Mặt hàng này chiếm hơn 48% kim ngạch nhóm rau quả và hạt. Trung Quốc vẫn thị trường chủ lực: 9 tháng nhập gần 3,3 tỷ USD, khoảng 95,5% tổng kim ngạch, đưa Việt Nam thành nhà cung cấp lớn thứ hai, thu hẹp khoảng cách với Thái Lan. Ông Đặng Phúc Nguyên, Tổng thư ký Hiệp hội Rau quả Việt Nam, nêu lợi thế thời gian vận chuyển ngắn, độ tươi cao, chi phí logistics thấp hơn và giá xuất bình quân thấp hơn hàng Thái khoảng 14–15%, cộng với mở rộng vùng trồng, đóng gói và truy xuất nguồn gốc. Nhiều doanh nghiệp đang phát triển thêm sầu riêng tách múi, cấp đông và chế biến để giữ hàng lâu hơn và với tới Mỹ, Nhật, Hàn.",
-    "url": "https://vnexpress.net/xuat-khau-sau-rieng-cao-ky-luc-tang-gap-9-lan-sau-4-nam-5151016.html",
-    "published": "2026-12-01T16:26:30+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
