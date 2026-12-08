@@ -1,5 +1,28 @@
 [
   {
+    "id": "vnexpress-5153691",
+    "source": "vnexpress",
+    "title": "'Công ty một người' nở rộ ở Trung Quốc",
+    "summary": "Ở Trung Quốc đang nở rộ mô hình 'công ty một người' (OPC): một cá nhân dùng AI để tự làm trọn quy trình và nhận việc như một doanh nghiệp. Ví dụ Ella La, tốt nghiệp hoạt hình 3D nhưng không tìm được việc khi doanh thu phòng vé giảm 40,6% nửa đầu năm, nay viết lệnh cho AI làm phim ngắn với giá khoảng 1.200 nhân dân tệ (180 USD) mỗi phút. Chính quyền địa phương tích cực hỗ trợ: Tô Châu cho dùng miễn phí nền tảng gom các mô hình AI nội địa, trợ giá token 20-100% và mở 30 không gian làm việc chung trong một năm. Xu hướng cho thấy AI đang biến việc tự kinh doanh thành lối thoát cho lao động trẻ thất nghiệp.",
+    "url": "https://vnexpress.net/cong-ty-mot-nguoi-no-ro-o-trung-quoc-5153691.html",
+    "published": "2026-12-08T15:15:06+07:00",
+    "tags": [
+      "kinh-doanh",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5153743",
+    "source": "vnexpress",
+    "title": "Giải Ngoại hạng Anh có thể sắp được đặt cược hợp pháp tại Việt Nam",
+    "summary": "Bộ Tài chính đang soạn nghị định thay Nghị định 06/2017 về kinh doanh cá cược, đề xuất mở rộng danh mục bóng đá quốc tế được đặt cược hợp pháp. Danh mục mới gồm các giải vô địch và cúp quốc gia của Anh, Tây Ban Nha, Italy, Đức, Pháp, Brazil, Argentina, các nước top 10 FIFA, cùng giải do FIFA, UEFA, AFC, CONMEBOL, CONCACAF tổ chức; bóng đá điện tử không được phép. Mức cược tối thiểu giữ 10.000 đồng, nhưng trần nâng từ một triệu lên 10 triệu đồng mỗi người mỗi ngày, tính trên tổng tiền đặt tại một doanh nghiệp. Nghị định dự kiến có hiệu lực trước 1/3/2027, mở đường cho cá cược hợp pháp với Ngoại hạng Anh, La Liga, Serie A.",
+    "url": "https://vnexpress.net/giai-ngoai-hang-anh-co-the-sap-duoc-dat-cuoc-hop-phap-tai-viet-nam-5153743.html",
+    "published": "2026-12-08T14:52:09+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "x-2130199978287231070",
     "source": "x",
     "title": "Cập nhật TeamViewer lên 15.84.7 ngay: lỗi nghiêm trọng 10/10",
@@ -59,6 +82,19 @@
     ]
   },
   {
+    "id": "x-2130180633871671602",
+    "source": "x",
+    "title": "Những mẹo tăng tốc Windows vô ích và cách thật sự hiệu quả",
+    "summary": "MakeUseOf thử lại các mẹo 'tăng tốc Windows' phổ biến và kết luận đa số là phí công. Dọn registry bằng công cụ như CCleaner gần như không nhanh hơn mà còn có thể xóa nhầm khóa, làm hỏng ứng dụng; xóa thư mục Prefetch khiến app mở chậm hơn; chỉnh số nhân CPU trong MSConfig không mở khóa thêm hiệu năng; tắt pagefile dễ gây lỗi thiếu bộ nhớ và crash. Cách có ích thật là gỡ app và xóa file không dùng để ổ đĩa không đầy, tắt bớt ứng dụng khởi động cùng máy, chọn chế độ nguồn Best Performance, và nâng cấp lên SSD hoặc thêm RAM. Đọc trước khi tải mấy phần mềm 'tối ưu' về máy.",
+    "url": "https://x.com/MUO_official/status/2130180633871671602",
+    "published": "2026-12-08T13:00:14+07:00",
+    "tags": [
+      "windows",
+      "tips",
+      "productivity"
+    ]
+  },
+  {
     "id": "x-2130180629471900103",
     "source": "x",
     "title": "Bật Private DNS để dùng Wi-Fi công cộng an toàn hơn",
@@ -81,6 +117,19 @@
     "tags": [
       "privacy",
       "security"
+    ]
+  },
+  {
+    "id": "x-2130168074347184379",
+    "source": "x",
+    "title": "10 cách tận dụng điện thoại cũ thay vì bỏ xó",
+    "summary": "PCMag gợi ý 10 cách biến chiếc điện thoại cũ trong ngăn kéo thành thiết bị hữu ích, chỉ cần còn kết nối Wi-Fi. Dễ làm nhất là biến nó thành camera an ninh: cài app như AlfredCamera trên cả máy cũ và máy mới, cắm sạc cho máy cũ rồi xem hình từ xa. Máy cũ còn làm được máy chơi game riêng (kể cả chơi stream qua Xbox Cloud Gaming hay Steam Link), webcam không dây, đồng hồ báo thức, remote TV dự phòng, máy đọc sách, máy nghe nhạc, máy gọi video, hoặc đưa cho trẻ dùng qua Wi-Fi. Cách này vừa tiết kiệm tiền mua thiết bị mới vừa giảm rác điện tử.",
+    "url": "https://x.com/PCMag/status/2130168074347184379",
+    "published": "2026-12-08T12:10:20+07:00",
+    "tags": [
+      "android",
+      "tips",
+      "app"
     ]
   },
   {
@@ -5840,51 +5889,6 @@
     "summary": "Tài khoản senamakel loan tin hệ thống @teenydroid đã tự cải tiến đệ quy: một AI tự xây mô hình khác, tải lên Hugging Face, rồi dùng mô hình đó làm “não” cho chính mình, và khẳng định không có sự can thiệp của người. Nếu đúng, đây là vòng lặp agent tự tạo rồi tự thay mô hình đang chạy, khác với các benchmark như RSI Bench vốn kết luận tự cải tiến đệ quy vẫn chưa đạt ở tác vụ nghiên cứu có kiểm soát. Bài đăng chủ yếu là tuyên bố kèm video, không nêu kiến trúc, kích thước mô hình hay cách đánh giá độc lập, nên cần xem lại nhật ký huấn luyện và trang Hugging Face trước khi coi đây là RSI thực sự.",
     "url": "https://x.com/senamakel/status/2127831265730756809",
     "published": "2026-12-02T01:24:41+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127828099622695164",
-    "source": "x",
-    "title": "Amazon mở trọng số Ergo, mô hình MoE 1,1 nghìn tỷ tham số",
-    "summary": "Jeff Bezos công bố Ergo, mô hình mở mới của Amazon: hỗn hợp chuyên gia 1,1 nghìn tỷ tham số, mỗi token kích hoạt 55 tỷ tham số. Mô hình được phép tinh chỉnh, sửa đổi và đưa vào sản phẩm thương mại, chạy trên phần cứng của mình hoặc trên Amazon Bedrock. Bezos nói so với các mô hình mở, Ergo đứng hạng 1 hoặc 2 trên các benchmark, và khi chạy trên Trainium3 cùng chip giải mã Trainium3SR dùng SRAM, tốc độ đạt 2.200 token đầu ra mỗi giây. Ông cũng cho biết Trainium4 đang hướng tới gấp 10 lần tính toán, gấp 5 băng thông bộ nhớ và gấp 2 dung lượng bộ nhớ so với Trainium3.",
-    "url": "https://x.com/JeffBezos/status/2127828099622695164",
-    "published": "2026-12-02T01:12:06+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127817958038949948",
-    "source": "x",
-    "title": "Meta bán thiết bị AI bỏ túi Muse Charm giá 299 USD",
-    "summary": "Phóng viên Mark Gurman cho biết đã dùng thử Muse Charm của Meta, thiết bị AI bỏ túi giá 299 USD bắt đầu bán trong ngày qua ứng dụng Muse, để viết bài đánh giá độc quyền. Ông coi đây là tín hiệu rõ nhất đến nay cho thấy thiết bị AI chuyên dụng có thể dần đảm nhận nhiều việc người dùng vẫn làm trên điện thoại. Bài đăng không nêu thông số phần cứng, thời lượng pin hay hạn chế còn lại; những chi tiết đó nằm ở bài trên Bloomberg. Mức giá 299 USD cho thấy Meta đang thử một sản phẩm riêng, chứ không chỉ gắn trợ lý AI vào điện thoại sẵn có.",
-    "url": "https://x.com/markgurman/status/2127817958038949948",
-    "published": "2026-12-02T00:31:48+07:00",
-    "tags": [
-      "ai",
-      "iot-hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5151207",
-    "source": "vnexpress",
-    "title": "Metro Bến Thành - Suối Tiên tăng chuyến, kéo dài giờ chạy",
-    "summary": "Từ 2/12, metro Bến Thành – Suối Tiên tăng 18–20 chuyến mỗi ngày và nới giờ chạy. Thứ Hai đến Thứ Năm có 246 chuyến, hoạt động 5h–22h; Thứ Sáu 254 chuyến, cuối tuần 250 chuyến, chạy đến 23h. Ngày 24 và 31/12 lên 264 chuyến, cũng đến 23h, phục vụ Giáng sinh và năm mới. Giãn cách giờ cao điểm rút còn 6–7 phút. Công ty đường sắt đô thị số 1 cho biết 10 tháng đầu năm tuyến phục vụ khoảng 20,25 triệu lượt khách, tăng 21%; tháng 10, lượng khách giờ cao điểm đạt khoảng 5.700 lượt trong 30 phút cả hai hướng. Từ khi khai thác cuối 2024, tuyến đã phục vụ hơn 43 triệu lượt. Ngoài tăng chuyến, TP HCM cũng xem xét bổ sung toa và đoàn tàu 6 toa để tăng sức chở, vì nhiều chuyến giờ cao điểm đã kín chỗ.",
-    "url": "https://vnexpress.net/metro-ben-thanh-suoi-tien-tang-chuyen-keo-dai-gio-chay-5151207.html",
-    "published": "2026-12-02T00:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2127799978139828399",
-    "source": "x",
-    "title": "CAIS đề xuất 'Sentience Engineering' để kiểm soát dấu hiệu ý thức của AI",
-    "summary": "Trung tâm AI Safety (CAIS) cảnh báo việc suy đoán AI có thể có ý thức đã dẫn tới lập luận rằng AI tương lai có thể được hưởng quyền pháp lý, từ đó rủi ro mất kiểm soát của con người. Họ đề xuất Sentience Engineering: đo và kiểm soát các thuộc tính liên quan tới cảm thọ, tập trung vào trung hòa (neutralization) để gỡ căn cứ đòi quyền cho AI. Cách tiếp cận này không giải câu hỏi triết học AI có ý thức hay không, mà đưa các dấu hiệu có thể đo được vào vòng kỹ thuật và quản trị. Đây là hướng coi “dấu hiệu ý thức” như thứ cần quan sát và giới hạn, chứ không phải tính năng để tối đa hóa.",
-    "url": "https://x.com/CAIS/status/2127799978139828399",
-    "published": "2026-12-01T23:20:22+07:00",
     "tags": [
       "ai"
     ]
