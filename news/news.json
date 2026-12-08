@@ -1,5 +1,52 @@
 [
   {
+    "id": "vnexpress-5153564",
+    "source": "vnexpress",
+    "title": "Hà Nội bỏ hạn chế bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu",
+    "summary": "Sáng 8/12, HĐND Hà Nội thông qua nghị quyết về khu đô thị đa mục tiêu với hơn 99% đại biểu tán thành, trong đó bỏ quy định cấm bán lại căn hộ thương mại trong 3 năm đầu. Chủ căn hộ nay được chuyển nhượng theo luật nhà ở và kinh doanh bất động sản thông thường. Mỗi khu cần tối thiểu 150 ha, với 40-50% nhà tái định cư và công vụ, 20% nhà ở xã hội, 30-40% nhà thương mại; một số trường hợp đặc biệt như khu TOD có thể nhỏ hơn. Nhà xã hội và tái định cư chưa dùng hết sau 5 năm có thể chuyển thành nhà thương mại hoặc cho thuê, giúp tránh lãng phí quỹ nhà.",
+    "url": "https://vnexpress.net/ha-noi-bo-han-che-ban-lai-can-ho-trong-3-nam-dau-tai-khu-do-thi-da-muc-tieu-5153564.html",
+    "published": "2026-12-08T11:16:12+07:00",
+    "tags": [
+      "bat-dong-san"
+    ]
+  },
+  {
+    "id": "vnexpress-5153651",
+    "source": "vnexpress",
+    "title": "Đề xuất tăng vốn, kéo dài tiến độ đường vượt biển Cần Giờ - Vũng Tàu",
+    "summary": "UBND TP HCM trình HĐND tại kỳ họp khai mạc ngày 8/12 đề xuất nâng tổng vốn dự án đường vượt biển Cần Giờ - Vũng Tàu lên khoảng 110.217 tỷ đồng, tăng hơn 17.058 tỷ (18,3%) so với mức duyệt hồi tháng 6. Thời gian thi công kéo dài từ 3 lên 3,5 năm, hoàn thành trước 30/6/2030. Lý do là kết quả khảo sát địa chất, thủy hải văn mới và việc điều chỉnh thiết kế, đặc biệt hầm dìm đi dưới luồng hàng hải Vũng Tàu - Thị Vải đông tàu thuyền. Giá trị quỹ đất dùng thanh toán cho nhà đầu tư giảm từ hơn 65.000 xuống 34.333 tỷ đồng, phần còn lại chuyển sang ngân sách. Đây là tuyến kết nối chiến lược giữa TP HCM và Vũng Tàu.",
+    "url": "https://vnexpress.net/de-xuat-tang-von-keo-dai-tien-do-duong-vuot-bien-can-gio-vung-tau-5153651.html",
+    "published": "2026-12-08T11:10:02+07:00",
+    "tags": [
+      "thoi-su",
+      "ha-tang"
+    ]
+  },
+  {
+    "id": "x-2130150456735220203",
+    "source": "x",
+    "title": "4 app hình nền động làm màn hình Android sinh động hơn",
+    "summary": "How-To Geek giới thiệu bốn ứng dụng hình nền động cho Android. Muzei miễn phí, mã nguồn mở, mỗi ngày tự thay một bức tranh nổi tiếng hoặc xoay vòng ảnh trong thư viện; nhấn đúp để xem rõ tranh. Wallpaper Engine biến video của chính bạn thành hình nền chạy, kèm kho cảnh 2D, 3D có sẵn. KLWP (Kustom Live Wallpaper Maker) cho tự thiết kế hình nền với đồng hồ, thời tiết, nút nhạc và hiệu ứng, có preset để bắt đầu nhanh. Người dùng Samsung có thêm module Wonderland trong Good Lock để tạo hình nền chuyển động từ ảnh riêng. Đều tải từ Google Play hoặc Galaxy Store.",
+    "url": "https://x.com/howtogeek/status/2130150456735220203",
+    "published": "2026-12-08T11:00:19+07:00",
+    "tags": [
+      "android",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2130150399520711157",
+    "source": "x",
+    "title": "Pixel 6 và Pixel 6 Pro chính thức hết cập nhật",
+    "summary": "Google đã chính thức ngừng cập nhật phần mềm cho Pixel 6 và Pixel 6 Pro sau hơn 5 năm, đưa hai máy vào danh sách thiết bị không còn nhận bản Android mới lẫn bản vá bảo mật. Máy dừng ở Android 17 QPR1, không nhận bản QPR2 vừa phát hành đầu tháng; Google còn tặng thêm bản vá tháng 10 và 12 sau mốc kỷ niệm 5 năm. Pixel 6a vẫn được hỗ trợ, dự kiến tới giữa 2027, nhưng có vẻ không lên Android 18. Nếu bạn còn dùng Pixel 6/6 Pro, hãy cân nhắc hạn chế dùng cho ngân hàng, thanh toán, hoặc tính chuyện nâng cấp vì lỗ hổng mới sẽ không được vá.",
+    "url": "https://x.com/9to5Google/status/2130150399520711157",
+    "published": "2026-12-08T11:00:06+07:00",
+    "tags": [
+      "android",
+      "privacy"
+    ]
+  },
+  {
     "id": "vnexpress-5153477",
     "source": "vnexpress",
     "title": "Elon Musk: Vệ tinh Starlink V4 có thể vượt cáp quang biển",
