@@ -1,5 +1,53 @@
 [
   {
+    "id": "x-2130199978287231070",
+    "source": "x",
+    "title": "Cập nhật TeamViewer lên 15.84.7 ngay: lỗi nghiêm trọng 10/10",
+    "summary": "TeamViewer vừa cảnh báo một chuỗi lỗ hổng (CVE-2026-125690) có điểm nghiêm trọng tối đa CVSS 10.0, cho phép kẻ tấn công chạy mã trên máy bạn qua mạng mà không cần đăng nhập. Hãng nói chưa thấy dấu hiệu bị khai thác và tạm giấu chi tiết kỹ thuật để người dùng kịp vá. Ai đang dùng TeamViewer để điều khiển máy từ xa, hỗ trợ người thân hay làm việc nên cập nhật ngay lên bản 15.84.7, có cho Windows, macOS và Linux, qua menu Trợ giúp > Kiểm tra cập nhật hoặc tải từ teamviewer.com. Nếu chưa cập nhật được, hãng khuyên tắt ứng dụng và dịch vụ TeamViewer cho tới khi vá xong.",
+    "url": "https://x.com/NeowinFeed/status/2130199978287231070",
+    "published": "2026-12-08T14:17:06+07:00",
+    "tags": [
+      "security",
+      "windows",
+      "app"
+    ]
+  },
+  {
+    "id": "vnexpress-5153736",
+    "source": "vnexpress",
+    "title": "AI thúc đẩy những tiến bộ mới trong y học",
+    "summary": "Tại hội thảo bên lề Tuần lễ khoa học VinFuture 2026, nhiều nhà khoa học trình bày cách AI hỗ trợ bác sĩ. GS Ana Belén Elgoyhen (Đại học Buenos Aires) cho biết AI phân tích ảnh màng nhĩ chụp bằng điện thoại phát hiện bất thường chính xác 90,7%, có mô hình đạt 95,5%, trong khi bác sĩ đa khoa khoảng 65%. AI còn giúp sàng lọc biến thể gene ở trẻ mất thính lực và lập kế hoạch cấy ốc tai điện tử. GS Jeffrey Gordon (Đại học Washington) dùng AI để tích hợp dữ liệu hệ vi sinh vật và mô phỏng phản ứng của cơ thể. Các ứng dụng này hứa hẹn đưa chẩn đoán tốt hơn tới nơi thiếu bác sĩ chuyên khoa.",
+    "url": "https://vnexpress.net/ai-thuc-day-nhung-tien-bo-moi-trong-y-hoc-5153736.html",
+    "published": "2026-12-08T14:12:29+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "suc-khoe"
+    ]
+  },
+  {
+    "id": "x-2130195739426930727",
+    "source": "x",
+    "title": "4 tính năng S Pen ẩn trên Galaxy Ultra ít người dùng",
+    "summary": "How-To Geek gợi ý bốn tính năng S Pen trên dòng Galaxy Ultra mà nhiều người bỏ quên. Screen-Off Memo cho rút bút ra viết ngay khi màn hình tắt, rồi ghim ghi chú lên màn hình Always On, tiện ghi số cổng bay hay danh sách đi chợ. Từ Air Command có Translate để rê bút dịch chữ trên menu, bao bì và Magnify để phóng to chữ nhỏ. Máy có thể báo khi bạn bỏ đi mà quên cắm bút lại. Với S Pen có Bluetooth, bật Air Actions trong Cài đặt > Tính năng nâng cao > S Pen để bấm nút chụp ảnh từ xa tới 10 m, bấm đúp để đổi camera trước/sau. Tất cả đều có sẵn, miễn phí.",
+    "url": "https://x.com/howtogeek/status/2130195739426930727",
+    "published": "2026-12-08T14:00:16+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ]
+  },
+  {
+    "id": "vnexpress-5153512",
+    "source": "vnexpress",
+    "title": "Nhà máy tê liệt, doanh nghiệp hoãn IPO vì tấn công mạng",
+    "summary": "Theo Reuters, chỉ trong khoảng hai tuần, hàng loạt doanh nghiệp châu Á bị tấn công mạng, nhiều vụ được AI tiếp sức. LG Energy Solution, nhà cung cấp pin xe điện lớn của Hàn Quốc, bị hack và đến 7/12 mới chạy lại 7 trên 15 cơ sở sản xuất; LG CNS cũng phát hiện xâm nhập hệ thống đám mây. Tại Nhật, WHI Holdings rút kế hoạch IPO sau khi hacker tải 2.222 tệp dữ liệu của công ty con CYDAS, còn Rakuten hủy đợt phát hành trái phiếu 200 tỷ yen, chuỗi rạp 109 Cinemas phải đóng một số điểm. Loạt sự cố cho thấy tấn công mạng giờ đánh thẳng vào sản xuất và kế hoạch huy động vốn, không chỉ là chuyện lộ dữ liệu.",
+    "url": "https://vnexpress.net/nha-may-te-liet-doanh-nghiep-hoan-ipo-vi-tan-cong-mang-5153512.html",
+    "published": "2026-12-08T14:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5153650",
     "source": "vnexpress",
     "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
@@ -465,6 +513,19 @@
     "tags": [
       "app",
       "productivity"
+    ]
+  },
+  {
+    "id": "x-2130048953836331203",
+    "source": "x",
+    "title": "Danh sách máy Android gửi file Quick Share sang iPhone",
+    "summary": "Mishaal Rahman tổng hợp danh sách điện thoại, máy tính bảng Android hiện đã dùng được Quick Share để chuyển file qua lại với iPhone, theo trang hỗ trợ của Google. Danh sách khá rộng: Samsung Galaxy S24 đến S26, Z Fold6 trở lên, Z Flip6 trở lên, Galaxy A56 và Tab S10/S11; Google Pixel 8a, Pixel 9, 10, 11; cùng nhiều máy OnePlus 15, OPPO Find X8/X9/X10, Vivo X300, HONOR Magic 8 Pro, Sony Xperia 1 VIII, Xiaomi 18 Pro. Nếu máy bạn có tên, có thể gửi ảnh, video cho bạn bè dùng iPhone trực tiếp, không cần app bên thứ ba hay qua mạng xã hội làm giảm chất lượng. Đây là tính năng miễn phí, đến qua bản cập nhật hệ thống.",
+    "url": "https://x.com/MishaalRahman/status/2130048953836331203",
+    "published": "2026-12-08T04:16:59+07:00",
+    "tags": [
+      "android",
+      "app",
+      "tips"
     ]
   },
   {
@@ -5826,61 +5887,6 @@
     "published": "2026-12-01T23:20:22+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2127779433050501417",
-    "source": "x",
-    "title": "Tacit ra mắt tai nghe AI đọc khẩu hình, ra lệnh không cần phát âm",
-    "summary": "Tacit ra mắt tai nghe đọc khẩu hình thầm: người dùng đeo máy, mím môi ra lệnh, không cần phát thành tiếng. Cảm biến vô tuyến đọc môi, lưỡi và hàm để chuyển thành văn bản, prompt cho AI hoặc giọng nói, nhằm kết hợp tốc độ của nói với tính riêng tư của gõ phím. Công ty cho biết đã gọi được 93,5 triệu USD từ Khosla Ventures, General Catalyst, Celesta, Greylock, Arm, Qualcomm Ventures, Samsung Next và Alexa Fund của Amazon. Có thể đặt trước tại tacit.ai/reserve. Điểm kỹ thuật đáng chú ý là dùng cảm biến radio chứ không phải micro hay IMU, nên hoạt động ngay cả khi không có tiếng.",
-    "url": "https://x.com/tbenst/status/2127779433050501417",
-    "published": "2026-12-01T21:58:43+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127749432837873840",
-    "source": "x",
-    "title": "CISA cảnh báo hacker dùng AI agent để tăng tốc tấn công",
-    "summary": "CISA cảnh báo đã thấy tin tặc dùng các khung tấn công agentic như ARTEX, Cairn, PentAGI, HexStrike và Cyber Strike AI để tăng tốc và mở rộng xâm nhập so với chiến dịch thủ công. Tính đến tháng 11/2026, cơ quan này đã ứng phó nhiều sự cố tại cơ quan liên bang dân sự Mỹ, chính quyền địa phương và hạ tầng trọng yếu. Các khung này không đổi TTP hay lỗ hổng chúng nhắm, mà giúp tấn công nhanh hơn và nhiều đường đi hơn, nên CISA nhấn mạnh phòng thủ theo chiều sâu. Việc cần làm gồm thu hẹp bề mặt lộ diện, vá lỗ hổng, MFA kháng lừa đảo, đặc quyền tối thiểu, phân đoạn mạng, theo dõi cụm hoạt động khối lượng lớn và diễn tập ứng phó.",
-    "url": "https://x.com/CISACyber/status/2127749432837873840",
-    "published": "2026-12-01T19:59:31+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5150779",
-    "source": "vnexpress",
-    "title": "Trung - Triều muốn gì từ chuyến thăm của ông Kim?",
-    "summary": "Lãnh đạo Triều Tiên Kim Jong-un trưa 1/12 tới Bắc Kinh bằng đoàn tàu bọc thép sau gần 24 giờ, thực hiện chuyến thăm cấp nhà nước đầu tiên tới Trung Quốc từ khi lên nắm quyền năm 2011; các lần trước chỉ là thăm chính thức, nghi thức thấp hơn. Chủ tịch Tập Cận Bình sẽ chủ trì lễ đón, tiệc và hội đàm; hai bên mới gặp nhau tháng 6 tại Bình Nhưỡng. Thời điểm gây chú ý vì chỉ vài tuần sau hội nghị thượng đỉnh ba bên Tập – Trump – Putin tại Thâm Quyến, và ngay trước G20 tại Mỹ. Chuyên gia Andrew Yeo (Brookings) cho rằng Bắc Kinh muốn giữ Triều Tiên trong các vòng trao đổi giữa các cường quốc, sau khi kỳ vọng về một cuộc gặp Mỹ – Triều bên lề APEC không thành vì ông Trump rời Trung Quốc mà không gặp ông Kim. Chuyến đi phản ánh tính toán riêng của cả hai bên trong cục diện ngoại giao đang xoay chuyển.",
-    "url": "https://vnexpress.net/trung-trieu-muon-gi-tu-chuyen-tham-cua-ong-kim-5150779.html",
-    "published": "2026-12-01T19:00:00+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151083",
-    "source": "vnexpress",
-    "title": "Tài sản ông Trump giảm 300 triệu USD vì tiền số lao dốc",
-    "summary": "Forbes ước tính tài sản của Tổng thống Trump còn khoảng 6,1 tỷ USD, giảm gần 300 triệu USD trong một tháng, chủ yếu vì các dự án tiền số gặp khó; Bloomberg Billionaires Index ghi nhận 6,7 tỷ USD, giảm từ 7,7 tỷ hồi đầu tháng 9, do khác phương pháp định giá. Forbes gọi tháng 11 là “tháng tồi tệ” với stablecoin USD1 neo theo USD: từng hút hơn 5 tỷ USD tiền gửi, gợi ý lợi nhuận hàng năm trên 200 triệu USD, nhưng trước bầu cử giữa kỳ tiền gửi xuống dưới 4 tỷ, rồi cuối tuần giá lệch xuống 0,95 USD, kéo tiền gửi còn dưới 2,5 tỷ USD. Phần sở hữu 27% của ông Trump ở dự án này bị định giá giảm từ 205 triệu còn 90 triệu USD. Đồng WLFI của World Liberty Financial, do ông cùng ba con trai và đối tác đồng sáng lập, cũng giảm mạnh, theo Wall Street Journal từng mất khoảng 90% giá trị từ khi ra mắt. Hai chỉ số tài sản khác nhau, nhưng cùng chỉ hướng các dự án tiền số đang bào mòn định giá.",
-    "url": "https://vnexpress.net/tai-san-ong-trump-giam-300-trieu-usd-vi-tien-so-lao-doc-5151083.html",
-    "published": "2026-12-01T19:00:00+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5150742",
-    "source": "vnexpress",
-    "title": "Nền tảng AI Việt giúp robot tự vận hành trong tòa nhà",
-    "summary": "SoftWorld Vietnam, doanh nghiệp công nghệ tại TP HCM, phát triển nền tảng R2R – AI Robotics Control System thuộc hệ sinh thái TomAI Robotics để kết nối và điều phối robot với thang máy cùng hệ thống quản trị trong tòa nhà. Tại tổ hợp Diamond Crown Hải Phòng, robot giao hàng nhận nhiệm vụ từ lễ tân, tự kết nối thang máy KONE đến đúng tầng, rồi người nhận dùng mã PIN hoặc OTP để mở ngăn hàng. Nền tảng được thiết kế tích hợp thiết bị của nhiều nhà sản xuất, chứ không khóa vào một dòng robot, với chức năng phân công nhiệm vụ, theo dõi vị trí và trạng thái. Ý nghĩa là trong tòa nhà nhiều tầng, robot chỉ hữu ích khi nói được với thang máy và quy trình xác thực, thay vì chỉ biết đi trong một tầng. Mô hình nhằm tự động hóa các chuyến vận chuyển lặp lại, hỗ trợ đội vận hành và thêm lựa chọn dịch vụ cho cư dân.",
-    "url": "https://vnexpress.net/nen-tang-ai-viet-giup-robot-tu-van-hanh-trong-toa-nha-5150742.html",
-    "published": "2026-12-01T18:27:03+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
     ]
   }
 ]
