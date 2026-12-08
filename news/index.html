@@ -102,6 +102,46 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   .news-head p{display:none}
   .news-head h1{font-size:1.25rem}
 }
+/* Card footer: tags + "Đọc gốc" on one line */
+.swipe-foot{display:flex;align-items:center;gap:8px;margin:12px 0 0;flex-shrink:0;min-width:0}
+.swipe-foot .swipe-tags{margin:0;flex:1;min-width:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.swipe-foot .swipe-tags::-webkit-scrollbar{display:none}
+.swipe-foot .swipe-tags span{flex:none}
+.swipe-foot .swipe-open{margin:0 0 0 auto;flex:none;white-space:nowrap}
+.news-toprow{display:contents}
+
+/* Compact mobile layout: give the card summary as much height as possible */
+@media (max-width:700px){
+  body.pg-news{height:100dvh;overflow:hidden}
+  .pg-news .site-nav-in{height:42px}
+  .pg-news .site-main{padding:6px 10px 0;min-height:0}
+  .news-toprow{display:flex;align-items:center;gap:6px;margin:0 0 6px;min-width:0}
+  .news-toprow .news-head{margin:0;flex:none}
+  .news-toprow .news-head h1{font-size:1.05rem}
+  .news-toprow .news-daybar{flex:1;min-width:0;margin:0;gap:4px}
+  .news-daybar button{width:32px;height:32px;border-radius:9px;font-size:19px}
+  .news-day-label{font-size:13.5px}
+  .news-day-label small{font-size:12px}
+  .news-toolbar{flex-wrap:nowrap;gap:8px;margin:0 0 6px}
+  .news-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:1px 0;margin:0}
+  .news-chips::-webkit-scrollbar{display:none}
+  .news-chips{gap:5px}
+  .news-chips button{flex:none;padding:6px 9px;font-size:12.5px}
+  .news-progress,.news-saved-link{min-height:26px;font-size:12.5px}
+  .news-saved-link{margin-left:0}
+  .news-hint{display:none!important}
+  .news-restore-row{margin:0 0 4px}
+  .news-stack{min-height:0}
+  .swipe-card{padding:12px 14px 10px;border-radius:16px}
+  .swipe-top{margin:0 0 6px}
+  .swipe-title{font-size:1.12rem;line-height:1.26;margin:0 0 6px}
+  .swipe-sum{font-size:15px;line-height:1.55}
+  .swipe-foot{margin-top:8px}
+  .news-actions{gap:14px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
+  .news-actions button{width:42px;height:42px;font-size:18px}
+  .news-actions .act-skip,.news-actions .act-like{width:46px;height:46px;font-size:20px}
+}
+
 @media (prefers-reduced-motion:reduce){
   .swipe-card{transition:none!important}
 }
@@ -124,14 +164,16 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 <header class="site-nav"><div class="site-nav-in"><a class="site-brand" href="../index.html"><span class="site-brand-mark" aria-hidden="true"></span><span>Việc làm · Blog</span></a><nav class="site-links" aria-label="Điều hướng chính"><a href="../index.html">Trang chủ</a><a href="../viec-moi.html">Việc mới</a><a href="../viec-lam-chinh.html">Việc chính</a><a href="../viec-lam-phu.html">Việc phụ</a><a href="../blogs/">Blog</a><a href="index.html" class="on" aria-current="page">Tin Đơ</a></nav><div class="site-actions"><button type="button" class="nav-icon-btn" data-theme-quick aria-label="Đổi sáng/tối"></button><button type="button" class="nav-theme-btn" data-theme-open><span class="nav-theme-label">Giao diện</span><kbd data-kbd>Ctrl+K</kbd></button></div></div></header>
 <div class="site-main">
 <main class="news-app">
-  <div class="news-head">
-    <h1>Tin Đơ</h1>
-    <p>Quẹt phải để lưu · Quẹt trái để bỏ qua</p>
-  </div>
-  <div class="news-daybar" id="news-daybar">
-    <button type="button" data-day="older" aria-label="Ngày trước" title="Ngày trước">‹</button>
-    <div class="news-day-label" id="news-day-label" aria-live="polite"></div>
-    <button type="button" data-day="newer" aria-label="Ngày sau" title="Ngày sau">›</button>
+  <div class="news-toprow">
+    <div class="news-head">
+      <h1>Tin Đơ</h1>
+      <p>Quẹt phải để lưu · Quẹt trái để bỏ qua</p>
+    </div>
+    <div class="news-daybar" id="news-daybar">
+      <button type="button" data-day="older" aria-label="Ngày trước" title="Ngày trước">‹</button>
+      <div class="news-day-label" id="news-day-label" aria-live="polite"></div>
+      <button type="button" data-day="newer" aria-label="Ngày sau" title="Ngày sau">›</button>
+    </div>
   </div>
   <div class="news-toolbar">
     <div class="news-chips" id="news-chips" role="group" aria-label="Lọc theo nguồn"></div>
@@ -443,9 +485,9 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       (isOpened(it) ? '<span class="swipe-opened">✓ Đã mở</span>' : '') + '</div>' +
       '<h2 class="swipe-title"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h2>' +
       (it.summary ? '<p class="swipe-sum">' + esc(it.summary) + '</p>' : '') +
-      (tags ? '<div class="swipe-tags">' + tags + '</div>' : '') +
+      '<div class="swipe-foot">' + (tags ? '<div class="swipe-tags">' + tags + '</div>' : '') +
       '<a class="swipe-open" href="' + esc(it.url) + '" target="_blank" rel="noopener">Đọc gốc ↗</a>' +
-      '</article>';
+      '</div></article>';
   }
 
   function renderDeck() {
