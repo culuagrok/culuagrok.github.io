@@ -24,6 +24,7 @@ Một mảng JSON, tin mới nhất nên ở đầu (script tự sắp xếp). M
 | `url` | có | Link bài gốc (`http` hoặc `https`) |
 | `published` | có | ISO 8601, nên có múi giờ `+07:00`, ví dụ `2026-12-01T19:00:00+07:00` |
 | `tags` | không | Mảng chuỗi, ví dụ `["kinh-doanh"]` |
+| `image` | không | Một ảnh minh họa (URL `https`) hiện trên thẻ tin. Dùng bản nhỏ: X `https://pbs.twimg.com/media/<id>?format=jpg&name=small`; VnExpress dùng `og:image` của bài, hoặc bản thu nhỏ đã ký sẵn (`w=240`/`w=300`, thường `dpr=2` → 480–600px) lấy từ trang chủ/chuyên mục, vì vnecdn từ chối URL bị đổi tham số `w` (401). Không dùng avatar, logo hay ảnh không liên quan. Ảnh không lưu vào repo; nếu ảnh lỗi, trang tự ẩn. |
 
 Script tự:
 
@@ -51,7 +52,8 @@ python3 news/tools/add_news.py \
   --url "https://x.com/user/status/123" \
   --published "2026-12-01T18:20:00+07:00" \
   --id x-123 \
-  --tag ai
+  --tag ai \
+  --image "https://pbs.twimg.com/media/abc?format=jpg&name=small"
 
 # Ghi, commit và đẩy lên GitHub Pages
 python3 news/tools/add_news.py --file items.json \

@@ -139,7 +139,27 @@ def normalize_item(raw: Any) -> dict[str, Any]:
     tags = clean_tags(raw.get("tags"))
     if tags:
         item["tags"] = tags
+    image = clean_image(raw.get("image"))
+    if image:
+        item["image"] = image
     return item
+
+
+def clean_image(value: Any) -> str:
+    """Optional illustrative image URL. Must be https; anything else is dropped with a warning."""
+    if value is None:
+        return ""
+    if not isinstance(value, str):
+        print(f"warning: ignoring non-string image: {value!r}", file=sys.stderr)
+        return ""
+    image = value.strip()
+    if not image:
+        return ""
+    parts = urllib.parse.urlsplit(image)
+    if parts.scheme.lower() != "https" or not parts.netloc or re.search(r"\s", image):
+        print(f"warning: ignoring image that is not an https URL: {image!r}", file=sys.stderr)
+        return ""
+    return image
 
 
 def read_incoming(args: argparse.Namespace) -> list[dict[str, Any]]:
@@ -162,6 +182,7 @@ def read_incoming(args: argparse.Namespace) -> list[dict[str, Any]]:
         "url": args.url,
         "published": args.published,
         "tags": args.tag,
+        "image": args.image,
     }
     if any(flag_item[k] for k in ("source", "title", "summary", "url")):
         blobs.append(flag_item)
@@ -202,11 +223,21 @@ def merge(existing: list[dict[str, Any]], incoming: list[dict[str, Any]]) -> tup
     existing_keys: set[str] = set()
     for old in existing:
         existing_keys |= item_keys(old)
+    # When a re-sent item has no image, keep the image stored on the older copy.
+    old_images: dict[str, str] = {}
+    for old in existing:
+        if old.get("image"):
+            for k in item_keys(old):
+                old_images.setdefault(k, old["image"])
     for item in ordered:
         keys = item_keys(item)
         if keys & seen:
             continue
         seen |= keys
+        if not item.get("image"):
+            kept_image = next((old_images[k] for k in keys if k in old_images), "")
+            if kept_image:
+                item["image"] = kept_image
         out.append(item)
         if not (keys & existing_keys):
             added += 1
@@ -376,6 +407,7 @@ def build_parser() -> argparse.ArgumentParser:
     add.add_argument("--url", help="canonical URL of the original story")
     add.add_argument("--published", help="ISO 8601 timestamp, e.g. 2026-12-01T19:00:00+07:00")
     add.add_argument("--tag", action="append", default=[], help="optional tag (repeatable)")
+    add.add_argument("--image", help="optional illustrative image URL (https), e.g. a small X or VnExpress thumbnail")
     add.add_argument("--max-age-days", type=int, default=DEFAULT_MAX_AGE_DAYS)
     add.add_argument("--max-items", type=int, default=DEFAULT_MAX_ITEMS)
     add.add_argument("--commit", action="store_true", help="commit news.json if it changed")

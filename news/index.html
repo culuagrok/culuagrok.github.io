@@ -59,6 +59,10 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
 .swipe-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
 .swipe-tags span{font-size:11.5px;border:1px solid var(--color-bd);background:var(--color-panel2);border-radius:999px;padding:3px 9px;color:var(--color-muted)}
 .swipe-open{display:inline-flex;align-items:center;gap:4px;margin-top:14px;font-size:13.5px;font-weight:600;color:var(--color-accent)}
+/* Illustrative image (optional item.image): fixed 16:9 box so loading never shifts the layout */
+.swipe-media{display:block;flex:none;position:relative;width:100%;aspect-ratio:16/9;max-height:200px;margin:0 0 12px;border-radius:14px;overflow:hidden;background:var(--color-panel2);border:1px solid var(--color-bd);box-sizing:border-box}
+.swipe-media img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none;user-select:none;pointer-events:none}
+
 .stamp{position:absolute;top:18px;padding:6px 10px;border:3px solid;border-radius:8px;font-weight:900;font-size:22px;letter-spacing:.08em;pointer-events:none;opacity:0;line-height:1}
 .stamp-like{left:16px;color:#16a34a;border-color:#16a34a;transform:rotate(-18deg)}
 .stamp-nope{right:16px;color:#e11d48;border-color:#e11d48;transform:rotate(18deg)}
@@ -137,9 +141,20 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
   .swipe-title{font-size:1.12rem;line-height:1.26;margin:0 0 6px}
   .swipe-sum{font-size:15px;line-height:1.55}
   .swipe-foot{margin-top:8px}
+  .swipe-media{aspect-ratio:auto;height:clamp(120px,17svh,156px);max-height:none;margin:0 0 8px;border-radius:11px}
   .news-actions{gap:14px;padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}
   .news-actions button{width:42px;height:42px;font-size:18px}
   .news-actions .act-skip,.news-actions .act-like{width:46px;height:46px;font-size:20px}
+}
+
+/* Desktop: the card is short, so the image sits as a thumbnail beside the summary instead of pushing it out */
+@media (min-width:701px){
+  .swipe-card.has-media{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto minmax(0,1fr) auto;column-gap:14px;align-content:stretch}
+  .swipe-card.has-media .swipe-top{grid-column:1/3;grid-row:1}
+  .swipe-card.has-media .swipe-title{grid-column:1/3;grid-row:2}
+  .swipe-card.has-media .swipe-sum{grid-column:1;grid-row:3}
+  .swipe-card.has-media .swipe-media{grid-column:2;grid-row:3;align-self:start;width:clamp(150px,38%,190px);aspect-ratio:16/10;max-height:130px;margin:2px 0 0}
+  .swipe-card.has-media .swipe-foot{grid-column:1/3;grid-row:4}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -471,11 +486,20 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
     if (restore) restore.hidden = !backup;
   }
 
+  function imageHtml(it) {
+    var src = it && typeof it.image === 'string' ? it.image.trim() : '';
+    if (!/^https:\/\//i.test(src)) return '';
+    return '<div class="swipe-media" aria-hidden="true">' +
+      '<img src="' + esc(src) + '" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" draggable="false" onerror="var m=this.parentNode,c=m.parentNode;m.remove();if(c)c.classList.remove(\'has-media\');">' +
+      '</div>';
+  }
+
   function cardHtml(it, layer) {
     var now = new Date();
     var ts = parseTs(it.published);
     var rel = ts ? relTime(ts, now) : '';
-    var cls = 'swipe-card' + (layer === 0 ? ' is-top' : layer === 1 ? ' is-peek1' : ' is-peek2');
+    var media = imageHtml(it);
+    var cls = 'swipe-card' + (layer === 0 ? ' is-top' : layer === 1 ? ' is-peek1' : ' is-peek2') + (media ? ' has-media' : '');
     var tags = (it.tags || []).map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
     return '<article class="' + cls + '" data-id="' + esc(itemKey(it)) + '" data-layer="' + layer + '">' +
       '<div class="stamp stamp-like" aria-hidden="true">LIKE</div>' +
@@ -484,6 +508,7 @@ body.pg-news{min-height:100dvh;min-height:100svh;display:flex;flex-direction:col
       (rel ? '<time class="swipe-time" datetime="' + esc(it.published) + '">' + esc(rel) + '</time>' : '') +
       (isOpened(it) ? '<span class="swipe-opened">✓ Đã mở</span>' : '') + '</div>' +
       '<h2 class="swipe-title"><a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.title) + '</a></h2>' +
+      media +
       (it.summary ? '<p class="swipe-sum">' + esc(it.summary) + '</p>' : '') +
       '<div class="swipe-foot">' + (tags ? '<div class="swipe-tags">' + tags + '</div>' : '') +
       '<a class="swipe-open" href="' + esc(it.url) + '" target="_blank" rel="noopener">Đọc gốc ↗</a>' +
