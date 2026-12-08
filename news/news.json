@@ -1,5 +1,52 @@
 [
   {
+    "id": "x-2130090253700747564",
+    "source": "x",
+    "title": "AllTrails thu phí tải GPX, người dùng Garmin cần cách khác",
+    "summary": "App leo núi AllTrails đã ngừng cho tải miễn phí file GPX, FIT hay TCX của các cung đường đã kiểm duyệt; giờ phải có gói Plus (35,99 USD/năm) hoặc Peak (79,99 USD/năm), trên cả web lẫn app. Đây vốn là mẹo phổ biến để người dùng đồng hồ Garmin tự nạp lộ trình vào Garmin Connect mà không trả phí. Tài khoản miễn phí vẫn xuất được hoạt động tự ghi và lộ trình tự vẽ. AllTrails nói cần tiền cho khâu kiểm duyệt cung đường. Nếu muốn miễn phí, bạn có thể dùng trình tạo course của Garmin Connect hoặc công cụ vẽ GPX bên thứ ba.",
+    "url": "https://x.com/androidcentral/status/2130090253700747564",
+    "published": "2026-12-08T07:01:06+07:00",
+    "tags": [
+      "app",
+      "android"
+    ]
+  },
+  {
+    "id": "x-2130090102474883398",
+    "source": "x",
+    "title": "WinSAT: công cụ đo hiệu năng ẩn sẵn trong Windows",
+    "summary": "MakeUseOf nhắc lại WinSAT, công cụ chấm điểm phần cứng có sẵn trong Windows 11 dù giao diện Windows Experience Index đã bị bỏ từ Windows 8.1. Không cần cài gì: mở Terminal quyền admin, gõ 'winsat formal' rồi chờ vài phút để máy chạy thử CPU, RAM, ổ đĩa, đồ họa 2D và 3D. Sau đó gõ 'Get-CimInstance Win32_WinSAT' để xem điểm từng phần như CPUScore, MemoryScore, D3DScore, DiskScore. Thành phần điểm thấp nhất chính là nút thắt, nên nâng cấp trước. Lưu ý laptop phải cắm sạc thì bài kiểm tra mới chạy.",
+    "url": "https://x.com/MUO_official/status/2130090102474883398",
+    "published": "2026-12-08T07:00:30+07:00",
+    "tags": [
+      "windows",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2130089988079697946",
+    "source": "x",
+    "title": "Mẹo Chrome Android: mở lại tab lỡ tay đóng",
+    "summary": "Android Authority chia sẻ mẹo nhỏ cho ai hay lỡ tay đóng tab Chrome trên điện thoại Android mà không nhớ mình đang đọc gì. Chỉ cần bấm menu ba chấm ở góc trên, chọn Recent tabs (Thẻ gần đây) để thấy danh sách tab vừa đóng và mở lại ngay. Màn hình này còn hiện các tab đang mở trên những thiết bị khác đã đồng bộ cùng tài khoản Google, ví dụ máy tính ở nhà hay máy tính bảng. Tính năng miễn phí, có sẵn trong Chrome, rất hữu ích cho người hay mở hàng chục tab cùng lúc.",
+    "url": "https://x.com/AndroidAuth/status/2130089988079697946",
+    "published": "2026-12-08T07:00:02+07:00",
+    "tags": [
+      "android",
+      "productivity"
+    ]
+  },
+  {
+    "id": "vnexpress-5153453",
+    "source": "vnexpress",
+    "title": "Luật Sở hữu trí tuệ sửa đổi góp phần rút ngắn thời gian xử lý hồ sơ",
+    "summary": "Luật Sở hữu trí tuệ sửa đổi, được Quốc hội thông qua ngày 21/11, bãi bỏ 18 thủ tục hành chính và cắt 5 điều kiện kinh doanh, theo Cục Sở hữu trí tuệ. Dịch vụ giám định sở hữu trí tuệ được đưa khỏi danh mục ngành nghề kinh doanh có điều kiện, đơn vị chỉ cần thông báo với cơ quan quản lý. Thủ tục đăng ký hợp đồng chuyển nhượng quyền sở hữu công nghiệp và quyền đối với giống cây trồng bị bỏ, thay bằng sửa đổi văn bằng bảo hộ. Quản lý giống cây trồng chuyển từ Bộ Nông nghiệp và Môi trường sang Bộ Khoa học và Công nghệ. Doanh nghiệp, nhà sáng chế sẽ tốn ít thời gian và chi phí hơn.",
+    "url": "https://vnexpress.net/luat-so-huu-tri-tue-sua-doi-gop-phan-rut-ngan-thoi-gian-xu-ly-ho-so-5153453.html",
+    "published": "2026-12-08T07:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
     "id": "vnexpress-5153488",
     "source": "vnexpress",
     "title": "Chính phủ yêu cầu hoàn thiện chế độ lương, phụ cấp công chức",
@@ -35,6 +82,17 @@
       "android",
       "ai",
       "productivity"
+    ]
+  },
+  {
+    "id": "vnexpress-5153492",
+    "source": "vnexpress",
+    "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
+    "summary": "Sau gần hai tháng giảm lãi suất theo yêu cầu của Ngân hàng Nhà nước, ba ngân hàng tư nhân cỡ vừa và nhỏ đã hạ kế hoạch lợi nhuận năm nay. VietABank giảm từ 1.945 xuống 1.745 tỷ đồng, Vietbank từ 2.100 xuống 1.700 tỷ, còn SeABank cắt hơn 1.000 tỷ, từ 7.068 xuống 6.008 tỷ đồng. Trước đó nhà điều hành yêu cầu giảm ít nhất 0,5 điểm % lãi tiết kiệm từ 6 tháng và 1,5–2 điểm % lãi vay cho sản xuất, kinh doanh. Các ngân hàng gọi đây là chia sẻ với nền kinh tế, đồng thời giúp họ dễ hoàn thành kế hoạch hơn. Người đi vay có lợi, nhưng lãi tiết kiệm có thể tiếp tục giảm.",
+    "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
+    "published": "2026-12-08T05:59:30+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
