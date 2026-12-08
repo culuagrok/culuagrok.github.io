@@ -1,5 +1,18 @@
 [
   {
+    "id": "x-2130113505294516541",
+    "source": "x",
+    "title": "Tắt tự tải ảnh, video WhatsApp để giải phóng bộ nhớ",
+    "summary": "Engadget nhắc rằng tính năng tự động tải media của WhatsApp có thể âm thầm lưu mọi ảnh, video, âm thanh và tài liệu bạn được gửi, nhất là khi dùng Wi-Fi, khiến bộ nhớ điện thoại đầy dần. Cách khắc phục: vào Cài đặt > Bộ nhớ và dữ liệu > Tự động tải xuống phương tiện, rồi bỏ chọn các loại không cần cho Wi-Fi, dữ liệu di động và chuyển vùng. Tin nhắn thoại vẫn luôn được tải tự động. Sau đó dùng mục Quản lý bộ nhớ trong cùng phần cài đặt để xóa ảnh, video cũ dung lượng lớn. Mẹo miễn phí, làm trong một phút, rất hữu ích nếu bạn ở nhiều nhóm chat hay gửi meme.",
+    "url": "https://x.com/engadget/status/2130113505294516541",
+    "published": "2026-12-08T08:33:29+07:00",
+    "tags": [
+      "app",
+      "tips",
+      "android"
+    ]
+  },
+  {
     "id": "x-2130108287718707309",
     "source": "x",
     "title": "CRX Peek: soi mã nguồn tiện ích Chrome trước khi cài",
@@ -12,6 +25,41 @@
     ]
   },
   {
+    "id": "vnexpress-5153516",
+    "source": "vnexpress",
+    "title": "Malaysia nối lại chiến dịch tìm kiếm MH370",
+    "summary": "Bộ Giao thông Malaysia ngày 7/12 xác nhận việc tìm kiếm chuyến bay MH370 đã được nối lại, với giai đoạn ba do công ty Ocean Infinity thực hiện bằng tàu thăm dò biển sâu Armada 8605. Khu vực khảo sát nằm ở phía nam Ấn Độ Dương, nơi được đánh giá có khả năng tìm thấy máy bay cao nhất; chiến dịch kéo dài ngắt quãng tổng cộng 60 ngày. Hai giai đoạn trước, năm 2025 và đầu 2026, đã rà khoảng 7.570 km2 đáy biển nhưng không thấy xác máy bay. Chiếc Boeing 777 chở 239 người mất tích ngày 8/3/2014 trên đường từ Kuala Lumpur đi Bắc Kinh, và các gia đình nạn nhân vẫn chờ câu trả lời sau 12 năm.",
+    "url": "https://vnexpress.net/malaysia-noi-lai-chien-dich-tim-kiem-mh370-5153516.html",
+    "published": "2026-12-08T08:11:00+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "x-2130105182440607800",
+    "source": "x",
+    "title": "Chạy Windows 11 trong Docker trên máy Linux, truy cập qua RDP",
+    "summary": "XDA thử dự án mã nguồn mở dockur/windows, cho phép chạy cả máy Windows 11 trong một container Docker trên máy chủ Linux tại nhà. Thực chất bên trong là máy ảo QEMU tăng tốc KVM, nên cần bật ảo hóa trong BIOS; cài đặt chỉ cần dán file compose.yml từ GitHub và chạy docker compose up -d. Trên máy Ryzen 5 1600, 16GB RAM chạy Debian, quá trình tải và cài mất khoảng 35 phút; mặc định chỉ có 4GB RAM nên chậm, tác giả nâng lên 8GB qua tham số RAM_SIZE thì dùng ổn. Có thể vào qua trình duyệt hoặc Remote Desktop từ bất cứ đâu, tiện để thử phần mềm Windows mà không cần thêm PC.",
+    "url": "https://x.com/xdadevelopers/status/2130105182440607800",
+    "published": "2026-12-08T08:00:25+07:00",
+    "tags": [
+      "opensource",
+      "windows",
+      "selfhosted"
+    ]
+  },
+  {
+    "id": "vnexpress-5153345",
+    "source": "vnexpress",
+    "title": "Nhà khoa học Việt tạo sợi vải thông minh, có khả năng cảm nhận",
+    "summary": "PGS Trương Vĩ Khánh (Đại học Flinders, Australia) và cộng sự đã phát triển sợi vải phủ kim loại lỏng nền gallium, biến quần áo thành cảm biến sức khỏe. Gallium hóa lỏng ở nhiệt độ thấp nhưng không độc như thủy ngân; các hạt nhỏ phủ trên sợi vải tạo lớp dẫn điện liên tục khi chịu lực, nên vẫn hoạt động khi vải bị uốn, kéo giãn. Tại Tuần lễ khoa học VinFuture 2026 ngày 7/12, ông trình diễn thiết bị đeo kết nối app điện thoại để hiển thị nhịp tim và nhận biết chuyển động. Công nghệ hướng tới theo dõi bệnh nhân, phát hiện té ngã, hỗ trợ phụ nữ mang thai, trẻ em và người cao tuổi mà không cần đeo thêm thiết bị riêng.",
+    "url": "https://vnexpress.net/nha-khoa-hoc-viet-tao-soi-vai-thong-minh-co-kha-nang-cam-nhan-5153345.html",
+    "published": "2026-12-08T08:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
     "id": "x-2130099791543828571",
     "source": "x",
     "title": "Grisaille: app Android miễn phí giúp vẽ theo ảnh mẫu",
@@ -21,6 +69,18 @@
     "tags": [
       "app",
       "android"
+    ]
+  },
+  {
+    "id": "x-2130096036907471280",
+    "source": "x",
+    "title": "Windows 11 sẽ chỉ ra app đang giữ thư mục không xóa được",
+    "summary": "Microsoft đang cải thiện File Explorer trên Windows 11 để xử lý lỗi quen thuộc: không xóa hay di chuyển được thư mục vì \"đang được chương trình khác sử dụng\". Từ bản Experimental build 26340, hộp thoại sẽ cố gắng nêu tên ứng dụng đang giữ thư mục, giống cách Windows vốn đã làm với từng tệp. Tính năng đang triển khai dần nên chưa phải máy nào cũng có, và khi gặp tiến trình lạ bạn vẫn phải mở Task Manager để tắt. Trong lúc chờ, công cụ miễn phí File Locksmith trong PowerToys cho phép liệt kê và kết thúc ngay các tiến trình đang khóa tệp hoặc thư mục, đáng cài nếu bạn hay gặp lỗi này.",
+    "url": "https://x.com/NeowinFeed/status/2130096036907471280",
+    "published": "2026-12-08T07:24:05+07:00",
+    "tags": [
+      "windows",
+      "tips"
     ]
   },
   {
