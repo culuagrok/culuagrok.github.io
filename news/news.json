@@ -1,5 +1,58 @@
 [
   {
+    "id": "x-2130441291368436127",
+    "source": "x",
+    "title": "Nano Banana 3 ra toàn cầu: lưu phong cách, tách lớp ảnh",
+    "summary": "Google bắt đầu phát hành toàn cầu Nano Banana 3, mô hình tạo và sửa ảnh mới nhất, có trong app Gemini, Google Search, Gemini Notebook và Flow. Tính năng Custom Styles cho bạn lưu một phong cách riêng từ ảnh mẫu, màu sắc và phông chữ, rồi gọi lại bằng @tên-phong-cách thay vì phải mô tả lại mỗi lần. Mô hình còn tách một ảnh phẳng thành các lớp nền, vật thể và chữ để chỉnh từng lớp, hỗ trợ nền trong suốt và giữ nhân vật nhất quán qua nhiều lần sửa. Đây là cách dễ thử nhất để chỉnh ảnh kiểu Photoshop bằng lời nói ngay trong app Gemini trên điện thoại hay máy tính.",
+    "url": "https://x.com/androidcentral/status/2130441291368436127",
+    "published": "2026-12-09T06:16:00+07:00",
+    "tags": [
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZCUcM6WwAAggri?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130438980445307146",
+    "source": "x",
+    "title": "Ai có tài khoản YouTube cũng dùng được công cụ phát hiện deepfake",
+    "summary": "YouTube mở tính năng phát hiện giả mạo khuôn mặt (likeness detection) cho mọi người có tài khoản, kể cả khi không có kênh, thay vì chỉ dành cho nhà sáng tạo như trước. Giờ bạn có thể đăng ký ngay trong app YouTube trên iPhone và Android, không cần vào YouTube Studio trên máy tính. Khi tham gia, bạn xác minh bằng giấy tờ tùy thân và một đoạn video ngắn quay mặt; sau đó YouTube sẽ báo khi có video dùng AI tạo hoặc chỉnh sửa khuôn mặt bạn và cho gửi yêu cầu gỡ bỏ. Tính năng miễn phí, hữu ích để tự bảo vệ hình ảnh của mình trước nạn deepfake.",
+    "url": "https://x.com/engadget/status/2130438980445307146",
+    "published": "2026-12-09T06:06:49+07:00",
+    "tags": [
+      "privacy",
+      "app",
+      "ai"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDW8r5XwAAqqYM?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130437292305080485",
+    "source": "x",
+    "title": "Khôi phục ROM gốc Pixel ngay trên trình duyệt",
+    "summary": "Một cây bút Android Police kể việc đưa chiếc Pixel 8 Pro từ LineageOS về Android gốc chỉ bằng Android Flash Tool chạy trên trình duyệt của Google, không phải gõ lệnh ADB hay Fastboot. Công cụ tự nhận diện điện thoại, tự tải đúng bản firmware gốc và cài luôn, nên không cần giải nén file hay mở Terminal. Người dùng chỉ phải bật gỡ lỗi USB, xác nhận yêu cầu cấp quyền trên máy và bấm nút nguồn khi máy vào Fastboot; khoảng 10 phút là xong. Công cụ miễn phí, rất tiện khi máy Pixel bị lỗi phần mềm, nhưng nhớ sao lưu dữ liệu trước vì quá trình này xóa máy.",
+    "url": "https://x.com/AndroidPolice/status/2130437292305080485",
+    "published": "2026-12-09T06:00:06+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDVbXHXcAA8nkv?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153944",
+    "source": "vnexpress",
+    "title": "Mỹ cáo buộc nhóm doanh nhân liên quan đến Megaspeed tuồn chip AI sang Trung Quốc",
+    "summary": "Bộ Tư pháp Mỹ ngày 8/12 công bố cáo trạng cáo buộc Shuwei Shao, CEO một công ty điện tử Trung Quốc, phối hợp với hãng Megaspeed (trụ sở Singapore) để mua máy chủ chứa chip AI Nvidia rồi chuyển sang Trung Quốc. Vụ việc liên quan lô hàng trị giá 2,5 tỷ USD; hai người khác bị truy tố là Yih-Shyan Liaw và Ruei-Tsang Chang, đều có liên hệ với hãng máy chủ Super Micro. Chang đã bỏ trốn, Liaw tuyên bố vô tội, còn một nhà môi giới đã nhận tội hồi tháng 10. Vụ án cho thấy Mỹ đang siết chặt thực thi lệnh kiểm soát xuất khẩu chip AI áp dụng với Trung Quốc từ năm 2022.",
+    "url": "https://vnexpress.net/my-cao-buoc-nhom-doanh-nhan-lien-quan-den-megaspeed-tuon-chip-ai-sang-trung-quoc-5153944.html",
+    "published": "2026-12-09T05:54:17+07:00",
+    "tags": [
+      "the-gioi",
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/55631871781372696189a-17967600-7874-7456-1796760382.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=z72jgzNBQGxd0iyI3CPYIA"
+  },
+  {
     "id": "x-2130425970020511909",
     "source": "x",
     "title": "ChatGPT Dots có địa chỉ email Dotmail riêng",
@@ -50,6 +103,18 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZCZOhIb0AAamdl?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153856",
+    "source": "vnexpress",
+    "title": "Lý do sẽ không thể có Warren Buffett thứ hai",
+    "summary": "Warren Buffett qua đời ngày 1/12 ở tuổi 96 và được an táng tại Omaha ngày 3/12, để lại tài sản khoảng 158 tỷ USD theo Forbes. Hơn 60 năm, Berkshire Hathaway đạt lợi suất bình quân trên 19% mỗi năm, gần gấp đôi mức 10,5% của S&P 500. Bài phân tích cho rằng khó có người thứ hai như ông vì bối cảnh đã đổi: Buffett gặp đúng thời, học trực tiếp từ Benjamin Graham và săn cổ phiếu giá hời trước khi các quỹ chỉ số và nhà đầu tư tổ chức khổng lồ tràn vào thị trường. Ngày nay, AI còn đang làm mờ những lợi thế phân tích từng giúp ông vượt trội.",
+    "url": "https://vnexpress.net/ly-do-se-khong-the-co-warren-buffett-thu-hai-5153856.html",
+    "published": "2026-12-09T05:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/buffett-jpeg-1796727983-2501-1796728872.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=u-ACQ46T6hicuYpBvNI6fA"
   },
   {
     "id": "x-2130418595771388399",
@@ -5997,61 +6062,6 @@
     "published": "2026-12-02T22:32:00+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151641",
-    "source": "vnexpress",
-    "title": "Ông Phạm Nhật Vượng đã rót 1,9 tỷ USD vào VinFast sau hai năm",
-    "summary": "Báo cáo tài chính quý III của VinFast cho biết từ tháng 11/2024 đến 30/9 năm nay, ông Phạm Nhật Vượng đã rót khoảng 47.500 tỷ đồng, tương đương 1,9 tỷ USD theo tỷ giá 2024, vào hãng xe điện, hoàn thành 95% gói cam kết 50.000 tỷ đồng. Ông còn góp thêm 11.000 tỷ đồng vào VinFast Việt Nam để củng cố vốn cho chiến lược mới. Đến 30/9, thanh khoản khả dụng của công ty đạt 17.403 tỷ đồng, gồm hơn 3.900 tỷ tiền mặt và tương đương cùng 13.500 tỷ từ khoản tài trợ của ông Vượng. Quý III, doanh thu hơn 32.100 tỷ đồng, tăng 80% so với cùng kỳ, với 82.580 ôtô điện bàn giao, gấp hơn hai lần, và hơn 284.800 xe máy điện; thị trường quốc tế chiếm 25% lượng ôtô. Dù vậy hãng vẫn lỗ ròng hơn 27.300 tỷ đồng trong quý, cao hơn cùng kỳ, và lỗ lũy kế còn trên 134.400 tỷ đồng.",
-    "url": "https://vnexpress.net/ong-pham-nhat-vuong-da-rot-1-9-ty-usd-vao-vinfast-sau-hai-nam-5151641.html",
-    "published": "2026-12-02T21:52:47+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151637",
-    "source": "vnexpress",
-    "title": "Bổ sung gần 50.000 tỷ đồng hỗ trợ thanh khoản ngân hàng cuối năm",
-    "summary": "Tại họp báo Chính phủ ngày 2/12, Phó thống đốc Phạm Thanh Hà cho biết Ngân hàng Nhà nước sẽ hoán đổi thêm 2 tỷ USD kỳ hạn 6 tháng, tương ứng bơm gần 50.000 tỷ đồng để hỗ trợ thanh khoản các tổ chức tín dụng trong tháng 12 và đầu năm 2027, khi nhu cầu thanh toán, chi trả và nộp thuế thường tăng. Ông nói thanh khoản hệ thống hiện được bảo đảm, và nhà điều hành sẽ phối hợp thêm các công cụ thị trường mở với kỳ hạn phù hợp. Về tỷ giá, ông cho biết mức gần đây dù tăng so với đáy trong năm vẫn thấp hơn 1% so với cuối 2025, và nguồn cung tháng 12 thường cũng tích cực. Thứ trưởng Tài chính Nguyễn Đức Chi ước CPI tháng 11 giảm 1–1,5% so với tháng trước, tăng 3,1–3,6% so với cùng kỳ, và đánh giá lạm phát cả năm có thể kiểm soát theo mục tiêu 4,5% Quốc hội giao.",
-    "url": "https://vnexpress.net/bo-sung-gan-50-000-ty-dong-ho-tro-thanh-khoan-ngan-hang-cuoi-nam-5151637.html",
-    "published": "2026-12-02T21:28:48+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151620",
-    "source": "vnexpress",
-    "title": "Nhà khoa học bàn giải pháp thu hồi nguyên liệu nhựa đã sử dụng",
-    "summary": "Tại hội nghị Polymer châu Á lần thứ 38 khai mạc 2/12 ở Hà Nội, các nhà khoa học bàn cách tái chế nhựa theo hướng kinh tế tuần hoàn, trong đó có thu hồi lại thành phần hóa học gốc để làm nhựa mới. PGS Lê Anh Sơn (Đại học Phenikaa) nói thách thức không chỉ là tạo vật liệu tốt hơn mà còn phải sản xuất, dùng và tái chế bền vững, việc không một trường hay quốc gia nào tự giải được. TS Đỗ Duy Phi, Chủ tịch Hội Hóa học Việt Nam, chỉ ra nút thắt nằm ở cách chế tạo: nhiều bao bì thực phẩm gồm nhiều lớp polymer khó tách, nếu nấu chảy chung thì vật liệu kém bền. OECD ước năm 2019 thế giới phát sinh 353 triệu tấn rác nhựa mà chỉ 9% được tái chế. Hai nhà nghiên cứu Nhật Bản còn nêu bài toán linh kiện ôtô nhựa-kim loại: mối ghép phải chắc khi dùng, nhưng càng chắc càng khó tháo khi thải.",
-    "url": "https://vnexpress.net/nha-khoa-hoc-ban-giai-phap-thu-hoi-nguyen-lieu-nhua-da-su-dung-5151620.html",
-    "published": "2026-12-02T20:04:19+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5151626",
-    "source": "vnexpress",
-    "title": "Sĩ quan Malaysia dùng máy bay quân sự vận chuyển ma túy",
-    "summary": "Giới chức Malaysia ngày 2/12 mở điều tra sau khi bắt hơn 20 nghi phạm, trong đó có 9 sĩ quan không quân, bị cáo buộc tiếp tay đường dây buôn ma túy đá. Đường dây bị phát hiện 17/11 khi đang chuyển hàng lên máy bay của Không quân Hoàng gia tại căn cứ Subang, ngoại ô Kuala Lumpur. Bộ trưởng Nội vụ nói hoạt động từ tháng 8/2024, lợi dụng cơ sở không quân ở Sabah và Labuan để tuồn khoảng 3 tấn ma túy đá từ Tây Malaysia sang Đông Malaysia rồi phân phối sang Philippines và Indonesia. Thủ tướng Anwar Ibrahim cho biết trong số bị bắt có đại úy, trung úy, một cán bộ trại giam và một người nước ngoài, ước giá trị khoảng 37,5 triệu USD, và khẳng định không có vùng cấm. Buôn khối lượng lớn ma túy đá tại Malaysia có thể đối mặt tù chung thân, phạt roi, thậm chí tử hình.",
-    "url": "https://vnexpress.net/si-quan-malaysia-dung-may-bay-quan-su-van-chuyen-ma-tuy-5151626.html",
-    "published": "2026-12-02T19:58:56+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151590",
-    "source": "vnexpress",
-    "title": "Đề xuất 9 thành phố lớn 'phấn đấu chuyển 100% xe ôm công nghệ sang điện'",
-    "summary": "Bộ Xây dựng đang lấy ý kiến dự thảo chương trình chuyển đổi năng lượng xanh trong giao thông, thay Quyết định 876 năm 2022, và đã nới cách diễn đạt từ “bắt buộc” sang “phấn đấu”. Đến 2030, 9 thành phố trực thuộc trung ương gồm Hà Nội, TP HCM, Hải Phòng, Đà Nẵng, Cần Thơ, Huế, Đồng Nai, Quảng Ninh và Bắc Ninh hướng tới chuyển 100% xe máy công nghệ và taxi sang điện. Hà Nội và TP HCM còn được đề xuất từ 2028 xe tải nhỏ, xe rác đầu tư mới phải là hybrid hoặc xe điện phạm vi mở rộng từ 250 km, còn xe buýt và taxi phấn đấu điện hóa hết vào 2030. Từ 2040 từng bước hạn chế sản xuất, nhập khẩu xe dùng nhiên liệu hóa thạch, đến 2050 phấn đấu 100% ôtô, xe máy dùng điện. Tháng trước, Phó thủ tướng Phạm Gia Túc đã yêu cầu không áp đặt lộ trình bắt buộc lên người dân và doanh nghiệp.",
-    "url": "https://vnexpress.net/de-xuat-9-thanh-pho-lon-phan-dau-chuyen-100-xe-om-cong-nghe-sang-dien-5151590.html",
-    "published": "2026-12-02T19:29:22+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
