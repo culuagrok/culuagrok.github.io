@@ -1,5 +1,57 @@
 [
   {
+    "id": "x-2130425970020511909",
+    "source": "x",
+    "title": "ChatGPT Dots có địa chỉ email Dotmail riêng",
+    "summary": "OpenAI ra mắt Dotmail, cho mỗi trợ lý ChatGPT Dot một địa chỉ email riêng đuôi dotmail.com. Bạn có thể gửi việc cho Dot qua email, chuyển tiếp một thư hay tệp đính kèm, hoặc CC nó vào cuộc trao đổi mà không cần kết nối cả hộp thư với ChatGPT. Để bật, hãy nhờ Dot tạo địa chỉ hoặc vào hồ sơ của nó chọn Customize → Contact info → Email; mỗi Dot chỉ có một địa chỉ và không đổi được. Chỉ thư gửi từ email của tài khoản ChatGPT mới ra lệnh được cho Dot. Tính năng đang mở dần cho gói trả phí Pro và Business, gói Plus sẽ có sau.",
+    "url": "https://x.com/9to5mac/status/2130425970020511909",
+    "published": "2026-12-09T05:15:07+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ]
+  },
+  {
+    "id": "vnexpress-5153430",
+    "source": "vnexpress",
+    "title": "Chip Nvidia góp mặt trong những sản phẩm nào?",
+    "summary": "Bài viết điểm lại những nơi có mặt chip Nvidia, công ty do Jensen Huang, Chris Malachowsky và Curtis Priem lập năm 1993 để làm đồ họa 3D cho game. Năm 1999, Nvidia ra GeForce 256, được xem là GPU đầu tiên, và từ đó GPU trở thành trung tâm của cơn sốt AI nhờ khả năng tính hàng nghìn phép toán cùng lúc. Chip của hãng nằm trong máy Nintendo Switch đời đầu và Switch 2 (có lõi RT và Tensor), hộp Shield TV dùng Tegra X1+, cùng laptop, PC của Dell, HP, Asus, Lenovo. Bài giúp người đọc hiểu vì sao một hãng làm card đồ họa lại có mặt ở gần như mọi đám mây và thiết bị.",
+    "url": "https://vnexpress.net/chip-nvidia-gop-mat-trong-nhung-san-pham-nao-5153430.html",
+    "published": "2026-12-09T05:00:25+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/20260624t002647z233179107rc2ke-9551-4275-1796644849.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aP9Kk-QY9RPdC03MzS5aSw"
+  },
+  {
+    "id": "x-2130422259697193031",
+    "source": "x",
+    "title": "Android cho tự tạo widget bằng AI với Create My Widget",
+    "summary": "Tính năng Create My Widget, được Google giới thiệu ở I/O hồi tháng 5, đang đến một số điện thoại Pixel qua bản Pixel Drop tháng 11. Bạn chỉ cần mô tả bằng lời widget mình muốn, Gemini sẽ tự viết và tạo widget đó cho màn hình chính, không cần biết lập trình. Có sẵn một số mẫu gợi ý để bắt đầu với các loại widget phổ biến. Hiện tính năng dành cho Pixel 10 và Pixel 11 tại một số nước như Mỹ, Anh, Canada, Úc, Ấn Độ và mở dần theo đợt. Người dùng thử nhận xét nó tạo được widget riêng khá hay, nhưng vẫn còn hạn chế và chưa phải lúc nào cũng thành công.",
+    "url": "https://x.com/lifehacker/status/2130422259697193031",
+    "published": "2026-12-09T05:00:22+07:00",
+    "tags": [
+      "android",
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDHwW-WkAAcJO3?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130422170920919351",
+    "source": "x",
+    "title": "Mẹo Android: tắt từng loại thông báo của một app",
+    "summary": "Android Authority nhắc một mẹo đơn giản: không cần bật im lặng cả điện thoại chỉ vì một app gửi thông báo quá nhiều. Với các app hỗ trợ, bạn nhấn giữ vào thông báo đó để mở phần cài đặt, rồi tắt riêng từng loại thông báo. Ví dụ giữ lại tin cập nhật giao hàng nhưng tắt lời nhắc mua sắm cứ vài giờ lại hiện. Mẹo này có sẵn trên Android, miễn phí, không cần cài thêm gì và giúp màn hình khóa bớt rối mà vẫn không lỡ thông báo quan trọng.",
+    "url": "https://x.com/AndroidAuth/status/2130422170920919351",
+    "published": "2026-12-09T05:00:01+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZCZOhIb0AAamdl?format=jpg&name=small"
+  },
+  {
     "id": "x-2130418595771388399",
     "source": "x",
     "title": "Firefox trên iPhone có VPN miễn phí 5GB, không cần tài khoản",
@@ -62,6 +114,18 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/sau-rieng-1796720077-2193-1796720225.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=IGfPEqgZbuMPIkevH9lgaw"
+  },
+  {
+    "id": "vnexpress-5153912",
+    "source": "vnexpress",
+    "title": "Đức có thủ hiến cực hữu đầu tiên sau Thế chiến II",
+    "summary": "Ngày 8/12, ông Ulrich Siegmund, 36 tuổi, thuộc đảng cực hữu AfD được bầu làm thủ hiến bang Saxony-Anhalt với 44/83 phiếu trong cuộc bỏ phiếu kín. Kết quả cho thấy 5 nghị sĩ đảng khác đã bỏ phiếu cho AfD, phá vỡ nguyên tắc không hợp tác với đảng này. Đây là lần đầu tiên kể từ Thế chiến II phe cực hữu nắm quyền lãnh đạo một bang ở Đức. Sự kiện được coi là đòn mạnh vào Thủ tướng Friedrich Merz, người từng đặt mục tiêu chặn đà trỗi dậy của AfD. Ông Siegmund cam kết trục xuất người bị từ chối tị nạn và sửa sách giáo khoa lịch sử.",
+    "url": "https://vnexpress.net/duc-co-thu-hien-cuc-huu-dau-tien-sau-the-chien-ii-5153912.html",
+    "published": "2026-12-08T21:48:41+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/5563187178137269617a-179673702-7155-3539-1796737395.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=p0pDdewKOD4NklIs5yqQ2w"
   },
   {
     "id": "x-2130296856286478410",
@@ -5988,61 +6052,6 @@
     "published": "2026-12-02T19:29:22+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151598",
-    "source": "vnexpress",
-    "title": "Mỹ cảnh báo nguy cơ chiến sự Ukraine 'di căn' sang châu Âu",
-    "summary": "Ngoại trưởng Mỹ Marco Rubio ngày 2/12, khi mở cuộc họp với các đồng cấp NATO tại Brussels, cảnh báo chiến sự Ukraine có nguy cơ “di căn” khi ngày càng nhiều tên lửa và UAV bay vào lãnh thổ nước khác, gồm cả thành viên NATO. Ông nói điều tồi tệ hơn một cuộc chiến là việc nó lan sang nước khác, và các dấu hiệu vài tuần, vài tháng qua rất đáng báo động. Nỗi lo tăng sau vụ tên lửa Nga rơi xuống Ba Lan tháng trước, và sau khi Ukraine đánh chìm một tàu chiến Nga ở quân cảng Libya. Estonia từ 1/12 đóng toàn bộ 5 cửa khẩu đường bộ với Nga ít nhất 6 tháng, sau khi cáo buộc tình báo Nga đứng sau vụ phóng hỏa nhằm vào công ty quốc phòng ở Tallinn và một vụ tấn công bất thành khác; Điện Kremlin bác bỏ. Một số thành viên NATO muốn phản ứng cứng hơn, số khác vẫn thận trọng để tránh leo thang.",
-    "url": "https://vnexpress.net/my-canh-bao-nguy-co-chien-su-ukraine-di-can-sang-chau-au-5151598.html",
-    "published": "2026-12-02T19:05:28+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151498",
-    "source": "vnexpress",
-    "title": "Rosatom sẽ hỗ trợ Việt Nam phát triển công nghệ lượng tử",
-    "summary": "Sáng 2/12 tại Saint Petersburg, Thứ trưởng Khoa học và Công nghệ Lê Xuân Định làm việc với bà Ekaterina Solntseva, Giám đốc công nghệ lượng tử của tập đoàn hạt nhân Rosatom, về việc hợp tác nghiên cứu và phát triển công nghệ lượng tử tại Việt Nam. Ông nói lĩnh vực này luôn thuộc nhóm ưu tiên cao nhất, nhưng Việt Nam mới bắt đầu, nên đề nghị phía Nga hỗ trợ xác định nhu cầu nhân lực, quy mô đội ngũ và tiêu chuẩn chuyên môn, đồng thời muốn chuyển trao đổi thành chương trình cụ thể, có nhóm công tác và lộ trình, kèm hội thảo tại Hà Nội cùng Viện Hàn lâm KHCNVN. Bà Solntseva cho biết Rosatom sẵn sàng chia sẻ kinh nghiệm tổ chức nghiên cứu, đào tạo nhân lực và xây hệ sinh thái. Bà nêu Nga cùng Mỹ và Trung Quốc đang phát triển máy tính lượng tử trên cả bốn nền tảng công nghệ chủ đạo, nhờ nền tảng khoa học từ thời Liên Xô và cách tổ chức nghiên cứu tập trung.",
-    "url": "https://vnexpress.net/rosatom-se-ho-tro-viet-nam-phat-trien-cong-nghe-luong-tu-5151498.html",
-    "published": "2026-12-02T18:00:05+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5151505",
-    "source": "vnexpress",
-    "title": "Bốn tháng liên tiếp rau quả xuất khẩu thu tỷ USD",
-    "summary": "Xuất khẩu rau quả tháng 10 đạt hơn 1 tỷ USD, tháng thứ tư liên tiếp vượt mốc này, đưa kim ngạch 10 tháng lên 8,3 tỷ USD, tăng 17,3% so với cùng kỳ, theo Cục Xuất nhập khẩu. Sầu riêng vẫn chủ lực: tháng 10 mang về 533 triệu USD, lũy kế 10 tháng gần 4 tỷ USD, tăng 19,6% và chiếm 48,1% tổng ngành, nhờ Tây Nguyên cuối vụ nối với sầu riêng trái vụ ở Đồng bằng sông Cửu Long. Nhóm chế biến đạt 2,03 tỷ USD, tăng 34,4%, gần gấp đôi tốc độ chung, chủ yếu từ dừa, chanh leo và xoài chế biến. Trung Quốc vẫn thị trường lớn nhất với 5,42 tỷ USD, chiếm 65,4%; Mỹ thứ hai với 556,5 triệu USD. Hiệp hội Rau quả Việt Nam dự báo cả năm đạt 9,5–10 tỷ USD, tăng khoảng 20%, nếu nhu cầu lễ Tết và nguồn hàng chủ lực được duy trì.",
-    "url": "https://vnexpress.net/bon-thang-lien-tiep-rau-qua-xuat-khau-thu-ty-usd-5151505.html",
-    "published": "2026-12-02T17:17:09+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151451",
-    "source": "vnexpress",
-    "title": "Việt Nam nằm trong nhóm quốc gia có chất lượng phát triển con người cao",
-    "summary": "UNDP ngày 2/12 công bố chỉ số phát triển con người (HDI) của Việt Nam năm 2025 đạt 0,769, xếp thứ 96/193 quốc gia và vùng lãnh thổ, tăng 55% so với 0,496 điểm năm 1990, chính thức vào nhóm phát triển con người cao. HDI gồm tuổi thọ, số năm đi học và thu nhập bình quân đầu người; trong 35 năm, tuổi thọ trung bình tăng 5,9 năm, số năm đi học kỳ vọng tăng 6,9 năm, số năm đi học bình quân tăng 5 năm, còn tổng thu nhập quốc dân bình quân đầu người tăng khoảng 617,3%. UNDP đánh giá Việt Nam còn tiến bộ về bình đẳng giới và giảm nghèo đa chiều; HDI cao hơn Philippines và Indonesia nhưng thấp hơn Thái Lan và Malaysia. Báo cáo cũng cảnh báo mô hình tăng trưởng vẫn phụ thuộc nhiều vào tài nguyên, tiêu hao năng lượng, và rủi ro khí hậu như nắng nóng cực đoan, hạn, lũ, bão.",
-    "url": "https://vnexpress.net/viet-nam-nam-trong-nhom-quoc-gia-co-chat-luong-phat-trien-con-nguoi-cao-5151451.html",
-    "published": "2026-12-02T16:46:09+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151544",
-    "source": "vnexpress",
-    "title": "Oxford chọn 'slopaganda' là Từ của năm 2026",
-    "summary": "Nhà xuất bản Đại học Oxford chọn “slopaganda” làm Từ của năm 2026, ghép từ slop (nội dung rác) và propaganda (tuyên truyền). Từ này được định nghĩa là tuyên truyền chất lượng thấp do AI tạo sinh, phổ biến trên mạng, nhất là mạng xã hội, phản ánh lo ngại về nội dung thuyết phục cảm xúc được tạo ở tốc độ và quy mô chưa từng có, khi ranh giới giữa việc do người và do máy ngày càng mờ. Casper Grathwohl, Chủ tịch Oxford Languages, nói slopaganda nối tiếp “rage bait” (2025) và “brain rot” (2024) thành một câu chuyện về đời sống số, khi người dùng phải liên tục phân biệt điều mình tin với điều bị nhồi nhét. Từ vốn xuất hiện từ những năm 1920 với nghĩa đồ làm ẩu, được giới nghiên cứu dùng lại cho nội dung AI; mức dùng năm nay tăng 1.300% so với 2025, khoảng 1,8 lần trên 10 triệu từ.",
-    "url": "https://vnexpress.net/oxford-chon-slopaganda-la-tu-cua-nam-2026-5151544.html",
-    "published": "2026-12-02T16:15:36+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
