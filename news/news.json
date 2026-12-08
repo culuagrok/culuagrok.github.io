@@ -1,5 +1,69 @@
 [
   {
+    "id": "x-2130418595771388399",
+    "source": "x",
+    "title": "Firefox trên iPhone có VPN miễn phí 5GB, không cần tài khoản",
+    "summary": "Mozilla bắt đầu đưa VPN tích hợp miễn phí vào Firefox cho iPhone, cho dùng 5GB dữ liệu mỗi tháng khi lướt web trong trình duyệt mà không phải tạo hay đăng nhập tài khoản Mozilla. Chỉ cần bật bằng một chạm là địa chỉ IP thật được che khi duyệt web, hữu ích khi dùng Wi‑Fi công cộng. Tính năng được mở dần tại các nước được hỗ trợ; trên máy tính và Android, VPN này cho 50GB/tháng nhưng bắt buộc đăng nhập. Lưu ý là khi VPN bật, Firefox trên iOS chặn WebRTC (gọi video, chia sẻ màn hình), WebTransport và một số kiểu đăng nhập passkey chéo trang, nên vài trang có thể hoạt động hạn chế.",
+    "url": "https://x.com/9to5mac/status/2130418595771388399",
+    "published": "2026-12-09T04:45:49+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "ios"
+    ]
+  },
+  {
+    "id": "x-2130407170000769404",
+    "source": "x",
+    "title": "Safari trên iOS 27.3 tự chuyển web sang nền tối",
+    "summary": "Với iOS 27.3, Safari lần đầu có Adaptive Dark Mode: trang web nào không có giao diện tối sẽ được trình duyệt tự đổi nền sáng thành tối, chỉnh màu chữ cho dễ đọc nhưng vẫn giữ nguyên màu ảnh. Đây là cách giải quyết cảnh đang để iPhone chế độ tối thì bị một trang trắng chói làm lóa mắt, vốn trước đây phải cài tiện ích riêng. Hiện tính năng có trong bản beta iOS 27.3; bản chính thức dự kiến ra trong vài tuần, miễn phí. Cách dùng: vào Cài đặt > Giao diện chọn Tối, mở một trang không có chế độ tối như BBC News, Safari sẽ gợi ý xem trước và bấm Thử để giữ lại.",
+    "url": "https://x.com/ZDNET/status/2130407170000769404",
+    "published": "2026-12-09T04:00:25+07:00",
+    "tags": [
+      "app",
+      "ios",
+      "tips"
+    ]
+  },
+  {
+    "id": "x-2130407135313834073",
+    "source": "x",
+    "title": "Windows 11 cho đổi chức năng phím Copilot",
+    "summary": "Bản cập nhật Patch Tuesday tháng 12 của Windows 11 (KB5135566) cuối cùng cho phép gán lại phím Copilot trên bàn phím thành phím Ctrl phải hoặc phím Menu ngữ cảnh, tiện cho ai ít dùng Copilot. Bản cập nhật còn mang tới giao diện Tìm kiếm mới dạng danh sách, có nút nhanh bật chế độ tối, Bluetooth và độ sáng, chạy nhẹ hơn; hiện mới hỗ trợ tiếng Anh. Hộp thoại Run mới (bật trong Settings > System > Advanced) mở nhanh hơn, tìm kiếm trong This PC dùng chỉ mục nên ra kết quả nhanh hơn. Cập nhật miễn phí qua Windows Update nhưng tính năng có thể đến dần theo đợt; bản vá này cũng sửa nhiều lỗ hổng bảo mật nên nên cài sớm.",
+    "url": "https://x.com/MUO_official/status/2130407135313834073",
+    "published": "2026-12-09T04:00:16+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZC5_-KXQAA6HGb?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153566",
+    "source": "vnexpress",
+    "title": "Thách thức nếu Hà Nội miễn phí xe buýt toàn thành phố",
+    "summary": "Tại phiên thảo luận HĐND TP Hà Nội ngày 7/12, ông Đàm Văn Huân, Bí thư xã Ứng Hòa, đề xuất thành phố nghiên cứu cho đi xe buýt miễn phí trong 3-5 năm rồi đánh giá lại hiệu quả. Nhiều chuyên gia ủng hộ vì chính sách có thể kéo người dân bỏ xe máy, giảm ùn tắc và ô nhiễm không khí. Tuy vậy, Hà Nội đang có 154 tuyến buýt và mỗi năm đã chi khoảng 2.000-3.000 tỷ đồng trợ giá; nếu bỏ tiền vé, ngân sách phải gánh toàn bộ chi phí. Các hiệp hội vận tải lưu ý thành phố còn phải tính tiền tăng xe, tăng tần suất và nâng chất lượng dịch vụ, nếu không lượng khách tăng sẽ khiến hệ thống quá tải.",
+    "url": "https://vnexpress.net/thach-thuc-neu-ha-noi-mien-phi-xe-buyt-toan-thanh-pho-5153566.html",
+    "published": "2026-12-09T04:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/xe-cha-y-xa-ng-die-n-o-phu-o-n-4927-6667-1796737423.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-krGLBP2nZIMroIAoOZuKA"
+  },
+  {
+    "id": "vnexpress-5153815",
+    "source": "vnexpress",
+    "title": "Giá sầu riêng lên 150.000 đồng một kg",
+    "summary": "Giá sầu riêng nghịch vụ ở miền Tây đang cao hơn 30-55% so với chính vụ tháng 9 và tăng khoảng 15% so với cùng kỳ năm ngoái. Tại kho, sầu riêng Thái (Monthong) loại A được mua 130.000-155.000 đồng một kg, còn Ri6 loại A khoảng 77.000-81.000 đồng. Một nhà vườn ở Đồng Tháp bán 4 tấn với giá 115.000 đồng/kg tại vườn, lãi gần 250 triệu đồng. Nguyên nhân là Đông Nam Bộ và Tây Nguyên đã hết mùa trong khi nhu cầu xuất khẩu cuối năm tăng, cộng với chất lượng trái tốt hơn nhờ quản lý mã số vùng trồng. Sản lượng nghịch vụ ở miền Tây năm nay ước tăng ít nhất 30%.",
+    "url": "https://vnexpress.net/gia-sau-rieng-len-150-000-dong-mot-kg-5153815.html",
+    "published": "2026-12-09T00:03:37+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/sau-rieng-1796720077-2193-1796720225.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=IGfPEqgZbuMPIkevH9lgaw"
+  },
+  {
     "id": "x-2130296856286478410",
     "source": "x",
     "title": "Intel tung driver Wi‑Fi, Bluetooth hỗ trợ Windows 11 26H2",
@@ -5979,61 +6043,6 @@
     "published": "2026-12-02T16:15:36+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151448",
-    "source": "vnexpress",
-    "title": "Giá USD tăng nhanh, lên cao nhất 3 tháng",
-    "summary": "Ngày 2/12, giá USD tại ngân hàng tăng nhanh lên mức cao nhất trong khoảng ba tháng: mỗi USD tăng gần 290–300 đồng trong hai ngày, hơn 1%. Ngân hàng Nhà nước công bố tỷ giá trung tâm kỷ lục 25.700 đồng; với biên độ ±5%, các nhà băng được giao dịch trong vùng 24.415–26.985 đồng. Vietcombank niêm yết khoảng 26.320 đồng, vẫn thấp hơn khoảng 200 đồng so với đỉnh hơn 26.500 đồng cuối tháng 7. Trên thị trường quốc tế, USD Index sát 105 điểm, cao nhất từ tháng 3/2025, trong bối cảnh số liệu kinh tế Mỹ khả quan hơn dự báo và một số quan chức Fed phát tín hiệu tiếp tục thắt chặt. Từ 11/11, Ngân hàng Nhà nước thông báo mua lại USD giao ngay hai lần mỗi tuần với giá 25.500 đồng, nhằm bổ sung dự trữ và cung ứng thanh khoản tiền đồng nếu mua được.",
-    "url": "https://vnexpress.net/gia-usd-tang-nhanh-len-cao-nhat-3-thang-5151448.html",
-    "published": "2026-12-02T15:34:46+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151493",
-    "source": "vnexpress",
-    "title": "PNJ còn 8.300 tỷ đồng hàng tồn kho để xử lý thu đổi",
-    "summary": "CEO PNJ Phan Quốc Công cho biết công ty đang ưu tiên đổi sản phẩm hiện có để xử lý quyền lợi khách hàng, thay vì trả tiền mặt như giai đoạn đầu sau sự cố kim cương tháng 7. Hàng tồn kho thuần khoảng 14.300 tỷ đồng tại 30/10, nhưng hơn 6.000 tỷ đồng vàng và trang sức vàng đã được dùng bảo đảm cho 3.700 tỷ vay ngắn hạn và gần 2.000 tỷ phải trả khác, nên chỉ còn khoảng 8.300 tỷ có thể dành cho chương trình thu đổi. Trong khi đó, đến 30/11, giá trị sản phẩm thuộc phạm vi thu đổi đã tăng lên gần 26.000 tỷ đồng, cao hơn khoảng 24% so với 21.000 tỷ trong báo cáo quý III, vì rà soát mở rộng sang một số dòng trang sức vàng có cam kết mua lại theo hóa đơn. Từ 3/7 đến 21/7, PNJ đã dùng gần hết khoảng 4.000 tỷ tiền mặt ưu tiên thanh toán, trong khi nhu cầu bán lại không giảm như dự tính.",
-    "url": "https://vnexpress.net/pnj-con-8-300-ty-dong-hang-ton-kho-de-xu-ly-thu-doi-5151493.html",
-    "published": "2026-12-02T15:19:35+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151415",
-    "source": "vnexpress",
-    "title": "Nvidia ra mắt siêu máy tính cho trung tâm dữ liệu không gian",
-    "summary": "Ngày 1/12, Nvidia công bố nền tảng Space Computing, với siêu máy tính Kyber Galaxy do hãng cùng SpaceX thiết kế, dự kiến đặt trên vệ tinh Starmind, một trung tâm dữ liệu AI trên quỹ đạo. Kyber Galaxy nặng 0,5 tấn, là phiên bản thiết kế lại của siêu máy tính Vera Rubin NVL72, kết nối 72 GPU Rubin với 36 CPU Vera nhưng chỉ chiếm khoảng 33% diện tích bản trên mặt đất, có chống bức xạ và phục hồi sau lỗi đơn lẻ để chịu môi trường vũ trụ. Phó chủ tịch Ian Buck nói thiết kế nhỏ, dày đặc, đạt chuẩn không gian giúp vượt rào cản điện và làm mát trên mặt đất, đồng thời đưa sức tính toán đến gần nơi vệ tinh thu dữ liệu cảm biến, để suy luận địa không gian nhanh hơn. Nền tảng vẫn cho phép dùng CUDA, mô hình AI và thư viện sẵn có; các ứng dụng tiềm năng gồm ứng phó thảm họa, giám sát khí hậu và nghiên cứu địa không gian.",
-    "url": "https://vnexpress.net/nvidia-ra-mat-sieu-may-tinh-cho-trung-tam-du-lieu-khong-gian-5151415.html",
-    "published": "2026-12-02T15:00:00+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151462",
-    "source": "vnexpress",
-    "title": "Tây Ninh đón 200 hài cốt liệt sĩ hy sinh tại Campuchia về nước",
-    "summary": "Ngày 2/12, tại cửa khẩu quốc tế Bình Hiệp, Ban Chỉ đạo 515 tỉnh Tây Ninh tổ chức lễ đón 200 hài cốt liệt sĩ quân tình nguyện và chuyên gia Việt Nam hy sinh tại Campuchia về nước. Số hài cốt do Đội K71 và K73 tìm kiếm, quy tập trong nhiều tháng, phối hợp chính quyền, lực lượng vũ trang và người dân Campuchia để xác minh và mở rộng địa bàn. Qua 26 giai đoạn, tổng cộng 9.338 hài cốt liệt sĩ hy sinh tại Campuchia đã được đưa về an táng, trong đó 282 trường hợp xác định được tên và địa chỉ. Sau lễ đón, các hài cốt được đưa về Nghĩa trang liệt sĩ Vĩnh Hưng – Tân Hưng để tưởng niệm, truy điệu và an táng. Đây là lần quy tập tiếp theo sau hơn bốn thập kỷ, trong nỗ lực tìm kiếm còn lại kéo dài.",
-    "url": "https://vnexpress.net/tay-ninh-don-200-hai-cot-liet-si-hy-sinh-tai-campuchia-ve-nuoc-5151462.html",
-    "published": "2026-12-02T14:18:02+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151373",
-    "source": "vnexpress",
-    "title": "Trung Quốc có thể đã thử vũ khí trên quỹ đạo",
-    "summary": "Reuters ngày 1/12, dẫn bốn nguồn tin, cho biết Trung Quốc dường như đã thử một loại vũ khí trên quỹ đạo tầm thấp quanh Trái Đất vào cuối tháng 10, ở độ cao vài trăm km. Một nguồn nói đây là một phần hệ thống vũ khí động năng có thể tấn công vệ tinh; hai người khác cho biết cuộc thử “không tạo ra bãi mảnh vỡ” có thể gây nguy hiểm cho phương tiện không gian khác. Bộ Quốc phòng Trung Quốc không phản hồi; phát ngôn viên đại sứ quán tại Mỹ nói “không biết” về vụ thử và khẳng định Bắc Kinh chủ trương dùng vũ trụ hòa bình, phản đối vũ khí hóa không gian. Một quan chức Lầu Năm Góc xác nhận đã biết vụ việc, coi không gian là mặt trận tác chiến và nói Washington “cũng có vũ khí trên không gian”; Tổng thống Trump thì khẳng định Mỹ đang “dẫn đầu” và cũng thử khí tài tương tự.",
-    "url": "https://vnexpress.net/trung-quoc-co-the-da-thu-vu-khi-tren-quy-dao-5151373.html",
-    "published": "2026-12-02T14:02:16+07:00",
-    "tags": [
-      "the-gioi"
     ]
   }
 ]
