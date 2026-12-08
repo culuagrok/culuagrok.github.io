@@ -1,5 +1,52 @@
 [
   {
+    "id": "vnexpress-5153879",
+    "source": "vnexpress",
+    "title": "Nhà thờ Đức Bà Sài Gòn thắp sáng 1.000 km đèn LED trong 2 tháng",
+    "summary": "Hơn 1.000 km dây đèn LED quanh Nhà thờ Đức Bà Sài Gòn bắt đầu sáng từ 19h tối 8/12 và duy trì đến mùng 3 Tết Nguyên Đán (8/2/2027). Đèn mở từ 18h30 đến 23h45 mỗi ngày; riêng từ 24/12 đến 1/1/2027 sẽ sáng đến 5h30 sáng, sau đó tạm tắt từ 3/1 rồi bật lại trong ba ngày Tết. Năm nay đèn dùng bốn màu xanh dương, trắng, vàng và xanh lá, mỗi màu mang một ý nghĩa riêng như hòa bình, sự sống và hy vọng. Đèn LED ít tỏa nhiệt được chọn để bảo vệ cây xanh và công trình đang trùng tu từ 2017, dự kiến xong năm 2027.",
+    "url": "https://vnexpress.net/nha-tho-duc-ba-sai-gon-thap-sang-1-000-km-den-led-trong-2-thang-5153879.html",
+    "published": "2026-12-08T18:20:52+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5153788",
+    "source": "vnexpress",
+    "title": "Nhà khoa học Việt làm dung dịch tạo lớp phủ gốm cho kim loại",
+    "summary": "Công ty SCT Infinity phát triển dung dịch SCT-NCR10 tạo lớp phủ ceramic nano bảo vệ bề mặt nhôm, thép, kẽm chỉ trong 1-2 phút ở nhiệt độ phòng, nhanh hơn nhiều so với 10-20 phút của công nghệ cũ. Sản phẩm dùng phức ion zirconium, không chứa crom, kẽm, niken hay phosphate, giúp tránh hợp chất crom hóa trị sáu độc hại. Theo doanh nghiệp, lớp phủ trên hợp kim nhôm chưa gỉ sau hơn 500 giờ thử phun mù muối, đã thử ở ba nhà máy, và giá chỉ bằng khoảng 20-25% hàng nano nhập khẩu. Dự án vừa giành giải nhất HITC InnoStar 2026 tại Khu Công nghệ cao Hòa Lạc ngày 8/12.",
+    "url": "https://vnexpress.net/nha-khoa-hoc-viet-lam-dung-dich-tao-lop-phu-gom-cho-kim-loai-5153788.html",
+    "published": "2026-12-08T18:16:12+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "x-2130256137211576575",
+    "source": "x",
+    "title": "Fitbit Edge nhận bản cập nhật lớn đầu tiên",
+    "summary": "Google bắt đầu phát bản cập nhật tháng 12 cho vòng đeo Fitbit Edge, ra mắt cuối tháng 10. Nút bên hông giờ bấm một lần để tạm dừng bài tập, khi chạy bộ thì bấm đúp để kết thúc một hiệp và bắt đầu hiệp mới; trong lúc tập còn vuốt ngang để điều khiển nhạc. Chế độ ngủ tự động nhận biết khi bạn thiếp đi để tắt màn hình, tắt nghiêng-để-sáng và chặn thông báo, rồi tự thoát khi bạn thức dậy. Bản cập nhật cũng thêm mặt đồng hồ luôn bật, chủ đề theo màu mặt đồng hồ, chế độ bơi mở và đếm bước chính xác hơn. Người dùng chỉ cần cập nhật qua ứng dụng Google Health, không mất phí.",
+    "url": "https://x.com/AndroidPolice/status/2130256137211576575",
+    "published": "2026-12-08T18:00:16+07:00",
+    "tags": [
+      "app",
+      "android",
+      "wearable"
+    ]
+  },
+  {
+    "id": "x-2130256128994861219",
+    "source": "x",
+    "title": "Mẹo: đưa màn hình chính Android về kiểu iPhone",
+    "summary": "Một cây bút của How-To Geek chia sẻ việc chuyển màn hình chính Android sang kiểu iPhone đời đầu: bỏ ngăn kéo ứng dụng, mọi app nằm thành lưới trên các trang màn hình chính. Trên Motorola, vào Cài đặt > Home & lock screen > Home settings > Home screen style và chọn Open; trên Samsung Galaxy, vào Cài đặt > Màn hình chính > Bố cục và chọn chỉ màn hình chính. Pixel không có tùy chọn này nên phải cài launcher khác. Tác giả thấy điện thoại đơn giản và dễ đoán hơn vì app mới cài luôn nằm ở một chỗ quen thuộc. Mẹo miễn phí, thử được ngay và đổi lại dễ dàng.",
+    "url": "https://x.com/howtogeek/status/2130256128994861219",
+    "published": "2026-12-08T18:00:14+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ]
+  },
+  {
     "id": "vnexpress-5153849",
     "source": "vnexpress",
     "title": "Ba tàu Hải quân Nga sắp thăm Đà Nẵng",
@@ -5854,50 +5901,6 @@
     "published": "2026-12-02T09:52:56+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151245",
-    "source": "vnexpress",
-    "title": "Estonia đóng cửa biên giới với Nga",
-    "summary": "Estonia từ 1/12 đóng toàn bộ năm cửa khẩu đường bộ với Nga, gồm Narva-1, Narva-2, Koidula, Luhamaa và Saatse, trong ít nhất sáu tháng vì lý do an ninh quốc gia. Bộ trưởng Nội vụ Igor Taro thừa nhận việc đóng cửa sẽ chia cắt gia đình và cản trở người dân tiếp cận dịch vụ y tế ở Nga, nhưng nói an ninh phải đặt trên các lo ngại nhân đạo. Tallinn, thành viên EU và NATO, tuyên bố sẽ mở lại nếu Moskva “điều chỉnh hành vi” và chấm dứt “gây hấn” nhằm vào châu Âu. Động thái diễn ra sau khi cơ quan an ninh nội địa cáo buộc tình báo Nga đứng sau vụ phóng hỏa tháng 8 nhằm vào công ty quốc phòng ở Tallinn và một vụ tấn công bất thành tháng 11, dù Estonia thừa nhận không có công dân Nga trong số nghi phạm và không ai đi từ Nga vào. Moskva phản đối gay gắt và bác các cáo buộc phá hoại.",
-    "url": "https://vnexpress.net/estonia-dong-cua-bien-gioi-voi-nga-5151245.html",
-    "published": "2026-12-02T09:46:12+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151297",
-    "source": "vnexpress",
-    "title": "Vietnam Airlines, Vietjet, Vietravel đề xuất lùi khai thác thương mại ở Long Thành",
-    "summary": "Vietnam Airlines, Vietjet và Vietravel Airlines gửi công văn đề xuất lùi thời điểm khai thác thương mại sân bay Long Thành, sau khi một số hãng quốc tế cũng nêu ý tương tự, dù họ ghi nhận nỗ lực đẩy tiến độ của ACV. Ba hãng chiếm phần lớn thị phần nội địa, đã lập kế hoạch khai thác từ 24/12, có hãng dự kiến mở chuyến dịp Tết. Vietjet cho rằng mốc mở cửa phải dựa trên mức sẵn sàng đồng bộ của hạ tầng kỹ thuật, giao thông kết nối và dịch vụ, chứ không chỉ vài hạng mục hoàn thành riêng lẻ. Hãng nhắc thông lệ ORAT (đánh giá sẵn sàng khai thác và chuyển giao vận hành) với sân bay lớn thường kéo 6–12 tháng, trong khi tại Long Thành dự kiến chỉ khoảng ba tháng, và khảo sát cho thấy dịch vụ phi hàng không, lưu trú và tiện ích hỗ trợ hành khách vẫn đang hoàn thiện. Yêu cầu cốt lõi là có thêm thời gian diễn tập vận hành trước khi đón khách thương mại.",
-    "url": "https://vnexpress.net/vietnam-airlines-vietjet-vietravel-de-xuat-lui-khai-thac-thuong-mai-o-long-thanh-5151297.html",
-    "published": "2026-12-02T09:31:30+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151258",
-    "source": "vnexpress",
-    "title": "Quảng Ngãi di dời 200 người khi phát hiện vết nứt núi",
-    "summary": "Sáng 2/12, Chủ tịch xã Ba Vì, Quảng Ngãi, cho biết khoảng 200 người dân tổ Vả Rò, thôn Nước Xuyên đã được sơ tán trong đêm, sau khi phát hiện vết nứt lớn trên sườn núi phía sau khu dân cư, với hướng trượt thẳng xuống nơi ở của 54 hộ. Lực lượng xung kích và công an xã đưa dân tới nhà văn hóa thôn; nhiều hộ đã tự sơ tán trước. Cùng ngày, một núi trong thôn sạt, kéo hàng chục m3 bùn đất xuống suối, và đất đá từ đồi bên quốc lộ 24B đoạn thôn Krên vùi lấp mặt đường khoảng 100 m, khối lượng dọn ước 3.000 m3, khiến tuyến đường tê liệt đến 11h mới thông. Quảng Ngãi vừa trải nhiều đợt mưa lớn tháng 11, đặc biệt 25–29/11; riêng từ tối 27 đến 29/11, nhiều nơi phía Đông tỉnh mưa 250–450 mm, có nơi trên 800 mm, khiến đất miền núi bão hòa và tăng nguy cơ sạt lở.",
-    "url": "https://vnexpress.net/quang-ngai-di-doi-200-nguoi-khi-phat-hien-vet-nut-nui-5151258.html",
-    "published": "2026-12-02T08:53:11+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151195",
-    "source": "vnexpress",
-    "title": "iPhone 18e có thể bỏ 'tai thỏ'",
-    "summary": "Theo mô hình do chuyên gia rò rỉ Sonny Dickson chia sẻ, iPhone 18e được cho là sẽ bỏ thiết kế “tai thỏ” tồn tại từ iPhone X năm 2017 để chuyển sang Dynamic Island dạng viên thuốc kết hợp chấm tròn, giống các dòng cao cấp. Ngoại hình tổng thể vẫn gần với iPhone 17e; mặt sau giữ camera đơn lồi nhẹ và vòng MagSafe, chứ không chuyển cụm camera vuông như một số tin đồn. Fixed Focus Digital, dẫn nguồn chuỗi cung ứng, nói iPhone 18 và 18e sẽ dùng chung chip A20 tiến trình 2 nm và RAM 9 GB, mức bộ nhớ chưa từng có trên iPhone; nhà phân tích Ming-Chi Kuo cũng dự đoán Apple tăng thêm 1 GB so với 8 GB để chạy mượt Apple Intelligence. 18e được cho là nâng màn hình lên 6,3 inch và dùng pin 4.430 mAh, tăng 11% so với 17e. Bộ ba 18, 18e và Air 2 dự kiến ra mắt tháng 2 hoặc 3/2027, sản xuất hàng loạt đầu năm đó. Đây vẫn là tin rò rỉ, chưa phải công bố chính thức của Apple.",
-    "url": "https://vnexpress.net/iphone-18e-co-the-bo-tai-tho-5151195.html",
-    "published": "2026-12-02T08:51:07+07:00",
-    "tags": [
-      "cong-nghe"
     ]
   }
 ]
