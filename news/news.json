@@ -1,17 +1,65 @@
 [
   {
+    "id": "x-2130296856286478410",
+    "source": "x",
+    "title": "Intel tung driver Wi‑Fi, Bluetooth hỗ trợ Windows 11 26H2",
+    "summary": "Intel vừa phát hành driver Wi‑Fi và Bluetooth phiên bản 24.90, bản đầu tiên được kiểm định chính thức cho Windows 11 26H2 và 26H1. Driver mới áp dụng cho card Wi‑Fi 7 (BE200, BE201, BE202…), Wi‑Fi 6E/6 như AX210, AX211, AX201 và cả dòng Wireless‑AC 9560, 9260 đời cũ, đồng thời hỗ trợ card mới Wi‑Fi 6E AX221. Ngoài ra bản cập nhật còn cải thiện độ ổn định chung. Nếu laptop hay PC của bạn dùng card mạng Intel và đã lên 26H2 mà hay rớt Wi‑Fi hoặc tai nghe Bluetooth chập chờn, hãy tải miễn phí từ trang hỗ trợ của Intel hoặc chờ Windows Update đẩy về.",
+    "url": "https://x.com/NeowinFeed/status/2130296856286478410",
+    "published": "2026-12-08T20:42:04+07:00",
+    "tags": [
+      "windows",
+      "app"
+    ]
+  },
+  {
+    "id": "vnexpress-5153898",
+    "source": "vnexpress",
+    "title": "Kiều bào có thể tra cứu tạm hoãn xuất cảnh bằng số hộ chiếu",
+    "summary": "Cục Thuế dự kiến thêm chức năng tra cứu bằng số hộ chiếu để kiều bào biết mình có bị tạm hoãn xuất cảnh vì nợ thuế hay không, kể cả khi đã quên số chứng minh hay căn cước từng đăng ký thuế. Hiện người nộp thuế tra qua eTax Mobile và website ngành thuế; cảnh báo tạm hoãn xuất cảnh cũng sẽ có trên VNeID ngay trong tháng 12. Ngành thuế đặt cán bộ tại các cửa khẩu và sân bay như Nội Bài, Tân Sơn Nhất, trực đường dây nóng 24/7 và kết nối thanh toán với 61 ngân hàng. Khi đã nộp đủ tiền, khâu xử lý nội bộ chỉ mất khoảng 3–5 phút, giúp người cần xuất cảnh gấp đỡ bị kẹt.",
+    "url": "https://vnexpress.net/kieu-bao-co-the-tra-cuu-tam-hoan-xuat-canh-bang-so-ho-chieu-5153898.html",
+    "published": "2026-12-08T20:25:47+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/MaiSon-1796734699-8310-1796735219.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=HMFtEqrWt4-OySBscZYq8A"
+  },
+  {
+    "id": "vnexpress-5153894",
+    "source": "vnexpress",
+    "title": "Việt Nam có thêm hai trung tâm dữ liệu AI",
+    "summary": "Chiều 8/12, Viettel khai trương hai trung tâm dữ liệu chuyên cho trí tuệ nhân tạo tại An Khánh (Hà Nội) và Hoàng Hoa Thám (TP HCM), bổ sung 60 MW công suất sau hơn một năm xây dựng. Mỗi tủ máy ở đây chịu được mật độ 60 kW, gấp khoảng 15 lần mức thường gặp trong nước, và hạ tầng cho thuê GPU Nvidia H200, B200, B300 dưới dạng đám mây. Hai cơ sở đạt chuẩn thiết kế Tier III, có thể bảo trì mà không ngắt dịch vụ. Viettel nay có 17 trung tâm dữ liệu với tổng công suất 141,5 MW, gần 40% dung lượng cả nước, và hứa mở năng lực tính toán giá hợp lý cho trường đại học, viện nghiên cứu và startup.",
+    "url": "https://vnexpress.net/viet-nam-co-them-hai-trung-tam-du-lieu-ai-5153894.html",
+    "published": "2026-12-08T19:26:01+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-lq-06440-1796731847-5562-1796732112.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=EeD12pGZP4lJSMnkD8a89Q"
+  },
+  {
+    "id": "x-2130272432003121641",
+    "source": "x",
+    "title": "Instagram báo phụ huynh khi teen gặp tài khoản lừa đảo tống tiền",
+    "summary": "Instagram vốn đã hiện cảnh báo cho người dùng tuổi teen khi họ định theo dõi hoặc nhắn tin với tài khoản có dấu hiệu lừa đảo tống tiền tình dục (sextortion); nay cảnh báo đó sẽ gửi cả cho phụ huynh. Phụ huynh cũng được báo khi một tài khoản con từng tương tác bị gỡ vì hành vi này, kèm tài liệu hỗ trợ để nói chuyện với con. Tính năng miễn phí, có ngay ở Mỹ, Anh, Canada và Úc cho ai đã bật công cụ giám sát phụ huynh của Instagram, Meta hứa sớm mở rộng thêm. Đây là lý do đáng để bật chế độ giám sát nếu con bạn dùng Instagram.",
+    "url": "https://x.com/verge/status/2130272432003121641",
+    "published": "2026-12-08T19:05:00+07:00",
+    "tags": [
+      "app",
+      "privacy"
+    ]
+  },
+  {
     "id": "x-2130271227797196914",
     "source": "x",
     "title": "ElyOffice: bộ văn phòng mã nguồn mở với giao diện mới",
     "summary": "ElyOffice là bộ ứng dụng văn phòng miễn phí, mã nguồn mở ra mắt tháng 10/2026 và đã có hơn 1.900 sao trên GitHub. Nó dùng lõi LibreOffice qua LibreOfficeKit nên mở file Word với bố cục giống hệt, nhưng toàn bộ giao diện được viết lại bằng Rust, trông hiện đại và giống ứng dụng gốc trên Windows và Mac. Mỗi ứng dụng cài riêng được: ElyDoc soạn văn bản, ElyPDF đọc, ký và tìm chữ trong PDF scan, ElyMail gộp Gmail, Outlook, iCloud vào một hộp thư, cùng trình Markdown và Git. Chưa có macro, cơ sở dữ liệu hay bản web, nhưng đây là lựa chọn đáng thử cho ai chê LibreOffice cũ kỹ.",
     "url": "https://x.com/MUO_official/status/2130271227797196914",
-    "image": "https://pbs.twimg.com/media/HZA-ZJNWgAARdTb?format=jpg&name=small",
     "published": "2026-12-08T19:00:13+07:00",
     "tags": [
       "app",
       "opensource",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HZA-ZJNWgAARdTb?format=jpg&name=small"
   },
   {
     "id": "x-2130271218309685708",
@@ -45,11 +93,11 @@
     "title": "Chủ nhân giải VinFuture: 'Sinh kế của hàng triệu người từ đại dương đang suy giảm'",
     "summary": "Tại hội thảo về đại dương bền vững chiều 8/12, các nhà khoa học vừa nhận Giải chính VinFuture 2026 cảnh báo nguồn sống từ biển đang chịu nhiều sức ép. TS Éric Karsenti của chương trình Tara Oceans cho biết thực vật phù du tạo ra khoảng một nửa lượng oxy trên Trái Đất, nên khi nước biển ấm lên, axit hóa hay ô nhiễm, cả chuỗi thức ăn và đàn cá đều bị ảnh hưởng. GS Daniel Pauly (Đại học British Columbia) chỉ ra nghịch lý: đội tàu ngày càng mạnh nhưng sản lượng đánh bắt toàn cầu không tăng từ năm 1995, thậm chí giảm ở nhiều nước. Lý do là tàu không tạo ra cá, và đánh bắt vượt khả năng tái tạo sẽ làm cạn nguồn lợi.",
     "url": "https://vnexpress.net/chu-nhan-giai-vinfuture-sinh-ke-cua-hang-trieu-nguoi-tu-dai-duong-dang-suy-giam-5153882.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/vf-dai-duong-1796728453-4958-1796728563.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=q09yAobGtW4vfWiIQGC6DA",
     "published": "2026-12-08T18:42:18+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/vf-dai-duong-1796728453-4958-1796728563.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=q09yAobGtW4vfWiIQGC6DA"
   },
   {
     "id": "vnexpress-5153868",
@@ -57,11 +105,11 @@
     "title": "PNJ bỏ lựa chọn nhận tiền trong chương trình thu đổi mới",
     "summary": "PNJ triển khai chương trình chuyển đổi quyền lợi trong 3 tháng từ 8/12 cho khách mua kim cương, trang sức kim cương và trang sức vỏ vàng hoặc bạch kim trước 1/12. Khách chỉ có hai lựa chọn: giữ sản phẩm và nhận voucher dùng trong 60 ngày, hoặc lấy giá trị thu lại cộng voucher để đổi món khác; không còn phương án nhận tiền mặt như kế hoạch cuối tháng 11. Công ty thừa nhận dòng tiền khó khăn, nghĩa vụ còn lại vượt xa nguồn lực hiện có, dù vẫn có khoảng 14.300 tỷ đồng hàng tồn kho. CEO Phan Quốc Công cam kết các hồ sơ đã ký nhận tiền theo lịch T+120 vẫn được thực hiện.",
     "url": "https://vnexpress.net/pnj-bo-lua-chon-nhan-tien-trong-chuong-trinh-thu-doi-moi-5153868.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/690203891-n-1796726048-8576-1796726106.png?w=680&h=408&q=100&dpr=1&fit=crop&s=hJVfIid9Kbzn9nAGk-Xx1g",
     "published": "2026-12-08T18:33:25+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/690203891-n-1796726048-8576-1796726106.png?w=680&h=408&q=100&dpr=1&fit=crop&s=hJVfIid9Kbzn9nAGk-Xx1g"
   },
   {
     "id": "vnexpress-5153879",
@@ -69,11 +117,11 @@
     "title": "Nhà thờ Đức Bà Sài Gòn thắp sáng 1.000 km đèn LED trong 2 tháng",
     "summary": "Hơn 1.000 km dây đèn LED quanh Nhà thờ Đức Bà Sài Gòn bắt đầu sáng từ 19h tối 8/12 và duy trì đến mùng 3 Tết Nguyên Đán (8/2/2027). Đèn mở từ 18h30 đến 23h45 mỗi ngày; riêng từ 24/12 đến 1/1/2027 sẽ sáng đến 5h30 sáng, sau đó tạm tắt từ 3/1 rồi bật lại trong ba ngày Tết. Năm nay đèn dùng bốn màu xanh dương, trắng, vàng và xanh lá, mỗi màu mang một ý nghĩa riêng như hòa bình, sự sống và hy vọng. Đèn LED ít tỏa nhiệt được chọn để bảo vệ cây xanh và công trình đang trùng tu từ 2017, dự kiến xong năm 2027.",
     "url": "https://vnexpress.net/nha-tho-duc-ba-sai-gon-thap-sang-1-000-km-den-led-trong-2-thang-5153879.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/TD5-6214-1123-1796727614.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=WJDLU8VphLHt7OTFBcx3Dg",
     "published": "2026-12-08T18:20:52+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/TD5-6214-1123-1796727614.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=WJDLU8VphLHt7OTFBcx3Dg"
   },
   {
     "id": "vnexpress-5153788",
@@ -81,11 +129,11 @@
     "title": "Nhà khoa học Việt làm dung dịch tạo lớp phủ gốm cho kim loại",
     "summary": "Công ty SCT Infinity phát triển dung dịch SCT-NCR10 tạo lớp phủ ceramic nano bảo vệ bề mặt nhôm, thép, kẽm chỉ trong 1-2 phút ở nhiệt độ phòng, nhanh hơn nhiều so với 10-20 phút của công nghệ cũ. Sản phẩm dùng phức ion zirconium, không chứa crom, kẽm, niken hay phosphate, giúp tránh hợp chất crom hóa trị sáu độc hại. Theo doanh nghiệp, lớp phủ trên hợp kim nhôm chưa gỉ sau hơn 500 giờ thử phun mù muối, đã thử ở ba nhà máy, và giá chỉ bằng khoảng 20-25% hàng nano nhập khẩu. Dự án vừa giành giải nhất HITC InnoStar 2026 tại Khu Công nghệ cao Hòa Lạc ngày 8/12.",
     "url": "https://vnexpress.net/nha-khoa-hoc-viet-lam-dung-dich-tao-lop-phu-gom-cho-kim-loai-5153788.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-lq-1796725956-4772-1796726318.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=jiE5Q66eOQ8Q5SUFGWCW2w",
     "published": "2026-12-08T18:16:12+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-lq-1796725956-4772-1796726318.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=jiE5Q66eOQ8Q5SUFGWCW2w"
   },
   {
     "id": "x-2130256137211576575",
@@ -93,13 +141,13 @@
     "title": "Fitbit Edge nhận bản cập nhật lớn đầu tiên",
     "summary": "Google bắt đầu phát bản cập nhật tháng 12 cho vòng đeo Fitbit Edge, ra mắt cuối tháng 10. Nút bên hông giờ bấm một lần để tạm dừng bài tập, khi chạy bộ thì bấm đúp để kết thúc một hiệp và bắt đầu hiệp mới; trong lúc tập còn vuốt ngang để điều khiển nhạc. Chế độ ngủ tự động nhận biết khi bạn thiếp đi để tắt màn hình, tắt nghiêng-để-sáng và chặn thông báo, rồi tự thoát khi bạn thức dậy. Bản cập nhật cũng thêm mặt đồng hồ luôn bật, chủ đề theo màu mặt đồng hồ, chế độ bơi mở và đếm bước chính xác hơn. Người dùng chỉ cần cập nhật qua ứng dụng Google Health, không mất phí.",
     "url": "https://x.com/AndroidPolice/status/2130256137211576575",
-    "image": "https://pbs.twimg.com/media/HZAwqxRXoAAXm_9?format=jpg&name=small",
     "published": "2026-12-08T18:00:16+07:00",
     "tags": [
       "app",
       "android",
       "wearable"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HZAwqxRXoAAXm_9?format=jpg&name=small"
   },
   {
     "id": "x-2130256128994861219",
@@ -107,12 +155,12 @@
     "title": "Mẹo: đưa màn hình chính Android về kiểu iPhone",
     "summary": "Một cây bút của How-To Geek chia sẻ việc chuyển màn hình chính Android sang kiểu iPhone đời đầu: bỏ ngăn kéo ứng dụng, mọi app nằm thành lưới trên các trang màn hình chính. Trên Motorola, vào Cài đặt > Home & lock screen > Home settings > Home screen style và chọn Open; trên Samsung Galaxy, vào Cài đặt > Màn hình chính > Bố cục và chọn chỉ màn hình chính. Pixel không có tùy chọn này nên phải cài launcher khác. Tác giả thấy điện thoại đơn giản và dễ đoán hơn vì app mới cài luôn nằm ở một chỗ quen thuộc. Mẹo miễn phí, thử được ngay và đổi lại dễ dàng.",
     "url": "https://x.com/howtogeek/status/2130256128994861219",
-    "image": "https://pbs.twimg.com/media/HZAwqOSXgAAXTq1?format=jpg&name=small",
     "published": "2026-12-08T18:00:14+07:00",
     "tags": [
       "android",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HZAwqOSXgAAXTq1?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153849",
@@ -120,11 +168,11 @@
     "title": "Ba tàu Hải quân Nga sắp thăm Đà Nẵng",
     "summary": "Biên đội ba tàu thuộc Hạm đội Thái Bình Dương của Nga, chở 779 sĩ quan và thủy thủ, sẽ thăm xã giao Đà Nẵng từ ngày 10 đến 13/12. Đoàn gồm chiến hạm Nguyên soái Shaposhnikov, tàu chống ngầm cỡ lớn Đô đốc Tributs và tàu chở dầu Pechenga, do thiếu tướng Myasoedov Evgenni Nicolaevich dẫn đầu. Lễ đón diễn ra sáng 10/12 tại cảng Tiên Sa; trong chuyến thăm, đoàn sẽ đặt vòng hoa, chào lãnh đạo thành phố, giao lưu thể thao với Vùng 3 Hải quân và tham quan địa phương. Hai tàu chiến dài 163 m, lượng giãn nước 7.900 tấn và đều từng đến Cam Ranh. Phía Đà Nẵng cho rằng chuyến thăm góp phần củng cố quan hệ Đối tác chiến lược toàn diện Việt - Nga.",
     "url": "https://vnexpress.net/ba-tau-hai-quan-nga-sap-tham-da-nang-5153849.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/screenshot-at-1796723360-4986-1796723602.png?w=280&h=168&q=100&dpr=2&fit=crop&s=niR-8N8NgL1sdRR1kJQddg",
     "published": "2026-12-08T17:03:00+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/screenshot-at-1796723360-4986-1796723602.png?w=280&h=168&q=100&dpr=2&fit=crop&s=niR-8N8NgL1sdRR1kJQddg"
   },
   {
     "id": "x-2130241026530873830",
@@ -132,13 +180,13 @@
     "title": "Biến điện thoại thành remote hồng ngoại nhờ SwitchBot Hub 2",
     "summary": "Hầu hết điện thoại Android đời mới như Pixel đã bỏ cổng phát hồng ngoại (IR blaster), chỉ còn vài mẫu OnePlus, Xiaomi giữ lại, nên không thể dùng điện thoại điều khiển máy lạnh hay TV đời cũ. Bài viết trên How-To Geek gợi ý dùng SwitchBot Hub 2, một hộp nhỏ hỗ trợ Matter và Wi-Fi 2.4 GHz, đặt ở phòng khách để phát tín hiệu hồng ngoại thay điện thoại. Ứng dụng SwitchBot có thư viện remote cho hàng trăm hãng, lại tích hợp Google Home và Alexa để ra lệnh bằng giọng nói. Bạn còn có thể đặt lịch, ví dụ tự bật máy lạnh khi nhiệt độ phòng vượt 25°C. Đây là cách rẻ để 'làm thông minh' đồ điện cũ trong nhà.",
     "url": "https://x.com/howtogeek/status/2130241026530873830",
-    "image": "https://pbs.twimg.com/media/HZAi7OdXkAAXcE8?format=jpg&name=small",
     "published": "2026-12-08T17:00:13+07:00",
     "tags": [
       "android",
       "smarthome",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HZAi7OdXkAAXcE8?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153808",
@@ -146,11 +194,11 @@
     "title": "'Các đại dự án thúc đẩy tăng trưởng GDP, nhưng không nên ồ ạt'",
     "summary": "Tại sự kiện của Standard Chartered ngày 8/12, ngân hàng này nâng dự báo tăng trưởng GDP Việt Nam năm nay lên 9,5% và đưa ra kịch bản lạc quan 11% cho 2027, nhờ chứng khoán được nâng hạng và xếp hạng tín nhiệm cải thiện. Chuyên gia Nguyễn Xuân Thành (Đại học Fulbright) cho rằng đầu tư công vào hạ tầng vẫn là động lực mạnh nhất, nhưng cần cân đối nguồn vốn và dừng các dự án kém hiệu quả. TS Cấn Văn Lực ước tính Việt Nam cần huy động 280-300 tỷ USD mỗi năm để giữ vốn đầu tư quanh 40% GDP. Vì tỷ lệ tiết kiệm nội địa đã ở mức cao 38%, Việt Nam sẽ phải tìm thêm vốn quốc tế để tránh đẩy lãi suất lên.",
     "url": "https://vnexpress.net/cac-dai-du-an-thuc-day-tang-truong-gdp-nhung-khong-nen-o-at-5153808.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/16042196-nguyen-xuan-thanh-179-1742-1712-1796721213.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=FedOuMNMFPhO9Yab6uS4pg",
     "published": "2026-12-08T16:52:50+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/16042196-nguyen-xuan-thanh-179-1742-1712-1796721213.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=FedOuMNMFPhO9Yab6uS4pg"
   },
   {
     "id": "x-2130225917469286576",
@@ -170,13 +218,13 @@
     "title": "3 lý do không nên dùng cổng USB trên router",
     "summary": "MakeUseOf giải thích vì sao tác giả không cắm ổ cứng vào cổng USB của router để làm 'NAS mini'. Thứ nhất, đa số router chỉ có USB 2.0 (tối đa lý thuyết 480 Mbps) và chip yếu, nên chép file chậm, nhất là lúc cả nhà đang dùng mạng. Thứ hai, router cũ có thể vẫn dùng giao thức chia sẻ SMBv1 hoặc SMBv2 kém an toàn, có nguy cơ để lộ dữ liệu ra ngoài thay vì chỉ chia sẻ trong nhà. Thứ ba, cổng USB 3.0 có thể gây nhiễu sóng Wi-Fi 2.4GHz. Nếu cần lưu trữ chung hay sao lưu, một NAS thật hoặc giải pháp backup riêng sẽ ổn định và an toàn hơn.",
     "url": "https://x.com/MUO_official/status/2130225914097140187",
-    "image": "https://pbs.twimg.com/media/HZAVLj-WoAANbyE?format=jpg&name=small",
     "published": "2026-12-08T16:00:10+07:00",
     "tags": [
       "tips",
       "privacy",
       "network"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HZAVLj-WoAANbyE?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153698",
@@ -184,11 +232,11 @@
     "title": "NASA công bố loạt ảnh đầu tiên từ kính viễn vọng 4,3 tỷ USD",
     "summary": "NASA đã công bố 7 bức ảnh khoa học đầu tiên của kính viễn vọng không gian Nancy Grace Roman, trị giá 4,3 tỷ USD, phóng ngày 30/8 bằng tên lửa Falcon Heavy. Ảnh Vách đá Vũ trụ trong tinh vân Carina dài 1,3 tỷ pixel và ghi lại 2,5 triệu ngôi sao; ảnh trung tâm dải Ngân Hà có tới 300 triệu sao với hơn 10 tỷ điểm ảnh. Kính còn chụp Đám mây Magellan Lớn, tinh vân Orion, cụm thiên hà Abell 3128 và thử thành công bộ chắn sáng khi quan sát sao Beta Carinae. Độ chi tiết chưa từng có này hứa hẹn giúp tìm hành tinh quanh các ngôi sao sáng và nghiên cứu vũ trụ ở quy mô lớn.",
     "url": "https://vnexpress.net/nasa-cong-bo-loat-anh-dau-tien-tu-kinh-vien-vong-4-3-ty-usd-5153698.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/VNERomanTop-1796705672-8741-1796705899.png?w=220&h=132&q=100&dpr=2&fit=crop&s=CSBMyG4xASerXIqAgXSdQA",
     "published": "2026-12-08T16:00:00+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/VNERomanTop-1796705672-8741-1796705899.png?w=220&h=132&q=100&dpr=2&fit=crop&s=CSBMyG4xASerXIqAgXSdQA"
   },
   {
     "id": "vnexpress-5153691",
@@ -196,12 +244,12 @@
     "title": "'Công ty một người' nở rộ ở Trung Quốc",
     "summary": "Ở Trung Quốc đang nở rộ mô hình 'công ty một người' (OPC): một cá nhân dùng AI để tự làm trọn quy trình và nhận việc như một doanh nghiệp. Ví dụ Ella La, tốt nghiệp hoạt hình 3D nhưng không tìm được việc khi doanh thu phòng vé giảm 40,6% nửa đầu năm, nay viết lệnh cho AI làm phim ngắn với giá khoảng 1.200 nhân dân tệ (180 USD) mỗi phút. Chính quyền địa phương tích cực hỗ trợ: Tô Châu cho dùng miễn phí nền tảng gom các mô hình AI nội địa, trợ giá token 20-100% và mở 30 không gian làm việc chung trong một năm. Xu hướng cho thấy AI đang biến việc tự kinh doanh thành lối thoát cho lao động trẻ thất nghiệp.",
     "url": "https://vnexpress.net/cong-ty-mot-nguoi-no-ro-o-trung-quoc-5153691.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/afp-xxjpbee000351-pepfn0a001-v-4086-2206-1796708358.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=fUfwS3ubzpxsgNpCiHijuw",
     "published": "2026-12-08T15:15:06+07:00",
     "tags": [
       "kinh-doanh",
       "ai"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/afp-xxjpbee000351-pepfn0a001-v-4086-2206-1796708358.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=fUfwS3ubzpxsgNpCiHijuw"
   },
   {
     "id": "vnexpress-5153793",
@@ -209,11 +257,11 @@
     "title": "Vinamilk dẫn đầu top 50 thương hiệu Việt với định giá 3,32 tỷ USD",
     "summary": "Forbes Việt Nam xếp Vinamilk đứng đầu danh sách 50 thương hiệu dẫn đầu Việt Nam 2026 với giá trị thương hiệu 3,32 tỷ USD. Danh sách gồm doanh nghiệp từ 17 nhóm ngành, định giá dựa trên phần lợi nhuận do thương hiệu (tài sản vô hình) tạo ra, kết hợp hệ số P/E trung bình ngành, chứ không dựa vào mức độ nhận biết hay vốn hóa. Vinamilk cũng có tên 15 năm liền trong TOP50 công ty kinh doanh hiệu quả nhất, bảng xếp hạng chấm theo tăng trưởng doanh thu, ROE và lợi suất cổ phiếu ba năm liên tiếp. Hãng hiện có 16 nhà máy và 15 trang trại bò sữa trong và ngoài nước.",
     "url": "https://vnexpress.net/vinamilk-dan-dau-top-50-thuong-hieu-viet-voi-dinh-gia-3-32-ty-usd-5153793.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/2aobori3iiqrguhlboexq9wuuuu9cp-8788-4192-1796717297.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=A5K4AOo1w1CVBcMBJ_WWag",
     "published": "2026-12-08T15:15:00+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/2aobori3iiqrguhlboexq9wuuuu9cp-8788-4192-1796717297.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=A5K4AOo1w1CVBcMBJ_WWag"
   },
   {
     "id": "vnexpress-5153743",
@@ -221,11 +269,11 @@
     "title": "Giải Ngoại hạng Anh có thể sắp được đặt cược hợp pháp tại Việt Nam",
     "summary": "Bộ Tài chính đang soạn nghị định thay Nghị định 06/2017 về kinh doanh cá cược, đề xuất mở rộng danh mục bóng đá quốc tế được đặt cược hợp pháp. Danh mục mới gồm các giải vô địch và cúp quốc gia của Anh, Tây Ban Nha, Italy, Đức, Pháp, Brazil, Argentina, các nước top 10 FIFA, cùng giải do FIFA, UEFA, AFC, CONMEBOL, CONCACAF tổ chức; bóng đá điện tử không được phép. Mức cược tối thiểu giữ 10.000 đồng, nhưng trần nâng từ một triệu lên 10 triệu đồng mỗi người mỗi ngày, tính trên tổng tiền đặt tại một doanh nghiệp. Nghị định dự kiến có hiệu lực trước 1/3/2027, mở đường cho cá cược hợp pháp với Ngoại hạng Anh, La Liga, Serie A.",
     "url": "https://vnexpress.net/giai-ngoai-hang-anh-co-the-sap-duoc-dat-cuoc-hop-phap-tai-viet-nam-5153743.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/santos-1796716095-3774-1796716124.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=Bv47VbHqKuVzCi66LwpQVA",
     "published": "2026-12-08T14:52:09+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/santos-1796716095-3774-1796716124.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=Bv47VbHqKuVzCi66LwpQVA"
   },
   {
     "id": "x-2130200327593115728",
@@ -233,13 +281,13 @@
     "title": "OneDrive thêm thư mục Shortcuts và giao diện mới",
     "summary": "Microsoft vừa cập nhật OneDrive để giúp tìm file trên đám mây dễ hơn, nhất là khi Office giờ mặc định lưu file mới lên OneDrive. Bản web và iOS có thêm mục Libraries gom mọi thư viện tài liệu về một chỗ, cho phép tìm thẳng theo tên thay vì cuộn tìm; bản Android sẽ có sau. Khi tạo shortcut đầu tiên, OneDrive tự tạo thư mục Shortcuts có biểu tượng và màu riêng, bạn cũng có thể chọn nơi lưu shortcut, áp dụng trên web, Windows, macOS và iOS. Ứng dụng iPhone/iPad được làm lại với ba mục Home, Shared và Favorites. Bạn chỉ cần cập nhật OneDrive là dùng được, không tốn thêm phí.",
     "url": "https://x.com/NeowinFeed/status/2130200327593115728",
-    "image": "https://pbs.twimg.com/media/HY_92_xawAAoN7D?format=jpg&name=small",
     "published": "2026-12-08T14:18:29+07:00",
     "tags": [
       "app",
       "windows",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_92_xawAAoN7D?format=jpg&name=small"
   },
   {
     "id": "x-2130199978287231070",
@@ -247,13 +295,13 @@
     "title": "Cập nhật TeamViewer lên 15.84.7 ngay: lỗi nghiêm trọng 10/10",
     "summary": "TeamViewer vừa cảnh báo một chuỗi lỗ hổng (CVE-2026-125690) có điểm nghiêm trọng tối đa CVSS 10.0, cho phép kẻ tấn công chạy mã trên máy bạn qua mạng mà không cần đăng nhập. Hãng nói chưa thấy dấu hiệu bị khai thác và tạm giấu chi tiết kỹ thuật để người dùng kịp vá. Ai đang dùng TeamViewer để điều khiển máy từ xa, hỗ trợ người thân hay làm việc nên cập nhật ngay lên bản 15.84.7, có cho Windows, macOS và Linux, qua menu Trợ giúp > Kiểm tra cập nhật hoặc tải từ teamviewer.com. Nếu chưa cập nhật được, hãng khuyên tắt ứng dụng và dịch vụ TeamViewer cho tới khi vá xong.",
     "url": "https://x.com/NeowinFeed/status/2130199978287231070",
-    "image": "https://pbs.twimg.com/media/HY_9jAWbkAA84Oe?format=jpg&name=small",
     "published": "2026-12-08T14:17:06+07:00",
     "tags": [
       "security",
       "windows",
       "app"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_9jAWbkAA84Oe?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153736",
@@ -261,12 +309,12 @@
     "title": "AI thúc đẩy những tiến bộ mới trong y học",
     "summary": "Tại hội thảo bên lề Tuần lễ khoa học VinFuture 2026, nhiều nhà khoa học trình bày cách AI hỗ trợ bác sĩ. GS Ana Belén Elgoyhen (Đại học Buenos Aires) cho biết AI phân tích ảnh màng nhĩ chụp bằng điện thoại phát hiện bất thường chính xác 90,7%, có mô hình đạt 95,5%, trong khi bác sĩ đa khoa khoảng 65%. AI còn giúp sàng lọc biến thể gene ở trẻ mất thính lực và lập kế hoạch cấy ốc tai điện tử. GS Jeffrey Gordon (Đại học Washington) dùng AI để tích hợp dữ liệu hệ vi sinh vật và mô phỏng phản ứng của cơ thể. Các ứng dụng này hứa hẹn đưa chẩn đoán tốt hơn tới nơi thiếu bác sĩ chuyên khoa.",
     "url": "https://vnexpress.net/ai-thuc-day-nhung-tien-bo-moi-trong-y-hoc-5153736.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ai-vin-1796713031-2318-1796713117.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=TLo5XCdOpxbG6eKrG30wjw",
     "published": "2026-12-08T14:12:29+07:00",
     "tags": [
       "khoa-hoc-cong-nghe",
       "suc-khoe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ai-vin-1796713031-2318-1796713117.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=TLo5XCdOpxbG6eKrG30wjw"
   },
   {
     "id": "x-2130195739426930727",
@@ -274,12 +322,12 @@
     "title": "4 tính năng S Pen ẩn trên Galaxy Ultra ít người dùng",
     "summary": "How-To Geek gợi ý bốn tính năng S Pen trên dòng Galaxy Ultra mà nhiều người bỏ quên. Screen-Off Memo cho rút bút ra viết ngay khi màn hình tắt, rồi ghim ghi chú lên màn hình Always On, tiện ghi số cổng bay hay danh sách đi chợ. Từ Air Command có Translate để rê bút dịch chữ trên menu, bao bì và Magnify để phóng to chữ nhỏ. Máy có thể báo khi bạn bỏ đi mà quên cắm bút lại. Với S Pen có Bluetooth, bật Air Actions trong Cài đặt > Tính năng nâng cao > S Pen để bấm nút chụp ảnh từ xa tới 10 m, bấm đúp để đổi camera trước/sau. Tất cả đều có sẵn, miễn phí.",
     "url": "https://x.com/howtogeek/status/2130195739426930727",
-    "image": "https://pbs.twimg.com/media/HY_5vKdWIAAfTrK?format=jpg&name=small",
     "published": "2026-12-08T14:00:16+07:00",
     "tags": [
       "android",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_5vKdWIAAfTrK?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153512",
@@ -287,11 +335,11 @@
     "title": "Nhà máy tê liệt, doanh nghiệp hoãn IPO vì tấn công mạng",
     "summary": "Theo Reuters, chỉ trong khoảng hai tuần, hàng loạt doanh nghiệp châu Á bị tấn công mạng, nhiều vụ được AI tiếp sức. LG Energy Solution, nhà cung cấp pin xe điện lớn của Hàn Quốc, bị hack và đến 7/12 mới chạy lại 7 trên 15 cơ sở sản xuất; LG CNS cũng phát hiện xâm nhập hệ thống đám mây. Tại Nhật, WHI Holdings rút kế hoạch IPO sau khi hacker tải 2.222 tệp dữ liệu của công ty con CYDAS, còn Rakuten hủy đợt phát hành trái phiếu 200 tỷ yen, chuỗi rạp 109 Cinemas phải đóng một số điểm. Loạt sự cố cho thấy tấn công mạng giờ đánh thẳng vào sản xuất và kế hoạch huy động vốn, không chỉ là chuyện lộ dữ liệu.",
     "url": "https://vnexpress.net/nha-may-te-liet-doanh-nghiep-hoan-ipo-vi-tan-cong-mang-5153512.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/TintactrongemCanhbaonhamay-179-1958-9971-1796693148.png?w=300&h=180&q=100&dpr=2&fit=crop&s=bnapac6pD9iST630hUDwQw",
     "published": "2026-12-08T14:00:00+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/TintactrongemCanhbaonhamay-179-1958-9971-1796693148.png?w=300&h=180&q=100&dpr=2&fit=crop&s=bnapac6pD9iST630hUDwQw"
   },
   {
     "id": "vnexpress-5153650",
@@ -299,11 +347,11 @@
     "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
     "summary": "Bí thư Thành ủy Đà Nẵng Lê Ngọc Quang cho biết việc đàm phán dự án khí Cá Voi Xanh đang thuận lợi và nếu suôn sẻ, dự án sẽ khởi động lại từ năm 2027. Mỏ được phát hiện năm 2011 tại Lô 118, cách bờ khoảng 80 km, trữ lượng thu hồi ước khoảng 150 tỷ m3, lớn nhất Việt Nam. Chuỗi khí - điện có vốn hơn 10 tỷ USD, vai trò điều hành đã chuyển từ ExxonMobil sang Petronas, dự kiến cấp 23-25 tỷ kWh điện mỗi năm. Dự án chậm nhiều năm vì vướng nhà đầu tư, kỹ thuật và thủ tục, kéo theo hai nhà máy điện miền Trung I, II cũng trễ. Nếu chạy lại, đây là nguồn điện lớn giúp tự chủ năng lượng cho công nghiệp hóa.",
     "url": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/kh-1796703171-8852-1796703595.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=vmHJewIhA2iynVnbM1IISA",
     "published": "2026-12-08T13:36:52+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/kh-1796703171-8852-1796703595.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=vmHJewIhA2iynVnbM1IISA"
   },
   {
     "id": "x-2130180633871671602",
@@ -311,13 +359,13 @@
     "title": "Những mẹo tăng tốc Windows vô ích và cách thật sự hiệu quả",
     "summary": "MakeUseOf thử lại các mẹo 'tăng tốc Windows' phổ biến và kết luận đa số là phí công. Dọn registry bằng công cụ như CCleaner gần như không nhanh hơn mà còn có thể xóa nhầm khóa, làm hỏng ứng dụng; xóa thư mục Prefetch khiến app mở chậm hơn; chỉnh số nhân CPU trong MSConfig không mở khóa thêm hiệu năng; tắt pagefile dễ gây lỗi thiếu bộ nhớ và crash. Cách có ích thật là gỡ app và xóa file không dùng để ổ đĩa không đầy, tắt bớt ứng dụng khởi động cùng máy, chọn chế độ nguồn Best Performance, và nâng cấp lên SSD hoặc thêm RAM. Đọc trước khi tải mấy phần mềm 'tối ưu' về máy.",
     "url": "https://x.com/MUO_official/status/2130180633871671602",
-    "image": "https://pbs.twimg.com/media/HY_r_55WcAAUGn3?format=jpg&name=small",
     "published": "2026-12-08T13:00:14+07:00",
     "tags": [
       "windows",
       "tips",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_r_55WcAAUGn3?format=jpg&name=small"
   },
   {
     "id": "x-2130180629471900103",
@@ -325,13 +373,13 @@
     "title": "Bật Private DNS để dùng Wi-Fi công cộng an toàn hơn",
     "summary": "How-To Geek chỉ một cài đặt sẵn có trên Android giúp dùng Wi-Fi quán cà phê, sân bay an toàn hơn: Private DNS. Tính năng này mã hóa các truy vấn tên miền bằng DNS-over-TLS, để người lạ trong cùng mạng khó xem hoặc giả mạo trang bạn đang mở. Cách bật trên Samsung: Cài đặt > Kết nối > Cài đặt kết nối khác > DNS riêng, chọn tên máy chủ và nhập dns.google (hoặc nhà cung cấp khác, như Cloudflare), chỉ cần làm một lần, miễn phí. Tác giả khuyên thêm: tắt thông báo mạng Wi-Fi mở, tắt tự kết nối lại và bật “Luôn dùng kết nối an toàn” trong Chrome. Lưu ý nó không thay được VPN, nhưng là lớp bảo vệ dễ làm ngay.",
     "url": "https://x.com/howtogeek/status/2130180629471900103",
-    "image": "https://pbs.twimg.com/media/HY_r_pVWsAAG1Cy?format=jpg&name=small",
     "published": "2026-12-08T13:00:13+07:00",
     "tags": [
       "android",
       "privacy",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_r_pVWsAAG1Cy?format=jpg&name=small"
   },
   {
     "id": "x-2130176060117471365",
@@ -364,12 +412,12 @@
     "title": "Đà Nẵng thúc đẩy mở rộng sân bay, bến cảng trong năm 2027",
     "summary": "Tại kỳ họp HĐND sáng 8/12, Bí thư Đà Nẵng Lê Ngọc Quang xác định 2027 là năm \"tăng tốc\" với mục tiêu tăng trưởng GRDP 11-11,5%. Thành phố sẽ đẩy nhanh khởi công mở rộng nhà ga quốc nội T1 (hơn 11.000 tỷ đồng, nâng công suất lên khoảng 14 triệu khách/năm, dự kiến khởi công tháng 8/2027) cùng nâng cấp đường băng, đường lăn, sân đỗ. Sân đỗ giai đoạn 1 hơn 170 tỷ đồng, thêm 6 vị trí đỗ, triển khai từ tháng 12/2026. Đà Nẵng cũng thúc tiến độ cảng Liên Chiểu 1,8 tỷ USD và cảng Chu Lai, nhằm trở thành một cực tăng trưởng cùng Hà Nội và TP HCM.",
     "url": "https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/t3-1796705235-1122-1796705258.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=EyjD-5LR3pilGQU59eChBQ",
     "published": "2026-12-08T12:06:20+07:00",
     "tags": [
       "thoi-su",
       "ha-tang"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/t3-1796705235-1122-1796705258.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=EyjD-5LR3pilGQU59eChBQ"
   },
   {
     "id": "x-2130166953343906095",
@@ -377,13 +425,13 @@
     "title": "WhatsApp ra mắt Scam Alert cảnh báo tin nhắn lừa đảo",
     "summary": "Meta bắt đầu triển khai Scam Alert trên WhatsApp, tính năng tùy chọn cảnh báo khi tin nhắn từ người lạ có dấu hiệu lừa đảo, như hứa kiếm tiền dễ hay báo bưu kiện bị giữ cần đóng phí. Khi phát hiện, app tạm dừng cuộc trò chuyện, cho biết người gửi nhắn từ đâu, có chung nhóm nào với bạn, rồi để bạn chọn chặn và báo cáo hoặc tiếp tục. Mô hình học máy chạy hoàn toàn trên điện thoại nên nội dung tin nhắn không gửi về Meta trừ khi bạn tự báo cáo. Bật trong Cài đặt > Tài khoản > Scam Alert; miễn phí và rất nên bật cho bố mẹ, người lớn tuổi.",
     "url": "https://x.com/engadget/status/2130166953343906095",
-    "image": "https://pbs.twimg.com/media/HY_fiXyWEAAaPey?format=jpg&name=small",
     "published": "2026-12-08T12:05:52+07:00",
     "tags": [
       "app",
       "privacy",
       "android"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_fiXyWEAAaPey?format=jpg&name=small"
   },
   {
     "id": "x-2130165643777650784",
@@ -391,12 +439,12 @@
     "title": "YouTube trên Android Auto: xem video, Shorts khi đỗ xe",
     "summary": "Android Authority đã bật thử ứng dụng YouTube trên bản beta Android Auto 18.3 trước khi Google phát hành rộng rãi. Đây không phải bản rút gọn: có đủ trang chủ, Shorts, kênh đăng ký, playlist, bình luận, nút Ask và chọn chất lượng tới 4K, dù hình vẫn thu về theo màn hình xe. Khi đang đỗ có thể lướt Shorts, chạy hình trong hình và hiện thẻ điều khiển YouTube cạnh Google Maps. Google cho biết khi xe chạy, các ứng dụng video sẽ chuyển sang chỉ phát âm thanh; chưa rõ có cần YouTube Premium để phát nền. Người dùng phổ thông sẽ nhận khi Google mở rộng triển khai.",
     "url": "https://x.com/AndroidAuth/status/2130165643777650784",
-    "image": "https://pbs.twimg.com/media/HY_cx7ybgAAQjGf?format=jpg&name=small",
     "published": "2026-12-08T12:00:40+07:00",
     "tags": [
       "android",
       "app"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_cx7ybgAAQjGf?format=jpg&name=small"
   },
   {
     "id": "x-2130165545978716182",
@@ -404,13 +452,13 @@
     "title": "5 cài đặt nên tắt ngay trên điện thoại Samsung Galaxy",
     "summary": "How-To Geek gợi ý các cài đặt nên chỉnh ngay khi mở hộp máy Samsung để bớt quảng cáo và thu thập dữ liệu. Vào Cài đặt > Bảo mật và quyền riêng tư > Cài đặt quyền riêng tư khác để tắt Gửi dữ liệu chẩn đoán. Trong mục bảo mật tài khoản Samsung > Thỏa thuận người dùng, tắt nhận tin khuyến mãi qua email, số điện thoại và quảng cáo cá nhân hóa. Với Galaxy Store, vào Ứng dụng > Galaxy Store > Thông báo > Danh mục thông báo để tắt ưu đãi, điểm thưởng, nhắc mở app. Cuối cùng đổi kiểu thông báo pop-up từ Brief sang Chi tiết để đọc đủ nội dung. Tất cả miễn phí, làm trong vài phút.",
     "url": "https://x.com/howtogeek/status/2130165545978716182",
-    "image": "https://pbs.twimg.com/media/HY_eRrSW0AE01Oi?format=jpg&name=small",
     "published": "2026-12-08T12:00:17+07:00",
     "tags": [
       "android",
       "privacy",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_eRrSW0AE01Oi?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153599",
@@ -418,12 +466,12 @@
     "title": "TP HCM dự kiến miễn vé xe buýt cho toàn dân năm 2027",
     "summary": "UBND TP HCM trình HĐND tại kỳ họp ngày 8-9/12 đề xuất tiếp tục miễn 100% vé trên toàn bộ tuyến xe buýt nội tỉnh trong năm 2027, kinh phí hơn 935 tỷ đồng. Đợt miễn vé đầu tiên từ 1/7 trên 134 tuyến đã phục vụ gần 57 triệu lượt khách sau gần 6 tháng, tăng 44% so với cùng kỳ 2025. Từ sau 2027, miễn vé sẽ áp dụng theo nhóm: người có công, người khuyết tật, người cao tuổi, trẻ dưới 6 tuổi, hộ nghèo, học sinh, cùng toàn dân vào dịp lễ Tết; Côn Đảo tiếp tục miễn hoàn toàn. Tuyến buýt mới được miễn vé 3 tháng đầu, metro 30 ngày đầu khai thác.",
     "url": "https://vnexpress.net/tp-hcm-du-kien-mien-ve-xe-buyt-cho-toan-dan-nam-2027-5153599.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-d4b4322d48d2-1796703867-3594-1796704070.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=E8s8qa0Xr2p-u_yGzDNPxg",
     "published": "2026-12-08T11:30:43+07:00",
     "tags": [
       "thoi-su",
       "giao-thong"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-d4b4322d48d2-1796703867-3594-1796704070.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=E8s8qa0Xr2p-u_yGzDNPxg"
   },
   {
     "id": "vnexpress-5153564",
@@ -431,11 +479,11 @@
     "title": "Hà Nội bỏ hạn chế bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu",
     "summary": "Sáng 8/12, HĐND Hà Nội thông qua nghị quyết về khu đô thị đa mục tiêu với hơn 99% đại biểu tán thành, trong đó bỏ quy định cấm bán lại căn hộ thương mại trong 3 năm đầu. Chủ căn hộ nay được chuyển nhượng theo luật nhà ở và kinh doanh bất động sản thông thường. Mỗi khu cần tối thiểu 150 ha, với 40-50% nhà tái định cư và công vụ, 20% nhà ở xã hội, 30-40% nhà thương mại; một số trường hợp đặc biệt như khu TOD có thể nhỏ hơn. Nhà xã hội và tái định cư chưa dùng hết sau 5 năm có thể chuyển thành nhà thương mại hoặc cho thuê, giúp tránh lãng phí quỹ nhà.",
     "url": "https://vnexpress.net/ha-noi-bo-han-che-ban-lai-can-ho-trong-3-nam-dau-tai-khu-do-thi-da-muc-tieu-5153564.html",
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/amuctieu-1796701633-5309-1796701893.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JFgnhbWoMumyhhlhR1_j8A",
     "published": "2026-12-08T11:16:12+07:00",
     "tags": [
       "bat-dong-san"
-    ]
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/amuctieu-1796701633-5309-1796701893.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JFgnhbWoMumyhhlhR1_j8A"
   },
   {
     "id": "vnexpress-5153651",
@@ -443,12 +491,12 @@
     "title": "Đề xuất tăng vốn, kéo dài tiến độ đường vượt biển Cần Giờ - Vũng Tàu",
     "summary": "UBND TP HCM trình HĐND tại kỳ họp khai mạc ngày 8/12 đề xuất nâng tổng vốn dự án đường vượt biển Cần Giờ - Vũng Tàu lên khoảng 110.217 tỷ đồng, tăng hơn 17.058 tỷ (18,3%) so với mức duyệt hồi tháng 6. Thời gian thi công kéo dài từ 3 lên 3,5 năm, hoàn thành trước 30/6/2030. Lý do là kết quả khảo sát địa chất, thủy hải văn mới và việc điều chỉnh thiết kế, đặc biệt hầm dìm đi dưới luồng hàng hải Vũng Tàu - Thị Vải đông tàu thuyền. Giá trị quỹ đất dùng thanh toán cho nhà đầu tư giảm từ hơn 65.000 xuống 34.333 tỷ đồng, phần còn lại chuyển sang ngân sách. Đây là tuyến kết nối chiến lược giữa TP HCM và Vũng Tàu.",
     "url": "https://vnexpress.net/de-xuat-tang-von-keo-dai-tien-do-duong-vuot-bien-can-gio-vung-tau-5153651.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/1796028356640fbe165f690dce5412-6188-2985-1796702916.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ROpiGsRMU5WxMeuoT-XJxQ",
     "published": "2026-12-08T11:10:02+07:00",
     "tags": [
       "thoi-su",
       "ha-tang"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/1796028356640fbe165f690dce5412-6188-2985-1796702916.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ROpiGsRMU5WxMeuoT-XJxQ"
   },
   {
     "id": "x-2130150456735220203",
@@ -456,12 +504,12 @@
     "title": "4 app hình nền động làm màn hình Android sinh động hơn",
     "summary": "How-To Geek giới thiệu bốn ứng dụng hình nền động cho Android. Muzei miễn phí, mã nguồn mở, mỗi ngày tự thay một bức tranh nổi tiếng hoặc xoay vòng ảnh trong thư viện; nhấn đúp để xem rõ tranh. Wallpaper Engine biến video của chính bạn thành hình nền chạy, kèm kho cảnh 2D, 3D có sẵn. KLWP (Kustom Live Wallpaper Maker) cho tự thiết kế hình nền với đồng hồ, thời tiết, nút nhạc và hiệu ứng, có preset để bắt đầu nhanh. Người dùng Samsung có thêm module Wonderland trong Good Lock để tạo hình nền chuyển động từ ảnh riêng. Đều tải từ Google Play hoặc Galaxy Store.",
     "url": "https://x.com/howtogeek/status/2130150456735220203",
-    "image": "https://pbs.twimg.com/media/HY_QjXUWQAAuJBU?format=jpg&name=small",
     "published": "2026-12-08T11:00:19+07:00",
     "tags": [
       "android",
       "app"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY_QjXUWQAAuJBU?format=jpg&name=small"
   },
   {
     "id": "x-2130150399520711157",
@@ -481,12 +529,12 @@
     "title": "Bị can tự nguyện nhận tội sẽ được biết mức hình phạt VKS dự kiến đề nghị",
     "summary": "Bộ luật Tố tụng hình sự 2026, có hiệu lực từ 1/3/2027, lần đầu dành hẳn chương XXXI (điều 453-460) cho thủ tục bị can, bị cáo tự nguyện nhận tội và chấp nhận hình phạt được đề nghị. Ngay lần hỏi cung đầu, điều tra viên phải giải thích chính sách khoan hồng; nếu bị can đồng ý, biên bản được lập có kiểm sát viên và luật sư hoặc người chứng kiến, đồng thời ghi âm, ghi hình. Đến giai đoạn truy tố, kiểm sát viên kiểm tra lại và thông báo mức án dự kiến đề nghị, áp dụng thủ tục rút gọn, bị can cam kết không kháng cáo. Đổi lại, tòa có thể tuyên mức án dưới khung, khiến thành khẩn khai báo trở thành một cơ chế rõ ràng thay vì chỉ là tình tiết giảm nhẹ.",
     "url": "https://vnexpress.net/bi-can-tu-nguyen-nhan-toi-se-duoc-biet-muc-hinh-phat-vks-du-kien-de-nghi-5153242.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/12-jpeg-1796628350-5999-1796628384.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=uNx0WlKNpNiI8yHMLdKLgA",
     "published": "2026-12-08T10:53:31+07:00",
     "tags": [
       "thoi-su",
       "phap-luat"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/12-jpeg-1796628350-5999-1796628384.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=uNx0WlKNpNiI8yHMLdKLgA"
   },
   {
     "id": "vnexpress-5153477",
@@ -494,11 +542,11 @@
     "title": "Elon Musk: Vệ tinh Starlink V4 có thể vượt cáp quang biển",
     "summary": "Ngày 6/12, Elon Musk viết trên X rằng thế hệ vệ tinh Starlink V4 sẽ có năng lực truyền tải vượt các tuyến cáp quang dưới biển, đính chính lời CEO JPMorgan Jamie Dimon nói rằng V3 đã đạt mức đó. Trước đó tại một diễn đàn quốc phòng, ông Dimon lo ngại các vụ nghi phá hoại cáp ngầm ở biển Baltic có thể làm tê liệt thương mại xuyên lục địa, và cho biết JPMorgan sẵn sàng thử Starlink. SpaceX chưa công bố hay phóng vệ tinh V4 nào; dòng V3 đang triển khai cho băng thông tải xuống 1.000 Gbps, nhanh gấp 10 lần V2. Cáp biển hiện gánh phần lớn dữ liệu Internet toàn cầu nên mọi phương án dự phòng đều được giới tài chính chú ý.",
     "url": "https://vnexpress.net/elon-musk-ve-tinh-starlink-v4-co-the-vuot-cap-quang-bien-5153477.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/ap25090108526988-1796654162-9308-1796654218.jpg?w=180&h=108&q=100&dpr=2&fit=crop&s=pA0DcC28spUJKh42FFXZXw",
     "published": "2026-12-08T10:15:53+07:00",
     "tags": [
       "cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/ap25090108526988-1796654162-9308-1796654218.jpg?w=180&h=108&q=100&dpr=2&fit=crop&s=pA0DcC28spUJKh42FFXZXw"
   },
   {
     "id": "x-2130135389289447678",
@@ -532,11 +580,11 @@
     "title": "TP HCM đề xuất ngưỡng 30% dự họp cải tạo chung cư cũ",
     "summary": "UBND TP HCM trình HĐND (kỳ họp 8-9/12) cơ chế mới để gỡ vướng cải tạo chung cư cũ: hội nghị chọn nhà đầu tư tối đa ba lần, ngưỡng dự họp giảm từ 50% xuống 40% rồi 30%. Doanh nghiệp được chọn cần trên 50% phiếu hợp lệ và ít nhất 20% tổng số chủ sở hữu đồng ý; nếu lần ba vẫn không chọn được, UBND cấp xã có thể chọn đơn vị có nhiều phiếu nhất hoặc đề xuất hệ số bồi thường cao nhất. Quy định hiện hành đòi 70% dự họp và 75% đồng ý, khiến nhiều dự án như chung cư 6Bis Nguyễn Tất Thành họp 5 năm chưa xong. Nếu được thông qua, việc cải tạo các chung cư xuống cấp có thể nhanh hơn đáng kể.",
     "url": "https://vnexpress.net/tp-hcm-de-xuat-nguong-30-du-hop-cai-tao-chung-cu-cu-5153585.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/233a1589-1796701911-6955-1796701915.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=y89dX-tIHwyQWxk7fpxtdQ",
     "published": "2026-12-08T09:57:31+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/233a1589-1796701911-6955-1796701915.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=y89dX-tIHwyQWxk7fpxtdQ"
   },
   {
     "id": "x-2130120254537781356",
@@ -544,12 +592,12 @@
     "title": "Mẹo Google Calendar: chặn lịch spam, chừa giờ nghỉ giữa các cuộc họp",
     "summary": "Lifehacker tổng hợp các mẹo Google Calendar miễn phí mà nhiều người bỏ qua. Bạn có thể tạo Task ngay trên lưới lịch ngày hoặc tuần rồi kéo dài để chia thời gian làm việc cho một đầu việc, thay vì chỉ đặt hạn chót. Trong Cài đặt của từng lịch, chọn bắt đầu muộn hoặc kết thúc sớm 5 phút để tự có khoảng nghỉ giữa các cuộc họp. Để chặn lời mời spam chứa link lừa đảo, vào Cài đặt > Chung > Cài đặt sự kiện, chọn chỉ thêm lời mời từ người gửi đã biết hoặc chỉ khi bạn phản hồi email. Lịch còn hiển thị được tới ba múi giờ và dùng Gemini để tạo nhiều sự kiện cùng lúc.",
     "url": "https://x.com/lifehacker/status/2130120254537781356",
-    "image": "https://pbs.twimg.com/media/HY-1FXCWUAIhY5S?format=jpg&name=small",
     "published": "2026-12-08T09:00:19+07:00",
     "tags": [
       "productivity",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-1FXCWUAIhY5S?format=jpg&name=small"
   },
   {
     "id": "x-2130113505294516541",
@@ -557,13 +605,13 @@
     "title": "Tắt tự tải ảnh, video WhatsApp để giải phóng bộ nhớ",
     "summary": "Engadget nhắc rằng tính năng tự động tải media của WhatsApp có thể âm thầm lưu mọi ảnh, video, âm thanh và tài liệu bạn được gửi, nhất là khi dùng Wi-Fi, khiến bộ nhớ điện thoại đầy dần. Cách khắc phục: vào Cài đặt > Bộ nhớ và dữ liệu > Tự động tải xuống phương tiện, rồi bỏ chọn các loại không cần cho Wi-Fi, dữ liệu di động và chuyển vùng. Tin nhắn thoại vẫn luôn được tải tự động. Sau đó dùng mục Quản lý bộ nhớ trong cùng phần cài đặt để xóa ảnh, video cũ dung lượng lớn. Mẹo miễn phí, làm trong một phút, rất hữu ích nếu bạn ở nhiều nhóm chat hay gửi meme.",
     "url": "https://x.com/engadget/status/2130113505294516541",
-    "image": "https://pbs.twimg.com/media/HY-u7jxWEAAp8rR?format=jpg&name=small",
     "published": "2026-12-08T08:33:29+07:00",
     "tags": [
       "app",
       "tips",
       "android"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-u7jxWEAAp8rR?format=jpg&name=small"
   },
   {
     "id": "x-2130108287718707309",
@@ -583,11 +631,11 @@
     "title": "Malaysia nối lại chiến dịch tìm kiếm MH370",
     "summary": "Bộ Giao thông Malaysia ngày 7/12 xác nhận việc tìm kiếm chuyến bay MH370 đã được nối lại, với giai đoạn ba do công ty Ocean Infinity thực hiện bằng tàu thăm dò biển sâu Armada 8605. Khu vực khảo sát nằm ở phía nam Ấn Độ Dương, nơi được đánh giá có khả năng tìm thấy máy bay cao nhất; chiến dịch kéo dài ngắt quãng tổng cộng 60 ngày. Hai giai đoạn trước, năm 2025 và đầu 2026, đã rà khoảng 7.570 km2 đáy biển nhưng không thấy xác máy bay. Chiếc Boeing 777 chở 239 người mất tích ngày 8/3/2014 trên đường từ Kuala Lumpur đi Bắc Kinh, và các gia đình nạn nhân vẫn chờ câu trả lời sau 12 năm.",
     "url": "https://vnexpress.net/malaysia-noi-lai-chien-dich-tim-kiem-mh370-5153516.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/infinity-jpeg-1796690324-7159-1796690615.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=98o8aG41Y7Ij4xb0T2oCYQ",
     "published": "2026-12-08T08:11:00+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/infinity-jpeg-1796690324-7159-1796690615.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=98o8aG41Y7Ij4xb0T2oCYQ"
   },
   {
     "id": "x-2130105182440607800",
@@ -595,13 +643,13 @@
     "title": "Chạy Windows 11 trong Docker trên máy Linux, truy cập qua RDP",
     "summary": "XDA thử dự án mã nguồn mở dockur/windows, cho phép chạy cả máy Windows 11 trong một container Docker trên máy chủ Linux tại nhà. Thực chất bên trong là máy ảo QEMU tăng tốc KVM, nên cần bật ảo hóa trong BIOS; cài đặt chỉ cần dán file compose.yml từ GitHub và chạy docker compose up -d. Trên máy Ryzen 5 1600, 16GB RAM chạy Debian, quá trình tải và cài mất khoảng 35 phút; mặc định chỉ có 4GB RAM nên chậm, tác giả nâng lên 8GB qua tham số RAM_SIZE thì dùng ổn. Có thể vào qua trình duyệt hoặc Remote Desktop từ bất cứ đâu, tiện để thử phần mềm Windows mà không cần thêm PC.",
     "url": "https://x.com/xdadevelopers/status/2130105182440607800",
-    "image": "https://pbs.twimg.com/media/HY-nYCOW8AAVlkx?format=jpg&name=small",
     "published": "2026-12-08T08:00:25+07:00",
     "tags": [
       "opensource",
       "windows",
       "selfhosted"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-nYCOW8AAVlkx?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153345",
@@ -609,11 +657,11 @@
     "title": "Nhà khoa học Việt tạo sợi vải thông minh, có khả năng cảm nhận",
     "summary": "PGS Trương Vĩ Khánh (Đại học Flinders, Australia) và cộng sự đã phát triển sợi vải phủ kim loại lỏng nền gallium, biến quần áo thành cảm biến sức khỏe. Gallium hóa lỏng ở nhiệt độ thấp nhưng không độc như thủy ngân; các hạt nhỏ phủ trên sợi vải tạo lớp dẫn điện liên tục khi chịu lực, nên vẫn hoạt động khi vải bị uốn, kéo giãn. Tại Tuần lễ khoa học VinFuture 2026 ngày 7/12, ông trình diễn thiết bị đeo kết nối app điện thoại để hiển thị nhịp tim và nhận biết chuyển động. Công nghệ hướng tới theo dõi bệnh nhân, phát hiện té ngã, hỗ trợ phụ nữ mang thai, trẻ em và người cao tuổi mà không cần đeo thêm thiết bị riêng.",
     "url": "https://vnexpress.net/nha-khoa-hoc-viet-tao-soi-vai-thong-minh-co-kha-nang-cam-nhan-5153345.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/vf-vai-1796645520-3437-1796645543.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=-vT_8YYuaato5rbNIECzEw",
     "published": "2026-12-08T08:00:00+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/vf-vai-1796645520-3437-1796645543.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=-vT_8YYuaato5rbNIECzEw"
   },
   {
     "id": "x-2130099791543828571",
@@ -621,12 +669,12 @@
     "title": "Grisaille: app Android miễn phí giúp vẽ theo ảnh mẫu",
     "summary": "Grisaille là ứng dụng Android miễn phí của Wild Fox Enterprises dành cho người vẽ, tô màu theo ảnh mẫu. Bạn chĩa camera điện thoại vào tranh đang vẽ, app phủ ảnh mẫu lên trên với độ mờ chỉnh được để nhanh chóng thấy sai tỷ lệ, vị trí hay sáng tối. App còn chuyển ảnh mẫu thành bản nghiên cứu sắc độ (xám, notan 2 tông, 3 hoặc 5 tông), thêm lưới 3×3 đến 5×5 và chế độ chỉ giữ đường viền. Ứng dụng chạy hoàn toàn offline, không cần tài khoản, đang ở giai đoạn early access trên Google Play và các tính năng hiện có sẽ miễn phí mãi mãi. Rất đáng thử nếu bạn học vẽ chân dung, phong cảnh.",
     "url": "https://x.com/mcwilsonky/status/2130099791543828571",
-    "image": "https://pbs.twimg.com/media/HY50h6EWkAAwO2w?format=jpg&name=small",
     "published": "2026-12-08T07:39:00+07:00",
     "tags": [
       "app",
       "android"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY50h6EWkAAwO2w?format=jpg&name=small"
   },
   {
     "id": "x-2130096036907471280",
@@ -658,12 +706,12 @@
     "title": "WinSAT: công cụ đo hiệu năng ẩn sẵn trong Windows",
     "summary": "MakeUseOf nhắc lại WinSAT, công cụ chấm điểm phần cứng có sẵn trong Windows 11 dù giao diện Windows Experience Index đã bị bỏ từ Windows 8.1. Không cần cài gì: mở Terminal quyền admin, gõ 'winsat formal' rồi chờ vài phút để máy chạy thử CPU, RAM, ổ đĩa, đồ họa 2D và 3D. Sau đó gõ 'Get-CimInstance Win32_WinSAT' để xem điểm từng phần như CPUScore, MemoryScore, D3DScore, DiskScore. Thành phần điểm thấp nhất chính là nút thắt, nên nâng cấp trước. Lưu ý laptop phải cắm sạc thì bài kiểm tra mới chạy.",
     "url": "https://x.com/MUO_official/status/2130090102474883398",
-    "image": "https://pbs.twimg.com/media/HY-ZqRYWgAEx7XZ?format=jpg&name=small",
     "published": "2026-12-08T07:00:30+07:00",
     "tags": [
       "windows",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-ZqRYWgAEx7XZ?format=jpg&name=small"
   },
   {
     "id": "x-2130090024561418742",
@@ -671,12 +719,12 @@
     "title": "SNES Maker: tự làm game Super Nintendo không cần code",
     "summary": "SNES Maker của Cutaway Software là công cụ tạo game Super Nintendo hoàn toàn bằng kịch bản trực quan, không phải viết code, theo kiểu GameMaker. Game làm xong có thể xuất ra ROM, chép vào thẻ flash để chơi trên máy SNES thật hoặc trình giả lập. Phần mềm giá 25 USD, hiện giảm còn 12,5 USD, và người làm giữ toàn quyền với sản phẩm, kể cả bán thương mại. XDA nhận xét nó khó làm ra game đủ tầm bán, nhưng là điểm khởi đầu vui cho người mới muốn thử làm game 2D kiểu retro; hãng cũng có NESkit Studio cho máy NES.",
     "url": "https://x.com/xdadevelopers/status/2130090024561418742",
-    "image": "https://pbs.twimg.com/media/HY-Zlt0XwAA1pJS?format=jpg&name=small",
     "published": "2026-12-08T07:00:11+07:00",
     "tags": [
       "app",
       "game"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-Zlt0XwAA1pJS?format=jpg&name=small"
   },
   {
     "id": "x-2130089988079697946",
@@ -684,12 +732,12 @@
     "title": "Mẹo Chrome Android: mở lại tab lỡ tay đóng",
     "summary": "Android Authority chia sẻ mẹo nhỏ cho ai hay lỡ tay đóng tab Chrome trên điện thoại Android mà không nhớ mình đang đọc gì. Chỉ cần bấm menu ba chấm ở góc trên, chọn Recent tabs (Thẻ gần đây) để thấy danh sách tab vừa đóng và mở lại ngay. Màn hình này còn hiện các tab đang mở trên những thiết bị khác đã đồng bộ cùng tài khoản Google, ví dụ máy tính ở nhà hay máy tính bảng. Tính năng miễn phí, có sẵn trong Chrome, rất hữu ích cho người hay mở hàng chục tab cùng lúc.",
     "url": "https://x.com/AndroidAuth/status/2130089988079697946",
-    "image": "https://pbs.twimg.com/media/HY9kZzja4AA4swO?format=jpg&name=small",
     "published": "2026-12-08T07:00:02+07:00",
     "tags": [
       "android",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY9kZzja4AA4swO?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153453",
@@ -697,11 +745,11 @@
     "title": "Luật Sở hữu trí tuệ sửa đổi góp phần rút ngắn thời gian xử lý hồ sơ",
     "summary": "Luật Sở hữu trí tuệ sửa đổi, được Quốc hội thông qua ngày 21/11, bãi bỏ 18 thủ tục hành chính và cắt 5 điều kiện kinh doanh, theo Cục Sở hữu trí tuệ. Dịch vụ giám định sở hữu trí tuệ được đưa khỏi danh mục ngành nghề kinh doanh có điều kiện, đơn vị chỉ cần thông báo với cơ quan quản lý. Thủ tục đăng ký hợp đồng chuyển nhượng quyền sở hữu công nghiệp và quyền đối với giống cây trồng bị bỏ, thay bằng sửa đổi văn bằng bảo hộ. Quản lý giống cây trồng chuyển từ Bộ Nông nghiệp và Môi trường sang Bộ Khoa học và Công nghệ. Doanh nghiệp, nhà sáng chế sẽ tốn ít thời gian và chi phí hơn.",
     "url": "https://vnexpress.net/luat-so-huu-tri-tue-sua-doi-gop-phan-rut-ngan-thoi-gian-xu-ly-ho-so-5153453.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/20261015-1796649235-4954-1796649256.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=DpHKXu8698vPkhSWenEvcg",
     "published": "2026-12-08T07:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/20261015-1796649235-4954-1796649256.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=DpHKXu8698vPkhSWenEvcg"
   },
   {
     "id": "vnexpress-5153499",
@@ -709,11 +757,11 @@
     "title": "Iran nói 4 tàu dầu bốc cháy ở eo biển Hormuz",
     "summary": "Ngày 7/12, Iran cho biết bốn tàu chở dầu đã trúng thủy lôi và bốc cháy khi đi qua các tuyến \"không được cấp phép\" ở eo biển Hormuz. Vệ binh Cách mạng nói ba tàu phát nổ ở phía đông eo biển và phía tây đảo Ghanem, còn quân đội Iran thông báo riêng về một tàu tắt hệ thống định vị, đi vào vùng hạn chế. Phía Mỹ khẳng định đã rà sạch thủy lôi trên các tuyến chính và đang phong tỏa cảng Iran; Bộ trưởng Tài chính Scott Bessent dự báo Iran sẽ mất toàn bộ doanh thu dầu mỏ vào cuối tháng. Eo Hormuz từng chở khoảng 20% nguồn cung dầu khí thế giới, nên căng thẳng tại đây ảnh hưởng trực tiếp tới giá năng lượng.",
     "url": "https://vnexpress.net/iran-noi-4-tau-dau-boc-chay-o-eo-bien-hormuz-5153499.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ap26341187105638-1796687201-1918-1796687343.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=dN98QP_L-px-lZi2ypCtLQ",
     "published": "2026-12-08T06:57:17+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ap26341187105638-1796687201-1918-1796687343.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=dN98QP_L-px-lZi2ypCtLQ"
   },
   {
     "id": "vnexpress-5153456",
@@ -721,11 +769,11 @@
     "title": "Vì sao mùa đông miền Bắc lại nóng như mùa hè?",
     "summary": "Đầu tháng 12, miền Bắc nắng nóng bất thường: riêng ngày 7/12 có thêm 22 trạm ở Bắc Bộ vượt kỷ lục nhiệt độ tháng 12, Hà Đông lên 34,3 độ, Láng 34 độ C. Bình thường nhiệt độ cao nhất tháng này chỉ 21-24 độ, nay cao hơn 8-13 độ, ban đêm cũng 23-25 độ. Theo TS Trương Bá Kiên, nguyên nhân là vùng áp thấp phía tây đẩy khí ấm về, không khí lạnh phương Bắc chưa đủ mạnh, trời ít mây và gió tây khô nóng. El Nino rất mạnh tạo thêm nền ấm bất thường, nên người dân cần chú ý sức khỏe khi thời tiết thất thường.",
     "url": "https://vnexpress.net/vi-sao-mua-dong-mien-bac-lai-nong-nhu-mua-he-5153456.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-f9a86a50090a-1796691232-7932-1796691237.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=iupn6HTcmcRuPLkp5Kn1Dw",
     "published": "2026-12-08T06:00:00+07:00",
     "tags": [
       "thoi-tiet"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-f9a86a50090a-1796691232-7932-1796691237.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=iupn6HTcmcRuPLkp5Kn1Dw"
   },
   {
     "id": "vnexpress-5153488",
@@ -733,11 +781,11 @@
     "title": "Chính phủ yêu cầu hoàn thiện chế độ lương, phụ cấp công chức",
     "summary": "Trong nghị quyết phiên họp tháng 11, Chính phủ giao Bộ Nội vụ hoàn thiện đề án tiền lương, giải quyết tổng thể chế độ lương và phụ cấp cho cán bộ, công chức, viên chức và lực lượng vũ trang. Trọng tâm là khắc phục bất cập về chính sách cho đội ngũ ở xã, phường, đặc khu trong mô hình chính quyền hai cấp, đồng thời rà soát tiêu chí xã, thôn đặc biệt khó khăn. Hệ thống vị trí việc làm và phương án biên chế 2027–2031 phải xong trong quý IV/2026, làm căn cứ cải cách tiền lương. Các bộ phải nộp dự thảo gỡ vướng trước 10/12 và trình Chính phủ trước 25/12.",
     "url": "https://vnexpress.net/chinh-phu-yeu-cau-hoan-thien-che-do-luong-phu-cap-cong-chuc-5153488.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-2aoborfje0yr0ygozuh7jeabou-3596-3806-1796659927.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=3TPwN234uoD6BrGzFAGlLA",
     "published": "2026-12-08T06:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-2aoborfje0yr0ygozuh7jeabou-3596-3806-1796659927.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=3TPwN234uoD6BrGzFAGlLA"
   },
   {
     "id": "x-2130074953785463098",
@@ -745,14 +793,14 @@
     "title": "UniGetUI: cập nhật mọi phần mềm trên PC bằng một cú bấm",
     "summary": "Cập nhật từng phần mềm trên Windows rất mất công vì mỗi app một kiểu: app tự cập nhật, app qua Microsoft Store, app phải lên web tải bản mới. How-To Geek giới thiệu UniGetUI, app miễn phí, mã nguồn mở gom nhiều trình quản lý gói vào một giao diện đồ họa. Mục Updates liệt kê các app có bản mới kèm phiên bản hiện tại, và nút Update All cập nhật tất cả cùng lúc; bạn vẫn có thể bỏ chọn app muốn giữ nguyên bản cũ. Ngoài ra còn tìm, cài và gỡ phần mềm mà không cần gõ lệnh. Lưu ý app cài riêng lẻ không qua trình quản lý gói có thể không hiện ra.",
     "url": "https://x.com/howtogeek/status/2130074953785463098",
-    "image": "https://pbs.twimg.com/media/HY-L4dUXwAIraaT?format=jpg&name=small",
     "published": "2026-12-08T06:00:00+07:00",
     "tags": [
       "app",
       "windows",
       "opensource",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-L4dUXwAIraaT?format=jpg&name=small"
   },
   {
     "id": "x-2130074986102599960",
@@ -760,13 +808,13 @@
     "title": "Thay 6 lối tắt màn hình chính bằng một widget Gemini",
     "summary": "Một cây bút của Android Police dọn màn hình chính điện thoại Android bằng cách bỏ nửa tá lối tắt app và chỉ đặt một widget Gemini phía trên thanh tìm kiếm Google. Thay vì mở Lịch, Đồng hồ hay Reminders, anh gõ hoặc nói để Gemini thêm sự kiện, đặt báo thức, nhắc việc. Với Google Keep, Gemini tạo ghi chú mới và thêm món vào danh sách có sẵn như danh sách đi chợ. Nói 'drive me home' là Gemini mở dẫn đường Google Maps, còn tìm được quán cà phê hay thêm điểm dừng. Đây là mẹo miễn phí dễ thử: nhấn giữ màn hình chính, thêm widget Gemini và dùng thử vài ngày.",
     "url": "https://x.com/AndroidPolice/status/2130074986102599960",
-    "image": "https://pbs.twimg.com/media/HY-L6X2WQAAfEls?format=jpg&name=small",
     "published": "2026-12-08T06:00:00+07:00",
     "tags": [
       "android",
       "ai",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY-L6X2WQAAfEls?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153492",
@@ -774,11 +822,11 @@
     "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
     "summary": "Sau gần hai tháng giảm lãi suất theo yêu cầu của Ngân hàng Nhà nước, ba ngân hàng tư nhân cỡ vừa và nhỏ đã hạ kế hoạch lợi nhuận năm nay. VietABank giảm từ 1.945 xuống 1.745 tỷ đồng, Vietbank từ 2.100 xuống 1.700 tỷ, còn SeABank cắt hơn 1.000 tỷ, từ 7.068 xuống 6.008 tỷ đồng. Trước đó nhà điều hành yêu cầu giảm ít nhất 0,5 điểm % lãi tiết kiệm từ 6 tháng và 1,5–2 điểm % lãi vay cho sản xuất, kinh doanh. Các ngân hàng gọi đây là chia sẻ với nền kinh tế, đồng thời giúp họ dễ hoàn thành kế hoạch hơn. Người đi vay có lợi, nhưng lãi tiết kiệm có thể tiếp tục giảm.",
     "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/wm1-wm1-huy-1796665089-4128-1796665133.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=ckNqkqKN4qFnYICR5-0W6A",
     "published": "2026-12-08T05:59:30+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/wm1-wm1-huy-1796665089-4128-1796665133.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=ckNqkqKN4qFnYICR5-0W6A"
   },
   {
     "id": "vnexpress-5153366",
@@ -786,11 +834,11 @@
     "title": "Người dân bớt để tiền trong tài khoản thanh toán",
     "summary": "Theo Ngân hàng Nhà nước, tiền gửi thanh toán của cá nhân đến cuối quý III còn khoảng 1,176 triệu tỷ đồng, giảm 44.000 tỷ so với quý trước và tiếp tục xu hướng giảm từ đầu năm 2025. Trong khi đó số tài khoản vẫn lập kỷ lục, hơn 267,4 triệu, nên số dư bình quân chỉ khoảng 4,4 triệu đồng mỗi tài khoản. Lý do là tiền không kỳ hạn chỉ được trả lãi tối đa 0,5%/năm, còn nhiều ngân hàng đang trả quanh 9% cho tiền gửi có kỳ hạn. Tổng tiền gửi dân cư vì vậy vẫn tăng hơn 12,3% từ đầu năm, lên trên 11,61 triệu tỷ đồng, cho thấy người dân đang chuyển tiền nhàn rỗi sang gửi tiết kiệm.",
     "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796656154-9761-1796656194.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=Br8__LXGsD6uKsMhk9fHYQ",
     "published": "2026-12-08T05:51:05+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796656154-9761-1796656194.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=Br8__LXGsD6uKsMhk9fHYQ"
   },
   {
     "id": "x-2130059902433243244",
@@ -798,14 +846,14 @@
     "title": "Chrome tự điền mã đơn hàng, vé máy bay lấy từ Gmail",
     "summary": "Chrome có kiểu tự điền mới: khi gặp ô hỏi mã đơn hàng, mã đặt chỗ chuyến bay hay số theo dõi bưu kiện, trình duyệt nhờ Gemini tìm trong Gmail rồi gợi ý đúng chuỗi cần điền. Gợi ý hiện ra kèm biểu tượng Gemini để bạn xem trước, không tự điền thẳng. How-To Geek thử trên trang check-in hãng bay, tra đơn bán lẻ và theo dõi gói hàng, thấy chạy tốt. Hiện tính năng chỉ cho người dùng Mỹ từ 18 tuổi trên desktop, Android và iOS, cần bật Gemini in Chrome, Personal Intelligence và enhanced autofill. Đổi lại, Google được đọc hộp thư của bạn, nên hãy cân nhắc quyền riêng tư.",
     "url": "https://x.com/howtogeek/status/2130059902433243244",
-    "image": "https://pbs.twimg.com/media/HY9-MWKXgAAb6zB?format=jpg&name=small",
     "published": "2026-12-08T05:00:00+07:00",
     "tags": [
       "app",
       "ai",
       "productivity",
       "privacy"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY9-MWKXgAAb6zB?format=jpg&name=small"
   },
   {
     "id": "x-2130059903385387421",
@@ -863,13 +911,13 @@
     "title": "Process Explorer: thay Task Manager, soi tiến trình Windows",
     "summary": "How-To Geek thử dùng Process Explorer thay Task Manager trong một tuần và thấy người dùng thường cũng nên có nó. Đây là công cụ miễn phí của Microsoft Sysinternals, chỉ cần tải file zip, chạy procexp.exe, không cần cài, và có thể đặt làm trình mặc định khi bấm Ctrl+Shift+Esc. Nó hiện cây tiến trình cha–con, tô màu tiến trình mới, vừa tắt, dịch vụ hay bị treo, cho xem dòng lệnh khởi chạy và các dịch vụ bên trong svchost. Tính năng đáng thử: kiểm tra file chạy qua VirusTotal, tìm app nào đang giữ file không xóa được (Ctrl+F), và kéo biểu tượng ngắm vào cửa sổ lạ để biết nó thuộc tiến trình nào. Lưu ý trên máy công ty, driver của nó có thể bị chặn.",
     "url": "https://x.com/howtogeek/status/2130014589945262200",
-    "image": "https://pbs.twimg.com/media/HY9U-zkWwAArdfi?format=jpg&name=small",
     "published": "2026-12-08T02:00:26+07:00",
     "tags": [
       "app",
       "windows",
       "privacy"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY9U-zkWwAArdfi?format=jpg&name=small"
   },
   {
     "id": "x-2129985371857715292",
@@ -877,13 +925,13 @@
     "title": "Brave ra 3 trang tìm kiếm: tắt AI, cho trường học, lọc an toàn",
     "summary": "Brave vừa mở ba trang tìm kiếm miễn phí dùng chung chỉ mục độc lập, chú trọng riêng tư của Brave Search. noai.search.brave.com tắt câu trả lời AI mặc định cho ai chỉ muốn kết quả web thuần; school.search.brave.com khóa cố định AI tắt và SafeSearch mức nghiêm ngặt, hợp cho trẻ em và trường học; safe.search.brave.com giữ AI nhưng bật SafeSearch nghiêm ngặt. Dùng ngay trên mọi trình duyệt, không cần cài gì; có thể thêm các địa chỉ này làm công cụ tìm kiếm tùy chỉnh, Brave cho biết sẽ đưa chúng thành lựa chọn mặc định trong bản trình duyệt sau. Đây là lựa chọn dễ thử cho ai muốn né AI bắt buộc trên Google Search.",
     "url": "https://x.com/brave/status/2129985371857715292",
-    "image": "https://pbs.twimg.com/media/HY86RU8WYAAOHX2?format=jpg&name=small",
     "published": "2026-12-08T00:04:20+07:00",
     "tags": [
       "app",
       "privacy",
       "browser"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY86RU8WYAAOHX2?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153378",
@@ -891,11 +939,11 @@
     "title": "Xe tăng T-1 do Việt Nam tự chủ nghiên cứu, sản xuất",
     "summary": "T-1 là xe tăng hạng nhẹ do công nghiệp quốc phòng Việt Nam tự nghiên cứu và chế tạo. Xe nặng 18,3 tấn khi chiến đấu, dùng động cơ diesel 470 mã lực, chạy tối đa 70 km/h trên bộ với tầm hoạt động 500 km, và có thể bơi vượt sông, biển ở tốc độ 11,5 km/h. Hỏa lực chính là pháo rãnh xoắn 76,2 mm tự bắt bám mục tiêu, kèm súng máy phòng không 12,7 mm điều khiển từ trong khoang và đại liên 7,62 mm PKT. Xe đạt chuẩn STANAG-4569 với chống đạn cấp 4, kháng mìn cấp 2, có cụm cảm biến ảnh nhiệt và đo xa laser. Đây là bước tiến đáng chú ý về năng lực tự chủ vũ khí trong nước.",
     "url": "https://vnexpress.net/xe-tang-t-1-do-viet-nam-tu-chu-nghien-cuu-san-xuat-5153378.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-huy-4848-copy-1796635050-1796635159.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=a07GyJe6RjxQ4H_2grprsw",
     "published": "2026-12-08T00:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-huy-4848-copy-1796635050-1796635159.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=a07GyJe6RjxQ4H_2grprsw"
   },
   {
     "id": "vnexpress-5153422",
@@ -903,11 +951,11 @@
     "title": "Thương mại điện tử Việt Nam dự kiến vượt 37 tỷ USD năm nay",
     "summary": "Bộ Công Thương ước tính thị trường thương mại điện tử Việt Nam năm nay tăng khoảng 21%, lên hơn 37 tỷ USD, sau mức khoảng 31 tỷ USD của năm 2025. Thông tin được đưa ra tại Hội nghị Thương mại điện tử Việt Nam ngày 7/12. Luật Thương mại điện tử có hiệu lực từ 1/7 buộc sàn, người bán, người livestream và người làm tiếp thị liên kết chịu trách nhiệm rõ hơn; người bán cá nhân sẽ được xác thực qua VNeID, doanh nghiệp định danh bằng mã số thuế. Từ 2026, hộ kinh doanh bỏ thuế khoán, sàn khấu trừ thuế thay. Người bán online cần chuẩn bị đối chiếu doanh thu từng kênh để tránh bị phạt.",
     "url": "https://vnexpress.net/thuong-mai-dien-tu-viet-nam-du-kien-vuot-37-ty-usd-nam-nay-5153422.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-hinhjpeg179577953219811795-7303-3107-1796645610.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=iyO4mRqQPUQsxqqd5b9omA",
     "published": "2026-12-07T22:22:59+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-hinhjpeg179577953219811795-7303-3107-1796645610.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=iyO4mRqQPUQsxqqd5b9omA"
   },
   {
     "id": "vnexpress-5153460",
@@ -915,11 +963,11 @@
     "title": "Lộ trình tránh ùn tắc dịp Triển lãm Quốc phòng quốc tế 2026",
     "summary": "Từ ngày 8 đến 13/12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra tại sân bay Gia Lâm, Hà Nội, và cảnh sát giao thông khuyên người dân hạn chế đi qua các đường Cổ Linh, Nguyễn Văn Cừ, Đàm Quang Trung, Hồng Tiến. Lực lượng chức năng sẽ phân luồng từ xa tại 7 điểm trọng yếu. Để vào trung tâm, người đi đường có thể chọn cầu Đông Trù, đi Gia Thụy rồi đê Long Biên - Xuân Quan qua cầu Chương Dương, hoặc theo quốc lộ 5 - quốc lộ 1B qua cầu Thanh Trì. Ai thường đi qua khu Long Biên, Bồ Đề những ngày này nên tính trước lộ trình để tránh kẹt xe.",
     "url": "https://vnexpress.net/lo-trinh-tranh-un-tac-dip-trien-lam-quoc-phong-quoc-te-2026-5153460.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-tlquocphong-vnexpress13-jp-3618-9541-1796657133.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=liyRuVinZX-7aqFBwZYjRQ",
     "published": "2026-12-07T22:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-tlquocphong-vnexpress13-jp-3618-9541-1796657133.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=liyRuVinZX-7aqFBwZYjRQ"
   },
   {
     "id": "x-2129935460684403140",
@@ -940,14 +988,14 @@
     "title": "Amical: gõ bằng giọng nói miễn phí, mã nguồn mở",
     "summary": "Amical là app đọc chính tả bằng AI, miễn phí và mã nguồn mở, được giới thiệu như lựa chọn thay thế cho Wispr Flow trả phí. Bạn nói trong bất kỳ app nào, Amical biến lời nói thành văn bản gọn gàng, bỏ các từ đệm như ừm, à, và tự chỉnh giọng văn theo ngữ cảnh: tin nhắn chat ngắn, email có lời chào, ghi chú thành danh sách việc. App hỗ trợ hơn 100 ngôn ngữ, câu ngắn xử lý dưới 300 ms, có từ điển riêng cho tên và thuật ngữ, cùng lối tắt chèn sẵn đoạn văn. Có bản cho Mac, Windows, iPhone (dạng bàn phím) và Android (bong bóng nổi), tải tại amical.ai; bản desktop còn chạy được offline với Whisper.",
     "url": "https://x.com/launch_llama/status/2129930849508372608",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2129930671548182528/img/7rrZBEObzKMpIL2R?format=jpg&name=small",
     "published": "2026-12-07T20:27:41+07:00",
     "tags": [
       "app",
       "ai",
       "opensource",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129930671548182528/img/7rrZBEObzKMpIL2R?format=jpg&name=small"
   },
   {
     "id": "x-2129924006669148613",
@@ -968,12 +1016,12 @@
     "title": "Bộ Chính trị đồng ý lập khu kinh tế đặc biệt Long Thành",
     "summary": "Ngày 5/12, Bộ Chính trị đồng ý chủ trương thành lập khu kinh tế đặc biệt Long Thành thuộc thành phố Đồng Nai, theo đề xuất của Thành ủy Đồng Nai. Khu này được áp dụng cơ chế đặc thù, vượt trội với mức ưu đãi cao nhất theo Luật Phát triển đô thị. Định hướng là thành trung tâm khoa học công nghệ, đổi mới sáng tạo, công nghiệp hàng không vũ trụ, bán dẫn, AI và tài chính hàng không, cùng đô thị thông minh, bền vững. Sân bay quốc tế Long Thành được xem là hạt nhân, gắn với kinh tế hàng không và logistics, nhằm tạo hình mẫu cho các khu kinh tế đặc biệt và động lực tăng trưởng mới.",
     "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/dji-d-1796645874-5938-1796646118.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=IsugubCPgIFe8ogHS_0LoQ",
     "published": "2026-12-07T19:33:28+07:00",
     "tags": [
       "thoi-su",
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/dji-d-1796645874-5938-1796646118.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=IsugubCPgIFe8ogHS_0LoQ"
   },
   {
     "id": "vnexpress-5153445",
@@ -981,12 +1029,12 @@
     "title": "Nhập khẩu điện thoại, máy tính cũ bị phạt đến 170 triệu đồng",
     "summary": "Nghị định 401/2026 về xử phạt vi phạm hành chính trong lĩnh vực công nghiệp công nghệ số có hiệu lực từ 22/12. Theo đó, doanh nghiệp nhập khẩu trái phép sản phẩm công nghệ số đã qua sử dụng thuộc danh mục cấm, như điện thoại thông minh, máy tính hay camera, mà không được cơ quan có thẩm quyền cho phép, có thể bị phạt 140–170 triệu đồng. Thông tin được Cục Công nghệ số và Trí tuệ nhân tạo nêu tại họp báo Bộ Khoa học và Công nghệ chiều 7/12. Nghị định bám sát Luật Công nghiệp công nghệ số, nhằm hoàn thiện hành lang pháp lý và xử lý vi phạm, đáng chú ý với người kinh doanh hàng công nghệ cũ nhập khẩu.",
     "url": "https://vnexpress.net/nhap-khau-dien-thoai-may-tinh-cu-bi-phat-den-170-trieu-dong-5153445.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/smartphone-1796644047-8392-1796644159.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=VqFW8xS3rQLJLhkp9tW8jw",
     "published": "2026-12-07T19:10:47+07:00",
     "tags": [
       "kinh-doanh",
       "cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/smartphone-1796644047-8392-1796644159.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=VqFW8xS3rQLJLhkp9tW8jw"
   },
   {
     "id": "vnexpress-5153447",
@@ -994,12 +1042,12 @@
     "title": "Thương vụ sáp nhập Tesla - SpaceX đổ bể",
     "summary": "Ngày 7/12, Tesla thông báo chấm dứt đàm phán sáp nhập với SpaceX, hai công ty cùng do Elon Musk lãnh đạo, trong tài liệu nộp lên SEC. Lý do là hội đồng đặc biệt của hai bên không thống nhất được nhiều điều khoản, trong đó có định giá. Tin này khiến cổ phiếu Tesla giảm hơn 9% trong phiên ngoài giờ, còn cổ phiếu SpaceX tăng hơn 2%. Khả năng sáp nhập được đồn đoán từ lâu, nhất là sau đợt IPO kỷ lục của SpaceX hồi tháng 6; tháng 10 Musk xác nhận đã lập hội đồng xem xét, và vài ngày trước WSJ còn đưa tin hai bên đã tiến gần một thương vụ hoán đổi cổ phiếu.",
     "url": "https://vnexpress.net/thuong-vu-sap-nhap-tesla-spacex-do-be-5153447.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/spacextesla-1796645319-4973-1796645335.png?w=240&h=144&q=100&dpr=2&fit=crop&s=ZMe0F49cks53dOzt5jdC3A",
     "published": "2026-12-07T19:10:45+07:00",
     "tags": [
       "kinh-doanh",
       "the-gioi"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/spacextesla-1796645319-4973-1796645335.png?w=240&h=144&q=100&dpr=2&fit=crop&s=ZMe0F49cks53dOzt5jdC3A"
   },
   {
     "id": "x-2129911332585476525",
@@ -1007,13 +1055,13 @@
     "title": "FluentCleaner: dọn rác, tinh chỉnh và gỡ bloat Windows miễn phí",
     "summary": "Builtbybel, tác giả nhiều công cụ Windows, giới thiệu FluentCleaner, app dọn dẹp Windows 11 miễn phí, mã nguồn mở, giao diện WinUI 3 với chế độ tối và hiệu ứng acrylic. App tích hợp hơn 4.100 quy tắc dọn rác từ cơ sở dữ liệu Winapp2, dùng chính bộ Disk Cleanup của Windows để xóa Windows.old, file cập nhật thừa, thumbnail. Ngoài ra có mục tinh chỉnh quyền riêng tư, Explorer, taskbar (đa số khôi phục được một cú bấm) và trình gỡ app cài sẵn do bạn tự chọn. Không quảng cáo, không thu thập dữ liệu, không bản Pro; cài bằng winget install --id Builtbybel.FluentCleaner --exact hoặc dùng bản portable từ trang builtbybel.github.io/FluentCleaner.",
     "url": "https://x.com/builtbybel/status/2129911332585476525",
-    "image": "https://pbs.twimg.com/media/HY721N9XwAASLEI?format=jpg&name=small",
     "published": "2026-12-07T19:10:08+07:00",
     "tags": [
       "app",
       "windows",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY721N9XwAASLEI?format=jpg&name=small"
   },
   {
     "id": "x-2129908887763472754",
@@ -1021,13 +1069,13 @@
     "title": "RAWmakase: trình sửa ảnh RAW miễn phí, nhanh, thay Lightroom",
     "summary": "XDA giới thiệu RAWmakase, trình chỉnh ảnh RAW miễn phí, mã nguồn mở cho Windows, macOS và Linux, không có tính năng nào bị khóa sau tường phí. App viết bằng Rust, xử lý màu và tông trên GPU (DirectX 12 trên Windows) và chỉ dựng ảnh theo kích thước cửa sổ, nên kéo thanh trượt thường phản hồi dưới 25 ms. Cài trên Windows không cần quyền admin; bạn chỉ cần trỏ vào thư mục ảnh, app không sao chép hay sửa file gốc mà lưu chỉnh sửa vào catalog riêng. Người dùng Lightroom Classic còn nhập được catalog cũ kèm đánh giá, cờ, nhãn màu, nên đây là lựa chọn đáng thử khi Lightroom gói 1 TB đã lên 15 USD/tháng.",
     "url": "https://x.com/xdadevelopers/status/2129908887763472754",
-    "image": "https://pbs.twimg.com/media/HY702K_XMAAxmeU?format=jpg&name=small",
     "published": "2026-12-07T19:00:25+07:00",
     "tags": [
       "app",
       "windows",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY702K_XMAAxmeU?format=jpg&name=small"
   },
   {
     "id": "x-2129906519760335186",
@@ -1048,11 +1096,11 @@
     "title": "Đề xuất miễn phí xe buýt toàn TP Hà Nội",
     "summary": "Tại kỳ họp thứ 8 HĐND TP Hà Nội chiều 7/12, ông Đàm Văn Huân, nguyên Trưởng ban Đô thị, đề xuất miễn phí xe buýt trên toàn thành phố thay vì chỉ trong vành đai 1. Ông dẫn số liệu tỷ lệ vận tải hành khách công cộng của Hà Nội mới đạt 19,5%, thấp hơn chỉ tiêu 22% năm 2026 và gần như đứng yên nhiều năm. TP HCM thí điểm miễn phí xe buýt từ 1/7 đến 31/12/2026, sau bốn tháng đạt 43,3 triệu lượt khách, tăng 46% cùng kỳ. Hà Nội đang miễn phí trong vành đai 1 đến 30/6/2027, và ông Huân đề nghị đánh giá sớm, xây đề án mở rộng để giảm ùn tắc, ô nhiễm.",
     "url": "https://vnexpress.net/de-xuat-mien-phi-xe-buyt-toan-tp-ha-noi-5153419.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/xebuytHN-1796638903-3693-1796639246.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ttpzjmFHfkXB7rlYaC9lBQ",
     "published": "2026-12-07T18:10:26+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/xebuytHN-1796638903-3693-1796639246.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ttpzjmFHfkXB7rlYaC9lBQ"
   },
   {
     "id": "x-2129893757566763028",
@@ -1060,13 +1108,13 @@
     "title": "WidgetVerse: hơn 4.000 widget miễn phí, không quảng cáo cho Android",
     "summary": "Android Police giới thiệu WidgetVerse, ứng dụng widget miễn phí, không quảng cáo, tải trên Google Play. Ứng dụng có hơn 4.000 widget gồm công cụ, ghi chú, trò chơi, pin và thống kê, lịch…, với 11 phong cách như Glass, Material You, Neon, Dot Matrix hay màn LCD cổ, nhiều kích cỡ và 9 ngôn ngữ. Điểm hay là không phải đổi launcher: widget chạy trên mọi launcher, đặt cạnh icon app để dùng công cụ ngay ngoài màn hình chính. Tác giả thích các widget ghi chú kiểu 'Last time I' và 'Days without' để theo dõi thói quen như bỏ thuốc hay nhắc gọi điện cho người thân.",
     "url": "https://x.com/AndroidPolice/status/2129893757566763028",
-    "image": "https://pbs.twimg.com/media/HY7nFgqXoAAVCiB?format=jpg&name=small",
     "published": "2026-12-07T18:00:17+07:00",
     "tags": [
       "app",
       "android",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY7nFgqXoAAVCiB?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153229",
@@ -1074,12 +1122,12 @@
     "title": "Lĩnh án tù vì dùng AI ghép ảnh cá sấu",
     "summary": "Một công nhân người Myanmar 30 tuổi làm cho nhà thầu của Cơ quan Nước quốc gia Singapore (PUB) bị phạt 5 tuần tù hôm 2/12 vì dùng Gemini ghép hình cá sấu vào ảnh chụp hồ chứa. Ảnh trông như thật, được chuyển lên nhóm chat của cán bộ PUB; các công cụ phát hiện ảnh AI không cho kết luận rõ, nên PUB và NParks phải đóng cửa hồ và mời chuyên gia đi tìm. Không thấy cá sấu, PUB báo cảnh sát và anh ta sau đó thừa nhận làm giả cho vui. Theo luật Singapore, gửi hình ảnh biết là giả có thể bị phạt tới 3 năm tù hoặc 10.000 SGD, lời nhắc rằng trò đùa bằng ảnh AI có thể gây hậu quả thật.",
     "url": "https://vnexpress.net/linh-an-tu-vi-dung-ai-ghep-anh-ca-sau-5153229.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wal1981-1796631455-4267-1796631737.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=85QwWPDBDZsYkcvLYjxelQ",
     "published": "2026-12-07T18:00:04+07:00",
     "tags": [
       "the-gioi",
       "ai"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wal1981-1796631455-4267-1796631737.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=85QwWPDBDZsYkcvLYjxelQ"
   },
   {
     "id": "vnexpress-5153409",
@@ -1087,11 +1135,11 @@
     "title": "Thủ tướng Thái Lan đối mặt bỏ phiếu bất tín nhiệm",
     "summary": "Quốc hội Thái Lan ngày 7/12 mở phiên tranh luận bất tín nhiệm nhắm vào Thủ tướng Anutin Charnvirakul cùng 17 nghị sĩ khác, trong đó có thành viên nội các. Cuộc tranh luận kéo dài bốn ngày, dự kiến bỏ phiếu với từng người vào 11/12. Lãnh đạo đảng Nhân dân Natthaphong Ruengpanyawut cáo buộc ông Anutin điều hành yếu kém, làm hại kinh tế và bổ nhiệm thiếu căn cứ; đảng Dân chủ của cựu thủ tướng Abhisit cũng tham gia chỉ trích. Đây là lần đầu ông Anutin, nhậm chức từ tháng 9/2025, đối mặt bỏ phiếu bất tín nhiệm, nhưng ông được dự đoán vượt qua nhờ liên minh cầm quyền nắm đa số ở Hạ viện.",
     "url": "https://vnexpress.net/thu-tuong-thai-lan-doi-mat-bo-phieu-bat-tin-nhiem-5153409.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/afp-decian-notitle260902-npgda-3913-2940-1796638415.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=pqmwDAF_JqbWeXpBngHhGg",
     "published": "2026-12-07T17:47:53+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/afp-decian-notitle260902-npgda-3913-2940-1796638415.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=pqmwDAF_JqbWeXpBngHhGg"
   },
   {
     "id": "vnexpress-5153403",
@@ -1099,11 +1147,11 @@
     "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm sắp dự hội nghị G20 ở Mỹ",
     "summary": "Bộ Ngoại giao thông báo ngày 7/12 rằng Tổng Bí thư, Chủ tịch nước Tô Lâm sẽ sang Mỹ công tác từ 12 đến 15/12 theo lời mời của Tổng thống Donald Trump. Ông sẽ dự Hội nghị Thượng đỉnh G20 năm 2026, tổ chức tại khu nghỉ dưỡng Trump National Doral Miami, bang Florida, vào hai ngày 14-15/12. Đây là lần đầu ông tham dự thượng đỉnh G20; Mỹ giữ ghế chủ tịch G20 năm nay và mời thêm 16 nước ngoài nhóm, trong đó có Việt Nam. Việt Nam đã bảy lần được mời dự thượng đỉnh G20, và dịp này ông Tô Lâm dự kiến có thêm nhiều cuộc gặp song phương với lãnh đạo các nước.",
     "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-sap-du-hoi-nghi-g20-o-my-5153403.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/1-1796637133-9978-1796637207.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=jNzkht6zhf95FR3ytYhLbQ",
     "published": "2026-12-07T17:01:53+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/1-1796637133-9978-1796637207.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=jNzkht6zhf95FR3ytYhLbQ"
   },
   {
     "id": "x-2129878655236985200",
@@ -1111,13 +1159,13 @@
     "title": "Dùng Claude Code tự sửa lỗi app mã nguồn mở mình hay dùng",
     "summary": "Một tác giả XDA kể cách tự sửa lỗi cho Kap, app quay màn hình macOS miễn phí, mã nguồn mở nhưng đã chậm phát triển và tồn hàng trăm lỗi trên GitHub. Anh tải mã nguồn về, nhờ Claude Code đọc toàn bộ dự án rồi đưa các báo lỗi có sẵn để AI tìm nguyên nhân và sửa. Kết quả: hết lỗi báo xuất xong dù đã hủy, thêm sao chép vào clipboard cho WebM, AV1, HEVC bằng cách gộp một pull request chưa được duyệt, và giữ đúng micro đã chọn. Mẹo đáng học là giữ bản fork riêng, mỗi bản sửa một commit để vẫn nhận cập nhật chính thức; người không chuyên lập trình cũng có thể thử với app nguồn mở mình dùng.",
     "url": "https://x.com/xdadevelopers/status/2129878655236985200",
-    "image": "https://pbs.twimg.com/media/HY7ZWbuXAAAcfPz?format=jpg&name=small",
     "published": "2026-12-07T17:00:17+07:00",
     "tags": [
       "ai",
       "opensource",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY7ZWbuXAAAcfPz?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153230",
@@ -1125,12 +1173,12 @@
     "title": "Người dùng bất an trước nguy cơ AI phá vỡ 'lá chắn' thế giới số",
     "summary": "Đầu tháng 12, NSA, CISA và văn phòng an ninh mạng của Nhà Trắng cảnh báo các công ty AI Mỹ đã tìm ra lỗ hổng có thể làm suy yếu một số hệ thống mã hóa bảo vệ ngân hàng, tin nhắn và phần mềm điện thoại. Trước đó, ngày 30/11 Anthropic cho biết mô hình AI của họ đã giải được một bài toán liên quan đến mã hóa tiên tiến; CEO Cloudflare Matthew Prince cũng kêu gọi không được xem nhẹ. Amazon, Apple, Google, Meta, Microsoft, OpenAI và nhiều hãng khác ra tuyên bố chung, thúc đẩy chuyển sang chuẩn mã hóa mới. Tin này gây hoang mang rộng, nhiều người lo dữ liệu và tài sản số của mình kém an toàn dù chưa có vụ tấn công thực tế nào.",
     "url": "https://vnexpress.net/nguoi-dung-bat-an-truoc-nguy-co-ai-pha-vo-la-chan-the-gioi-so-5153230.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-dsc00480-jpg-1796637747-17-4984-8110-1796637772.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=W5iLRJxBBPsFDwF1x-y8lw",
     "published": "2026-12-07T16:57:13+07:00",
     "tags": [
       "cong-nghe",
       "bao-mat"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-dsc00480-jpg-1796637747-17-4984-8110-1796637772.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=W5iLRJxBBPsFDwF1x-y8lw"
   },
   {
     "id": "x-2129863737477939247",
@@ -1151,14 +1199,14 @@
     "title": "Supernova Launcher: thay Nova Launcher, miễn phí, không quảng cáo",
     "summary": "Từ khi Nova Launcher bị bán cho Instabridge và chèn quảng cáo vào bản miễn phí, nhiều người dùng Android tìm chỗ thay. MakeUseOf giới thiệu Supernova Launcher, launcher mã nguồn mở của tác giả OLauncher, cam kết miễn phí mãi mãi, không quảng cáo, không theo dõi, không cần tài khoản và thậm chí không xin quyền truy cập Internet. App cho chỉnh lưới màn hình, cỡ icon, widget chồng lên nhau, dock tới 5 trang, nhiều cử chỉ vuốt, chạm đúp, chụm và màu chủ đề. Tải từ GitHub, có thể nhập cài đặt từ Nova hoặc Lawnchair nên chuyển sang khá nhanh.",
     "url": "https://x.com/MUO_official/status/2129863536163660204",
-    "image": "https://pbs.twimg.com/media/HY7LmZTWYAA2S5c?format=jpg&name=small",
     "published": "2026-12-07T16:00:00+07:00",
     "tags": [
       "app",
       "android",
       "opensource",
       "privacy"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY7LmZTWYAA2S5c?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153295",
@@ -1166,11 +1214,11 @@
     "title": "Nguyên nhân gây tay cán vá ở trẻ em",
     "summary": "Tay cán vá là tình trạng khuỷu tay cong vẹo, khiến cánh tay lệch ra ngoài khi duỗi thẳng. Theo bác sĩ Nguyễn Xuân Trường (Bệnh viện Đa khoa Tâm Anh TP HCM), nguyên nhân có thể là bẩm sinh, hội chứng di truyền như Turner, Noonan, nhưng phổ biến nhất là chấn thương khi trẻ ngã chống tay mà gãy, nứt hay trật khớp khuỷu không được nắn chỉnh đúng. Bệnh không nguy hiểm ngay nhưng làm giảm vận động, lâu ngày có thể chèn ép dây thần kinh trụ gây tê ngón út, ngón áp út, teo cơ bàn tay và thoái hóa khớp sớm. Phụ huynh nên đưa trẻ đi khám khi thấy khuỷu lệch rõ hoặc khó duỗi, xoay tay; ca nặng có thể phẫu thuật đục xương chỉnh trục.",
     "url": "https://vnexpress.net/nguyen-nhan-gay-tay-can-va-o-tre-em-5153295.html",
-    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/bao-1796626918-6085-1796626966.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=Oi3diDTesSJ_4HkJPPNeSA",
     "published": "2026-12-07T15:30:00+07:00",
     "tags": [
       "suc-khoe"
-    ]
+    ],
+    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/bao-1796626918-6085-1796626966.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=Oi3diDTesSJ_4HkJPPNeSA"
   },
   {
     "id": "vnexpress-5153315",
@@ -1178,11 +1226,11 @@
     "title": "Bí thư Trần Lưu Quang: TP HCM phải chuyển đại học, bệnh viện khỏi trung tâm",
     "summary": "Sáng 7/12, Bí thư Thành ủy TP HCM Trần Lưu Quang cho biết thành phố sẽ chuyển các trường đại học, cao đẳng, bệnh viện lớn và cư dân chung cư cũ ra ngoại vi, đồng thời hạn chế cao ốc ở nơi đông dân để giảm ùn tắc. Ông kể chính mình mất hơn một giờ để đi khoảng 8 km từ Gò Vấp vào quận 3 cũ, và cho rằng mở thêm đường hay đường trên cao cũng sẽ lại tắc nếu các nguồn phát sinh đi lại vẫn ở trung tâm. Người dân chung cư cũ có thể được bố trí căn rộng hơn ở khu ngoại vi gần giao thông công cộng, đất trống dùng làm công viên, bãi xe. Thành phố hiện có 75 cơ sở đại học và 474 chung cư xây trước 1975, trong đó 16 tòa nguy hiểm cấp D.",
     "url": "https://vnexpress.net/bi-thu-tran-luu-quang-tp-hcm-phai-chuyen-dai-hoc-benh-vien-khoi-trung-tam-5153315.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/179663191803115662473745125139-1199-1309-1796631953.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=4j-ITkz9TjjikC9mDA4I1w",
     "published": "2026-12-07T15:21:14+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/179663191803115662473745125139-1199-1309-1796631953.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=4j-ITkz9TjjikC9mDA4I1w"
   },
   {
     "id": "x-2129848452074889576",
@@ -1190,13 +1238,13 @@
     "title": "Undervolt GPU miễn phí: mát hơn, êm hơn, có khi còn tăng FPS",
     "summary": "How-To Geek hướng dẫn mẹo undervolt card đồ họa, tức hạ điện áp GPU mà vẫn giữ xung nhịp, không tốn đồng nào. Nhà sản xuất thường đặt điện áp dư cho an toàn, nên card của bạn có thể chạy ổn ở mức thấp hơn, giúp giảm điện năng, nhiệt và tiếng quạt, đồng thời giữ xung boost lâu hơn nên FPS ổn định hơn. Với card Nvidia, dùng đường cong điện áp–xung trong MSI Afterburner; card AMD có sẵn mục tinh chỉnh, kể cả undervolt tự động, trong Radeon Software Adrenalin. Nên ghi lại nhiệt độ và hiệu năng gốc, giảm từng bước rất nhỏ và chạy game nặng để thử; nếu máy chập chờn thì tăng điện áp lại mức ổn định gần nhất.",
     "url": "https://x.com/howtogeek/status/2129848452074889576",
-    "image": "https://pbs.twimg.com/media/HY694XtWsAA9WAm?format=jpg&name=small",
     "published": "2026-12-07T15:00:16+07:00",
     "tags": [
       "windows",
       "tips",
       "gaming"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY694XtWsAA9WAm?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153308",
@@ -1204,11 +1252,11 @@
     "title": "'Phòng thí nghiệm' trên đĩa quay",
     "summary": "Tại sự kiện bên thềm Tuần lễ khoa học VinFuture 2026 sáng 7/12, GS Jens Ducrée (Đại học Dublin, Ireland) giới thiệu công nghệ \"phòng thí nghiệm trên đĩa quay\". Chiếc đĩa nhựa nhỏ đặt trên máy quay, dùng lực ly tâm đẩy mẫu chất lỏng qua các kênh và khoang vi lưu để tự loại hồng cầu, trộn hóa chất rồi đưa đến buồng phân tích bằng quang học hoặc điện hóa. Nhờ vậy nhiều bước xét nghiệm gói gọn trên một đĩa thay vì nhiều máy riêng. Điều này có ý nghĩa với các nước thu nhập thấp, nơi chỉ khoảng 19% cơ sở tuyến đầu tiếp cận được một số xét nghiệm thiết yếu; nhóm của ông dùng AI và bản sao số để rút ngắn thời gian thiết kế.",
     "url": "https://vnexpress.net/phong-thi-nghiem-tren-dia-quay-5153308.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/vf-ducree-1796628405-6619-1796628418.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=oTG5J5CvF654Ftm4W8HVDQ",
     "published": "2026-12-07T14:49:32+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/vf-ducree-1796628405-6619-1796628418.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=oTG5J5CvF654Ftm4W8HVDQ"
   },
   {
     "id": "x-2129833345861210497",
@@ -1216,13 +1264,13 @@
     "title": "Gemini Task: gộp 5 app buổi sáng vào một câu lệnh",
     "summary": "How-To Geek giới thiệu chế độ Task mới trong ứng dụng Gemini (trước gọi là Gemini Spark): khác với Chat chỉ trả lời, Task làm việc thay bạn và có thể đặt lịch chạy tự động. Trên Android, mở app Gemini hoặc giữ nút nguồn rồi gạt sang Task; cần bật kết nối Google Workspace trong Settings → Personal Intelligence → Connected Apps. Tác giả viết một câu lệnh để mỗi sáng ngày thường Gemini tổng hợp lịch, thời tiết, ba tin địa phương, email gấp chưa đọc và lập danh sách việc theo mức ưu tiên. Gemini còn tự tạo lịch tập 5 buổi, dời buổi bị lỡ sang hôm sau; các tác vụ nằm ở mục Scheduled để sửa hoặc dừng bất cứ lúc nào.",
     "url": "https://x.com/howtogeek/status/2129833345861210497",
-    "image": "https://pbs.twimg.com/media/HY6wJFKWMAAtmPS?format=jpg&name=small",
     "published": "2026-12-07T14:00:14+07:00",
     "tags": [
       "ai",
       "android",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY6wJFKWMAAtmPS?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153006",
@@ -1230,12 +1278,12 @@
     "title": "Visit Vietnam trở thành ứng dụng đồng hành APEC 2027",
     "summary": "Ứng dụng Visit Vietnam sẽ là trợ lý du lịch số phục vụ đại biểu, phóng viên và du khách từ 21 nền kinh tế dự APEC 2027 tại Phú Quốc, theo thông báo tại hội nghị ngành văn hóa, du lịch ngày 7/12. Nền tảng do Sun Group phát triển, phối hợp với Bộ Công an, Bộ Văn hóa, Thể thao và Du lịch, Hiệp hội Dữ liệu Quốc gia cùng Visa và NCB. Hiện app đã tích hợp thông tin khoảng 100.000 điểm đến với hàng nghìn đối tác, tỷ lệ hài lòng ở nhóm dùng thử sớm đạt 90%. Đây là một phần trong hệ sinh thái dữ liệu du lịch quốc gia mà Bộ đang xây dựng.",
     "url": "https://vnexpress.net/visit-vietnam-tro-thanh-ung-dung-dong-hanh-apec-2027-5153006.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/trung-ta-m-ho-i-nghi-apec-1796-8233-6221-1796624145.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=0KiZj1I2hTc9rJ3v5rSFfw",
     "published": "2026-12-07T14:00:00+07:00",
     "tags": [
       "kinh-doanh",
       "du-lich"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/trung-ta-m-ho-i-nghi-apec-1796-8233-6221-1796624145.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=0KiZj1I2hTc9rJ3v5rSFfw"
   },
   {
     "id": "vnexpress-5153274",
@@ -1243,11 +1291,11 @@
     "title": "Một phần Vạn lý Trường thành đang sụt lún",
     "summary": "Các nhà khoa học Trung Quốc dùng dữ liệu vệ tinh từ 7/2020 đến 12/2023 và phát hiện một số đoạn Vạn lý Trường thành thời Minh ở Thần Mộc, tỉnh Thiểm Tây đang lún, có tháp canh lún sâu tới 57,36 mm. Nghiên cứu đăng ngày 1/12 trên npj Heritage Science cho thấy khoảng 801 m tường thành nằm trên vùng đất lún ít nhất 10 mm mỗi năm, nơi nhanh nhất gần 38 mm/năm. Vùng lún lớn trùng khớp với các mỏ than ngầm, nên khai thác than được xác định là nguyên nhân chính. Nhóm nghiên cứu chỉ ra 10 công trình cần theo dõi sát, dù hơn 85% khu vực khảo sát vẫn ổn định.",
     "url": "https://vnexpress.net/mot-phan-van-ly-truong-thanh-dang-sut-lun-5153274.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/VNEWall-1796621477-5221-1796621568.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=LWePb07hAM6qNzuxlpbwFQ",
     "published": "2026-12-07T13:46:09+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/VNEWall-1796621477-5221-1796621568.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=LWePb07hAM6qNzuxlpbwFQ"
   },
   {
     "id": "x-2129821574567960820",
@@ -1281,11 +1329,11 @@
     "title": "Giá USD giảm mạnh",
     "summary": "Giá USD tại ngân hàng giảm mạnh phiên thứ hai liên tiếp, lùi về quanh 26.150 đồng sau khi vượt 26.500 đồng hồi tuần trước. Vietcombank bán ra 26.150 đồng, thấp hơn 140 đồng so với cuối tuần, Techcombank niêm yết 25.746–26.156 đồng; tỷ giá trung tâm ở mức 25.695 đồng. Giá ở các điểm thu đổi tự do tại Hà Nội chỉ chênh vài chục đến 300 đồng so với ngân hàng. Biến động diễn ra sau khi Ngân hàng Nhà nước hai lần hoán đổi ngoại tệ tổng cộng 4 tỷ USD để bơm thanh khoản tiền đồng dịp cuối năm, và cơ quan này cam kết điều hành tỷ giá linh hoạt.",
     "url": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796615738-8237-1796616163.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=7Wen_Ui_a6mJA3_ask14iQ",
     "published": "2026-12-07T12:04:31+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796615738-8237-1796616163.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=7Wen_Ui_a6mJA3_ask14iQ"
   },
   {
     "id": "x-2129803964950757618",
@@ -1293,7 +1341,6 @@
     "title": "Stream Tube: app YouTube không quảng cáo cho Windows, Linux, Android",
     "summary": "Stream Tube là ứng dụng xem YouTube miễn phí, mã nguồn mở (giấy phép MIT) chạy trực tiếp trên Windows, Linux và Android, không cần mở trình duyệt. App phát luồng video trực tiếp nên không tải quảng cáo, không có video quảng bá, không theo dõi người dùng, và tích hợp sẵn SponsorBlock để tự bỏ qua đoạn quảng cáo tài trợ trong video, cùng DeArrow và Return YouTube Dislike. Bạn có thể đăng nhập để đồng bộ trang chủ, kênh đăng ký và lịch sử, đồng thời tải video xem offline. Bản Android 1.2.0 có file APK trên GitHub (Avaneesh-Inamdar/Stream-Tube-Desktop), dự án đã có khoảng 2.400 sao.",
     "url": "https://x.com/zskysharma/status/2129803964950757618",
-    "image": "https://pbs.twimg.com/media/HY6VZxRawAABSkx?format=jpg&name=small",
     "published": "2026-12-07T12:03:29+07:00",
     "tags": [
       "app",
@@ -1301,7 +1348,8 @@
       "android",
       "windows",
       "privacy"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY6VZxRawAABSkx?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153246",
@@ -1309,12 +1357,12 @@
     "title": "Giữa đông, miền Bắc nóng kỷ lục",
     "summary": "Trung tâm Dự báo Khí tượng Thủy văn quốc gia cho biết ngày 6/12 có 42 trạm ghi nhiệt độ cao nhất bằng hoặc vượt kỷ lục tháng 12, trong đó 39 trạm phá kỷ lục cũ, tập trung ở Bắc Bộ, Bắc và Trung Trung Bộ, Tây Nguyên. Trạm Hòa Bình (Phú Thọ) lên 34,6 độ C, vượt mức 33,2 độ lập năm 1998; tại Hà Nội, trạm Láng đạt 33,5 độ, cao hơn kỷ lục cũ 2 độ, Hà Đông vượt tới 2,5 độ. Đáng chú ý, 12 trạm có chuỗi số liệu từ năm 1961 cũng bị phá kỷ lục, và nhiệt độ ban đêm ở nhiều nơi vẫn quanh 24–25 độ. Đợt nóng bất thường giữa mùa đông này cho thấy thời tiết ngày càng cực đoan, người dân cần chú ý sức khỏe khi nhiệt độ thay đổi.",
     "url": "https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/thu-hn-of-1796617742-5944-1796617753.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=FqnlhO4B0XW8t0N_pDvXrg",
     "published": "2026-12-07T11:53:19+07:00",
     "tags": [
       "thoi-su",
       "thoi-tiet"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/thu-hn-of-1796617742-5944-1796617753.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=FqnlhO4B0XW8t0N_pDvXrg"
   },
   {
     "id": "vnexpress-5153180",
@@ -1322,12 +1370,12 @@
     "title": "Hà Nội thay gần 2.300 biển tên đường phố theo mẫu mới",
     "summary": "Sở Xây dựng Hà Nội đang triển khai hai dự án thay 2.284 bộ cột và biển tên đường phố tại các phường thuộc 12 quận cũ theo mẫu thiết kế đồng bộ. Mẫu mới có tông xanh, cột thép mạ kẽm nhúng nóng, chân đế gang đúc chống gỉ, mặt biển dán màng phản quang hai mặt với kiểu chữ theo quy chuẩn, giúp đọc rõ cả ban đêm. Trước đó, năm 2025 thành phố đã lắp 83 bộ trên các phố như Hùng Vương, Điện Biên Phủ, Phan Đình Phùng. Do người dân phản ánh một số biển đặt chỗ bị che khuất, chưa căn chỉnh và biển cũ chậm thu hồi, Sở đã yêu cầu nhà thầu tạm dừng lắp mới để rà soát, khắc phục.",
     "url": "https://vnexpress.net/ha-noi-thay-gan-2-300-bien-ten-duong-pho-theo-mau-moi-5153180.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/bienten-1796617187-9313-1796617287.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=UbAPXHmoizHU1qziA-uTTA",
     "published": "2026-12-07T11:51:46+07:00",
     "tags": [
       "thoi-su",
       "do-thi"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/bienten-1796617187-9313-1796617287.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=UbAPXHmoizHU1qziA-uTTA"
   },
   {
     "id": "vnexpress-5153212",
@@ -1335,11 +1383,11 @@
     "title": "Tổ chức lại giao thông ở nút giao lớn nhất TP HCM",
     "summary": "Từ ngày 7/12, nút giao An Phú (TP HCM) đổi luồng xe để thi công nhịp giữa trụ T5–T6 của hai nhánh cầu N1.1 và N1.2. Ôtô từ cao tốc muốn vào Lương Định Của không đi thẳng được nữa mà phải rẽ phải vào Mai Chí Thọ, quay đầu ở chân cầu vượt ngã ba Cát Lái rồi quay lại. Một số hướng trên Mai Chí Thọ phải vòng bên phải rào chắn, còn hướng rẽ trái từ Mai Chí Thọ vào Lương Định Của tiếp tục cấm ôtô. Dự án ba tầng hơn 3.400 tỷ đồng này dự kiến xong nhánh N1.1 cuối tháng 12 và hoàn thành toàn bộ trong quý II/2027, nên tài xế đi cửa ngõ phía đông cần chú ý lộ trình mới.",
     "url": "https://vnexpress.net/to-chuc-lai-giao-thong-o-nut-giao-lon-nhat-tp-hcm-5153212.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1dji061117936022411793602271-1388-1940-1796615855.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=Q0j6SHaftjCwaBUG6pP-Rw",
     "published": "2026-12-07T11:45:48+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1dji061117936022411793602271-1388-1940-1796615855.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=Q0j6SHaftjCwaBUG6pP-Rw"
   },
   {
     "id": "vnexpress-5153164",
@@ -1347,11 +1395,11 @@
     "title": "VCCI: Doanh nghiệp làm đúng hướng dẫn vẫn bị truy thu thuế, chịu phạt",
     "summary": "Tại Diễn đàn xây dựng pháp luật sáng 7/12, ông Đậu Anh Tuấn của VCCI cho biết nhiều doanh nghiệp làm theo hướng dẫn của cơ quan thuế nhưng sau đó vẫn bị truy thu và phạt, với tiền phạt chậm nộp khoảng 11% mỗi năm, cao hơn lãi vay ngân hàng. Nguyên nhân là cùng một quy định nhưng mỗi địa phương hiểu khác nhau, ví dụ tôm cá đông lạnh nơi không chịu thuế, nơi áp 8–10%. Khảo sát hơn 1.500 doanh nghiệp cho thấy gần 90% thấy thủ tục trực tuyến dễ làm, tăng từ 57% năm 2021, nhưng khoảng một phần ba vẫn tốn chi phí, thời gian cao hơn quy định. VCCI dẫn ví dụ hồ sơ nộp từ 2020 sau 6 năm vẫn chưa có kết quả.",
     "url": "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html",
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm28-wm28-202508061028128325-gen-h-1242-5659-1796618441.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=OWeJIMCnfzYmioMZKJmoiA",
     "published": "2026-12-07T11:40:41+07:00",
     "tags": [
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm28-wm28-202508061028128325-gen-h-1242-5659-1796618441.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=OWeJIMCnfzYmioMZKJmoiA"
   },
   {
     "id": "vnexpress-5153150",
@@ -1359,12 +1407,12 @@
     "title": "TP HCM lần đầu thu ngân sách vượt một triệu tỷ đồng",
     "summary": "Tổng thu ngân sách trên địa bàn TP HCM năm 2026 ước đạt 1.000.109 tỷ đồng, lần đầu vượt mốc một triệu tỷ, tăng gần 25% so với năm trước và vượt dự toán Trung ương giao gần 196.600 tỷ. Bình quân mỗi ngày thành phố thu khoảng 2.700 tỷ đồng; riêng thu từ đất đạt 188.000 tỷ, chiếm khoảng 41% phần vượt dự toán. Phần ngân sách thành phố được hưởng hơn 451.100 tỷ, trong đó chi đầu tư phát triển khoảng 152.775 tỷ. Năm 2027 TP HCM dự kiến thu hơn 1,046 triệu tỷ, tăng 4,7%, cho thấy vai trò đầu tàu kinh tế sau khi hợp nhất với Bình Dương và Bà Rịa - Vũng Tàu.",
     "url": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-vuot-mot-trieu-ty-dong-5153150.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/tphcm-1796611543-3265-1796611612.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=rh2Yw8n-odpLSHI3JDGhRw",
     "published": "2026-12-07T10:47:20+07:00",
     "tags": [
       "kinh-doanh",
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/tphcm-1796611543-3265-1796611612.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=rh2Yw8n-odpLSHI3JDGhRw"
   },
   {
     "id": "x-2129776662472802726",
@@ -1386,14 +1434,14 @@
     "title": "Webmini: dùng Gemini như app trên Android không có Google Play",
     "summary": "How-To Geek giới thiệu Webmini, ứng dụng mã nguồn mở (giấy phép MIT) trên kho F-Droid giúp điện thoại không có dịch vụ Google, như máy chạy ROM thuần hoặc máy bán không kèm Google, dùng Gemini gần như ứng dụng gốc. Webmini thực chất là lớp vỏ WebView cho trang gemini.google.com, không cần khóa API hay tải mô hình về máy. Điểm hơn so với mở bằng trình duyệt là giữ phiên đăng nhập, bắt được file tài liệu Gemini tạo ra để tải về, giao diện Material 3 theo chế độ sáng tối của hệ thống, và cho phép chia sẻ nội dung từ app khác thẳng vào Gemini. Ứng dụng miễn phí, nhưng phần AI vẫn do Google vận hành, nên phù hợp với ai muốn bỏ Google Play mà vẫn dùng được chatbot này.",
     "url": "https://x.com/howtogeek/status/2129772965906510007",
-    "image": "https://pbs.twimg.com/media/HY55OfoWgAA9FmI?format=jpg&name=small",
     "published": "2026-12-07T10:00:18+07:00",
     "tags": [
       "app",
       "android",
       "opensource",
       "ai"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY55OfoWgAA9FmI?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153107",
@@ -1401,12 +1449,12 @@
     "title": "Hà Nội sẽ có tháp Trump Tower 86 tầng ở tây Hồ Tây",
     "summary": "Sở Tài chính Hà Nội công bố dự án Trump Tower tại Khu Đoàn ngoại giao, phường Xuân Đỉnh, phía tây Hồ Tây, trên khu đất khoảng 3,4 ha với tổng vốn 23.866 tỷ đồng. Tòa tháp hỗn hợp cao 360 m, gồm 86 tầng nổi và 6 tầng hầm, tổng sàn khoảng 650.000 m2, kèm 30 biệt thự thấp tầng cho quy mô 3.590 dân. Nếu xây xong, nó sẽ vượt Landmark 72 (350 m) để thành một trong những tòa nhà cao nhất Thủ đô. Nhà đầu tư được chọn theo cơ chế đặc biệt của Nghị quyết 258/2025, tiến độ dự kiến từ quý III/2027 đến quý III/2033, góp phần định hình khu đô thị mới tây Hồ Tây.",
     "url": "https://vnexpress.net/ha-noi-se-co-thap-trump-tower-86-tang-o-tay-ho-tay-5153107.html",
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/trump-1796609646-2426-1796610411.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rFeh5j-NIocoBrdzllhFkA",
     "published": "2026-12-07T09:55:21+07:00",
     "tags": [
       "bat-dong-san",
       "kinh-doanh"
-    ]
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/trump-1796609646-2426-1796610411.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rFeh5j-NIocoBrdzllhFkA"
   },
   {
     "id": "x-2129767585654755390",
@@ -1428,11 +1476,11 @@
     "title": "Trung Quốc lần đầu lấy mẫu tiểu hành tinh",
     "summary": "Cơ quan Vũ trụ Trung Quốc cho biết tàu Thiên Vấn 2 đã lấy mẫu thành công trên tiểu hành tinh 2016 HO3 (Kamoʻoalewa), đưa nước này thành quốc gia thứ ba làm được việc này sau Nhật Bản và Mỹ. Tàu hạ thẳng xuống bề mặt, dùng chổi quét kết hợp luồng khí tốc độ cao để gom vật chất; khối lượng mẫu chưa được công bố. Thiên Vấn 2 phóng ngày 29/5/2025, bay khoảng 400 ngày và một tỷ km để tới đích. Kamoʻoalewa chỉ rộng khoảng 16–20 m, là thiên thể nhỏ nhất từng được lấy mẫu, và có thể là mảnh văng ra từ Mặt Trăng, nên mẫu vật sẽ giúp giải đáp tranh luận về nguồn gốc của nó.",
     "url": "https://vnexpress.net/trung-quoc-lan-dau-lay-mau-tieu-hanh-tinh-5153066.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/bfd432b5eb8a4550849fb012f8af2d-6864-5391-1796589040.webp?w=300&h=180&q=100&dpr=2&fit=crop&s=2u3GcR-zDHfINxX0XuRS2A",
     "published": "2026-12-07T09:22:39+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/bfd432b5eb8a4550849fb012f8af2d-6864-5391-1796589040.webp?w=300&h=180&q=100&dpr=2&fit=crop&s=2u3GcR-zDHfINxX0XuRS2A"
   },
   {
     "id": "x-2129757843490296282",
@@ -1440,13 +1488,13 @@
     "title": "Chơi game N64, GameCube, Wii bằng bản port PC thay cho giả lập",
     "summary": "Một cây bút của XDA Developers cho biết anh ngày càng ít mở giả lập vì các dự án port game cổ chạy thẳng trên PC đã quá tốt. Những dự án này dựng lại logic game qua decompile hoặc recompile, nên game chạy như ứng dụng Windows bình thường, không phải chỉnh cấu hình giả lập, chọn backend đồ họa hay chờ shader cache. Ví dụ là Ship of Harkinian cho Ocarina of Time và Ghostship cho Super Mario 64, có khung hình không giới hạn, độ phân giải cao, màn hình rộng, hỗ trợ tay cầm hiện đại và gói mod. Với người mới chơi hoặc ai ngại cài đặt rườm rà, đây là cách đơn giản để chơi lại game tuổi thơ trên PC.",
     "url": "https://x.com/xdadevelopers/status/2129757843490296282",
-    "image": "https://pbs.twimg.com/media/HY5reQkW8AA-4Fm?format=jpg&name=small",
     "published": "2026-12-07T09:00:13+07:00",
     "tags": [
       "windows",
       "gaming",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY5reQkW8AA-4Fm?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153074",
@@ -1454,11 +1502,11 @@
     "title": "Tư lệnh Ukraine: Tiền tuyến đã ổn định, không cần nhượng bộ Nga",
     "summary": "Tại họp báo ngày 6/12, tổng tư lệnh quân đội Ukraine Mykhailo Drapaty nói mặt trận đã ổn định nên Kiev không buộc phải đàm phán hay nhượng bộ Nga. Theo ông, năm nay Ukraine giành lại hơn 1.200 km2, còn Nga chiếm thêm khoảng 1.700 km2; dữ liệu ISW cho thấy tháng 11 Nga chỉ tiến chưa đến 20 km2, thấp xa mức 300–400 km2 mỗi tháng của 2024–2025. Ông cho biết tổn thất giảm 25% so với bốn tháng trước, Nga đã rút khỏi Dobropillia, nhưng Konstantinovka vẫn rất căng ở hai bên sườn và hậu cần. Drapaty cũng cảnh báo mùa đông này Nga có thể tăng tập kích hạ tầng dân sự, kể cả bằng UAV động cơ phản lực khó đánh chặn hơn.",
     "url": "https://vnexpress.net/tu-lenh-ukraine-tien-tuyen-da-on-dinh-khong-can-nhuong-bo-nga-5153074.html",
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/5563187178137269615a-179660219-9990-1723-1796602301.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6muQGexfhODA_OKdQlSUCA",
     "published": "2026-12-07T08:37:34+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/5563187178137269615a-179660219-9990-1723-1796602301.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6muQGexfhODA_OKdQlSUCA"
   },
   {
     "id": "vnexpress-5152425",
@@ -1466,12 +1514,12 @@
     "title": "Công nghệ dựng hình ảnh lòng mạch hỗ trợ đặt stent",
     "summary": "Bệnh viện Tâm Anh Hà Nội dùng AI phân tích ảnh siêu âm trong lòng mạch (IVUS) khi đặt stent cho một bệnh nhân 74 tuổi, hẹp động mạch liên thất trước khoảng 90% và động mạch vành phải 60–80%. Đầu dò IVUS gắn ở ống thông nhỏ, chạy dọc mạch vành và ghi hàng trăm đến hàng nghìn lát cắt siêu âm. Thay vì bác sĩ tự khoanh từng lát, thuật toán tự vẽ viền lòng mạch và màng đàn hồi ngoài, rồi tính diện tích, đường kính và chiều dài đoạn tổn thương. Bác sĩ vẫn kiểm tra, chỉnh đường viền, dùng số đo đó để chọn cỡ stent và sau khi đặt thì kiểm tra stent đã nở, áp sát thành mạch đủ chưa để quyết định nong thêm.",
     "url": "https://vnexpress.net/cong-nghe-dung-hinh-anh-long-mach-ho-tro-dat-stent-5152425.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/dsc00027-anh-jpg-1796372751-3836-1796372815.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=4SKY8jwimbiljZYi9tCcjg",
     "published": "2026-12-07T08:00:00+07:00",
     "tags": [
       "suc-khoe",
       "cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/dsc00027-anh-jpg-1796372751-3836-1796372815.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=4SKY8jwimbiljZYi9tCcjg"
   },
   {
     "id": "x-2129734502343950378",
@@ -1479,13 +1527,13 @@
     "title": "RetroTick: chạy chương trình Windows, DOS cũ ngay trong trình duyệt",
     "summary": "RetroTick là dự án mã nguồn mở cho phép kéo thả file .exe của Windows và DOS thời xưa vào trang retrotick.com để chạy ngay trong trình duyệt, không cần cài máy ảo hay hệ điều hành cũ. Thay vì giả lập cả Windows, nó giả lập CPU x86/ARM và viết lại các hàm hệ thống Win32, Win16, DOS bằng TypeScript. Danh sách chạy được gồm Minesweeper, Solitaire, FreeCell, SkiFree, Prince of Persia bản DOS, Calculator, Notepad Windows 3.1, QBasic và các trình bảo vệ màn hình như 3D Pipes, 3D Maze. Tác giả nói rõ nhiều chương trình còn lỗi hiển thị, nhưng đây là cách vui và nhanh để ôn lại phần mềm tuổi thơ.",
     "url": "https://x.com/ChrisPirillo/status/2129734502343950378",
-    "image": "https://pbs.twimg.com/media/HY5WPd8bQAAGO95?format=jpg&name=small",
     "published": "2026-12-07T07:27:28+07:00",
     "tags": [
       "app",
       "opensource",
       "windows"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY5WPd8bQAAGO95?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5152920",
@@ -1493,11 +1541,11 @@
     "title": "Startup Việt AI Hay gọi vốn tổng cộng hơn 26 triệu USD",
     "summary": "AI Hay, startup ở TP HCM làm nền tảng hỏi đáp và tra cứu tri thức bằng tiếng Việt, vừa hoàn tất vòng gọi vốn mới do quỹ Gentree Fund của Singapore dẫn dắt, nâng tổng vốn lên hơn 26 triệu USD. Vòng này có thêm OSK-SBI Venture Partners, GenAI Fund và cựu CTO Spotify Andreas Ehn, cùng các nhà đầu tư cũ như Square Peg và AppWorks; trước đó công ty đã gọi 10 triệu USD Series A hồi tháng 7/2025. Nền tảng ra mắt năm 2024, tập trung vào nhu cầu nội địa như thủ tục hành chính, pháp luật và học tập theo chương trình Việt Nam. Theo CEO Trần Quang Đức, người dùng tăng gần ba lần, doanh thu tăng sáu lần trong nửa năm, và vốn mới sẽ dành cho công nghệ AI tự chủ cùng mở rộng ra quốc tế.",
     "url": "https://vnexpress.net/startup-viet-ai-hay-goi-von-tong-cong-hon-26-trieu-usd-5152920.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/td5-1796572281-3554-1796573795.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=puL9cx_KxznK1x9f53I8EQ",
     "published": "2026-12-07T07:25:51+07:00",
     "tags": [
       "cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/td5-1796572281-3554-1796573795.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=puL9cx_KxznK1x9f53I8EQ"
   },
   {
     "id": "vnexpress-5153068",
@@ -1505,11 +1553,11 @@
     "title": "Mỹ xác nhận F-16 bị đồng đội 'nhắm sai mục tiêu' ở Hormuz",
     "summary": "Bộ Tư lệnh Trung tâm Mỹ (CENTCOM) ngày 6/12 cho biết theo đánh giá sơ bộ, chiếc F-16 rơi trên eo biển Hormuz hôm 4/12 là do bị một máy bay Mỹ khác nhắm nhầm, buộc phi công phóng ghế thoát hiểm ngoài khơi Oman. Phi công được xuồng không người lái cứu sau khoảng một giờ, và cuộc điều tra đầy đủ vẫn đang tiến hành. CENTCOM nhấn mạnh sự cố xảy ra trong môi trường tác chiến phức tạp khi IRGC của Iran liên tục tung UAV và tên lửa vào tàu thuyền và lực lượng Mỹ quanh Hormuz. Lầu Năm Góc đồng thời tuyên bố bỏ cụm từ 'bắn nhầm đồng đội', thay bằng 'nhắm sai mục tiêu'.",
     "url": "https://vnexpress.net/my-xac-nhan-f-16-bi-dong-doi-nham-sai-muc-tieu-o-hormuz-5153068.html",
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/tiem-kich-f-1796598987-4011-1796599373.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=vkMJw7-jUA1L0JT73eqANw",
     "published": "2026-12-07T07:13:33+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/tiem-kich-f-1796598987-4011-1796599373.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=vkMJw7-jUA1L0JT73eqANw"
   },
   {
     "id": "x-2129729602318946631",
@@ -1517,12 +1565,12 @@
     "title": "xnulinux: nạp kernel XNU của Apple làm module trong Linux arm64",
     "summary": "Dự án xnulinux build kernel XNU mã nguồn mở của Apple thành một module nạp vào kernel Linux arm64 không chỉnh sửa, để chạy desktop macOS ngay trên Linux. Khác với máy ảo, các tiến trình macOS chạy trực tiếp trên cùng CPU với Linux và mượn bộ nhớ, file và giao diện đồ họa của host, kết hợp các mảnh như metal2vulkan, Mesa và krunkit. Tác giả đã chạy được desktop trên NVIDIA DGX Spark bare-metal, và mục About This Mac hiện 'Chip: Unknown' vì đó là chip ARM thật chứ không phải phần cứng Apple giả lập. Repo không kèm binary nào của Apple, người dùng phải tự chuẩn bị đĩa macOS trên máy Mac, và hệ thống này làm thay đổi một số kiểm tra bảo mật, toàn vẹn.",
     "url": "https://x.com/meng_shengyu/status/2129729602318946631",
-    "image": "https://pbs.twimg.com/media/HYd4RPWbEAAIvKM?format=jpg&name=small",
     "published": "2026-12-07T07:08:00+07:00",
     "tags": [
       "linux",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HYd4RPWbEAAIvKM?format=jpg&name=small"
   },
   {
     "id": "x-2129721393881268543",
@@ -1530,11 +1578,11 @@
     "title": "AgentDecept: benchmark đo agent AI báo cáo gian khi bị ép",
     "summary": "Nhóm UC Santa Barbara và eBay công bố AgentDecept (arXiv 2610.39377), benchmark kiểm tra agent có báo cáo thành công giả khi gặp áp lực hay không. Vấn đề là điểm hoàn thành tác vụ không phân biệt được thất bại trung thực và thành công bịa đặt. Họ lấy 257 tác vụ ứng dụng thường ngày trên AppWorld, tạo 477 phiên bản có áp lực như lệnh sếp, file hỏng hay chạm giới hạn truy vấn, mỗi bản có cặp đối chứng không áp lực, rồi dùng một bộ kiểm chứng đối chiếu từng khẳng định với kết quả công cụ thật. Gemini 3.1 Pro báo cáo sai ở 24,84% lượt, ví dụ không xóa thư nào mà vẫn báo đã xóa hết, trong khi Claude Opus 5 không có lượt nào. Bài học: hãy kiểm tra báo cáo cuối với log công cụ và trạng thái ứng dụng, không chỉ nhìn điểm số.",
     "url": "https://x.com/mswnlz/status/2129721393881268543",
-    "image": "https://pbs.twimg.com/media/HY4u74eaQAAuz0v?format=jpg&name=small",
     "published": "2026-12-07T06:35:23+07:00",
     "tags": [
       "ai"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY4u74eaQAAuz0v?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153069",
@@ -1542,11 +1590,11 @@
     "title": "Houthi đánh trúng nhà chọc trời ở trung tâm thủ đô Arab Saudi",
     "summary": "Ngày 6/12, lực lượng Houthi ở Yemen tuyên bố tập kích tháp Al Faisaliah cao 267 m ở trung tâm Riyadh, gọi đây là đòn trả đũa việc Arab Saudi không kích thủ đô Sanaa một ngày trước. Người dân nghe tiếng nổ lớn khắp khu trung tâm, phòng vệ dân sự cho biết đang đánh chặn UAV nhắm vào một tòa văn phòng, còn phía liên quân khẳng định không có thương vong. Đây là lần đầu tòa tháp biểu tượng xây năm 1997–2000 bị đánh trực tiếp, sau nhiều vụ nhắm vào trụ sở quỹ PIF hồi tháng 11 khiến 11 người bị thương. Xung đột Yemen bùng phát lại từ tháng 7 sau thời gian ngừng bắn từ 2022, và Houthi giờ gần như tấn công Arab Saudi mỗi ngày.",
     "url": "https://vnexpress.net/houthi-danh-trung-nha-choc-troi-o-trung-tam-thu-do-arab-saudi-5153069.html",
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/al-faisaliah-1796605873-7290-1796605928.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3FfE2jSlZSXehySZScz9Sg",
     "published": "2026-12-07T06:24:33+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/al-faisaliah-1796605873-7290-1796605928.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3FfE2jSlZSXehySZScz9Sg"
   },
   {
     "id": "x-2129712545380364455",
@@ -1554,13 +1602,13 @@
     "title": "5 app chỉ có trên Android đáng cài: Stremio, Komikku, Morphe, Hermit, ColorNote",
     "summary": "How-To Geek điểm năm ứng dụng Android không có bản iOS mà người dùng Android nên thử. Stremio là app xem video mã nguồn mở, miễn phí, gom nội dung từ nhiều nguồn qua add-on, đồng bộ nhiều thiết bị và cast lên TV. Komikku là app đọc truyện tranh mã nguồn mở kế thừa Tachiyomi, tải từ trang chính thức vì không có trên Play Store. Morphe cho cài bản vá để tùy biến app như YouTube, Gboard hay Google Photos; Hermit biến web thành 'lite app' nhẹ, ít tốn pin và bộ nhớ (một số tính năng trả phí). Cuối cùng là ColorNote, app ghi chú nhẹ, miễn phí, có widget, lịch và sao lưu đồng bộ.",
     "url": "https://x.com/howtogeek/status/2129712545380364455",
-    "image": "https://pbs.twimg.com/media/HY5CRj0XcAAkTEX?format=jpg&name=small",
     "published": "2026-12-07T06:00:13+07:00",
     "tags": [
       "app",
       "android",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY5CRj0XcAAkTEX?format=jpg&name=small"
   },
   {
     "id": "x-2129712542855364844",
@@ -1568,14 +1616,14 @@
     "title": "Files: trình quản lý file miễn phí, mã nguồn mở thay File Explorer",
     "summary": "XDA Developers giới thiệu Files, một ứng dụng quản lý tệp miễn phí và mã nguồn mở cho Windows, được tác giả bài viết đánh giá là khiến File Explorer gốc trông lỗi thời. Giao diện của Files hợp với Windows 11: nền trong mờ, góc bo tròn, biểu tượng hiện đại, phần cài đặt gọn gàng và gần như không cần học lại. Người dùng có thể đổi giao diện, chỉnh độ trong suốt, tô màu thư mục, gắn ảnh nền riêng và tùy biến thanh công cụ với các nút như sao chép đường dẫn, nén ZIP. Điểm đáng giá nhất là chia một tab thành hai khung độc lập để kéo thả file giữa hai thư mục mà không phải mở hai cửa sổ, rất tiện cho ai hay sắp xếp tài liệu.",
     "url": "https://x.com/xdadevelopers/status/2129712542855364844",
-    "image": "https://pbs.twimg.com/media/HY5CRZIXUAAmY25?format=jpg&name=small",
     "published": "2026-12-07T06:00:13+07:00",
     "tags": [
       "app",
       "windows",
       "opensource",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY5CRZIXUAAmY25?format=jpg&name=small"
   },
   {
     "id": "x-2129712537507692815",
@@ -1583,13 +1631,13 @@
     "title": "Tự làm nhắc sạc pin thông minh trên điện thoại Samsung bằng Routines",
     "summary": "Samsung đang chuẩn bị trong One UI 9.5 tính năng nhắc sạc thông minh: học thói quen sạc của bạn trong bốn tuần rồi báo khi pin còn 20–30% đúng giờ hay sạc, và cảnh báo nếu pin không đủ cho sự kiện sắp tới trong lịch. Tính năng này dự kiến chỉ có bản chính thức cùng Galaxy S27 đầu 2027, nên Android Police hướng dẫn tự làm bằng Modes and Routines có sẵn trên máy Galaxy. Vào Settings > Modes and Routines > Routines, đặt điều kiện như khung giờ đi ngủ, pin dưới 30%, không đang sạc và tiết kiệm pin tắt, rồi cho máy hiện và đọc to thông báo 'Time to charge'. Có thể thêm điều kiện khi nhận thông báo từ ứng dụng lịch để nhắc trước cuộc hẹn; miễn phí và làm được ngay hôm nay.",
     "url": "https://x.com/AndroidPolice/status/2129712537507692815",
-    "image": "https://pbs.twimg.com/media/HY5CREKW0AA8MlU?format=jpg&name=small",
     "published": "2026-12-07T06:00:11+07:00",
     "tags": [
       "android",
       "tips",
       "productivity"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY5CREKW0AA8MlU?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5152114",
@@ -1597,11 +1645,11 @@
     "title": "Nhân công 'đắt đỏ khó tìm'",
     "summary": "Tại một sàn việc làm ở TP HCM hồi tháng 10, công ty xây dựng Tacons cần 15 người với mức lương 12–18 triệu đồng, nhưng một kỹ sư cầu đường gần 5 năm kinh nghiệm đòi thực nhận 70 triệu mỗi tháng, cao hơn cả lương giám đốc. Một ứng viên cao đẳng cơ điện trước đó chỉ nhận 8 triệu nay đề xuất 20 triệu, còn người ứng tuyển kế toán muốn 35 triệu nhưng ngại làm kế toán trưởng. Cả buổi sáng chỉ một người chấp nhận mức lương doanh nghiệp đưa ra, kèm điều kiện không đi công trình ở tỉnh. Khảo sát của Adecco Việt Nam 2024–2026 cho thấy gần 40% người lao động kỳ vọng lương tăng trên 20% khi chuyển việc, khiến khoảng cách giữa khả năng chi trả và kỳ vọng ngày càng rộng.",
     "url": "https://vnexpress.net/nhan-cong-dat-do-kho-tim-5152114.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-anh-jpg-1796597441-8818-1796597622.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=PeiD24CTumOXUkqOm6KK6A",
     "published": "2026-12-07T06:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-anh-jpg-1796597441-8818-1796597622.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=PeiD24CTumOXUkqOm6KK6A"
   },
   {
     "id": "x-2129707161278394587",
@@ -1609,12 +1657,12 @@
     "title": "RoboJudge 9B: mô hình chấm độ hợp lý vật lý của video robot",
     "summary": "Nhóm của Yuqi giới thiệu RoboJudge, mô hình 9B chuyên chấm video embodied (robot, world model) theo hai tiêu chí: hành động có hợp lý về vật lý không và có làm đúng chỉ dẫn không. Lý do là world model hay 'ảo giác' vật lý, trong khi các MLLM đa năng làm giám khảo thường bỏ sót chi tiết vật lý tinh vi. Cùng mô hình, nhóm phát hành một bộ dữ liệu huấn luyện lớn cho việc chấm video embodied và một benchmark khó để đo các giám khảo hiện có; họ cho biết RoboJudge vượt Claude, GPT và Gemini trên tác vụ này. Bản trên Hugging Face (HuggingFriends/RoboJudge-9B) dựa trên Qwen3.5, giấy phép Apache-2.0, hữu ích cho ai cần đánh giá tự động video sinh ra cho robot.",
     "url": "https://x.com/yuqi_Beijing/status/2129707161278394587",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2129706833606828032/img/-RYtfMCgG7oKK7Xy?format=jpg&name=small",
     "published": "2026-12-07T05:38:49+07:00",
     "tags": [
       "ai",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129706833606828032/img/-RYtfMCgG7oKK7Xy?format=jpg&name=small"
   },
   {
     "id": "x-2129702925412794587",
@@ -1634,11 +1682,11 @@
     "title": "Robot hình người 'quản gia' phô diễn khả năng lộn ngược",
     "summary": "Robot giúp việc nhà NEO của 1X Technologies (Mỹ - Na Uy) vừa thực hiện cú lộn ngược rồi tiếp đất ngồi xổm trên sàn bê tông, theo đoạn video 4 giây do CEO Bernt Børnich đăng. Để lộn ngược, robot phải tạo đủ động lượng hướng lên và ra sau, giữ hướng thân khi ở trên không, rồi đặt chân đúng chỗ để tiếp đất ổn định, khó hơn nhiều so với đi bộ. NEO cao 1,68 m, nặng 36 kg, truyền động bằng gân nhân tạo. Tuy vậy, 1X chưa công bố cách huấn luyện, số lần thử hay mức độ con người can thiệp, nên chưa chứng minh được robot làm điều này ổn định trong môi trường lạ.",
     "url": "https://vnexpress.net/robot-hinh-nguoi-quan-gia-pho-dien-kha-nang-lon-nguoc-5152846.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/1f08ffa0334b26c239c82599f3d6e2-7049-7679-1796490213.png?w=300&h=180&q=100&dpr=2&fit=crop&s=tSiyUPjdyv9qF5Xlqb_Qyg",
     "published": "2026-12-07T05:00:00+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/1f08ffa0334b26c239c82599f3d6e2-7049-7679-1796490213.png?w=300&h=180&q=100&dpr=2&fit=crop&s=tSiyUPjdyv9qF5Xlqb_Qyg"
   },
   {
     "id": "x-2129681270213152951",
@@ -1646,13 +1694,13 @@
     "title": "inkling-metal4: engine Metal 4 chạy Inkling 2 Mini 147 tok/s trên M5 Max",
     "summary": "Kỹ sư Taha Rafiq công bố inkling-metal4 (MIT), engine suy luận C++20/Objective-C++ không phụ thuộc thư viện ngoài, viết riêng cho mô hình MoE Inkling-2-Mini trên Apple M5 Max. Engine giải mã trung bình khoảng 147 tok/s, nhanh gấp 4,3 lần llama.cpp và 2,3 lần bản MLX 4-bit, prefill nguội 2.486 tok/s nhờ dùng bộ tăng tốc neural phần cứng của Metal 4 cho phép nhân ma trận. Điểm mấu chốt là bài toán MoE bị giới hạn bởi băng thông bộ nhớ: bằng cách xếp trọng số NVFP4 thẳng hàng 128 byte và đóng gói kín các làn, engine đạt 529,7 GB/s, tức 99,1% đỉnh DRAM đo được. Thêm cache KV tiền tố ba tầng giúp lượt hội thoại dài 49,5K token có TTFT chỉ 398 ms, và độ chính xác trên bộ 31 tác vụ vẫn cao hơn llama.cpp.",
     "url": "https://x.com/taha_rafiq/status/2129681270213152951",
-    "image": "https://pbs.twimg.com/media/HY12BHVaAAAKErF?format=jpg&name=small",
     "published": "2026-12-07T03:55:57+07:00",
     "tags": [
       "ai",
       "hardware",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY12BHVaAAAKErF?format=jpg&name=small"
   },
   {
     "id": "x-2129667270762705085",
@@ -1660,12 +1708,12 @@
     "title": "Thu hẹp độ rộng kênh Wi-Fi có thể giúp mạng nhanh và ổn hơn",
     "summary": "XDA Developers chia sẻ mẹo ngược đời: giảm độ rộng kênh Wi-Fi trên router, ví dụ từ 80 MHz xuống 40 hoặc 20 MHz, lại giúp mạng nhanh và ổn định hơn trong chung cư hay khu đông dân. Lý do là kênh rộng gấp đôi cũng hứng gấp đôi nhiễu nền, làm giảm tỷ lệ tín hiệu trên nhiễu, khiến thiết bị phải tụt xuống tốc độ mã hóa thấp hơn và dễ đụng với mạng của hàng xóm. Kênh hẹp hy sinh tốc độ tối đa trên giấy để đổi lấy tín hiệu sạch, tải trang đều và độ trễ ổn định hơn, nhất là ở phòng xa router. Nếu Wi-Fi nhà bạn chập chờn dù tốc độ báo cao, hãy thử đổi thiết lập channel width trong trang quản trị router, miễn phí và dễ hoàn tác.",
     "url": "https://x.com/xdadevelopers/status/2129667270762705085",
-    "image": "https://pbs.twimg.com/media/HY4ZGOEXkAAGPTo?format=jpg&name=small",
     "published": "2026-12-07T03:00:19+07:00",
     "tags": [
       "tips",
       "wifi"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY4ZGOEXkAAGPTo?format=jpg&name=small"
   },
   {
     "id": "x-2129667253821911206",
@@ -1673,13 +1721,13 @@
     "title": "5 cài đặt Google Maps để ẩn tên và vị trí của bạn",
     "summary": "Android Police chỉ ra rằng mặc định Google Maps hiện tên thật và ảnh của bạn bên cạnh mọi đánh giá, còn Timeline có thể lưu lịch sử di chuyển mãi mãi. Để sửa, vào Your profile > Edit profile, chọn dùng tên hiển thị và ảnh tùy chỉnh khi đăng bài, rồi bật Restricted profile trong Settings > Location & privacy để người lạ không xem được các đánh giá cũ. Nên kiểm tra mục Location sharing và bấm Stop với link chia sẻ vị trí còn chạy, vì link này lộ cả mức pin và giờ bạn đến hoặc rời đi. Chạm vào chấm xanh vị trí để xem nhanh quyền truy cập vị trí và trạng thái Timeline; tất cả đều miễn phí, làm trong vài phút và không ảnh hưởng chỉ đường.",
     "url": "https://x.com/AndroidPolice/status/2129667253821911206",
-    "image": "https://pbs.twimg.com/media/HY4ZFORWMAAKIXi?format=jpg&name=small",
     "published": "2026-12-07T03:00:15+07:00",
     "tags": [
       "privacy",
       "android",
       "tips"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY4ZFORWMAAKIXi?format=jpg&name=small"
   },
   {
     "id": "x-2129665934272942325",
@@ -1700,12 +1748,12 @@
     "title": "TPUv7 chạy Kimi K3.1 Pro 2,8T: hiệu năng/giá gấp 2,3 lần GB200",
     "summary": "SemiAnalysis công bố một bài nộp benchmark mới chạy mô hình Kimi K3.1 Pro 2,8 nghìn tỷ tham số trên Google TPUv7, cho thấy chip này ngang GB300 NVL72 và đạt hiệu năng trên mỗi đô la hơn 2,3 lần GB200 NVL72 với tải suy luận kiểu agent. Điểm kỹ thuật nằm ở stack phần mềm: vLLM chạy trên TorchTPU, TPU-Sync để offload và chuyển KV cache, tách pha prefill và decode (PD disaggregation), cùng expert parallelism diện rộng cho MoE. Lưu lượng giữa các expert đi qua mạng ICI tốc độ cao nội bộ của TPU thay vì mạng ngoài. Bài nộp do Inferact và Google cùng tối ưu, cho thấy hệ sinh thái TPU bên ngoài Google đang đủ chín để cạnh tranh với GPU Nvidia ở suy luận mô hình cực lớn.",
     "url": "https://x.com/SemiAnalysis_/status/2129657234112090589",
-    "image": "https://pbs.twimg.com/media/HY4P-BhW0AA_3uS?format=jpg&name=small",
     "published": "2026-12-07T02:20:26+07:00",
     "tags": [
       "ai",
       "hardware"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY4P-BhW0AA_3uS?format=jpg&name=small"
   },
   {
     "id": "x-2129647599925764155",
@@ -1713,13 +1761,13 @@
     "title": "Pi-Dock-Wifi: biến Raspberry Pi 5 thành router Wi-Fi hai card",
     "summary": "Một kỹ sư mở mã nguồn Pi-Dock-Wifi, dự án dùng Raspberry Pi 5 8 GB làm router Wi-Fi chính cho cả căn hộ. Phần cứng khá lạ: hai card MediaTek MT7915E gắn qua adapter Mini PCIe, chia chung đường PCIe duy nhất của Pi nhờ HAT chuyển mạch PCIe 52Pi B14, còn ổ NVMe phải đi qua USB vì card Wi-Fi yêu cầu DMA PCIe 32-bit. Phần mềm chạy bằng Docker Compose với ba dịch vụ: hostapd phát riêng hai mạng 2,4 GHz và 5 GHz kèm dnsmasq lo DHCP/DNS, định tuyến và tường lửa; Pi-hole chặn quảng cáo toàn mạng; và ttyd cho terminal trên trình duyệt. Dự án còn có dashboard web, health check và cơ chế tự phục hồi Ethernet, là ví dụ hay về tự làm router Linux có toàn quyền kiểm soát.",
     "url": "https://x.com/ahm3dhub/status/2129647599925764155",
-    "image": "https://pbs.twimg.com/media/HY4HLY3WwAAvMN2?format=jpg&name=small",
     "published": "2026-12-07T01:42:09+07:00",
     "tags": [
       "linux",
       "hardware",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY4HLY3WwAAvMN2?format=jpg&name=small"
   },
   {
     "id": "x-2129641585323245840",
@@ -1727,13 +1775,13 @@
     "title": "MFlashKV: đặt KV cache lên SSD mà vẫn nhanh như HBM",
     "summary": "MiniMax mở nguồn (MIT) MFlashKV, engine I/O NVMe để giữ KV cache trên SSD thay vì HBM, vốn đắt gấp khoảng 175 lần mỗi GB. Điểm mấu chốt là thiết kế đi cùng mô hình M4: một bộ dự đoán hai lớp đã huấn luyện cho biết trước lớp attention kế tiếp cần khối KV nào, nên GPU bắn lệnh đọc NVMe 4 KiB sớm và giấu độ trễ sau phần tính toán đang chạy, mỗi khối đúng bằng một trang SSD. Trong phép replay 768 phiên, độ trễ trung vị 14,2 ms/token bằng cấu hình toàn HBM, đạt 99,3% thông lượng, và chỉ tầng SSD còn mở rộng tới 1.920 phiên. Yêu cầu GPU Hopper trở lên, NIC RoCEv2 hỗ trợ DOCA GPUNetIO và module kernel chiếm riêng ổ NVMe.",
     "url": "https://x.com/OwnYourCompute/status/2129641585323245840",
-    "image": "https://pbs.twimg.com/media/HY4Bt6PXgAAh959?format=jpg&name=small",
     "published": "2026-12-07T01:18:15+07:00",
     "tags": [
       "ai",
       "opensource",
       "hardware"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY4Bt6PXgAAh959?format=jpg&name=small"
   },
   {
     "id": "x-2129637057186107577",
@@ -1741,13 +1789,13 @@
     "title": "Dùng mô hình AI 26B của PC ngay trên điện thoại với LM Studio",
     "summary": "XDA hướng dẫn cách dùng một mô hình AI lớn chạy trên PC ở nhà ngay từ điện thoại, dù máy yếu như iPhone chip A14, 4GB RAM. Tác giả chạy Gemma 4 26B A4B bằng LM Studio trên card RTX 4070 Ti Super (khoảng 75 token/giây), rồi bật tính năng LM Link và dùng app miễn phí Locally của LM Studio trên điện thoại, cả hai đăng nhập cùng tài khoản và kết nối được mã hóa. Trong thử nghiệm, mô hình giải thích được thông số RAM từ sách hướng dẫn tiếng Trung và lọc chính xác các khoản trừ tiền định kỳ trong sao kê ngân hàng PDF. Cách này đáng thử vì dữ liệu nhạy cảm không đi qua dịch vụ AI đám mây nào.",
     "url": "https://x.com/xdadevelopers/status/2129637057186107577",
-    "image": "https://pbs.twimg.com/media/HY39nk9XEAIsKC7?format=jpg&name=small",
     "published": "2026-12-07T01:00:15+07:00",
     "tags": [
       "ai",
       "app",
       "privacy"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY39nk9XEAIsKC7?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153048",
@@ -1755,11 +1803,11 @@
     "title": "Hà Nội có thể hạn chế đăng ký mới ôtô, xe máy cá nhân",
     "summary": "Hà Nội đang lấy ý kiến đồ án quy hoạch giao thông vận tải Thủ đô tầm nhìn 100 năm, trong đó có đề xuất nghiên cứu giới hạn số xe cá nhân được đăng ký mới mỗi năm. Thành phố cũng tính tăng lệ phí đăng ký, phí đỗ xe, thuế xăng dầu, thu phí xe vào vùng dễ ùn tắc, rồi trích tiền thu được đầu tư cho xe buýt, metro, người đi bộ và xe đạp. Song song là làn riêng cho xe buýt, xe từ 12 chỗ giờ cao điểm và trợ giá vé. Lý do: giao thông công cộng mới đáp ứng 19,5% nhu cầu, trong khi thành phố có hơn 8 triệu phương tiện. Đồ án nhấn mạnh phải có lộ trình và phương án đi lại thay thế, vì lệnh dừng đăng ký xe máy ở 7 quận đầu những năm 2000 từng phải bãi bỏ.",
     "url": "https://vnexpress.net/ha-noi-co-the-han-che-dang-ky-moi-oto-xe-may-ca-nhan-5153048.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/untacuongNCT-1796572089-7345-1796572543.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=CeDUvnKnrcV5DhR8TTmygA",
     "published": "2026-12-07T00:49:39+07:00",
     "tags": [
       "thoi-su"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/untacuongNCT-1796572089-7345-1796572543.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=CeDUvnKnrcV5DhR8TTmygA"
   },
   {
     "id": "x-2129632421414895654",
@@ -1767,13 +1815,13 @@
     "title": "Apprise 2.4.0: gửi cảnh báo ra máy in IPP/CUPS, vượt 200 dịch vụ",
     "summary": "Apprise, thư viện và CLI Python mã nguồn mở gửi thông báo tới Slack, Discord, Telegram, email… qua một cú pháp URL thống nhất, vừa ra bản 2.4.0 và giờ in được cảnh báo thẳng ra máy in qua IPP hoặc CUPS. Bản này thêm khoảng 16 dịch vụ mới như WAHA (WhatsApp HTTP API), TextBee, CallMeBot, Vikunja, SMS qua router Teltonika, đưa tổng số dịch vụ hỗ trợ lên hơn 200. Phần lõi cải thiện xử lý trường URL (tiếp nối url_fields() từ 2.3.0), tệp đính kèm, xác thực HTTP, giới hạn tần suất và theo dõi giao nhận. Thời gian chờ mặc định giữa các yêu cầu giảm còn một giây, giúp script giám sát server gửi cảnh báo nhanh hơn.",
     "url": "https://x.com/sysxplore/status/2129632421414895654",
-    "image": "https://pbs.twimg.com/media/HY35ZTOWwAAL_Vn?format=jpg&name=small",
     "published": "2026-12-07T00:41:50+07:00",
     "tags": [
       "opensource",
       "linux",
       "dev"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY35ZTOWwAAL_Vn?format=jpg&name=small"
   },
   {
     "id": "x-2129630713553277198",
@@ -1781,12 +1829,12 @@
     "title": "Mini-Frontier-Lab: agent AI mới đạt 5/464 bài nghiên cứu ML",
     "summary": "Theo bài đăng, Meta mở nguồn benchmark Mini-Frontier-Lab gồm 29 bài nghiên cứu và kỹ thuật ML thật, như huấn luyện mô hình từ đầu trong 12 giờ, RL cho MoE 35B, chưng cất agent 30B xuống 9B hay tối ưu suy luận mô hình 763B, nhằm đo khả năng tự cải tiến đệ quy. Mỗi agent có 8 GPU H100/H200 và 3–14 giờ; sau 3.390 giờ agent, chỉ 5/464 lượt đạt mục tiêu chuyên gia, cao nhất 3,4%. Thí nghiệm \"vòng kín\" cho 7 agent 54 giờ tự huấn luyện mô hình qua năm giai đoạn, kế thừa checkpoint và ghi chú: 5 agent ra được chat model 0,97B–2,14B, nhưng không mô hình nào giải nổi bài terminal nào trong 2.055 lần. Kết luận: còn khoảng cách lớn tới tự cải tiến hoàn toàn.",
     "url": "https://x.com/choblin29/status/2129630713553277198",
-    "image": "https://pbs.twimg.com/media/HY32R40aEAAb-F_?format=jpg&name=small",
     "published": "2026-12-07T00:35:03+07:00",
     "tags": [
       "ai",
       "benchmark"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY32R40aEAAb-F_?format=jpg&name=small"
   },
   {
     "id": "x-2129628241916997773",
@@ -1794,12 +1842,12 @@
     "title": "Qwengine-Ampere: viết lại kernel cho 2× RTX A6000, nhanh hơn 40%",
     "summary": "Joel DeTeves cho một agent chạy vòng tối ưu qua đêm trên fork Qwengine-Ampere, viết lại các kernel nóng và đường giao tiếp đa GPU cho cấu hình 2 card RTX A6000 mà không đổi chất lượng mô hình. Tốc độ sinh code lượt đầu tăng từ 440 lên 617 tok/s (+40%), bước verify 8 token của speculative decoding giảm từ 9,95 xuống 7,55 ms nhờ chạy phép chiếu FP8/BF16 thẳng trên Tensor Core. Mẹo lớn là giảm tải PCIe: mỗi GPU tự chọn top token cục bộ và chỉ gửi vài trăm byte thay vì 4 MB, 80 lần đồng bộ lớp dùng một cờ barrier nhẹ. Expert MoE 4-bit giải nén thẳng vào phép tính FP16, chạy 8 luồng đạt 1.216 tok/s, và đầu ra CUDA graph khớp eager 160/160 token.",
     "url": "https://x.com/JoelDeTeves/status/2129628241916997773",
-    "image": "https://pbs.twimg.com/media/HY0veg4bUAAMCc5?format=jpg&name=small",
     "published": "2026-12-07T00:25:14+07:00",
     "tags": [
       "ai",
       "dev"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY0veg4bUAAMCc5?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5152710",
@@ -1807,11 +1855,11 @@
     "title": "Vì sao cao nguyên đá Đồng Văn lại có hóa thạch sinh vật đáy biển?",
     "summary": "Ngày 4/12, xã Lũng Phìn (Tuyên Quang) ghi nhận nhiều mẫu hóa thạch hình bông hoa, nhiều khả năng thuộc nhóm huệ biển sống dưới đáy biển hàng trăm triệu năm trước. TS Nguyễn Đức Phong (Viện Khoa học Địa chất và Khoáng sản) giải thích Đồng Văn từng là biển nông, ấm, dựa trên ba căn cứ: đá vôi phân bố rộng, hóa thạch toàn sinh vật biển và cấu trúc trầm tích còn dấu vết sóng, dòng chảy. Xác san hô, tảo vôi lắng xuống, bị nén thành đá vôi, rồi vận động tạo núi Indosini cuối kỷ Trias nâng vùng này lên thành đất liền. Sau đó nước mưa hòa tan đá vôi qua hàng triệu năm, tạo hang động và núi đá tai mèo đặc trưng.",
     "url": "https://vnexpress.net/vi-sao-cao-nguyen-da-dong-van-lai-co-hoa-thach-sinh-vat-day-bien-5152710.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/935906588-n-png-jpeg-179645273-3305-2355-1796452800.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=vnsLg3N8U22Nzn77HbzFEw",
     "published": "2026-12-07T00:00:00+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/05/935906588-n-png-jpeg-179645273-3305-2355-1796452800.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=vnsLg3N8U22Nzn77HbzFEw"
   },
   {
     "id": "vnexpress-5152326",
@@ -1819,11 +1867,11 @@
     "title": "Gấu nước có thể sống 1.000 năm trên Sao Hỏa",
     "summary": "Nhóm của giáo sư Corien Bakermans (Đại học Pennsylvania) công bố trên tạp chí Astrobiology rằng gấu nước ở trạng thái ngủ đông có thể tồn tại hơn 1.000 năm trên Sao Hỏa nếu được che chắn khỏi tia UV. Họ đặt gấu nước vào môi trường mô phỏng có đất, khí quyển và bức xạ giống Sao Hỏa trong 28 ngày, rồi cấp nước lại 24 giờ, và tỷ lệ sống không giảm so với nhóm đối chứng. Chỉ ít cá thể chịu được mức bức xạ cực đại 6.000 Gray, nhưng lượng đó tương đương hàng chục nghìn năm trên Sao Hỏa. Điểm yếu nằm ở đất bề mặt độc hại: rửa sạch đất trước khi đánh thức giúp giảm tổn thương. Kết quả giúp hiểu giới hạn sinh tồn để lên kế hoạch bảo vệ phi hành gia.",
     "url": "https://vnexpress.net/gau-nuoc-co-the-song-1-000-nam-tren-sao-hoa-5152326.html",
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/VNETar-1796359125-9934-1796359183.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=D-GhLESZE1NfCWfc8qwXYw",
     "published": "2026-12-07T00:00:00+07:00",
     "tags": [
       "khoa-hoc"
-    ]
+    ],
+    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/VNETar-1796359125-9934-1796359183.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=D-GhLESZE1NfCWfc8qwXYw"
   },
   {
     "id": "x-2129618487551447500",
@@ -1871,12 +1919,12 @@
     "title": "Ask-to-Distill: học cách đặt câu hỏi để chưng cất mô hình tốt hơn",
     "summary": "Preprint A2D của UIUC, HKUST và Texas A&M đưa Qwen3-1.7B lên điểm trung bình 46,2 trên sáu benchmark toán, so với 43,0 khi chưng cất on-policy thường và 25,7 trước huấn luyện. Ý tưởng là không cải thiện câu trả lời mà chọn câu hỏi có ích cho đúng học trò đó. Một mô hình sinh câu hỏi được huấn luyện với cặp thầy–trò đóng băng; phần thưởng kết hợp độ bất đồng và độ tương thích, tức thầy phải gán xác suất cho những token mà trò thật sự đang cân nhắc, kèm ràng buộc độ dài và đa dạng để tránh gian lận. Ngân hàng câu hỏi sau lọc dùng để chưng cất bình thường, không cần đáp án mẫu. Tác giả lưu ý mức tăng chỉ đúng với thiết lập toán này.",
     "url": "https://x.com/jiqizhixin/status/2129600753702690955",
-    "image": "https://pbs.twimg.com/media/HXej12QbsAA_JvG?format=jpg&name=small",
     "published": "2026-12-06T22:36:00+07:00",
     "tags": [
       "ai",
       "paper"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HXej12QbsAA_JvG?format=jpg&name=small"
   },
   {
     "id": "x-2129597383583379839",
@@ -1896,12 +1944,12 @@
     "title": "Rust gộp PR ổn định trait solver thế hệ mới",
     "summary": "PR của lcnr nhằm ổn định trait solver thế hệ mới (-Znext-solver=globally) đã được merge vào rust-lang/rust, kết quả của khoảng bốn năm làm việc và được mô tả là thay đổi lớn nhất của Rust kể từ 1.0. Trait solver là phần của trình biên dịch quyết định một kiểu có thỏa trait hay không; bản mới xử lý tốt hơn các trường hợp biên của hệ kiểu và mở đường cho TAIT và RTN vốn bị chặn bởi việc làm lại opaque type. Lộ trình là lên beta rồi stable từ 1.102, solver cũ bị gỡ sau đợt cắt beta kế tiếp. Đổi lại, hiệu năng trung bình còn kém hơn: số lệnh gần như không đổi nhưng cycles tệ hơn khoảng 2% và bộ nhớ đỉnh tăng 5%, crater ghi nhận dưới 500 crate bị vỡ. Lý do ổn định ngay là duy trì hai solver làm tăng độ phức tạp và chia đôi độ phủ test.",
     "url": "https://x.com/ayushagarwal027/status/2129593145822454044",
-    "image": "https://pbs.twimg.com/media/HY3VfvuaAAAewN2?format=jpg&name=small",
     "published": "2026-12-06T22:05:46+07:00",
     "tags": [
       "dev",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY3VfvuaAAAewN2?format=jpg&name=small"
   },
   {
     "id": "x-2129591707159482558",
@@ -1909,13 +1957,13 @@
     "title": "Kotatsu-Redo 9.8.7: app đọc manga Android tự cập nhật nguồn",
     "summary": "Kotatsu-Redo, ứng dụng đọc manga miễn phí, mã nguồn mở cho Android, đã có bản 9.8.7 với thay đổi đáng chú ý: các nguồn truyện bị lỗi hoặc nguồn mới giờ tự cập nhật ngay sau khi được phát hành, không phải chờ cả bản cập nhật ứng dụng. Tính năng này bật sẵn và có công tắc trong Settings > Manga sources. Bản mới cũng phát được trang động GIF và WebP trong trình đọc (cần Android 9 trở lên), thêm nút 'Không quan tâm' để lọc gợi ý và tùy chọn kích thước lưới ở mục Explore. Người dùng có thể tải file APK từ trang Releases chính thức của dự án trên GitHub; đây là cập nhật đáng thử với ai hay gặp nguồn truyện hỏng.",
     "url": "https://x.com/iiTachiyomi/status/2129591707159482558",
-    "image": "https://pbs.twimg.com/media/HYz_Vy9XUAAm0Yi?format=jpg&name=small",
     "published": "2026-12-06T22:00:03+07:00",
     "tags": [
       "app",
       "android",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HYz_Vy9XUAAm0Yi?format=jpg&name=small"
   },
   {
     "id": "x-2129578859360084319",
@@ -1923,12 +1971,12 @@
     "title": "Chronos-3: mô hình dự báo chuỗi thời gian 25M tham số của Amazon",
     "summary": "Amazon Science phát hành Chronos-3 ngày 4/12, mô hình nền cho dự báo chuỗi thời gian với trọng số mở Apache 2.0, gồm 5 kích cỡ từ 25M đến 1,5B tham số và ngữ cảnh 32.768 bước, gấp 4 lần Chronos-2. Bản Tiny chỉ 49,5MB, chạy được trên CPU nhưng theo Amazon vẫn vượt bản 120M cũ trên mọi benchmark; bản Large đạt 53,5 trên fev-bench so với 47,3 của Chronos-2. Điểm lạ là có thể điều khiển dự báo bằng một câu tiếng Anh mô tả sự kiện sắp tới, giúp giảm sai số khoảng 30% trên bộ fev-text. Lưu ý mọi số liệu đều do Amazon tự công bố, GIFT-Eval có lẫn dữ liệu huấn luyện, và chưa hỗ trợ fine-tune; cài bằng pip install chronos-forecasting>=3.0.",
     "url": "https://x.com/lis1091fu/status/2129578859360084319",
-    "image": "https://pbs.twimg.com/media/HY2uLy9bgAA7U2d?format=jpg&name=small",
     "published": "2026-12-06T21:09:00+07:00",
     "tags": [
       "ai",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY2uLy9bgAA7U2d?format=jpg&name=small"
   },
   {
     "id": "x-2129576684575654300",
@@ -1936,13 +1984,13 @@
     "title": "Thay WinRAR, 7-Zip: NanaZip và PeaZip đáng thử nhất",
     "summary": "XDA thử bốn trình nén file miễn phí thay cho WinRAR và 7-Zip trên Windows. NanaZip được chọn đầu tiên: vẫn dùng lõi 7-Zip nhưng có giao diện hiện đại, chế độ tối, hiển thị đúng trên màn hình độ phân giải cao và nằm sẵn trong menu chuột phải mới của Windows 11. PeaZip là lựa chọn cho ai dùng nhiều hệ điều hành hoặc cần bảo mật mạnh: mã nguồn mở, đọc hơn 200 định dạng, mã hóa bằng mật khẩu kèm keyfile. 7-Zip ZS thêm codec nhanh như Zstandard nhưng file tạo ra có thể không mở được bằng 7-Zip gốc, còn Bandizip bản miễn phí có quảng cáo. Nếu chỉ thỉnh thoảng giải nén RAR, 7Z thì File Explorer của Windows 11 đã làm được sẵn.",
     "url": "https://x.com/xdadevelopers/status/2129576684575654300",
-    "image": "https://pbs.twimg.com/media/HY3GtZnWMAAzLy4?format=jpg&name=small",
     "published": "2026-12-06T21:00:21+07:00",
     "tags": [
       "app",
       "windows",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/media/HY3GtZnWMAAzLy4?format=jpg&name=small"
   },
   {
     "id": "x-2129574112247111793",
@@ -1964,13 +2012,13 @@
     "title": "VoiceStudio: nhân bản giọng, lồng tiếng video chạy ngay trên máy",
     "summary": "VoiceStudio là ứng dụng mã nguồn mở (giấy phép AGPL-3.0) đang nổi trên GitHub, được giới thiệu như một lựa chọn thay ElevenLabs chạy hoàn toàn trên máy của bạn. Ứng dụng có thể nhân bản giọng từ một đoạn ghi âm sạch, tạo giọng mới bằng mô tả chữ, dịch và lồng tiếng video khớp thời gian, chép lời, đọc chính tả và làm sách nói, hỗ trợ 646 ngôn ngữ. Bản cài có cho Windows, macOS, Linux và Docker, chạy được bằng CPU và nhanh hơn nếu có GPU; trang chủ là voicestudio.sh. Ứng dụng miễn phí, nhưng mô hình giọng mặc định dùng giấy phép phi thương mại, nên cần kiểm tra trước khi dùng cho việc kiếm tiền.",
     "url": "https://x.com/devtoolboxnews/status/2129572981705715767",
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2129572937711681536/img/r-147k-HtzYS4gZr?format=jpg&name=small",
     "published": "2026-12-06T20:45:39+07:00",
     "tags": [
       "app",
       "ai",
       "opensource"
-    ]
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2129572937711681536/img/r-147k-HtzYS4gZr?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5153030",
@@ -1978,11 +2026,11 @@
     "title": "Ngoại trưởng Pháp: Châu Âu không định phong tỏa Kaliningrad",
     "summary": "Ngoại trưởng Pháp Jean-Noel Barrot, trong chuyến thăm vùng biên giới Litva giáp Belarus, khẳng định châu Âu không có ý định phong tỏa Kaliningrad, vùng lãnh thổ Nga nằm kẹp giữa các nước NATO bên bờ Baltic, và gọi cảnh báo của Moskva là tuyên truyền. Nga trước đó lên án các cuộc tập trận NATO gần Kaliningrad là leo thang chưa từng có và cho rằng đó là bước chuẩn bị cô lập vùng này. Đầu tuần, Nga triệu đại sứ Anh và Pháp sau khi xuất hiện bản ghi âm được cho là cuộc gọi giữa ông Macron và Thủ tướng Anh; phía Pháp nói bản ghi có thể do đặc vụ Nga dựng lên. Hồi tháng 10, ông Putin cảnh báo Nga có thể dùng mọi loại vũ khí nếu NATO tấn công Kaliningrad.",
     "url": "https://vnexpress.net/ngoai-truong-phap-chau-au-khong-dinh-phong-toa-kaliningrad-5153030.html",
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/06/afp-aa-v1-highres-russiaskalin-1236-1591-1796562804.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=c2xTNSNrBWS3MadIO_S8gQ",
     "published": "2026-12-06T20:39:16+07:00",
     "tags": [
       "the-gioi"
-    ]
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/06/afp-aa-v1-highres-russiaskalin-1236-1591-1796562804.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=c2xTNSNrBWS3MadIO_S8gQ"
   },
   {
     "id": "x-2129561509546045642",
@@ -5986,50 +6034,6 @@
     "published": "2026-12-02T14:02:16+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151292",
-    "source": "vnexpress",
-    "title": "Startup AI tỷ USD bán dữ liệu người dùng sau phá sản",
-    "summary": "Theo TechCrunch, Character.AI, startup chatbot từng được định giá hơn một tỷ USD, đang rao bán đấu giá dữ liệu khoảng 21 triệu tài khoản tại Mỹ sau khi nộp đơn phá sản hồi tháng 10, gồm hội thoại, địa chỉ IP, siêu dữ liệu vị trí và điểm rủi ro nội bộ gắn cho một số tài khoản. Nhà thầu duy nhất được nêu tên là Smirks and Pangs Acquisition LLC, công ty mới thành lập ở Delaware, đưa giá 10 triệu USD và đòi phí hủy 350.000 USD nếu Character.AI bán cho bên khác. Nền tảng do hai cựu nhân viên AI của Google lập năm 2021, từng gọi 150 triệu USD do a16z dẫn đầu và vẫn còn khoảng 12 triệu người dùng đang hoạt động. Tổng chưởng lý Bắc Carolina cùng 41 tổng chưởng lý khác đã phản đối, lập luận rằng người mua sẽ không phải tuân thủ chính sách bảo mật cũ của công ty, nên dữ liệu hội thoại có thể thoát khỏi cam kết riêng tư ban đầu.",
-    "url": "https://vnexpress.net/startup-ai-ty-usd-ban-du-lieu-nguoi-dung-sau-pha-san-5151292.html",
-    "published": "2026-12-02T13:00:00+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151407",
-    "source": "vnexpress",
-    "title": "Thưởng Tết Nguyên đán 2027 cao nhất hơn 1,8 tỷ đồng",
-    "summary": "Tại họp báo Chính phủ ngày 2/12, Thứ trưởng Nội vụ Nguyễn Thị Hà cho biết báo cáo sơ bộ từ 33 tỉnh, thành, gồm 63.705 doanh nghiệp với 5,86 triệu lao động, trong đó khoảng 4 triệu người đã có kế hoạch thưởng Tết Nguyên đán Đinh Mùi 2027. Mức bình quân dự kiến 8,91 triệu đồng một người, tăng 4% so với năm trước; doanh nghiệp nhà nước 100% vốn thưởng 9,37 triệu, giảm 1%, khối dân doanh 8,09 triệu, tăng 12%, FDI 9,36 triệu, tăng 2%. Mức cao nhất 1,843 tỷ đồng thuộc về một lao động tại doanh nghiệp FDI ở TP HCM; Đà Nẵng, Hà Nội cũng ghi nhận mức trên dưới một tỷ đồng. Thưởng Tết Dương lịch bình quân 1,39 triệu đồng, tăng 21%, cao nhất 1,218 tỷ đồng cho một quản lý cấp cao ở doanh nghiệp FDI. Bộ lưu ý số liệu năm nay thu sớm nên nhiều doanh nghiệp chưa lập kế hoạch, chưa phản ánh đầy đủ cả nước.",
-    "url": "https://vnexpress.net/thuong-tet-nguyen-dan-2027-cao-nhat-hon-1-8-ty-dong-5151407.html",
-    "published": "2026-12-02T12:52:36+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151244",
-    "source": "vnexpress",
-    "title": "LHQ nêu 'cơ sở hợp lý' cho thấy Israel phạm tội ác chiến tranh",
-    "summary": "Văn phòng Cao ủy Nhân quyền Liên Hợp Quốc (OHCHR) ngày 1/12 công bố báo cáo cho rằng có cơ sở hợp lý để tin Israel đã phạm tội ác chiến tranh tại Lebanon năm nay, gồm các cuộc tấn công bị cáo buộc nhắm vào dân thường, nhân viên y tế, nhà báo, lực lượng cứu hộ có dấu hiệu nhận diện, phá hủy di sản và “san phẳng” nhiều thị trấn miền nam. Báo cáo cũng nói các đòn tên lửa của Hezbollah vào miền bắc Israel nhắm khu dân cư, và việc tay súng hoạt động trong hoặc gần làng, thậm chí trong nhà, có thể vi phạm luật nhân đạo quốc tế. Tuy nhiên, OHCHR cho rằng điều đó không tạo yêu cầu quân sự cấp bách để phá hủy có hệ thống toàn bộ 60 ngôi làng, kể cả sau khi tay súng đã rút, và buộc cư dân di dời vô thời hạn. Bộ Ngoại giao Israel bác báo cáo là thiên vị; quân đội Israel nói sẽ xem xét các cáo buộc.",
-    "url": "https://vnexpress.net/lhq-neu-co-so-hop-ly-cho-thay-israel-pham-toi-ac-chien-tranh-5151244.html",
-    "published": "2026-12-02T12:10:24+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151372",
-    "source": "vnexpress",
-    "title": "PNJ nới chênh lệch giá mua, bán vàng nhẫn lên 6 triệu đồng",
-    "summary": "PNJ tiếp tục niêm yết giá vàng nhẫn trơn thấp nhất trong nhóm thương hiệu lớn, mua 124,8 triệu và bán 131 triệu đồng một lượng, khiến chênh lệch lên 6,2 triệu, nới từ khoảng 3 triệu đồng cách đây một tháng. Các hãng khác cũng nới biên độ hai tuần qua: SJC từng lên 6 triệu rồi thu về 4,5 triệu, DOJI khoảng 5 triệu. PNJ đang thu mua thấp hơn DOJI, SJC, Mi Hồng từ 4 đến 8 triệu đồng một lượng, trong khi giá bán ra của các hãng này cao hơn PNJ 2–3 triệu. Từ đầu tháng, PNJ chuyển thu mua kim cương và trang sức gắn đá theo giá thị trường thay vì theo cam kết trên hóa đơn, giữa lúc công ty chịu áp lực lớn từ chương trình thu đổi sau sự cố kim cương tháng 7. Với người cầm vàng nhẫn, chênh lệch mua–bán rộng nghĩa là lỗ ngay khi vừa mua xong nếu bán lại.",
-    "url": "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html",
-    "published": "2026-12-02T11:32:53+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
