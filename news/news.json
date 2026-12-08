@@ -1,5 +1,29 @@
 [
   {
+    "id": "x-2130108287718707309",
+    "source": "x",
+    "title": "CRX Peek: soi mã nguồn tiện ích Chrome trước khi cài",
+    "summary": "CRX Peek (crxpeek.com) là trang web miễn phí cho phép xem và tải mã nguồn của bất kỳ tiện ích nào trên Chrome Web Store hoặc Microsoft Edge Add-ons. Bạn chỉ cần dán link tiện ích, hoặc kéo thả tệp .crx/.zip; tệp tải lên được xử lý ngay trên máy, không gửi đi. Theo người giới thiệu, công cụ này giúp kiểm tra xem tiện ích có lén gọi về máy chủ hay rò rỉ dữ liệu không. Điều này hữu ích vì nhiều tiện ích trình duyệt từng bị phát hiện thu thập và bán dữ liệu duyệt web, nên soi trước khi cài là thói quen bảo mật đáng có.",
+    "url": "https://x.com/mattvaru/status/2130108287718707309",
+    "published": "2026-12-08T08:12:45+07:00",
+    "tags": [
+      "privacy",
+      "browser"
+    ]
+  },
+  {
+    "id": "x-2130099791543828571",
+    "source": "x",
+    "title": "Grisaille: app Android miễn phí giúp vẽ theo ảnh mẫu",
+    "summary": "Grisaille là ứng dụng Android miễn phí của Wild Fox Enterprises dành cho người vẽ, tô màu theo ảnh mẫu. Bạn chĩa camera điện thoại vào tranh đang vẽ, app phủ ảnh mẫu lên trên với độ mờ chỉnh được để nhanh chóng thấy sai tỷ lệ, vị trí hay sáng tối. App còn chuyển ảnh mẫu thành bản nghiên cứu sắc độ (xám, notan 2 tông, 3 hoặc 5 tông), thêm lưới 3×3 đến 5×5 và chế độ chỉ giữ đường viền. Ứng dụng chạy hoàn toàn offline, không cần tài khoản, đang ở giai đoạn early access trên Google Play và các tính năng hiện có sẽ miễn phí mãi mãi. Rất đáng thử nếu bạn học vẽ chân dung, phong cảnh.",
+    "url": "https://x.com/mcwilsonky/status/2130099791543828571",
+    "published": "2026-12-08T07:39:00+07:00",
+    "tags": [
+      "app",
+      "android"
+    ]
+  },
+  {
     "id": "x-2130090253700747564",
     "source": "x",
     "title": "AllTrails thu phí tải GPX, người dùng Garmin cần cách khác",
@@ -24,6 +48,18 @@
     ]
   },
   {
+    "id": "x-2130090024561418742",
+    "source": "x",
+    "title": "SNES Maker: tự làm game Super Nintendo không cần code",
+    "summary": "SNES Maker của Cutaway Software là công cụ tạo game Super Nintendo hoàn toàn bằng kịch bản trực quan, không phải viết code, theo kiểu GameMaker. Game làm xong có thể xuất ra ROM, chép vào thẻ flash để chơi trên máy SNES thật hoặc trình giả lập. Phần mềm giá 25 USD, hiện giảm còn 12,5 USD, và người làm giữ toàn quyền với sản phẩm, kể cả bán thương mại. XDA nhận xét nó khó làm ra game đủ tầm bán, nhưng là điểm khởi đầu vui cho người mới muốn thử làm game 2D kiểu retro; hãng cũng có NESkit Studio cho máy NES.",
+    "url": "https://x.com/xdadevelopers/status/2130090024561418742",
+    "published": "2026-12-08T07:00:11+07:00",
+    "tags": [
+      "app",
+      "game"
+    ]
+  },
+  {
     "id": "x-2130089988079697946",
     "source": "x",
     "title": "Mẹo Chrome Android: mở lại tab lỡ tay đóng",
@@ -44,6 +80,28 @@
     "published": "2026-12-08T07:00:00+07:00",
     "tags": [
       "thoi-su"
+    ]
+  },
+  {
+    "id": "vnexpress-5153499",
+    "source": "vnexpress",
+    "title": "Iran nói 4 tàu dầu bốc cháy ở eo biển Hormuz",
+    "summary": "Ngày 7/12, Iran cho biết bốn tàu chở dầu đã trúng thủy lôi và bốc cháy khi đi qua các tuyến \"không được cấp phép\" ở eo biển Hormuz. Vệ binh Cách mạng nói ba tàu phát nổ ở phía đông eo biển và phía tây đảo Ghanem, còn quân đội Iran thông báo riêng về một tàu tắt hệ thống định vị, đi vào vùng hạn chế. Phía Mỹ khẳng định đã rà sạch thủy lôi trên các tuyến chính và đang phong tỏa cảng Iran; Bộ trưởng Tài chính Scott Bessent dự báo Iran sẽ mất toàn bộ doanh thu dầu mỏ vào cuối tháng. Eo Hormuz từng chở khoảng 20% nguồn cung dầu khí thế giới, nên căng thẳng tại đây ảnh hưởng trực tiếp tới giá năng lượng.",
+    "url": "https://vnexpress.net/iran-noi-4-tau-dau-boc-chay-o-eo-bien-hormuz-5153499.html",
+    "published": "2026-12-08T06:57:17+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5153456",
+    "source": "vnexpress",
+    "title": "Vì sao mùa đông miền Bắc lại nóng như mùa hè?",
+    "summary": "Đầu tháng 12, miền Bắc nắng nóng bất thường: riêng ngày 7/12 có thêm 22 trạm ở Bắc Bộ vượt kỷ lục nhiệt độ tháng 12, Hà Đông lên 34,3 độ, Láng 34 độ C. Bình thường nhiệt độ cao nhất tháng này chỉ 21-24 độ, nay cao hơn 8-13 độ, ban đêm cũng 23-25 độ. Theo TS Trương Bá Kiên, nguyên nhân là vùng áp thấp phía tây đẩy khí ấm về, không khí lạnh phương Bắc chưa đủ mạnh, trời ít mây và gió tây khô nóng. El Nino rất mạnh tạo thêm nền ấm bất thường, nên người dân cần chú ý sức khỏe khi thời tiết thất thường.",
+    "url": "https://vnexpress.net/vi-sao-mua-dong-mien-bac-lai-nong-nhu-mua-he-5153456.html",
+    "published": "2026-12-08T06:00:00+07:00",
+    "tags": [
+      "thoi-tiet"
     ]
   },
   {
