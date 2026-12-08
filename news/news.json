@@ -1,5 +1,66 @@
 [
   {
+    "id": "x-2130271227797196914",
+    "source": "x",
+    "title": "ElyOffice: bộ văn phòng mã nguồn mở với giao diện mới",
+    "summary": "ElyOffice là bộ ứng dụng văn phòng miễn phí, mã nguồn mở ra mắt tháng 10/2026 và đã có hơn 1.900 sao trên GitHub. Nó dùng lõi LibreOffice qua LibreOfficeKit nên mở file Word với bố cục giống hệt, nhưng toàn bộ giao diện được viết lại bằng Rust, trông hiện đại và giống ứng dụng gốc trên Windows và Mac. Mỗi ứng dụng cài riêng được: ElyDoc soạn văn bản, ElyPDF đọc, ký và tìm chữ trong PDF scan, ElyMail gộp Gmail, Outlook, iCloud vào một hộp thư, cùng trình Markdown và Git. Chưa có macro, cơ sở dữ liệu hay bản web, nhưng đây là lựa chọn đáng thử cho ai chê LibreOffice cũ kỹ.",
+    "url": "https://x.com/MUO_official/status/2130271227797196914",
+    "published": "2026-12-08T19:00:13+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2130271218309685708",
+    "source": "x",
+    "title": "Gemini trên Android Auto giờ đọc và tóm tắt Gmail",
+    "summary": "Trong đợt cập nhật Android tháng 12, Gemini trên Android Auto được mở quyền đọc Gmail, giúp tài xế xử lý email bằng giọng nói mà không rời mắt khỏi đường. Bạn có thể nhờ Gemini tóm tắt các email chưa đọc quan trọng, tóm tắt cả chuỗi thư hay thư từ một người gửi, gắn sao để xem sau, thêm lịch hẹn vào Google Calendar hoặc sửa sự kiện khi lịch bị dời. Người viết ZDNET có hơn 15.000 email chưa đọc nhưng Gemini vẫn lọc đúng bốn thư đáng chú ý. Tính năng miễn phí, cần điện thoại Android 11 trở lên có Android Auto.",
+    "url": "https://x.com/ZDNET/status/2130271218309685708",
+    "published": "2026-12-08T19:00:11+07:00",
+    "tags": [
+      "ai",
+      "android",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2130271191059370296",
+    "source": "x",
+    "title": "Arke: trình quản lý file Windows 11 siêu nhanh, miễn phí",
+    "summary": "Arke là trình quản lý file mới cho Windows 11, viết bằng Rust và GPUI (bộ giao diện của trình soạn code Zed), nhắm thay thế File Explorer mặc định. Theo tác giả, Arke mở thư mục 100.000 file trong khoảng 0,7 giây so với 2-3 giây của File Explorer, xóa 20.000 file vào thùng rác trong 0,2 giây, và tự lập chỉ mục cả ổ đĩa khoảng 4 triệu file trong 10 giây để tìm file ngay khi gõ. Mọi tác vụ chạy ngoài luồng giao diện nên không bị đơ khi gặp thư mục lớn hay ổ mạng mất kết nối. Bạn tải bản 0.12.1 trên trang GitHub chính thức hoặc qua scoop; tác giả cảnh báo đó là nguồn tải duy nhất.",
+    "url": "https://x.com/NeowinFeed/status/2130271191059370296",
+    "published": "2026-12-08T19:00:05+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ]
+  },
+  {
+    "id": "vnexpress-5153882",
+    "source": "vnexpress",
+    "title": "Chủ nhân giải VinFuture: 'Sinh kế của hàng triệu người từ đại dương đang suy giảm'",
+    "summary": "Tại hội thảo về đại dương bền vững chiều 8/12, các nhà khoa học vừa nhận Giải chính VinFuture 2026 cảnh báo nguồn sống từ biển đang chịu nhiều sức ép. TS Éric Karsenti của chương trình Tara Oceans cho biết thực vật phù du tạo ra khoảng một nửa lượng oxy trên Trái Đất, nên khi nước biển ấm lên, axit hóa hay ô nhiễm, cả chuỗi thức ăn và đàn cá đều bị ảnh hưởng. GS Daniel Pauly (Đại học British Columbia) chỉ ra nghịch lý: đội tàu ngày càng mạnh nhưng sản lượng đánh bắt toàn cầu không tăng từ năm 1995, thậm chí giảm ở nhiều nước. Lý do là tàu không tạo ra cá, và đánh bắt vượt khả năng tái tạo sẽ làm cạn nguồn lợi.",
+    "url": "https://vnexpress.net/chu-nhan-giai-vinfuture-sinh-ke-cua-hang-trieu-nguoi-tu-dai-duong-dang-suy-giam-5153882.html",
+    "published": "2026-12-08T18:42:18+07:00",
+    "tags": [
+      "khoa-hoc"
+    ]
+  },
+  {
+    "id": "vnexpress-5153868",
+    "source": "vnexpress",
+    "title": "PNJ bỏ lựa chọn nhận tiền trong chương trình thu đổi mới",
+    "summary": "PNJ triển khai chương trình chuyển đổi quyền lợi trong 3 tháng từ 8/12 cho khách mua kim cương, trang sức kim cương và trang sức vỏ vàng hoặc bạch kim trước 1/12. Khách chỉ có hai lựa chọn: giữ sản phẩm và nhận voucher dùng trong 60 ngày, hoặc lấy giá trị thu lại cộng voucher để đổi món khác; không còn phương án nhận tiền mặt như kế hoạch cuối tháng 11. Công ty thừa nhận dòng tiền khó khăn, nghĩa vụ còn lại vượt xa nguồn lực hiện có, dù vẫn có khoảng 14.300 tỷ đồng hàng tồn kho. CEO Phan Quốc Công cam kết các hồ sơ đã ký nhận tiền theo lịch T+120 vẫn được thực hiện.",
+    "url": "https://vnexpress.net/pnj-bo-lua-chon-nhan-tien-trong-chuong-trinh-thu-doi-moi-5153868.html",
+    "published": "2026-12-08T18:33:25+07:00",
+    "tags": [
+      "kinh-doanh"
+    ]
+  },
+  {
     "id": "vnexpress-5153879",
     "source": "vnexpress",
     "title": "Nhà thờ Đức Bà Sài Gòn thắp sáng 1.000 km đèn LED trong 2 tháng",
@@ -5844,61 +5905,6 @@
     "summary": "PNJ tiếp tục niêm yết giá vàng nhẫn trơn thấp nhất trong nhóm thương hiệu lớn, mua 124,8 triệu và bán 131 triệu đồng một lượng, khiến chênh lệch lên 6,2 triệu, nới từ khoảng 3 triệu đồng cách đây một tháng. Các hãng khác cũng nới biên độ hai tuần qua: SJC từng lên 6 triệu rồi thu về 4,5 triệu, DOJI khoảng 5 triệu. PNJ đang thu mua thấp hơn DOJI, SJC, Mi Hồng từ 4 đến 8 triệu đồng một lượng, trong khi giá bán ra của các hãng này cao hơn PNJ 2–3 triệu. Từ đầu tháng, PNJ chuyển thu mua kim cương và trang sức gắn đá theo giá thị trường thay vì theo cam kết trên hóa đơn, giữa lúc công ty chịu áp lực lớn từ chương trình thu đổi sau sự cố kim cương tháng 7. Với người cầm vàng nhẫn, chênh lệch mua–bán rộng nghĩa là lỗ ngay khi vừa mua xong nếu bán lại.",
     "url": "https://vnexpress.net/pnj-noi-chenh-lech-gia-mua-ban-vang-nhan-len-6-trieu-dong-5151372.html",
     "published": "2026-12-02T11:32:53+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151330",
-    "source": "vnexpress",
-    "title": "Lý do phòng không Ukraine bất lực nhìn tên lửa Nga đánh sập cầu huyết mạch",
-    "summary": "Bộ tư lệnh không quân Ukraine hôm 1/12 cho biết Nga dùng 4 tên lửa đạn đạo Iskander-M và đạn S-400 hoán cải đánh đất, 36 tên lửa hành trình Kh-101 và Iskander-K, cùng hơn 100 UAV trong một đòn ban ngày. Phòng không bắn hạ 23 tên lửa hành trình và 6 tên lửa lai UAV Banderol, nghĩa là không chặn được tên lửa đạn đạo nào, để lọt khoảng một phần ba số hành trình tầm xa và gần như toàn bộ UAV; vũ khí đối phương đánh trúng 20 địa điểm. Phát ngôn viên Yuri Ignat nói mục tiêu chính là cây cầu huyết mạch qua sông Dnieper ở tỉnh Cherkasy, và kíp chiến đấu đã phát hiện mục tiêu nhưng “kho đạn phòng không đã cạn sạch”, khiến việc đánh chặn trở nên rất khó khi nhiều tên lửa và UAV cùng ập vào một điểm. Ông vẫn tuyên bố đã đánh chặn toàn bộ tên lửa nhắm vào Kiev. Thông tin giải thích vì sao một cầu quan trọng có thể bị sập dù hệ thống phòng không vẫn hoạt động ở nơi khác.",
-    "url": "https://vnexpress.net/ly-do-phong-khong-ukraine-bat-luc-nhin-ten-lua-nga-danh-sap-cau-huyet-mach-5151330.html",
-    "published": "2026-12-02T11:31:23+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2127978422441767192",
-    "source": "x",
-    "title": "Z.ai ra mắt GLM-5.4 với kiến trúc Loop Transformer",
-    "summary": "Z.ai thông báo API GLM-5.4 đã mở trên nền tảng API của hãng và qua các hệ sinh thái đối tác. Công ty nói phiên bản này mạnh hơn nhờ kiến trúc Loop Transformer, trong khi giá vẫn giữ như GLM-5.3. Với người dùng, đây là lần nâng cấp mô hình không kèm tăng giá, nhưng bài đăng không nêu số liệu benchmark cụ thể. Nhà phát triển muốn so sánh với bản 5.3 nên tự chạy đánh giá trên tác vụ của mình thay vì chỉ dựa vào thông cáo.",
-    "url": "https://x.com/Zai_org/status/2127978422441767192",
-    "published": "2026-12-02T11:09:26+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151311",
-    "source": "vnexpress",
-    "title": "90 trạm khí tượng lập kỷ lục nhiệt độ trong tháng 11",
-    "summary": "Trung tâm Dự báo Khí tượng Thủy văn quốc gia cho biết tháng 11/2026, 39 trạm ghi nhận nhiệt độ cao nhất ngày đạt hoặc vượt kỷ lục cùng kỳ, và 51 trạm có nhiệt độ trung bình tháng đạt hoặc vượt lịch sử, tổng cộng 90 trạm lập kỷ lục theo các thước đo này. Ở Sơn La, Cò Nòi đạt 33,8 độ và Bắc Yên 33,2 độ, đều vượt kỷ lục cũ 1,7 độ; Yên Châu lên 37,8 độ ngày 4/11. Nam Bộ cũng nóng bất thường: Cần Thơ 35,4 độ, Nhà Bè (TP HCM) 35,6 độ, Biên Hòa 36,1 độ. Đông Nam Bộ có đợt nắng nóng diện rộng 18–20/11, được cơ quan khí tượng mô tả là lần đầu trong chuỗi quan trắc 35 năm vào thời điểm này. Tháng 11, miền Bắc và từ Thanh Hóa đến Huế cao hơn trung bình nhiều năm 0,5–1 độ, các nơi khác 1–2 độ; tháng 12 vẫn được dự báo nóng khoảng 29–32 độ C ở một số nơi.",
-    "url": "https://vnexpress.net/90-tram-khi-tuong-lap-ky-luc-nhiet-do-trong-thang-11-5151311.html",
-    "published": "2026-12-02T10:34:18+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151309",
-    "source": "vnexpress",
-    "title": "Jensen Huang bị chỉ trích 'quá ngây thơ' sau phiên điều trần 11 tiếng",
-    "summary": "Sau phiên điều trần kín khoảng 11 tiếng ngày 1/12, Chủ tịch Ủy ban Đặc biệt về Trung Quốc John Moolenaar và Chủ tịch Ủy ban Đối ngoại Hạ viện Brian Mast chỉ trích CEO Nvidia Jensen Huang “không cung cấp đầy đủ thông tin” về quan hệ ngoài hôn nhân với Alice Huang, người bị nghi làm gián điệp cho Trung Quốc. Ông Moolenaar nói Huang “quá ngây thơ” về các đạo luật an ninh quốc gia của Trung Quốc và đòn bẩy Bắc Kinh có thể nắm; ông Mast cho rằng Huang “cố tình phớt lờ” vấn đề an ninh gắn với chip Nvidia. Nghị sĩ Dân chủ Gregory Meeks nói đây mới là khởi đầu cuộc điều tra kéo dài, và cáo buộc chính quyền Mỹ làm ngơ hoặc mở đường cho chip bán sang Trung Quốc. Tổng thống Trump thì gọi phần trình bày của Huang là “rất thành thật” và hạ thấp lời kêu gọi siết xuất khẩu chip AI Blackwell. Trung Quốc bác cáo buộc cài gián điệp là vô căn cứ.",
-    "url": "https://vnexpress.net/jensen-huang-bi-chi-trich-qua-ngay-tho-sau-phien-dieu-tran-11-tieng-5151309.html",
-    "published": "2026-12-02T10:21:33+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151299",
-    "source": "vnexpress",
-    "title": "Thủ tướng: Khả năng đạt mục tiêu tăng trưởng hai chữ số là hiện hữu",
-    "summary": "Tại phiên họp Chính phủ thường kỳ ngày 2/12, Thủ tướng Lê Minh Hưng nhận định kinh tế – xã hội tiếp tục xu hướng tích cực, vĩ mô ổn định, lạm phát được kiểm soát, và cho rằng khả năng đạt mục tiêu tăng trưởng hai chữ số năm 2026 là hiện hữu. Ba quý đầu năm, GDP tăng 9,01% so với cùng kỳ. Ông yêu cầu các bộ ngành, địa phương tuyệt đối không chủ quan vì còn chưa đầy một tháng, phải biến tháng 12 thành tháng tăng tốc: rà soát kịch bản tăng trưởng và lạm phát, chỉ rõ chỉ tiêu còn thấp, xử lý việc chậm tiến độ, và nhận diện yếu tố tác động tới lạm phát, tỷ giá, lãi suất. Các việc trọng tâm gồm giải ngân vốn đầu tư công, tháo gỡ sản xuất kinh doanh, thúc đẩy đầu tư, xuất khẩu và khai thác sức mua cuối năm, lễ Tết. Thông điệp là mục tiêu vẫn trong tầm với, nhưng phụ thuộc vào tháng cuối năm chứ không phải đã xong.",
-    "url": "https://vnexpress.net/thu-tuong-kha-nang-dat-muc-tieu-tang-truong-hai-chu-so-la-hien-huu-5151299.html",
-    "published": "2026-12-02T09:52:56+07:00",
     "tags": [
       "kinh-doanh"
     ]
