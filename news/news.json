@@ -1,5 +1,65 @@
 [
   {
+    "id": "vnexpress-5153477",
+    "source": "vnexpress",
+    "title": "Elon Musk: Vệ tinh Starlink V4 có thể vượt cáp quang biển",
+    "summary": "Ngày 6/12, Elon Musk viết trên X rằng thế hệ vệ tinh Starlink V4 sẽ có năng lực truyền tải vượt các tuyến cáp quang dưới biển, đính chính lời CEO JPMorgan Jamie Dimon nói rằng V3 đã đạt mức đó. Trước đó tại một diễn đàn quốc phòng, ông Dimon lo ngại các vụ nghi phá hoại cáp ngầm ở biển Baltic có thể làm tê liệt thương mại xuyên lục địa, và cho biết JPMorgan sẵn sàng thử Starlink. SpaceX chưa công bố hay phóng vệ tinh V4 nào; dòng V3 đang triển khai cho băng thông tải xuống 1.000 Gbps, nhanh gấp 10 lần V2. Cáp biển hiện gánh phần lớn dữ liệu Internet toàn cầu nên mọi phương án dự phòng đều được giới tài chính chú ý.",
+    "url": "https://vnexpress.net/elon-musk-ve-tinh-starlink-v4-co-the-vuot-cap-quang-bien-5153477.html",
+    "published": "2026-12-08T10:15:53+07:00",
+    "tags": [
+      "cong-nghe"
+    ]
+  },
+  {
+    "id": "x-2130135389289447678",
+    "source": "x",
+    "title": "Thử công cụ AI dọn dẹp Google Drive bằng Gemini",
+    "summary": "Google Drive có tính năng Organize My Files dùng Gemini để gợi ý chuyển tệp vào thư mục sẵn có hoặc tạo thư mục mới, giúp dọn kho lưu trữ bừa bộn. Tính năng chỉ dành cho một số gói trả phí đủ điều kiện như Google AI Pro; gói AI Plus 400GB giá 5 USD/tháng hiện không nằm trong danh sách. Phóng viên ZDNET thử trên 340GB dữ liệu tích lũy 14 năm và Gemini chỉ đề xuất 19 lần di chuyển, chủ yếu với tệp gần đây. Kết luận: hữu ích để sắp xếp nhanh tệp mới, nhưng chưa phải công cụ dọn sạch toàn bộ Drive, nên đừng nâng gói chỉ vì tính năng này.",
+    "url": "https://x.com/ZDNET/status/2130135389289447678",
+    "published": "2026-12-08T10:00:27+07:00",
+    "tags": [
+      "ai",
+      "productivity",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2130134789348790587",
+    "source": "x",
+    "title": "Cảnh giác app ChatGPT, OpenVPN giả trên GitHub chứa mã độc",
+    "summary": "Kẻ xấu đã tạo 214 tài khoản GitHub trong chưa đầy 40 phút và 215 kho mạo danh phần mềm phổ biến như ChatGPT, OpenVPN, Zoom, Docker Desktop, Adobe Premiere Pro, thậm chí cả Avast, Kaspersky, với số sao bị thổi phồng. README dẫn tới trang tải giả, nơi không có file cài đặt mà bảo bạn mở hộp Run hoặc PowerShell và dán một lệnh (kiểu tấn công ClickFix). Lệnh này tắt SmartScreen, né Windows Defender, chụp màn hình gửi đi rồi cài mã độc đánh cắp thông tin. GitHub đã gỡ 213 kho, nhưng bài học vẫn là chỉ tải phần mềm từ trang chính thức và không bao giờ dán lệnh lạ vào máy theo hướng dẫn của trang web.",
+    "url": "https://x.com/NeowinFeed/status/2130134789348790587",
+    "published": "2026-12-08T09:58:04+07:00",
+    "tags": [
+      "privacy",
+      "security",
+      "windows"
+    ]
+  },
+  {
+    "id": "vnexpress-5153585",
+    "source": "vnexpress",
+    "title": "TP HCM đề xuất ngưỡng 30% dự họp cải tạo chung cư cũ",
+    "summary": "UBND TP HCM trình HĐND (kỳ họp 8-9/12) cơ chế mới để gỡ vướng cải tạo chung cư cũ: hội nghị chọn nhà đầu tư tối đa ba lần, ngưỡng dự họp giảm từ 50% xuống 40% rồi 30%. Doanh nghiệp được chọn cần trên 50% phiếu hợp lệ và ít nhất 20% tổng số chủ sở hữu đồng ý; nếu lần ba vẫn không chọn được, UBND cấp xã có thể chọn đơn vị có nhiều phiếu nhất hoặc đề xuất hệ số bồi thường cao nhất. Quy định hiện hành đòi 70% dự họp và 75% đồng ý, khiến nhiều dự án như chung cư 6Bis Nguyễn Tất Thành họp 5 năm chưa xong. Nếu được thông qua, việc cải tạo các chung cư xuống cấp có thể nhanh hơn đáng kể.",
+    "url": "https://vnexpress.net/tp-hcm-de-xuat-nguong-30-du-hop-cai-tao-chung-cu-cu-5153585.html",
+    "published": "2026-12-08T09:57:31+07:00",
+    "tags": [
+      "thoi-su"
+    ]
+  },
+  {
+    "id": "x-2130120254537781356",
+    "source": "x",
+    "title": "Mẹo Google Calendar: chặn lịch spam, chừa giờ nghỉ giữa các cuộc họp",
+    "summary": "Lifehacker tổng hợp các mẹo Google Calendar miễn phí mà nhiều người bỏ qua. Bạn có thể tạo Task ngay trên lưới lịch ngày hoặc tuần rồi kéo dài để chia thời gian làm việc cho một đầu việc, thay vì chỉ đặt hạn chót. Trong Cài đặt của từng lịch, chọn bắt đầu muộn hoặc kết thúc sớm 5 phút để tự có khoảng nghỉ giữa các cuộc họp. Để chặn lời mời spam chứa link lừa đảo, vào Cài đặt > Chung > Cài đặt sự kiện, chọn chỉ thêm lời mời từ người gửi đã biết hoặc chỉ khi bạn phản hồi email. Lịch còn hiển thị được tới ba múi giờ và dùng Gemini để tạo nhiều sự kiện cùng lúc.",
+    "url": "https://x.com/lifehacker/status/2130120254537781356",
+    "published": "2026-12-08T09:00:19+07:00",
+    "tags": [
+      "productivity",
+      "tips"
+    ]
+  },
+  {
     "id": "x-2130113505294516541",
     "source": "x",
     "title": "Tắt tự tải ảnh, video WhatsApp để giải phóng bộ nhớ",
@@ -5761,17 +5821,6 @@
     "summary": "Ngày 1/12 tại Hà Nội, Bộ Khoa học và Công nghệ trao giấy phép lắp đặt tuyến cáp quang biển quốc tế MViSTA, do Stavian của Việt Nam cùng AsiaHub One của Singapore đầu tư, dự kiến khai thác năm 2029. Bộ trưởng Vũ Hải Quân nói đây là doanh nghiệp tư nhân Việt Nam đầu tiên được cấp phép đầu tư hạ tầng cáp quang biển, nhằm đa dạng nguồn lực thay vì chỉ dựa vào Nhà nước, và góp phần giữ ổn định kết nối; Ookla Speedtest tháng 10 xếp Internet cố định và di động của Việt Nam thứ 7 và 11 toàn cầu. Tuyến kết nối Việt Nam, Thái Lan, Malaysia và Singapore, dung lượng thiết kế 576 Tbps, 16 đôi sợi quang và năm nhánh; từ Việt Nam có 12 cặp sợi, 432 Tbps. Stavian sở hữu 10%, chịu trách nhiệm toàn bộ phân đoạn trong vùng biển Việt Nam, gồm nhánh S3 dài khoảng 815,6 km cập bờ tại An Ngãi, xã Long Điền, TP HCM. Bộ trưởng đề nghị rút ngắn thi công và tuân thủ quy định pháp luật.",
     "url": "https://vnexpress.net/sap-co-them-tuyen-cap-quang-bien-tu-nhan-tai-viet-nam-5150960.html",
     "published": "2026-12-01T13:04:42+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5150871",
-    "source": "vnexpress",
-    "title": "Gigabyte điều tra tủ máy ở Trung Quốc lắp chip Nvidia bị cấm",
-    "summary": "Bloomberg hôm 27/11 đưa tin tủ máy chủ GB300 NVL72 của Gigabyte, chứa chip Nvidia tiên tiến vốn bị cấm xuất khẩu sang Trung Quốc, đã xuất hiện tại một trung tâm dữ liệu ở Thượng Hải liên quan đến Alice Huang, cựu lãnh đạo Megaspeed. Hãng tin đối chiếu số seri trong tài liệu nộp cơ quan quản lý Trung Quốc với cơ sở dữ liệu bảo hành công khai để xác định đây là sản phẩm Gigabyte. Phát ngôn viên Vincent Liu ngày 30/11 nói công ty luôn làm theo hợp đồng, khách hàng đã ký cam kết không bán lại, và tủ máy vốn được giao cho một khách hàng Malaysia cuối 2025; ông không nêu tên khách và không rõ sản phẩm tới Thượng Hải bằng cách nào. Gigabyte đã liên hệ khách hàng, sẽ ngừng cung cấp thêm nếu xác nhận vi phạm, và phủ nhận việc giới thiệu Alice Huang với Jensen Huang, dù cả hai từng dự một bữa tiệc do công ty tổ chức tại Đài Bắc năm 2024.",
-    "url": "https://vnexpress.net/gigabyte-dieu-tra-tu-may-o-trung-quoc-lap-chip-nvidia-bi-cam-5150871.html",
-    "published": "2026-12-01T10:49:45+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
     ]
