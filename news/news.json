@@ -1,5 +1,41 @@
 [
   {
+    "id": "x-2130225917469286576",
+    "source": "x",
+    "title": "Cách gỡ số điện thoại, địa chỉ của bạn khỏi Google Search",
+    "summary": "PCMag hướng dẫn cách miễn phí để bớt thông tin cá nhân của bạn hiện trên kết quả Google. Trước hết, đăng nhập tài khoản Google và vào trang Results About You, nhập số điện thoại, email, địa chỉ để Google báo khi chúng xuất hiện, rồi tick chọn các kết quả muốn gỡ. Với kết quả lẻ, bấm menu ba chấm cạnh kết quả và chọn Remove result, nêu lý do là chứa thông tin cá nhân hoặc đã cũ. Google cũng nhận yêu cầu gỡ số giấy tờ, thông tin ngân hàng, thẻ, chữ ký, mật khẩu, hồ sơ y tế hay ảnh deepfake nhạy cảm. Lưu ý Google chỉ ẩn khỏi kết quả tìm kiếm, còn website gốc vẫn có thể giữ dữ liệu.",
+    "url": "https://x.com/PCMag/status/2130225917469286576",
+    "published": "2026-12-08T16:00:11+07:00",
+    "tags": [
+      "privacy",
+      "tips"
+    ]
+  },
+  {
+    "id": "x-2130225914097140187",
+    "source": "x",
+    "title": "3 lý do không nên dùng cổng USB trên router",
+    "summary": "MakeUseOf giải thích vì sao tác giả không cắm ổ cứng vào cổng USB của router để làm 'NAS mini'. Thứ nhất, đa số router chỉ có USB 2.0 (tối đa lý thuyết 480 Mbps) và chip yếu, nên chép file chậm, nhất là lúc cả nhà đang dùng mạng. Thứ hai, router cũ có thể vẫn dùng giao thức chia sẻ SMBv1 hoặc SMBv2 kém an toàn, có nguy cơ để lộ dữ liệu ra ngoài thay vì chỉ chia sẻ trong nhà. Thứ ba, cổng USB 3.0 có thể gây nhiễu sóng Wi-Fi 2.4GHz. Nếu cần lưu trữ chung hay sao lưu, một NAS thật hoặc giải pháp backup riêng sẽ ổn định và an toàn hơn.",
+    "url": "https://x.com/MUO_official/status/2130225914097140187",
+    "published": "2026-12-08T16:00:10+07:00",
+    "tags": [
+      "tips",
+      "privacy",
+      "network"
+    ]
+  },
+  {
+    "id": "vnexpress-5153698",
+    "source": "vnexpress",
+    "title": "NASA công bố loạt ảnh đầu tiên từ kính viễn vọng 4,3 tỷ USD",
+    "summary": "NASA đã công bố 7 bức ảnh khoa học đầu tiên của kính viễn vọng không gian Nancy Grace Roman, trị giá 4,3 tỷ USD, phóng ngày 30/8 bằng tên lửa Falcon Heavy. Ảnh Vách đá Vũ trụ trong tinh vân Carina dài 1,3 tỷ pixel và ghi lại 2,5 triệu ngôi sao; ảnh trung tâm dải Ngân Hà có tới 300 triệu sao với hơn 10 tỷ điểm ảnh. Kính còn chụp Đám mây Magellan Lớn, tinh vân Orion, cụm thiên hà Abell 3128 và thử thành công bộ chắn sáng khi quan sát sao Beta Carinae. Độ chi tiết chưa từng có này hứa hẹn giúp tìm hành tinh quanh các ngôi sao sáng và nghiên cứu vũ trụ ở quy mô lớn.",
+    "url": "https://vnexpress.net/nasa-cong-bo-loat-anh-dau-tien-tu-kinh-vien-vong-4-3-ty-usd-5153698.html",
+    "published": "2026-12-08T16:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ]
+  },
+  {
     "id": "vnexpress-5153691",
     "source": "vnexpress",
     "title": "'Công ty một người' nở rộ ở Trung Quốc",
@@ -9,6 +45,17 @@
     "tags": [
       "kinh-doanh",
       "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5153793",
+    "source": "vnexpress",
+    "title": "Vinamilk dẫn đầu top 50 thương hiệu Việt với định giá 3,32 tỷ USD",
+    "summary": "Forbes Việt Nam xếp Vinamilk đứng đầu danh sách 50 thương hiệu dẫn đầu Việt Nam 2026 với giá trị thương hiệu 3,32 tỷ USD. Danh sách gồm doanh nghiệp từ 17 nhóm ngành, định giá dựa trên phần lợi nhuận do thương hiệu (tài sản vô hình) tạo ra, kết hợp hệ số P/E trung bình ngành, chứ không dựa vào mức độ nhận biết hay vốn hóa. Vinamilk cũng có tên 15 năm liền trong TOP50 công ty kinh doanh hiệu quả nhất, bảng xếp hạng chấm theo tăng trưởng doanh thu, ROE và lợi suất cổ phiếu ba năm liên tiếp. Hãng hiện có 16 nhà máy và 15 trang trại bò sữa trong và ngoài nước.",
+    "url": "https://vnexpress.net/vinamilk-dan-dau-top-50-thuong-hieu-viet-voi-dinh-gia-3-32-ty-usd-5153793.html",
+    "published": "2026-12-08T15:15:00+07:00",
+    "tags": [
+      "kinh-doanh"
     ]
   },
   {
@@ -5847,50 +5894,6 @@
     "published": "2026-12-02T06:51:46+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151213",
-    "source": "vnexpress",
-    "title": "TP HCM thu hồi 220 ha đất dự án khu nghỉ dưỡng Paradise",
-    "summary": "UBND TP HCM thông báo thu hồi 220 ha đất giáp biển Bãi Sau, phường Tam Thắng, thuộc dự án khu nghỉ dưỡng phức hợp Paradise, vì thời hạn sử dụng đã hết từ 7/6/2018 và không được gia hạn. Trong 45 ngày, Công ty CP Dịch vụ Du lịch Quốc tế tỉnh Bà Rịa – Vũng Tàu và liên doanh Vũng Tàu Paradise phải phối hợp kiểm kê, xác định hiện trạng và xử lý tài sản, không được làm phát sinh công trình mới; hết hạn, thành phố sẽ ban hành quyết định thu hồi. Khu đất được giao năm 1991 cho liên doanh với Paradise Development and Investment (Đài Loan) để kinh doanh khu văn hóa, thể thao, du lịch trong 25 năm, vốn hơn 97 triệu USD, phía Việt Nam góp 25% bằng quyền sử dụng đất. Dự án không phát triển như kỳ vọng: sân golf 27 lỗ rộng 130 ha vẫn hoạt động từ 1995, còn khu nhà hàng và vui chơi đã ngừng nhiều năm.",
-    "url": "https://vnexpress.net/tp-hcm-thu-hoi-220-ha-dat-du-an-khu-nghi-duong-paradise-5151213.html",
-    "published": "2026-12-02T06:31:08+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2127907745345229302",
-    "source": "x",
-    "title": "Vercel ra mắt Board để nhiều AI agent phối hợp như một đội",
-    "summary": "CEO Vercel Guillermo Rauch viết rằng kỷ nguyên “mainframe” của AI đang hết: cần mở rộng agent theo chiều ngang, thay vì một kỹ sư kèm một agent. Ông kể trong nội bộ Vercel, nhiều người từng giải cùng một việc ba bốn lần vì không có trạng thái chung để phối hợp. Vercel Board được đưa ra như lớp trạng thái toàn cục kiểu Redux hay etcd cho việc agentic, không phụ thuộc agent chạy trên máy hay sandbox, hay đó là Claude Code, Codex hay fx; nếu một agent hỏng, agent khác có thể nhận việc. Hãng cũng cho phép mang backend và lưu trữ riêng, để kiểm toán, tránh trùng việc và kiểm soát chi phí khi chạy nhiều agent.",
-    "url": "https://x.com/rauchg/status/2127907745345229302",
-    "published": "2026-12-02T06:28:35+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127906318006804593",
-    "source": "x",
-    "title": "Công cụ phát hiện văn bản AI Pangram gây tranh cãi",
-    "summary": "Một người dùng viết rằng không hiểu vì sao một bộ phận giới nhân văn lại phản đối Pangram, và cho rằng đây đúng là kiểu bộ phát hiện văn bản AI mà nhiều người vẫn muốn: độ nhạy thấp, độ đặc hiệu cao. Độ đặc hiệu cao nghĩa là ít khi gắn nhầm văn bản của người là do máy viết, còn độ nhạy thấp nghĩa là công cụ có thể bỏ sót một phần nội dung do AI. Đó là sự đánh đổi có chủ đích: chấp nhận bỏ sót để giảm cáo buộc oan, khác với các bộ dò từng bị chỉ trích vì bắt nhầm văn bản người. Bài đăng không nêu số liệu đo của Pangram, nên đây là ý kiến về hướng thiết kế hơn là một bài đánh giá độc lập.",
-    "url": "https://x.com/Forever_Wario/status/2127906318006804593",
-    "published": "2026-12-02T06:22:55+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2127831265730756809",
-    "source": "x",
-    "title": "AI agent tự huấn luyện và đăng mô hình 400 triệu tham số lên Hugging Face",
-    "summary": "Tài khoản senamakel loan tin hệ thống @teenydroid đã tự cải tiến đệ quy: một AI tự xây mô hình khác, tải lên Hugging Face, rồi dùng mô hình đó làm “não” cho chính mình, và khẳng định không có sự can thiệp của người. Nếu đúng, đây là vòng lặp agent tự tạo rồi tự thay mô hình đang chạy, khác với các benchmark như RSI Bench vốn kết luận tự cải tiến đệ quy vẫn chưa đạt ở tác vụ nghiên cứu có kiểm soát. Bài đăng chủ yếu là tuyên bố kèm video, không nêu kiến trúc, kích thước mô hình hay cách đánh giá độc lập, nên cần xem lại nhật ký huấn luyện và trang Hugging Face trước khi coi đây là RSI thực sự.",
-    "url": "https://x.com/senamakel/status/2127831265730756809",
-    "published": "2026-12-02T01:24:41+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
