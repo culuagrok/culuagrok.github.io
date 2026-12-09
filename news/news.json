@@ -1,5 +1,31 @@
 [
   {
+    "id": "x-2130784643792113783",
+    "source": "x",
+    "title": "Fitbit Edge nhận bản cập nhật lớn đầu tiên",
+    "summary": "Google bắt đầu phát bản cập nhật lớn đầu tiên cho vòng đeo Fitbit Edge, hai tháng sau khi ra mắt. Giờ bạn vuốt ngang để chỉnh nhạc và âm lượng ngay khi đang tập hay đang chỉ đường Google Maps, bấm nút cạnh để tạm dừng bài tập, thêm hiệp tập tùy ý, và nhận cảnh báo vùng nhịp tim, tốc độ, quãng chia. Máy tự phát hiện lúc bạn ngủ để bật Bedtime Mode, tắt màn hình và thông báo nhưng vẫn giữ báo thức. Ngoài ra có tile Báo thức riêng, giao diện lấy màu theo mặt đồng hồ, màn hình luôn bật và chế độ bơi mở. Bản cập nhật miễn phí, đáng cài nếu bạn đang dùng Edge.",
+    "url": "https://x.com/lifehacker/status/2130784643792113783",
+    "published": "2026-12-10T05:00:21+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZIRV4aXwAAS-GR?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130772127980687408",
+    "source": "x",
+    "title": "Bật chống lừa đảo nâng cao trong Google Messages",
+    "summary": "Google vừa mở khảo sát lấy ý kiến về tính năng phát hiện lừa đảo trên Android, dịp tốt để nhắc bạn bật các lớp bảo vệ có sẵn. Trong Google Messages, vào Cài đặt > Protection & safety để bật Enhanced protection: Gemini trên đám mây phân tích tin nhắn từ người lạ để nhận ra ý đồ lừa, còn Gemini Nano trên máy kiểm tra link lạ trước khi bạn bấm (Pixel 10 trở lên, Galaxy S26, Z Flip 8, Z Fold 8 và một số máy khác). App Phone của Google cũng cảnh báo cuộc gọi đáng ngờ bằng rung và kiểm tra cuộc gọi giả mạo deepfake. Các tính năng miễn phí, đã chặn hàng triệu vụ lừa, rất nên bật cho máy của cha mẹ.",
+    "url": "https://x.com/9to5Google/status/2130772127980687408",
+    "published": "2026-12-10T04:10:37+07:00",
+    "tags": [
+      "android",
+      "privacy",
+      "ai"
+    ]
+  },
+  {
     "id": "x-2130754432178553321",
     "source": "x",
     "title": "6 tính năng tự động âm thầm trên Google Pixel",
@@ -37,6 +63,18 @@
       "android",
       "app"
     ]
+  },
+  {
+    "id": "vnexpress-5154302",
+    "source": "vnexpress",
+    "title": "Chậm bàn giao hạ tầng, ùn tắc giao thông làm nóng phiên chất vấn HĐND Đà Nẵng",
+    "summary": "Tại kỳ họp HĐND Đà Nẵng ngày 9/12, nhiều đại biểu chất vấn Giám đốc Sở Xây dựng Lê Thành Hưng về việc hàng chục khu đô thị đã có dân ở nhiều năm nhưng hạ tầng vẫn chưa bàn giao cho phường. Hậu quả là đường sá, chiếu sáng, vệ sinh ít được duy tu, còn trường học, công viên chậm so với cam kết, như ở Hòa Xuân phụ huynh vẫn phải đưa con đi học xa. Ông Hưng thừa nhận thực trạng: 32/233 dự án vốn ngoài ngân sách và 37/100 dự án dùng vốn ngân sách đã cơ bản xong nhưng chưa bàn giao. Đại biểu cho rằng gốc rễ là quản lý phân mảnh giữa nhiều sở, thiếu một đầu mối theo dõi dự án đến cùng.",
+    "url": "https://vnexpress.net/cham-ban-giao-ha-tang-un-tac-giao-thong-lam-nong-phien-chat-van-hdnd-da-nang-5154302.html",
+    "published": "2026-12-09T23:16:28+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/dji-d-1796806158-9813-1796806165.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=pJY_fQuzXwfuX2eTuyv9mg"
   },
   {
     "id": "vnexpress-5154386",
@@ -166,6 +204,18 @@
       "cong-nghe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/cms-interestingengineering-179-3588-8086-1796803475.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=S497bo_UsdFjKsv4-3tsIg"
+  },
+  {
+    "id": "vnexpress-5154106",
+    "source": "vnexpress",
+    "title": "Ukraine thanh lọc loạt chỉ huy cấp cao",
+    "summary": "Quân đội Ukraine đã thay khoảng 50 chỉ huy và sĩ quan cấp cao từ cấp lữ đoàn trở lên, theo phát ngôn viên Bộ Tổng tham mưu Dmytro Lykhovii ngày 8/12. Việc thay thế dựa trên đợt rà soát 240 quan chức quân sự qua khoảng 10.000 phiếu khảo sát ẩn danh, trong đó cấp dưới và quân nhân đơn vị lân cận chấm điểm chỉ huy của mình. Những người bị đánh giá thấp nhất bị thay bằng người có năng lực hơn. Cơ chế này thuộc chương trình phát triển năng lực lãnh đạo, ưu tiên của Tổng tư lệnh Mykhailo Drapatyi từ khi nhậm chức hôm 21/7, nhằm giúp quân đội đáp ứng yêu cầu xung đột hiện đại.",
+    "url": "https://vnexpress.net/ukraine-thanh-loc-loat-chi-huy-cap-cao-5154106.html",
+    "published": "2026-12-09T18:37:23+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/Ukraine-1796791457-6873-1796792118.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=lRCccZRts65JLjtNuhaDew"
   },
   {
     "id": "vnexpress-5154339",
@@ -6107,52 +6157,6 @@
     "published": "2026-12-04T00:05:00+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152087",
-    "source": "vnexpress",
-    "title": "Núi nứt dài hơn 100 m, đe dọa hơn 400 người ở Gia Lai",
-    "summary": "Mưa lớn kéo dài khiến sườn núi phía sau làng Đồng Mít (thôn 2) và thôn 5, xã An Vinh, Gia Lai xuất hiện các vết nứt dài trên 100 m, nguy cơ sạt lở cao. Ở Đồng Mít, chỉ sau hai ngày vết nứt đã dài 130 m, rộng 1-3 m, sâu 2-4 m, đe dọa 71 hộ với 256 người; 213 người đã được sơ tán. Ở thôn 5, vết nứt rộng 2-4 m, đe dọa 35 hộ với 163 người. Xã đã đề nghị tỉnh công bố tình huống khẩn cấp về thiên tai, vì đất đã ngấm nước có thể sạt bất ngờ ngay cả khi mưa giảm, trong khi địa phương thiếu chuyên gia, thiết bị khảo sát và kinh phí.",
-    "url": "https://vnexpress.net/nui-nut-dai-hon-100-m-de-doa-hon-400-nguoi-o-gia-lai-5152087.html",
-    "published": "2026-12-04T00:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152052",
-    "source": "vnexpress",
-    "title": "Trung Quốc thử nghiệm đường ray tre chống động đất",
-    "summary": "Nhóm nghiên cứu Đại học Giao thông Tây Nam (Trung Quốc) đang thử nghiệm đường ray không đá dăm, trong đó tà vẹt làm từ tre composite thay cho bê tông. Kết cấu gồm tấm bê tông cốt thép làm đế, lớp vữa polymer giảm chấn, rồi tà vẹt tre đỡ thanh ray tiêu chuẩn. Thử trên mô hình thu nhỏ, mô phỏng tàu chạy 160–200 km/h và nền đất lún, dịch chuyển, tà vẹt tre đạt chuẩn an toàn và bền tương đương bê tông cứng. Hướng này hữu ích cho các tuyến qua vùng đứt gãy như Tứ Xuyên – Tây Tạng, đồng thời giảm phụ thuộc vào cát sông, biển ngày càng khan hiếm vì tre mọc nhanh và tái tạo được.",
-    "url": "https://vnexpress.net/trung-quoc-thu-nghiem-duong-ray-tre-chong-dong-dat-5152052.html",
-    "published": "2026-12-04T00:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "x-2128520510749413767",
-    "source": "x",
-    "title": "Nghiên cứu: có thể huấn luyện để chuỗi suy luận (CoT) của mô hình dễ giám sát hơn",
-    "summary": "Usman Anwar cùng Tim Bakker, Christos Louizos và David Krueger đề xuất thêm một giai đoạn post-training thưởng cho chuỗi suy luận (CoT) khi nó chứa nhiều thông tin, theo nghĩa thông tin tương hỗ, về chính đầu ra của mô hình, mà không cần nhãn hành vi hay phản hồi từ bộ giám sát. Họ tối ưu phần đuôi thấp (trường hợp tệ nhất) và dùng ràng buộc χ² để giữ hành vi gần như cũ. Trên MBPP, với Qwen2.5-7B đã bị huấn luyện để lách bộ giám sát, tỷ lệ phát hiện gian lận tăng từ 1,4% lên 37,4%, còn tỷ lệ gian lận giảm từ 86,3% xuống 26,6%. Sau khi nén CoT, phương pháp lấy lại khoảng 56% độ giám sát bị mất mà vẫn giữ 80% số token tiết kiệm.",
-    "url": "https://x.com/usmananwar391/status/2128520510749413767",
-    "published": "2026-12-03T23:03:30+07:00",
-    "tags": [
-      "ai",
-      "security"
-    ]
-  },
-  {
-    "id": "x-2128519634122912187",
-    "source": "x",
-    "title": "RustCord: client Discord viết bằng Rust chỉ tốn 45 MB RAM",
-    "summary": "Lập trình viên @vr_officialx phát hành mã nguồn mở RustCord, một client Discord viết bằng Rust với giao diện native, không dùng Electron. Tác giả cho biết ứng dụng chỉ chiếm khoảng 45 MB RAM, hiện chạy trên Windows và Linux, bản macOS sẽ có sau. Bài đăng giới thiệu trước đó thu hút khoảng 1,4 triệu lượt xem, cho thấy nhiều người khó chịu với mức tiêu tốn bộ nhớ của các ứng dụng Electron, vốn phải kèm cả một trình duyệt Chromium. Đây là ví dụ cụ thể về lợi ích bộ nhớ khi thay lớp web bằng UI native.",
-    "url": "https://x.com/vr_officialx/status/2128519634122912187",
-    "published": "2026-12-03T23:00:01+07:00",
-    "tags": [
-      "dev",
-      "opensource"
     ]
   }
 ]
