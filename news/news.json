@@ -1,5 +1,72 @@
 [
   {
+    "id": "x-2130542999406866925",
+    "source": "x",
+    "title": "Tìm app ghi ổ SSD khi Windows đang rảnh",
+    "summary": "MakeUseOf hướng dẫn cách tìm ra ứng dụng nào đang âm thầm ghi dữ liệu vào SSD khi máy Windows không làm gì, chỉ bằng hai công cụ miễn phí của Microsoft. Bước đầu, mở Resource Monitor (Win + R, gõ resmon), vào tab Disk và sắp xếp theo cột Write để thấy ngay tiến trình ghi nhiều nhất; tác giả bắt gặp Windows Search, trình duyệt và các tiến trình nền của Adobe. Muốn ghi lại lâu hơn thì dùng Process Monitor, lọc thao tác WriteFile rồi xem Tools > File Summary; thủ phạm lớn nhất là cơ sở dữ liệu của Windows Update. Mẹo này hữu ích để giảm ghi thừa, giữ tuổi thọ SSD và tìm app chạy nền gây chậm máy.",
+    "url": "https://x.com/MUO_official/status/2130542999406866925",
+    "published": "2026-12-09T13:00:09+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZE1kV3W0AA5owT?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130542993622917539",
+    "source": "x",
+    "title": "Nano Banana 3 trong Gemini: ảnh AI kèm chỉnh sửa theo lớp",
+    "summary": "Google bắt đầu triển khai toàn cầu Nano Banana 3, mô hình tạo ảnh mới trong ứng dụng Gemini, cho mọi người dùng từ 18 tuổi trở lên; giới hạn số ảnh tùy gói đăng ký. Điểm đáng thử là bộ chỉnh sửa: ảnh được tách thành nhiều lớp để sửa riêng từng chi tiết thay vì tạo lại cả bức. Người dùng có thể lưu phong cách yêu thích để dùng lại hoặc chia sẻ, chỉnh màu, kiểu chữ và xuất ảnh nền trong suốt. Ảnh tạo ra rất giống thật nên Google gắn watermark ẩn SynthID và Content Credentials C2PA để kiểm chứng nguồn gốc. Đây là cách dễ để thử tạo ảnh AI chất lượng cao mà không cần phần mềm chuyên dụng.",
+    "url": "https://x.com/howtogeek/status/2130542993622917539",
+    "published": "2026-12-09T13:00:07+07:00",
+    "tags": [
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZE1kBcXEAAQ7W8?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154156",
+    "source": "vnexpress",
+    "title": "Chủ tịch TP HCM chưa bằng lòng với thứ hạng tăng trưởng 16/34",
+    "summary": "Tại kỳ họp HĐND sáng 9/12, Chủ tịch UBND TP HCM Lê Quốc Phong cho biết GRDP năm 2026 ước tăng 10,12%, nhưng thành phố chỉ xếp thứ 16 trong 34 tỉnh, thành, thấp hơn cả Hà Nội (10,26%). Ông thừa nhận kết quả này chưa xứng với vai trò đầu tàu, dù thu ngân sách dự kiến vượt một triệu tỷ đồng. Nhiều chỉ tiêu còn hụt: số doanh nghiệp giải thể tăng gần 169%, vốn đầu tư toàn xã hội chỉ đạt 23,9% GRDP so với mục tiêu 30%, nhà ở xã hội mới đạt 16% kế hoạch. Đây là tín hiệu cho thấy năm tới thành phố sẽ phải dồn sức gỡ khó cho doanh nghiệp, đầu tư và các vấn đề ùn tắc, ngập nước.",
+    "url": "https://vnexpress.net/chu-tich-tp-hcm-chua-bang-long-voi-thu-hang-tang-truong-5154156.html",
+    "published": "2026-12-09T12:52:16+07:00",
+    "tags": [
+      "thoi-su",
+      "kinh-te"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/settop-1796798899-2846-1796798918.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=CyvOBC--KTsfvJbCF7EciQ"
+  },
+  {
+    "id": "x-2130527906166120598",
+    "source": "x",
+    "title": "10 mẹo Google Calendar ít người biết",
+    "summary": "Lifehacker tổng hợp các mẹo giúp Google Calendar miễn phí làm được việc của nhiều app quản lý thời gian. Bạn có thể tạo Task ngay trên lịch rồi kéo dài để chia giờ làm việc, cài cuộc họp tự bắt đầu trễ hoặc kết thúc sớm 5 phút để có khoảng nghỉ. Để chặn lời mời rác chứa link lừa đảo, vào Settings > Event settings và chỉ nhận lời mời từ người quen. Calendar còn gửi email lịch trong ngày (Daily Agenda), tạo link mời qua Zalo hay Discord mà không cần email, và hiển thị nhiều múi giờ cùng lúc. Đây là những tính năng có sẵn, dùng được ngay trên web và điện thoại.",
+    "url": "https://x.com/lifehacker/status/2130527906166120598",
+    "published": "2026-12-09T12:00:10+07:00",
+    "tags": [
+      "productivity",
+      "app",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZEn1y5W0AAXbKS?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154110",
+    "source": "vnexpress",
+    "title": "FPT Telecom International bắt đầu phân phối Internet vệ tinh Starlink",
+    "summary": "FPT Telecom International, đại lý ủy quyền của Starlink, đã ra mắt dịch vụ Internet vệ tinh quỹ đạo thấp dành cho doanh nghiệp Việt Nam tại sự kiện ngày 8/12. Gói doanh nghiệp có thêm các tính năng không có ở bản bán lẻ như chuyển dung lượng dư sang kỳ sau, dùng chung dung lượng cho nhiều điểm và quản lý băng thông tập trung qua Skygate Dashboard. Bộ thiết bị có thể lắp trong khoảng 5–10 phút, kèm hỗ trợ kỹ thuật 24/7 trong nước. Buổi ra mắt trình diễn kết nối trực tiếp với một tàu ngoài khơi, Lâm Đồng và Cát Hải. Dịch vụ nhắm tới nhà máy xa, công trường, biển đảo, giàn khoan, nơi hạ tầng mặt đất khó với tới.",
+    "url": "https://vnexpress.net/fpt-telecom-international-bat-dau-phan-phoi-internet-ve-tinh-starlink-5154110.html",
+    "published": "2026-12-09T12:00:00+07:00",
+    "tags": [
+      "cong-nghe",
+      "internet"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/oahhh-1796790827-9350-1796790838.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=pRt4AfkIoHkvq1ah720msQ"
+  },
+  {
     "id": "vnexpress-5154139",
     "source": "vnexpress",
     "title": "Mải xem điện thoại khi bật hỗ trợ lái, tài xế tông chết người đang cứu nạn",
@@ -6047,62 +6114,6 @@
     "published": "2026-12-03T12:00:00+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5151674",
-    "source": "vnexpress",
-    "title": "4 điểm mờ trong phiên điều trần 11 tiếng của Jensen Huang",
-    "summary": "CEO Nvidia Jensen Huang hôm 1/12 trải qua phiên điều trần kín kéo dài khoảng 11 tiếng trước Ủy ban Đối ngoại và Ủy ban Đặc biệt về Trung Quốc của Hạ viện Mỹ, xoay quanh quan hệ với doanh nhân Alice Huang và cáo buộc chip Nvidia bị tuồn sang Trung Quốc. Theo các chủ tịch ủy ban, ông nhiều lần trả lời “không biết” hoặc “không nhớ”, bác bỏ sai phạm và khai không nắm rõ về Megaspeed, nơi Alice Huang từng giữ vị trí lãnh đạo cấp cao, cũng như số chip chuyển tới đây hay quan hệ của công ty này với doanh nghiệp quân sự Trung Quốc. Ông còn nói ban đầu không biết Megaspeed nằm trong danh sách Nvidia ngừng hợp tác năm 2025. Các nghị sĩ cả hai đảng vẫn chưa hài lòng, cho rằng nguy cơ an ninh quốc gia và kiểm soát xuất khẩu chưa được làm rõ.",
-    "url": "https://vnexpress.net/4-diem-mo-trong-phien-dieu-tran-11-tieng-cua-jensen-huang-5151674.html",
-    "published": "2026-12-03T11:57:16+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128341151262400822",
-    "source": "x",
-    "title": "Chạy Qwen3.8-27B BF16 không lượng tử hóa trên TPU miễn phí của Kaggle",
-    "summary": "Một lập trình viên chạy Qwen3.8-27B ở độ chính xác BF16 đầy đủ, không lượng tử hóa, trên TPU v5e-8 miễn phí của Kaggle, với API tương thích OpenAI và cửa sổ ngữ cảnh cấu hình 262K token. Tốc độ công bố khoảng 130 token/giây khi sinh và 10.000 token/giây khi xử lý prompt; riêng trọng số BF16 đã khoảng 54 GB, vượt hầu hết GPU phổ thông nếu tính thêm runtime và KV cache. Prefill nhanh có ích cho agent lập trình phải đọc nhiều file và nhật ký trước khi ra token đầu, còn BF16 giữ độ chính xác cao hơn lượng tử 4-bit hay 8-bit. Các con số là kết quả benchmark, thực tế còn phụ thuộc độ dài prompt, batch và cách phục vụ.",
-    "url": "https://x.com/Oluwaphilemon1/status/2128341151262400822",
-    "published": "2026-12-03T11:10:47+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5151817",
-    "source": "vnexpress",
-    "title": "Giá USD ngân hàng cao kỷ lục",
-    "summary": "Sáng 3/12, nhiều ngân hàng đồng loạt nâng giá bán USD lên mức cao kỷ lục, có nơi 26.555 đồng một USD. VietinBank bán 26.555 đồng, tăng 165 đồng so với cuối phiên trước và vượt đỉnh cuối tháng 8/2025; nhóm quốc doanh giao dịch quanh 26.100–26.550 đồng, Eximbank từng điều chỉnh 17 lần chỉ trong một giờ. So với đầu năm, tỷ giá ngân hàng tăng khoảng 180 đồng (0,7%), nhưng gần một tháng đã tăng 835 đồng (3,25%). Ngân hàng Nhà nước neo tỷ giá trung tâm ở 25.700 đồng, các nhà băng được mua bán trong biên độ ±5%. Áp lực còn đến từ USD Index tăng khoảng 3% trong một tháng, lên 105 điểm, cao nhất một năm rưỡi; Phó thống đốc Phạm Thanh Hà nói nhu cầu ngoại tệ cuối năm có thể tăng nhưng nguồn cung giai đoạn này thường cũng tích cực hơn.",
-    "url": "https://vnexpress.net/gia-usd-ngan-hang-cao-ky-luc-5151817.html",
-    "published": "2026-12-03T11:06:14+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151731",
-    "source": "vnexpress",
-    "title": "Hội An rực rỡ trước lễ hội đèn lồng quốc tế",
-    "summary": "Phố cổ Hội An đã thắp hàng chục cụm đèn lồng nghệ thuật của 12 thành phố thuộc 8 nước châu Á, trước Lễ hội đèn lồng quốc tế lần thứ nhất diễn ra từ 3 đến 6/12. Tối 2/12, hầu hết điểm trang trí đã sáng, gồm đèn hình hoa sen trước cổng tam quan chùa Bà Mụ trên đường Hai Bà Trưng. Lễ khai mạc lúc 19h ngày 3/12 có nghi thức thắp đèn và biểu diễn nghệ thuật; tối 4/12, chương trình “Minh Đăng Dạ Hành” sẽ rước đèn qua các tuyến phố đi bộ. Một tác phẩm đáng chú ý là “Mực đom đóm – Dải lụa ánh sáng” của thành phố Namerikawa (Nhật Bản) ở An Hội, ven sông Hoài, lấy cảm hứng từ ánh sáng loài mực vùng vịnh Toyama.",
-    "url": "https://vnexpress.net/hoi-an-ruc-ro-truoc-le-hoi-den-long-quoc-te-5151731.html",
-    "published": "2026-12-03T11:03:25+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151776",
-    "source": "vnexpress",
-    "title": "Ukraine lo nguy cơ Nga đánh sập loạt cầu, chia đôi đất nước",
-    "summary": "Thủ tướng Ukraine Serhii Koretsky hôm 2/12 cảnh báo Nga đang tìm cách đánh sập hoặc vô hiệu hóa lâu dài các cây cầu bắc qua sông Dnieper, nhằm cắt đứt kết nối hai bờ và chia đôi lãnh thổ. Ông nhắc vụ tập kích cầu gần Cherkasy ngày 1/12 và các đòn nhằm vào công trình vượt sông ở Kiev cùng địa phương khác, đồng thời yêu cầu giữ hệ thống giao thông công cộng sẵn sàng vì khi cầu hỏng, phà và cầu phao chỉ chuyên chở hạn chế. Tổng thống Zelensky nói đã có tin tình báo về các đợt tấn công quy mô lớn có thể tới trong những ngày tới, và kêu gọi phương Tây cung cấp thêm vũ khí phòng không, nhất là tên lửa cho Patriot và NASAMS, vì các khẩu đội thường “trắng bệ”. Phía Nga chưa bình luận.",
-    "url": "https://vnexpress.net/ukraine-lo-nguy-co-nga-danh-sap-loat-cau-chia-doi-dat-nuoc-5151776.html",
-    "published": "2026-12-03T10:39:07+07:00",
-    "tags": [
-      "the-gioi"
     ]
   }
 ]
