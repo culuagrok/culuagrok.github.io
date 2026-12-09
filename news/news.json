@@ -1,5 +1,43 @@
 [
   {
+    "id": "vnexpress-5154167",
+    "source": "vnexpress",
+    "title": "Hai nữ nhân viên gác chắn cứu người trước mũi tàu hỏa",
+    "summary": "Khoảng 9h19 sáng 9/12, tại gác chắn km 319+764 đoạn Vinh - Yên Xuân (Nghệ An), một người đàn ông bị ngã trên đường ray và không tự đứng dậy được khi tàu hàng HH15 đang tới gần. Nhân viên Hoàng Thị Huyền lập tức thực hiện các thao tác phòng vệ tại gác chắn, còn chị Lê Thị Thúy chạy hơn 200 m về phía đoàn tàu để phát tín hiệu dừng. Cùng một nam thanh niên đi đường, chị Thúy đưa được người đàn ông, vốn có di chứng tai biến, ra khỏi đường ray trong khoảng một phút; tàu kịp dừng, không xảy ra tai nạn. Công ty Đường sắt Nghệ Tĩnh sẽ tuyên dương và đề nghị khen thưởng hai nhân viên.",
+    "url": "https://vnexpress.net/hai-nu-nhan-vien-gac-chan-cuu-nguoi-truoc-mui-tau-hoa-5154167.html",
+    "published": "2026-12-09T14:14:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/hai-nhan-vien-gac-chan-1796797-3797-8879-1796799827.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=sdFLLX802M0JwTYpXMVFBg"
+  },
+  {
+    "id": "x-2130558098343371221",
+    "source": "x",
+    "title": "Mẹo tự động hóa nhà thông minh để tiết kiệm và chống ẩm mốc",
+    "summary": "How-To Geek chia sẻ cách một người dùng Home Assistant, nền tảng nhà thông minh mã nguồn mở miễn phí, chỉnh lại các tự động hóa khi thời tiết đổi mùa. Van nhiệt thông minh cùng cảm biến hiện diện chỉ sưởi phòng khi có người, tránh tốn điện cho phòng trống. Công cụ Mold Indicator ước tính độ ẩm sát bức tường lạnh nhất để cảnh báo nguy cơ nấm mốc rồi bật máy hút ẩm; tác giả so sánh điểm sương trong và ngoài nhà để biết khi nào mở cửa sổ mới thật sự giảm ẩm. Cảm biến cửa còn tự tắt sưởi khi cửa mở. Các ý tưởng cảm biến, hẹn giờ và chống ẩm này cũng áp dụng được cho máy lạnh, máy hút ẩm ở nhà mình.",
+    "url": "https://x.com/howtogeek/status/2130558098343371221",
+    "published": "2026-12-09T14:00:09+07:00",
+    "tags": [
+      "smarthome",
+      "tips",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZFDTK1XwAEQ089?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154169",
+    "source": "vnexpress",
+    "title": "Việt Nam - Mỹ hoàn tất đàm phán thương mại đối ứng",
+    "summary": "Tại Diễn đàn Doanh nghiệp Việt Nam thường niên sáng 9/12, Thủ tướng Lê Minh Hưng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ và hai bên đang chuẩn bị công bố kết quả. Cuộc đàm phán bắt đầu từ cuối tháng 4/2025; khuôn khổ công bố hồi tháng 10/2025 giữ thuế đối ứng 20% với hàng Việt, một số mặt hàng được 0%, đổi lại Việt Nam mở cửa ưu đãi cho hầu hết hàng công nghiệp, nông nghiệp Mỹ. Kết quả này cũng là căn cứ để Mỹ áp mức thuế thấp hơn nhiều so với mức bổ sung tối đa 35% trong cuộc điều tra Mục 301. Với doanh nghiệp xuất khẩu, đây là tín hiệu giúp ổn định kế hoạch kinh doanh.",
+    "url": "https://vnexpress.net/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung-5154169.html",
+    "published": "2026-12-09T13:43:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/wm31-wm31-base641796792254914193113-1111-1500-1796798124.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=Sd6bo6GrjuC9MsO_EslriQ"
+  },
+  {
     "id": "x-2130542999406866925",
     "source": "x",
     "title": "Tìm app ghi ổ SSD khi Windows đang rảnh",
@@ -299,6 +337,19 @@
       "ai"
     ],
     "image": "https://pbs.twimg.com/media/HZDW8r5XwAAqqYM?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130437517073608809",
+    "source": "x",
+    "title": "Grisaille: app Android miễn phí giúp vẽ theo ảnh mẫu",
+    "summary": "Grisaille là ứng dụng Android miễn phí cho người vẽ và tô màu theo ảnh tham chiếu. App dùng camera điện thoại để chồng ảnh mẫu lên khung tranh thật với độ mờ tùy chỉnh, giúp phát hiện sớm sai tỷ lệ hay lệch vị trí. Nó còn chuyển ảnh mẫu thành bản nghiên cứu sắc độ (thang xám, notan 2 tông, 3 hoặc 5 tông), phủ lưới 3×3 đến 5×5, lật gương và tách đường viền. Grisaille chạy hoàn toàn offline, không cần tài khoản, không dùng AI hay tải ảnh lên mạng; tải trên Google Play và các tính năng trong giai đoạn early access được hứa miễn phí mãi. Đáng thử nếu bạn đang tập vẽ hoặc vẽ tranh màu nước, sơn dầu.",
+    "url": "https://x.com/mcwilsonky/status/2130437517073608809",
+    "published": "2026-12-09T06:01:00+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HY_C-h-XEAAHpe8?format=jpg&name=small"
   },
   {
     "id": "x-2130437319651995658",
@@ -6067,53 +6118,6 @@
     "tags": [
       "ai",
       "paper"
-    ]
-  },
-  {
-    "id": "vnexpress-5151873",
-    "source": "vnexpress",
-    "title": "'Nhiều doanh nghiệp Việt thận trọng với AI'",
-    "summary": "PGS Phan Thị Thục Anh, Phó hiệu trưởng VinUni, cho biết khảo sát 1.509 tổ chức, doanh nghiệp do VinUni phối hợp Cục Thống kê thực hiện năm 2026: 19,7% đang thử nghiệm AI ở quy mô nhỏ, 7,4% đã áp dụng rộng, 16,9% dự kiến triển khai trong hai năm, còn 55,9% chưa có ý định. Doanh nghiệp lớn áp dụng rộng 12,9%, gấp khoảng 3,5 lần nhóm siêu nhỏ; dịch vụ 10,9%, trong khi công nghiệp, xây dựng và nông lâm thủy sản chỉ khoảng 3,6–3,8%. Trong 1.213 đơn vị nói về rào cản, 62,4% nêu chi phí, 24,9% nêu thiếu nhân lực. Bà cho rằng hỗ trợ phải theo quy mô và ngành: với nhóm chưa dùng AI thì giúp nhận diện khâu phù hợp, với nhóm đã thử thì đánh giá hiệu quả trước khi nhân rộng.",
-    "url": "https://vnexpress.net/nhieu-doanh-nghiep-viet-than-trong-voi-ai-5151873.html",
-    "published": "2026-12-03T12:20:54+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe",
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151823",
-    "source": "vnexpress",
-    "title": "Mô hình OpenAI vượt qua bài kiểm tra mạng 'khó nhất' của Anh",
-    "summary": "Viện An ninh AI (AISI) của Anh thông báo hai mô hình OpenAI, GPT-6 Astra và GPT-6.2 Astra, đã tự hoàn thành bài Zero Energy, được coi là bài kiểm tra an ninh mạng khó nhất viện từng đề ra. Bài mô phỏng mạng IT của một công ty hư cấu làm nghiên cứu thương mại nhạy cảm, không có đội phòng thủ người hay các hàng rào thường dùng để chặn AI tấn công, và mất 5 tháng để thiết kế. GPT-6.2 Astra giải xong trong 5 giờ 18 phút ngay lần thử đầu, với chi phí token 50 USD, không cần người hỗ trợ. AISI nói hai mô hình còn tự làm nghiên cứu bảo mật kiểu thử nghiệm, điều viện chưa từng thấy, và nhấn mạnh các phát hiện nên xem là mức sàn chứ không phải mức trần về năng lực.",
-    "url": "https://vnexpress.net/mo-hinh-openai-vuot-qua-bai-kiem-tra-mang-kho-nhat-cua-anh-5151823.html",
-    "published": "2026-12-03T12:03:11+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128353875388444926",
-    "source": "x",
-    "title": "Lumine 2: agent mở chơi hết cốt truyện Cyberpunk 2077 chỉ từ pixel màn hình",
-    "summary": "Lumine 2 (arXiv 2612.02332) là agent mã nguồn mở đọc thẳng hình ảnh màn hình 720p và xuất thao tác bàn phím, chuột, được huấn luyện trên hơn 10.000 giờ gameplay của 134 game với backbone Qwen3.5-9B. Điểm kỹ thuật chính là bộ nhớ hai tầng thời gian: 24 giây lịch sử gần cộng lịch sử 'tập' kéo dài vài phút, được duy trì qua phiên dài tùy ý nhờ cơ chế suy luận SASH và serving engine riêng, đủ nhanh để chạy realtime trên một RTX 5090 dùng chung với game. Nhóm cho biết đây là agent đầu tiên hoàn thành cốt truyện chính của game AAA hiện đại: Cyberpunk 2077 trong 23,7 giờ và Spider-Man 2 khoảng 23 giờ (các bài đánh giá dài dùng H100 từ xa). Trọng số, dữ liệu và công thức huấn luyện đều được công bố.",
-    "url": "https://x.com/crazyMLguy/status/2128353875388444926",
-    "published": "2026-12-03T12:01:21+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5151459",
-    "source": "vnexpress",
-    "title": "Mũi khoan mạch PCB - 'đấu trường' mới của Trung Quốc thời AI",
-    "summary": "Trung Quốc đang đẩy mạnh sản xuất mũi khoan siêu nhỏ cho bo mạch in (PCB), khi phần cứng AI làm tăng mạnh số lớp và độ khó khoan lỗ. Bo mạch laptop thường 4–8 lớp, nhưng bo GPU Nvidia H100 hơn 20 lớp và hệ thống Rubin Ultra tới 78 lớp, khiến tỷ lệ sâu/đường kính lỗ tăng từ khoảng 20:1 lên 30:1–40:1, cộng với laminate cứng hơn. Chỉ một sai sót nhỏ cũng có thể hỏng sản phẩm. Tháng 9, các bộ ngành Trung Quốc đưa PCB tốc độ cao, nhiều lớp vào kế hoạch 5 năm; hơn 20 công ty PCB đã công bố mở rộng công suất trong nửa đầu năm. Đây là mắt xích phụ trợ ít được chú ý hơn cuộc đua GPU, nhưng lại đang bị kéo căng theo máy chủ AI.",
-    "url": "https://vnexpress.net/mui-khoan-mach-pcb-dau-truong-moi-cua-trung-quoc-thoi-ai-5151459.html",
-    "published": "2026-12-03T12:00:00+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
     ]
   }
 ]
