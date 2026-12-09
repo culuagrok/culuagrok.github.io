@@ -1,5 +1,59 @@
 [
   {
+    "id": "x-2130663826815095216",
+    "source": "x",
+    "title": "6 app GNOME thay thế công cụ có sẵn của Windows",
+    "summary": "How-To Geek giới thiệu sáu ứng dụng miễn phí, mã nguồn mở trên Linux (GNOME) làm tốt hơn công cụ mặc định của Windows. GNOME Disks gom quản lý phân vùng, xem SMART, tự kiểm tra, đo tốc độ và tạo ảnh đĩa vào một chỗ; Pika Backup sao lưu thư mục cá nhân theo lịch, có mã hóa và chống trùng nhờ BorgBackup. Gradia giúp thêm mũi tên, chữ, làm mờ thông tin nhạy cảm cho ảnh chụp màn hình; Amberol là trình nghe nhạc kéo thả gọn nhẹ; Secrets quản lý mật khẩu dùng định dạng KeePass; Apostrophe là trình viết Markdown không gây xao nhãng. Đáng thử nếu bạn đang dùng hoặc tính chuyển sang Linux.",
+    "url": "https://x.com/howtogeek/status/2130663826815095216",
+    "published": "2026-12-09T21:00:16+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "linux"
+    ],
+    "image": "https://pbs.twimg.com/media/HZGjdalXAAAFpgq?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130663825904976039",
+    "source": "x",
+    "title": "Claude Projects so với Gemini Notebook khi làm dự án",
+    "summary": "Một tác giả Android Police so sánh Claude Projects với Gemini Notebook (tên mới của NotebookLM) khi làm dự án nghiên cứu. Gemini Notebook như sách đóng: chỉ trả lời dựa trên tài liệu bạn đưa vào và trích dẫn đúng đoạn, rất hợp khi cần độ trung thực với nguồn. Claude Projects như sách mở: mỗi dự án có kho tài liệu, hướng dẫn và lịch sử chat riêng, kết hợp tài liệu với kiến thức sẵn có và tìm kiếm web, nên hợp để phân tích, viết lại hay lên bản nháp. Trong thử nghiệm cùng tài liệu và yêu cầu, Claude bám định dạng tốt hơn. Bài giúp bạn chọn công cụ AI ghi chú phù hợp.",
+    "url": "https://x.com/AndroidPolice/status/2130663825904976039",
+    "published": "2026-12-09T21:00:16+07:00",
+    "tags": [
+      "ai",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZGjdXpWEAEIatI?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130648721796763737",
+    "source": "x",
+    "title": "Dùng Claude Code biến thẻ NFC 1 USD thành phím tắt ghi chi tiêu",
+    "summary": "Cây viết XDA dùng plugin miễn phí, mã nguồn mở Shortcuts Playground (của Federico Viticci, MacStories) để Claude Code tự tạo, kiểm tra và ký các shortcut nhập thẳng vào app Shortcuts của Apple. Cô làm hai shortcut: quét thẻ NFC dán trên ví để nhập số tiền và mô tả, tự phân loại theo từ khóa rồi ghi vào file CSV trên iCloud Drive; shortcut còn lại tổng hợp chi tiêu tháng theo từng nhóm. Chỉ cần AirDrop file sang iPhone và đặt automation chạy khi quét thẻ. Đây là cách rẻ, dễ làm để ghi lại cả các khoản tiêu tiền mặt hay bị quên.",
+    "url": "https://x.com/xdadevelopers/status/2130648721796763737",
+    "published": "2026-12-09T20:00:15+07:00",
+    "tags": [
+      "ai",
+      "productivity",
+      "ios"
+    ],
+    "image": "https://pbs.twimg.com/media/HZGVuI8XoAASKfT?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154290",
+    "source": "vnexpress",
+    "title": "Claude vượt ChatGPT trong bảng xu hướng tìm kiếm tại Việt Nam",
+    "summary": "Báo cáo Year in Search 2026 của Google Việt Nam công bố ngày 9/12 cho thấy Claude của Anthropic đứng thứ tư trong top 10 xu hướng tìm kiếm, cao hơn ChatGPT ở vị trí thứ tám; Gemini không lọt danh sách. Đây là hai từ khóa công nghệ duy nhất trong top, bên cạnh World Cup, Thế vận hội mùa đông, giá vàng và giá xăng. Dù vậy, lượng tìm kiếm không phản ánh quy mô người dùng: theo Sensor Tower nửa đầu 2026, Claude có khoảng 0,47 triệu người dùng hàng tháng tại Việt Nam, còn ChatGPT hơn 20 triệu. Doanh thu 1,71 triệu USD của Claude cho thấy nhóm khách trả phí cho tính năng chuyên sâu đang tăng.",
+    "url": "https://vnexpress.net/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam-5154290.html",
+    "published": "2026-12-09T20:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "ai"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/wm1-wm1-lq-1796807801-5452-1796808277.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=4P53w9dsBGPo8uz_37lcKA"
+  },
+  {
     "id": "vnexpress-5154364",
     "source": "vnexpress",
     "title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị đề nghị kỷ luật",
@@ -49,6 +103,18 @@
       "cong-nghe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/cms-interestingengineering-179-3588-8086-1796803475.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=S497bo_UsdFjKsv4-3tsIg"
+  },
+  {
+    "id": "vnexpress-5154339",
+    "source": "vnexpress",
+    "title": "Quốc hội Israel bác luật về lựa chọn thẩm phán của ông Netanyahu",
+    "summary": "Ngày 9/12, Knesset bỏ phiếu 65 thuận, 44 chống để bãi bỏ đạo luật năm 2025 thay đổi thành phần ủy ban chọn thẩm phán, phần cốt lõi trong kế hoạch cải cách tư pháp mà Thủ tướng Benjamin Netanyahu đưa ra từ năm 2023. Luật này từng giúp chính phủ có nhiều tiếng nói hơn khi chọn thẩm phán và hạn chế quyền của Tòa án Tối cao, bị phe chỉ trích coi là làm yếu cơ chế giám sát. Động thái diễn ra một ngày trước cuộc bỏ phiếu lập chính phủ mới của ông Gadi Eisenkot, người nhiều khả năng thay ông Netanyahu. Đây được xem là bước đầu tiên của liên minh mới nhằm đảo ngược di sản chính phủ cũ.",
+    "url": "https://vnexpress.net/quoc-hoi-israel-bac-luat-ve-lua-chon-tham-phan-cua-ong-netanyahu-5154339.html",
+    "published": "2026-12-09T18:07:10+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/afp20261125d8kc8tmv3highresisr-7673-5216-1796812275.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=yKmW795GdbgBkr5kGk0gcg"
   },
   {
     "id": "x-2130618521574949145",
@@ -6086,65 +6152,6 @@
       "ai",
       "hardware",
       "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152092",
-    "source": "vnexpress",
-    "title": "'Các nhà khoa học quốc tế hãy cùng giải bài toán lớn của Việt Nam'",
-    "summary": "Tại hội nghị Đổi mới sáng tạo mở lần ba trong Tuần lễ Khoa học Công nghệ VinFuture ngày 3/12, GS.TS Nguyễn Xuân Thắng kêu gọi giới khoa học quốc tế cùng Việt Nam giải các bài toán về kết nối dữ liệu và năng lượng. Theo ông, năng lực quốc gia thời AI nằm ở mức độ kết nối, chất lượng dữ liệu và khả năng dùng AI biến dữ liệu thành căn cứ ra quyết định; Việt Nam còn phải trả lời dữ liệu thuộc về ai và giá trị được chia ra sao. Về năng lượng, CEO Euglena (Nhật) Mitsuru Izumo ước Việt Nam cần hơn một triệu mét khối ethanol mỗi năm cho xăng E10, trong khi sản xuất trong nước mới đáp ứng khoảng 20%.",
-    "url": "https://vnexpress.net/cac-nha-khoa-hoc-quoc-te-hay-cung-giai-bai-toan-lon-cua-viet-nam-5152092.html",
-    "published": "2026-12-03T20:39:42+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2128481966773452987",
-    "source": "x",
-    "title": "MiniCPM5-15B-A2.5B: MoE mở cho agent chạy trên thiết bị",
-    "summary": "OpenBMB mở mã MiniCPM5-15B-A2.5B, mô hình MoE 15 tỷ tham số nhưng mỗi token chỉ kích hoạt 2,5 tỷ, nhắm tới agent chạy cục bộ trên điện thoại và máy yếu. Thiết kế thưa này giúp model đạt tới 52 token/giây trên iPhone 18 Pro Max và vẫn khoảng 30 token/giây khi chỉ dùng chừng 3 GB bộ nhớ. Theo nhóm phát triển, nó đứng đầu nhóm dưới 20B trên Artificial Analysis Intelligence Index v5.0.2 và đạt mức huy chương vàng IMO, CMO 2026. Model tương thích các harness như Codex, Claude Code, opencode, chạy được với vLLM, SGLang, llama.cpp, Ollama, hỗ trợ ngay từ đầu chip AMD, Arm, Intel, Qualcomm, Rockchip, nên dễ thử làm agent coding riêng tư không cần cloud.",
-    "url": "https://x.com/OpenBMB/status/2128481966773452987",
-    "published": "2026-12-03T20:30:20+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128480628484272542",
-    "source": "x",
-    "title": "Entity3R: một lượt suy luận ra tư thế camera, độ sâu và mặt nạ vật thể 3D/4D",
-    "summary": "Entity3R là mô hình nền hình học 3D/4D nhận ảnh nhiều góc hoặc video và chỉ trong một lượt feed-forward dự đoán cùng lúc tư thế camera, bản đồ độ sâu và mặt nạ thực thể nhất quán theo góc nhìn lẫn thời gian. Kiến trúc dùng backbone hai nhánh trích đặc trưng hình học và thực thể độ phân giải cao, còn các 'object query' học được giải mã thẳng ra mặt nạ, bỏ bước gom cụm vốn nhạy với siêu tham số. Mẹo giải mã theo từng đoạn không cần huấn luyện lại giúp nâng giới hạn từ 80 lên 180 khung hình trên GPU 24 GB. Nhóm còn công bố bộ EntityWorld 360 nghìn chuỗi, 84,8 triệu khung, kèm paper và code.",
-    "url": "https://x.com/danxuhk/status/2128480628484272542",
-    "published": "2026-12-03T20:25:01+07:00",
-    "tags": [
-      "ai",
-      "3d",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152081",
-    "source": "vnexpress",
-    "title": "Tổng Bí thư, Chủ tịch nước yêu cầu kiểm soát toàn bộ chuỗi cung ứng thực phẩm",
-    "summary": "Chiều 3/12, khi làm việc với Ban Chỉ đạo liên ngành Trung ương về an toàn thực phẩm, Tổng Bí thư, Chủ tịch nước Tô Lâm yêu cầu thực phẩm an toàn phải thành chuẩn chung để mọi người dân đều tiếp cận được. An toàn thực phẩm cần được kiểm soát suốt chuỗi cung ứng, từ nguyên liệu, nguồn nước, chế biến, bảo quản đến vận chuyển, phân phối, với trọng tâm là bếp ăn trường học, bệnh viện, khu công nghiệp, chợ đầu mối, cơ sở giết mổ, thức ăn đường phố và bán hàng online. Người đứng đầu địa phương phải trực tiếp chịu trách nhiệm. Ông nhấn mạnh thước đo hiệu quả là mức giảm nguy cơ cho sức khỏe người dân, không phải số văn bản hay số vụ xử phạt.",
-    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-yeu-cau-kiem-soat-toan-bo-chuoi-cung-ung-thuc-pham-5152081.html",
-    "published": "2026-12-03T19:53:33+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128472503559274779",
-    "source": "x",
-    "title": "So sánh 3 bộ tăng tốc RISC-V mở: PULP, Snitch và Spatz",
-    "summary": "Nhóm PULP công bố bài báo so sánh ba mô hình thực thi cho điện toán nhúng tiết kiệm năng lượng: đa lõi vô hướng (PULP Cluster), đa lõi streaming (Snitch Cluster) và xử lý vector (Spatz), đều là phần cứng RISC-V mã nguồn mở, tổng hợp trên cùng tiến trình 12 nm và chạy chung bộ benchmark. Kết luận là không có kiến trúc thắng mọi tải. Spatz mạnh nhất với tác vụ đều đặn, vector hóa tốt (tới 4,29 lần hiệu năng, 5,17 lần hiệu suất năng lượng) nhưng nhạy nhất với kiểu truy cập bộ nhớ. Snitch hợp với tải ít song song nhưng truy cập dạng luồng (tới 5,53 lần), còn PULP thắng ở mã rẽ nhánh nhiều, bất quy tắc (tới 5,66 lần), đổi lại tốn diện tích và điện hơn.",
-    "url": "https://x.com/pulp_platform/status/2128472503559274779",
-    "published": "2026-12-03T19:52:44+07:00",
-    "tags": [
-      "hardware",
-      "opensource"
     ]
   }
 ]
