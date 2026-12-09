@@ -1,5 +1,45 @@
 [
   {
+    "id": "x-2130464265404313849",
+    "source": "x",
+    "title": "Mẹo Android: quản lý hai SIM trong SIM manager",
+    "summary": "Engadget hướng dẫn dùng hai SIM trên điện thoại Android, tiện khi tách số công việc với số cá nhân hoặc dùng thêm SIM khi đi nước ngoài. Hầu hết máy Android giữ được hai SIM hoạt động cùng lúc (vật lý hoặc eSIM). Vào Cài đặt, mục SIM manager (Samsung nằm trong Kết nối, Pixel nằm trong Mạng và Internet) để đặt tên từng SIM và chọn SIM mặc định cho cuộc gọi, tin nhắn và dữ liệu, hoặc chọn hỏi mỗi lần. Bạn cũng có thể tắt hẳn một SIM, chẳng hạn khi muốn nghỉ ngơi khỏi cuộc gọi công việc. Mẹo có sẵn, miễn phí, không cần cài thêm app.",
+    "url": "https://x.com/engadget/status/2130464265404313849",
+    "published": "2026-12-09T07:47:17+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDt8fzWEAAX0q-?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130457752963096803",
+    "source": "x",
+    "title": "Mẹo iPhone: tắt đèn flash nháy khi có thông báo",
+    "summary": "Nếu iPhone của bạn cứ nháy đèn flash mỗi khi có thông báo hay cuộc gọi, đó là tính năng trợ năng Flash for Alerts, thường bị bật nhầm. Tùy chọn này không nằm trong phần Thông báo mà ở Cài đặt > Trợ năng > Âm thanh & hình ảnh > Flash for Alerts; tắt công tắc là hết nháy. Nếu vẫn muốn giữ, bạn có thể giới hạn để đèn chỉ nháy khi máy đang khóa, không nháy khi đang dùng, và chọn nháy bằng đèn sau, màn hình hoặc cả hai. Đây là mẹo nhanh, có sẵn trên iPhone, giúp đỡ chói mắt và tránh làm phiền người xung quanh trong phòng tối.",
+    "url": "https://x.com/engadget/status/2130457752963096803",
+    "published": "2026-12-09T07:21:24+07:00",
+    "tags": [
+      "ios",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDoBcwXMAAwXYD?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130452429820821759",
+    "source": "x",
+    "title": "Bloatynosy Origin: app 1MB gỡ quảng cáo và AI thừa trên Windows 11",
+    "summary": "Bloatynosy Origin là công cụ miễn phí giúp dọn Windows 11: tắt quảng cáo, gợi ý, tính năng AI, tinh chỉnh Edge, Explorer, thanh tác vụ và gỡ app cài sẵn. Khác nhiều app debloat khác, mỗi tinh chỉnh đều ứng với một giá trị registry có tài liệu, app kiểm tra lại sau khi áp dụng và cho đặt giá trị khôi phục. Bạn xem lại danh sách thay đổi ở một tab riêng trước khi bấm áp dụng; app không đụng file hệ thống và từ chối gỡ các gói Windows đánh dấu là không được gỡ. Bản portable chỉ hơn 1MB, không cần cài, có thể bỏ USB mang đi sửa máy cho người quen; lưu ý app đã gỡ thì không phải lúc nào cũng khôi phục được.",
+    "url": "https://x.com/xdadevelopers/status/2130452429820821759",
+    "published": "2026-12-09T07:00:15+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDjMfiWkAAfAlJ?format=jpg&name=small"
+  },
+  {
     "id": "x-2130441291368436127",
     "source": "x",
     "title": "Nano Banana 3 ra toàn cầu: lưu phong cách, tách lớp ảnh",
@@ -38,6 +78,30 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZDVbXHXcAA8nkv?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153903",
+    "source": "vnexpress",
+    "title": "8 tháng chế tạo xe tăng T-1 của Việt Nam",
+    "summary": "Xe tăng hạng nhẹ T-1 do 13 đơn vị quốc phòng Việt Nam phối hợp phát triển, Nhà máy Z125 chủ trì, được nghiên cứu, thiết kế và chế tạo trong 8 tháng kể từ đầu năm 2026. Mục tiêu là thay các dòng xe tăng lội nước cũ như PT-76 và K63-85 đã xuống cấp, với yêu cầu đủ hỏa lực, khả năng bảo vệ nhưng vẫn nhẹ để vượt sông và đi trên nền đất yếu. Có lúc xe quá nặng, không đủ sức nổi, nhóm kỹ sư phải đưa về chỉnh lại toàn bộ. T-1 được định hướng làm nền tảng cho nhiều loại xe quân sự sau này và sẽ ra mắt tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 ở sân bay Gia Lâm từ 10 đến 13/12.",
+    "url": "https://vnexpress.net/8-thang-che-tao-xe-tang-t-1-cua-viet-nam-5153903.html",
+    "published": "2026-12-09T06:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/wm1-wm1-huy-copy-1796777447-6723-1796777458.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7qDwRvJUiC-hLOGNMDHJmA"
+  },
+  {
+    "id": "vnexpress-5152122",
+    "source": "vnexpress",
+    "title": "Cách thoát vòng xoáy nhân công 'đắt đỏ khó tìm'",
+    "summary": "Bài viết kể cách nhà máy may PPJ-Wiser ở TP HCM xoay xở khi thiếu thợ lành nghề: đầu tư máy cắt vải tự động và đào tạo lại công nhân để vận hành. Một công nhân 30 tuổi chỉ học hết lớp 9 nay đứng máy cắt tự động với thu nhập 12-13 triệu đồng mỗi tháng. Khu vực cắt trước cần khoảng 45 người và luôn thiếu, nay chỉ còn 30 người mà đường cắt đều hơn. PPJ đã đưa khoảng 100 máy tự động vào các khâu từ trải vải, cắt đến may, giúp năng suất tăng 10-15% mỗi năm. Câu chuyện cho thấy tự động hóa kết hợp đào tạo có thể giúp doanh nghiệp bớt phụ thuộc vào lao động khó tuyển.",
+    "url": "https://vnexpress.net/cach-thoat-vong-xoay-nhan-cong-dat-do-kho-tim-5152122.html",
+    "published": "2026-12-09T06:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/2aoborhkhlksmckgstfxsfhotyzchq-1516-8289-1796740357.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=zy6nyEMbC5bhzFtxCBX0-g"
   },
   {
     "id": "vnexpress-5153944",
@@ -6004,62 +6068,6 @@
     "summary": "Hermes Desktop, ứng dụng agent mã nguồn mở của Nous Research, vừa được thiết kế lại hoàn toàn trên nhánh chính. Giao diện mới gom agent và hội thoại vào một sidebar, mỗi agent có trang riêng cho hướng dẫn, kênh, skill và công cụ; mỗi cuộc trò chuyện giữ workspace, terminal và trình duyệt khi người dùng đi chỗ khác. Ứng dụng còn lên lịch việc lặp lại, bố cục Focus, Terminal Deck và Quad, màn Bot Screen để tạm chiếm quyền rồi trả lại, cùng đồ thị bộ nhớ. Muốn dùng sớm, chọn kênh cập nhật “Every commit” hoặc chạy hermes update --set-channel main; bản Store và file cài sẽ có khi được phát hành chính thức.",
     "url": "https://x.com/HermesWatcher/status/2128179789261607286",
     "published": "2026-12-03T00:29:36+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128177754692587928",
-    "source": "x",
-    "title": "Claude tìm ra hàng chục lỗi soundness trong trình biên dịch Rust",
-    "summary": "Một bài đăng cho biết Anthropic đã giao Claude chứng minh tính an toàn bộ nhớ của Rust, tức compiler không được để chương trình dùng lại vùng nhớ đã trả, vốn là lỗi use-after-free mà nhiều cuộc tấn công khai thác. Claude đưa ra vài dòng Rust thông thường làm đúng điều đó: compiler chấp nhận từ năm 2019, chương trình chạy và in dữ liệu rác. Bài viết nói Claude tìm ra hàng chục lỗ hổng soundness và bản sửa lúc đó vẫn chưa ra. Đây là lời nhắc rằng lời hứa an toàn bộ nhớ của Rust phụ thuộc vào compiler không có lỗi soundness, và mô hình có thể dùng để tìm phản ví dụ.",
-    "url": "https://x.com/dummerspast39/status/2128177754692587928",
-    "published": "2026-12-03T00:21:31+07:00",
-    "tags": [
-      "ai",
-      "rust"
-    ]
-  },
-  {
-    "id": "x-2128173599655600326",
-    "source": "x",
-    "title": "Lập trình viên huấn luyện mô hình AI ngay trong TempleOS",
-    "summary": "Một lập trình viên đã huấn luyện từ đầu một mô hình transformer ngay trong TempleOS, hệ điều hành do Terry Davis tự viết. Mô hình tên Elijah có 1,51 triệu tham số, được viết bằng HolyC, ngôn ngữ riêng của Davis, và trả lời theo giọng “Chúa”. Thí nghiệm cho thấy có thể dựng và huấn luyện một mô hình nhỏ trong hệ điều hành phi chuẩn, không dựa trên ngăn xếp Linux hay Python thông thường. Bản demo chạy trên trình duyệt được đăng tại veriepicc.github.io/Elijah.",
-    "url": "https://x.com/IntCyberDigest/status/2128173599655600326",
-    "published": "2026-12-03T00:05:00+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151642",
-    "source": "vnexpress",
-    "title": "TP HCM thông xe đường trong Thủ Thiêm, giảm ùn tắc đại lộ Mai Chí Thọ",
-    "summary": "Ngày 3/12, TP HCM thông xe tạm đoạn đường Trần Bạch Đằng dài khoảng 1 km, mở lối từ nút giao Lương Định Của – Trần Não ra Nguyễn Cơ Thạch rồi sang cầu Thủ Thiêm hoặc Ba Son, giúp giảm tải đại lộ Mai Chí Thọ. Từ giữa tháng 10, một đoạn Lương Định Của bị rào thi công nên xe phải vòng ra Mai Chí Thọ. Mỗi bên đường tạm cho ôtô 4–9 chỗ và xe máy chạy một chiều; cấm ôtô tải, xe khách (trừ xe thi công) và cấm dừng, đỗ. Đây là đường hỗn hợp dọc tuyến chính R1 trong dự án bốn tuyến Thủ Thiêm (Trần Bạch Đằng, Tố Hữu, Nguyễn Thiện Thành, Bùi Thiện Ngộ), dài gần 12 km, vốn khoảng 8.256 tỷ đồng theo hợp đồng BT. Dự án khởi công hơn 10 năm trước, từng gián đoạn vì mặt bằng, và được đẩy để hoàn thành toàn bộ trong năm 2027.",
-    "url": "https://vnexpress.net/tp-hcm-thong-xe-duong-trong-thu-thiem-giam-un-tac-dai-lo-mai-chi-tho-5151642.html",
-    "published": "2026-12-03T00:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128158992551587996",
-    "source": "x",
-    "title": "Subquadratic ra mắt SubQ Savant: context 4 triệu token, rẻ hơn Sonnet 20 lần",
-    "summary": "Subquadratic ra mắt SubQ Savant, mô hình suy luận được quảng bá là bước tiến nhằm thay LLM kiểu Transformer, với cửa sổ ngữ cảnh 4 triệu token và giá khoảng 0,10 USD vào / 0,50 USD ra mỗi triệu token, rẻ hơn Sonnet khoảng 20 lần, không phụ thu ngữ cảnh dài. Nhà phát hành nêu tốc độ khoảng 386 token mỗi giây, thời gian ra token đầu dưới 45 giây ở 4 triệu token, 92,6% trên RULER tại 4 triệu token và 66,4% trên DeepSWE. Họ cho rằng đây là frontier Pareto mới giữa chi phí, năng lực, độ trễ và độ dài suy luận, nhắm tới việc làm mã, agent và tài liệu dài, đăng ký tại subq.ai.",
-    "url": "https://x.com/alex_whedon/status/2128158992551587996",
-    "published": "2026-12-02T23:06:57+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128150195246661867",
-    "source": "x",
-    "title": "Agent AI nhớ tốt hơn khi tự truy vấn log thô",
-    "summary": "Arjun Kumar viết về “bài học đắng” cho bộ nhớ agent: cho agent tự chạy SQL trên nhật ký sự kiện của nó đạt SOTA ở các benchmark bộ nhớ chính và tăng theo năng lực mô hình. Hệ thống nhớ hiện nay làm mất thông tin có ích khi nén sớm, trong khi tìm trên nhật ký hoãn nén đến lúc truy vấn; khi mô hình mạnh hơn, chúng tìm được thông tin từ log chưa nén, còn kho nhớ thiết kế sẵn dần thành nút thắt. Thí nghiệm cũng thấy “dreaming” không thêm ích đáng kể so với log thô khi mô hình càng giỏi. Bài đề xuất thiết kế bộ nhớ thành tầng các view dẫn xuất trên một event log bất biến.",
-    "url": "https://x.com/arjunkmrm/status/2128150195246661867",
-    "published": "2026-12-02T22:32:00+07:00",
     "tags": [
       "ai"
     ]
