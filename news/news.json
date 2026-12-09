@@ -1,5 +1,68 @@
 [
   {
+    "id": "x-2130754432178553321",
+    "source": "x",
+    "title": "6 tính năng tự động âm thầm trên Google Pixel",
+    "summary": "Android Police gợi ý loạt tính năng có sẵn trên Pixel giúp đỡ việc vặt mà không cần cài thêm app. Hold for Me chờ máy tổng đài thay bạn và rung báo khi có người thật nghe (Pixel 3 trở lên, số miễn cước tại Mỹ). Call Notes ghi âm, chép lời và tóm tắt cuộc gọi ngay trên máy bằng Gemini Nano (Pixel 9 trở lên, trừ dòng a, chỉ tiếng Anh). At a Glance hiện giờ xe buýt, tàu và cảnh báo trễ trên màn hình khóa (Pixel 7 trở lên). Notification Cooldown tự giảm âm khi thông báo dồn dập, còn Adaptive Charging tự học giờ dậy để giữ pin 80% qua đêm mà không cần đặt báo thức.",
+    "url": "https://x.com/AndroidPolice/status/2130754432178553321",
+    "published": "2026-12-10T03:00:18+07:00",
+    "tags": [
+      "android",
+      "productivity",
+      "ai"
+    ],
+    "image": "https://pbs.twimg.com/media/HZH13VSXwAAIeKn?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130754402734440803",
+    "source": "x",
+    "title": "Zorin OS 18.2: Linux dễ dùng cho người rời Windows",
+    "summary": "Zorin OS 18.2, bản Linux miễn phí nổi tiếng thân thiện với người dùng Windows, bắt đầu phát hành từ ngày 9/12; máy đang chạy 18.1 sẽ được nhắc nâng cấp. Bản mới chạy app và font Windows tốt hơn, cải thiện bảo mật và tương thích phần cứng, cập nhật loạt app, nâng cấp Zorin Connect để kết nối điện thoại, và đổi trình duyệt mặc định sang Brave kèm cách chọn trình duyệt khác dễ hơn. Giao diện sáng, góc bo tròn, thanh tác vụ nổi nên dễ quen. Khi bạn tải file cài đặt Windows, hệ thống còn gợi ý app thay thế phù hợp. Zorin OS 18 đã vượt 6 triệu lượt tải, 74% từ người dùng Windows, đáng thử nếu máy cũ không lên được Windows 11.",
+    "url": "https://x.com/ZDNET/status/2130754402734440803",
+    "published": "2026-12-10T03:00:11+07:00",
+    "tags": [
+      "opensource",
+      "windows",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2130748091435196519",
+    "source": "x",
+    "title": "Nothing Phone (3) gửi file qua AirDrop với iPhone",
+    "summary": "Nothing bắt đầu phát bản cập nhật giúp Nothing Phone (3) gửi và nhận file với iPhone, iPad, Mac qua AirDrop, thông qua tính năng Quick Share của Google. Đây là máy đầu tiên dùng chip Snapdragon 8s Gen 4 có hỗ trợ này; các mẫu Nothing khác chưa được. Cách dùng: phía Apple bật AirDrop ở chế độ \"Everyone\"; muốn nhận thì mở Quick Share trên Phone (3) và bấm Receive, máy sẽ hiện trong danh sách AirDrop. Tính năng có sẵn trong bản cập nhật, miễn phí, không cần cài thêm app, rất tiện cho nhà có cả Android lẫn iPhone.",
+    "url": "https://x.com/9to5Google/status/2130748091435196519",
+    "published": "2026-12-10T02:35:07+07:00",
+    "tags": [
+      "android",
+      "app"
+    ]
+  },
+  {
+    "id": "vnexpress-5154386",
+    "source": "vnexpress",
+    "title": "Kiều bào lo vướng nợ thuế cũ khi về quê đón Tết",
+    "summary": "Nhiều kiều bào lo bị tạm hoãn xuất cảnh vì khoản thuế tồn đọng từ nhiều năm trước khi về Việt Nam đón Tết, nhất là người không còn số điện thoại trong nước, chưa có VNeID hay quên mã số thuế. Tại tọa đàm chiều 9/12, đại diện Cục Thuế cho biết có thể tra cứu trên website cơ quan thuế bằng chứng minh nhân dân, căn cước hoặc hộ chiếu từng dùng, không bắt buộc VNeID hay eTax Mobile. Khoảng 95% mã số thuế đã được chuẩn hóa, nên người dân nên tra bằng cả giấy tờ cũ lẫn mới để tránh sót. Nếu thuộc diện bị tạm hoãn, kết quả tra cứu sẽ ghi rõ cơ quan xử lý và cán bộ hỗ trợ để liên hệ.",
+    "url": "https://vnexpress.net/kieu-bao-lo-vuong-no-thue-cu-khi-ve-que-don-tet-5154386.html",
+    "published": "2026-12-09T22:03:46+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/DSC2023-1796823878-9386-1796825996.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vBWlPNwir2nbdQ-rEAo_vA"
+  },
+  {
+    "id": "vnexpress-5154387",
+    "source": "vnexpress",
+    "title": "Đồng minh quay lưng với ông Netanyahu, ký thỏa thuận lập chính phủ mới",
+    "summary": "Ngày 9/12, đảng Do Thái giáo bảo thủ Thống nhất Torah (UTJ) rời liên minh lâu năm với đảng Likud của Thủ tướng Netanyahu để ký thỏa thuận với đảng Yashar của ông Gadi Eisenkot. Với 7 ghế của UTJ cộng 8 ghế của đảng Ra'am, khối của ông Eisenkot có thể đạt 62/120 ghế, vượt ngưỡng đa số 61. Cuộc bỏ phiếu tín nhiệm chính phủ mới dự kiến diễn ra lúc 19h ngày 10/12 giờ Hà Nội. Đổi lại, ông Eisenkot chấp nhận luật hóa việc miễn nghĩa vụ quân sự cho học viên chủng viện Do Thái, điều từng gây tranh cãi lớn. Nếu thành công, đây sẽ là bước ngoặt chấm dứt thế cầm quyền của ông Netanyahu.",
+    "url": "https://vnexpress.net/dong-minh-quay-lung-voi-ong-netanyahu-ky-thoa-thuan-lap-chinh-phu-moi-5154387.html",
+    "published": "2026-12-09T21:42:11+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/cats-1796826198-7776-1796826510.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=cxeEb1b-0fH7B76XEu6A7A"
+  },
+  {
     "id": "x-2130663826815095216",
     "source": "x",
     "title": "6 app GNOME thay thế công cụ có sẵn của Windows",
@@ -6090,68 +6153,6 @@
     "tags": [
       "dev",
       "opensource"
-    ]
-  },
-  {
-    "id": "x-2128509296325304764",
-    "source": "x",
-    "title": "node-tar dính lỗi chèn xuống dòng vào header PAX, có thể dẫn tới RCE",
-    "summary": "Thư viện node-tar (gói npm tar) dưới bản 8.0.0 có lỗ hổng CVE-2026-140238 mức High, đã có PoC công khai. Nguyên nhân: bộ phân tích header PAX coi ký tự xuống dòng trong giá trị là ranh giới bản ghi, thay vì cắt theo độ dài đã khai báo, nên kẻ tấn công có thể giả mạo thuộc tính như đường dẫn của entry trong file nén. Khi giải nén không dùng strip, file có thể ghi đè một đường dẫn trong thư mục đích; trên Windows trong chuỗi npm install, nó ghi đè package.json để chèn script postinstall và chạy mã tùy ý. Bài học: parser định dạng có trường độ dài phải tin vào độ dài, không tin dấu phân cách; hãy nâng lên 8.0.0.",
-    "url": "https://x.com/UpwindMDR/status/2128509296325304764",
-    "published": "2026-12-03T22:18:56+07:00",
-    "tags": [
-      "security",
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128505809231372743",
-    "source": "x",
-    "title": "MiniMax-M4: MoE 2,74T tham số, đẩy KV cache xuống SSD để phục vụ với ít HBM",
-    "summary": "MiniMax đã đưa lên repo báo cáo kỹ thuật của MiniMax-M4, mô hình MoE 2,74 nghìn tỷ tham số với 66 tỷ tham số hoạt động, ngữ cảnh 1 triệu token và đa phương thức gốc; trọng số sẽ công bố sau. Điểm kỹ thuật chính là kết hợp sparse attention MSA2 với việc đẩy KV cache thẳng xuống SSD, nhờ đó có thể phục vụ chỉ với khoảng một nửa dung lượng HBM của GB300. Hãng tuyên bố đạt 1.589 token/giây mỗi chip ở tốc độ 100 token/giây mỗi người dùng trên Huawei Ascend 950DT, và đứng đầu nhóm open-weight ở 27/30 benchmark tự chọn. Đây là ví dụ đồng thiết kế kiến trúc và hệ thống để vượt giới hạn bộ nhớ HBM.",
-    "url": "https://x.com/javierbits/status/2128505809231372743",
-    "published": "2026-12-03T22:05:05+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128504906101166486",
-    "source": "x",
-    "title": "llm.asm: GPU assembly viết tay chạy Qwen3.5-35B-A3B nhanh hơn llama.cpp 46%",
-    "summary": "Dự án mã nguồn mở llm.asm (MIT) giải mã Qwen3.5-35B-A3B bản Q4_K_M đạt 224,55 tok/s trên một RTX 3090, so với 153,51 tok/s của llama.cpp CUDA trên cùng card. Không dùng CUDA toolkit hay libc: host viết bằng NASM, mọi GEMM, bộ định tuyến MoE và kernel DeltaNet được viết tay thẳng ra SASS SM86; thậm chí có bản UEFI 528 KB chạy mô hình không cần hệ điều hành. Phần tăng tốc chủ yếu đến từ việc gửi đúng một lần lên GPU cho mỗi token, dùng tích vô hướng int8 DP4A và chọn token argmax ngay trên GPU. Điểm trừ: với prompt thô, độ giống logit so với CUDA tụt còn 0,815–0,885, nên khi đổi engine cần đo cả tốc độ lẫn độ khớp đầu ra.",
-    "url": "https://x.com/KostyaAI/status/2128504906101166486",
-    "published": "2026-12-03T22:01:29+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128489440318230726",
-    "source": "x",
-    "title": "Quantinuum chạy tính toán logic chịu lỗi với giải mã lỗi thời gian thực trên GPU",
-    "summary": "Quantinuum công bố bài kỹ thuật về lần đầu tiên thực hiện tính toán logic phổ quát chịu lỗi trên máy Helios, trong đó việc giải mã lỗi chạy thời gian thực trên GPU. Họ kết hợp mã sửa lỗi qLDPC tỉ lệ cao, các phép logic non-Clifford có thể điều khiển riêng, và bộ giải mã tương quan chạy trên phần cứng NVIDIA Grace Hopper nối với máy lượng tử qua NVQLink. Giải mã thời gian thực là nút thắt lớn: hệ thống phải đoán lỗi và đưa quyết định sửa ngược lại vào mạch kịp lúc trong khi phép tính vẫn đang chạy. Công ty xem đây là khối lượng giải mã thời gian thực phức tạp nhất từng làm, và là bước kiểm chứng kiến trúc cho máy Apollo chịu lỗi hoàn toàn dự kiến năm 2029.",
-    "url": "https://x.com/QuantinuumQC/status/2128489440318230726",
-    "published": "2026-12-03T21:00:02+07:00",
-    "tags": [
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128488046819684690",
-    "source": "x",
-    "title": "Chip AI mới thua Nvidia vì trình biên dịch, không phải vì silicon",
-    "summary": "Một kỹ sư làm LLVM và vLLM viết bài phân tích vì sao nhiều chip AI có thông số vượt H100 lại chạy chậm thực tế. Giai đoạn decode là bài toán băng thông bộ nhớ: mỗi token phải đọc toàn bộ trọng số một lần, Llama 3.2 1B trên H100 có trần lý thuyết khoảng 1.350 tok/s, trong khi GPU cần khoảng 300 phép tính mỗi byte để bận đủ còn decode chỉ cho khoảng 1. Thời gian bị lãng phí ở khoảng trống giữa hàng trăm kernel (khoảng 1,3 µs mỗi lần launch), hiệu ứng đuôi và việc không prefetch. Vì vậy trình biên dịch phải quyết định fuse, tile matmul theo chip, gộp giải lượng tử FP8 vào matmul; trên Nvidia lợi ích chỉ cỡ 1,25x, nhưng trên chip mới nó quyết định đạt spec hay không.",
-    "url": "https://x.com/krishgupta72/status/2128488046819684690",
-    "published": "2026-12-03T20:54:30+07:00",
-    "tags": [
-      "ai",
-      "hardware",
-      "dev"
     ]
   }
 ]
