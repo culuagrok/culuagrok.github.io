@@ -1,5 +1,56 @@
 [
   {
+    "id": "vnexpress-5154364",
+    "source": "vnexpress",
+    "title": "Nguyên Thứ trưởng Y tế Nguyễn Tri Thức bị đề nghị kỷ luật",
+    "summary": "Tại kỳ họp 18, Ủy ban Kiểm tra Trung ương đề nghị Ban Bí thư xem xét kỷ luật ông Nguyễn Tri Thức, nguyên Thứ trưởng Bộ Y tế và nguyên Giám đốc Bệnh viện Chợ Rẫy. Theo thông cáo, ông vi phạm quy định của Đảng và pháp luật trong thực hiện nhiệm vụ, trong phòng chống tham nhũng, lãng phí, gây hậu quả rất nghiêm trọng và ảnh hưởng xấu tới uy tín đơn vị. Cũng tại kỳ họp, ông Nguyễn Trọng Diện, nguyên Giám đốc Sở Y tế Quảng Ninh, bị xác định vi phạm Luật phòng, chống tham nhũng và bị xử lý kỷ luật. Đây là các sai phạm mới được công bố trong ngành y tế.",
+    "url": "https://vnexpress.net/nguyen-thu-truong-y-te-nguyen-tri-thuc-bi-de-nghi-ky-luat-5154364.html",
+    "published": "2026-12-09T19:02:31+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/tri-thuc-1796817245-9156-1796817250.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=Zp9DM2JINdhMXTNQKyM-yQ"
+  },
+  {
+    "id": "x-2130633602576609686",
+    "source": "x",
+    "title": "Tắt Connectivity Assist trên iOS 27 để đỡ hao pin",
+    "summary": "iOS 27 thay Wi-Fi Assist bằng Connectivity Assist, dùng song song Wi-Fi và dữ liệu di động khi Wi-Fi yếu, và tự bật nếu trước đó bạn đã bật Wi-Fi Assist. Tác giả How-To Geek đo bằng Home Assistant trên iPhone 15 Pro (pin còn 81%): khi tắt, pin tụt trung bình 14,4 điểm phần trăm mỗi giờ, khi bật lên tới 18,2 điểm, tức có thể mất gần 90 phút sử dụng. Muốn tắt, vào Cài đặt > Wi-Fi, kéo xuống và gạt Connectivity Assist sang tắt, hoặc tắt riêng từng mạng qua nút i. Cách này còn giúp đỡ tốn dung lượng 4G nếu bạn không dùng gói không giới hạn.",
+    "url": "https://x.com/howtogeek/status/2130633602576609686",
+    "published": "2026-12-09T19:00:10+07:00",
+    "tags": [
+      "ios",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZGH-IGWcAAURhx?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130633589595210221",
+    "source": "x",
+    "title": "Tận dụng GPU tích hợp trong CPU cho việc nền",
+    "summary": "XDA nhắc rằng PC có card rời vẫn còn GPU tích hợp trong CPU (iGPU) đang bỏ không, và có thể giao cho nó nhiều việc nền. HandBrake dùng được Intel Quick Sync hoặc AMD VCN để nén video, OBS có thể vừa stream bằng card rời vừa ghi bản lưu bằng iGPU, còn Plex hay Jellyfin chuyển mã phim mà không làm chậm game. Windows cho phép chọn ứng dụng chạy trên iGPU; nếu cắm màn hình phụ vào bo mạch chủ, Chrome, Discord, Spotify trên đó sẽ không giành tài nguyên của card rời. Mẹo này miễn phí, chỉ cần CPU có đồ họa tích hợp và bật nó trong BIOS.",
+    "url": "https://x.com/xdadevelopers/status/2130633589595210221",
+    "published": "2026-12-09T19:00:07+07:00",
+    "tags": [
+      "windows",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZGH9Y_WwAAhDj1?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154175",
+    "source": "vnexpress",
+    "title": "Siêu máy tính đầu tiên đạt tốc độ 757.000 tỷ kết nối mỗi giây",
+    "summary": "Siêu máy tính Frontier tại Phòng thí nghiệm Quốc gia Oak Ridge (Mỹ) vừa xử lý hơn 757.000 tỷ kết nối dữ liệu mỗi giây, gấp đôi kỷ lục cũ, và đứng đầu bảng Graph500 tính đến cuối tháng 11. Khác bảng TOP500 đo tốc độ tính toán, Graph500 đánh giá khả năng dựng một đồ thị dữ liệu khổng lồ rồi tìm kiếm từ 64 điểm xuất phát ngẫu nhiên, tức thử sức truy xuất bộ nhớ và liên lạc giữa các bộ xử lý. Thành tích đến gần 5 năm sau khi Frontier là máy đầu tiên vượt ngưỡng exascale. Năng lực này hữu ích cho phân tích mạng xã hội, phát hiện gian lận và nghiên cứu dữ liệu sinh học.",
+    "url": "https://vnexpress.net/sieu-may-tinh-dau-tien-dat-toc-do-757-000-ty-ket-noi-moi-giay-5154175.html",
+    "published": "2026-12-09T19:00:00+07:00",
+    "tags": [
+      "khoa-hoc",
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/cms-interestingengineering-179-3588-8086-1796803475.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=S497bo_UsdFjKsv4-3tsIg"
+  },
+  {
     "id": "x-2130618521574949145",
     "source": "x",
     "title": "Dùng Google Wallet thay ảnh chụp vé và thẻ thành viên",
@@ -6094,53 +6145,6 @@
     "tags": [
       "hardware",
       "opensource"
-    ]
-  },
-  {
-    "id": "x-2128472111513784533",
-    "source": "x",
-    "title": "oMLX 0.8.5rc1: chạy mọi mô hình Transformers trên Mac, decode nhanh hơn tới 46%",
-    "summary": "Server suy luận oMLX cho Mac vừa thêm engine chạy bằng PyTorch MPS bên cạnh MLX, nên mọi kiến trúc mà Hugging Face Transformers hỗ trợ đều chạy ngay ngày đầu, dùng thẳng trọng số gốc mà không cần chờ ai port sang MLX hay chuyển đổi. Tác giả cho biết điều này khả thi nhờ các cải tiến tốc độ MPS trong PyTorch 2.15. Bản 0.8.5rc1 cũng tăng tốc decode trên M5 Ultra: Qwen3.6 35B-A3B với DFlash từ 282 lên 337 tok/s, DeepSeek V4.1 Flash khi viết lại file từ 191 lên 279 tok/s (+46%). Ngoài ra Inkling 2 có thể lưu KV cache 8 bit, bốn phiên khoảng 245 nghìn token chỉ tốn 41,4 GB thay vì 57,1 GB.",
-    "url": "https://x.com/jundotkim/status/2128472111513784533",
-    "published": "2026-12-03T19:51:11+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152084",
-    "source": "vnexpress",
-    "title": "Việt Nam vay ADB 500 triệu USD để phát triển kinh tế tư nhân",
-    "summary": "Ngày 3/12, Ngân hàng Phát triển châu Á (ADB) công bố khoản vay 500 triệu USD cho Việt Nam trong chương trình tăng năng lực cạnh tranh và thương mại, nhằm đưa khu vực tư nhân thành động lực tăng trưởng dài hạn. Tiền gắn với ba nhóm cải cách: đơn giản hóa đăng ký kinh doanh và giúp DNNVV tiếp cận tài chính số để “chính thức hóa”; hoàn thiện chính sách thuế, đầu tư và hợp tác công–tư; hiện đại hóa hải quan, quản lý thương mại điện tử và thương mại số. Chương trình hỗ trợ Nghị quyết 68, với mục tiêu ít nhất 3 triệu doanh nghiệp tư nhân đóng góp trên 60% GDP vào năm 2045. Đến nay ADB đã cấp cho Việt Nam 462 khoản vay và hỗ trợ, tổng cộng 16,6 tỷ USD.",
-    "url": "https://vnexpress.net/viet-nam-vay-adb-500-trieu-usd-de-phat-trien-kinh-te-tu-nhan-5152084.html",
-    "published": "2026-12-03T19:23:24+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128456639556763879",
-    "source": "x",
-    "title": "BasinKV: chạy ngữ cảnh 256K trên GPU 24GB nhờ đẩy KV cache ra RAM và SSD",
-    "summary": "BasinKV là dự án mã nguồn mở của Zellige, hiện thực kiến trúc OasisKV (arXiv 2608.08097), giải bài toán KV cache phình tuyến tính theo độ dài ngữ cảnh. Mỗi attention head chỉ giữ một 'vùng làm việc' cố định khoảng 2.048 token trên GPU, toàn bộ lịch sử nằm ở RAM pinned hoặc NVMe; GPU chấm điểm các block đã bị đẩy ra và prefetch block cần dùng qua PCIe trong lúc các lớp trước đang tính. Vì buffer trên GPU có kích thước tĩnh, kernel FlashAttention và CUDA graph gốc vẫn chạy không cần sửa. Trên llama.cpp, Qwen3.6-35B-A3B đạt 67,1 token/giây ở ngữ cảnh 256K với chỉ 84,8 MiB KV trên GPU, trong khi bản gốc hết bộ nhớ ở 64K; chưa hỗ trợ Vulkan, ROCm.",
-    "url": "https://x.com/bebuu_ai/status/2128456639556763879",
-    "published": "2026-12-03T18:49:42+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5151864",
-    "source": "vnexpress",
-    "title": "TP HCM sắp có trung tâm dữ liệu siêu lớn",
-    "summary": "Liên doanh BB Holding và Sembcorp Development vừa động thổ tổ hợp trung tâm dữ liệu Starmason tại Khu Công nghệ cao TP HCM chiều 3/12, trên khu đất khoảng 4,5 ha. Công suất thiết kế 60 MW phụ tải CNTT, có thể mở rộng lên 90 MW, tổng vốn hơn 480 triệu USD, giai đoạn đầu dự kiến vận hành năm 2029. Dự án theo mô hình trung lập nhà mạng, hướng tới các nhà cung cấp điện toán siêu quy mô và doanh nghiệp trong vùng, thiết kế đạt chuẩn Tier III của Uptime Institute và có thể điều chỉnh lên Tier IV. Chủ đầu tư nêu hướng dùng năng lượng xanh, kể cả mua điện trực tiếp, và đang làm việc với các đơn vị vận hành trung tâm dữ liệu lớn toàn cầu.",
-    "url": "https://vnexpress.net/tp-hcm-sap-co-trung-tam-du-lieu-sieu-lon-5151864.html",
-    "published": "2026-12-03T18:14:16+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
     ]
   }
 ]
