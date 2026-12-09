@@ -28,7 +28,7 @@
     "id": "x-2130633589595210221",
     "source": "x",
     "title": "Tận dụng GPU tích hợp trong CPU cho việc nền",
-    "summary": "XDA nhắc rằng PC có card rời vẫn còn GPU tích hợp trong CPU (iGPU) đang bỏ không, và có thể giao cho nó nhiều việc nền. HandBrake dùng được Intel Quick Sync hoặc AMD VCN để nén video, OBS có thể vừa stream bằng card rời vừa ghi bản lưu bằng iGPU, còn Plex hay Jellyfin chuyển mã phim mà không làm chậm game. Windows cho phép chọn ứng dụng chạy trên iGPU; nếu cắm màn hình phụ vào bo mạch chủ, Chrome, Discord, Spotify trên đó sẽ không giành tài nguyên của card rời. Mẹo này miễn phí, chỉ cần CPU có đồ họa tích hợp và bật nó trong BIOS.",
+    "summary": "XDA nhắc rằng PC có card rời vẫn còn GPU tích hợp trong CPU (iGPU) đang bỏ không, và có thể giao cho nó nhiều việc nền. HandBrake dùng được Intel Quick Sync hoặc AMD VCN để nén video, OBS có thể vừa stream bằng card rời vừa ghi bản lưu bằng iGPU, còn Plex hay Jellyfin chuyển mã phim mà không làm chậm game. Windows cho phép chọn ứng dụng chạy trên iGPU; nếu cắm màn hình phụ vào bo mạch chủ, Chrome, Discord, Spotify trên đó sẽ không giành tài nguyên của card rời. Mẹo này miễn phí, chỉ cần CPU có đồ họa tích hợp và ứng dụng hỗ trợ loại iGPU đó.",
     "url": "https://x.com/xdadevelopers/status/2130633589595210221",
     "published": "2026-12-09T19:00:07+07:00",
     "tags": [
