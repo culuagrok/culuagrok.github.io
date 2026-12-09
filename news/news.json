@@ -1,5 +1,45 @@
 [
   {
+    "id": "x-2130497726445973719",
+    "source": "x",
+    "title": "6 app Microsoft nên gỡ khi cài Windows mới",
+    "summary": "MakeUseOf liệt kê 6 ứng dụng Microsoft cài sẵn mà tác giả luôn gỡ mỗi khi cài Windows 11 mới để máy bớt rác: Copilot, Xbox, Phone Link, Media Player, Clipchamp và Solitaire Collection. Lý do chủ yếu là trùng với công cụ đã dùng sẵn, chẳng hạn ai quen Claude hay ChatGPT thì Copilot thừa, vì nó cần mạng và vẫn mở được trên trình duyệt khi cần. Cách gỡ khá đơn giản: vào Settings > Apps > Installed apps, tìm app, bấm dấu ba chấm rồi chọn Uninstall. Mẹo này hữu ích cho ai vừa mua máy hoặc cài lại Windows, giúp menu Start gọn và đỡ chạy ngầm.",
+    "url": "https://x.com/MUO_official/status/2130497726445973719",
+    "published": "2026-12-09T10:00:15+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZEMZE3XQAABkt8?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130497723967078681",
+    "source": "x",
+    "title": "Chán app bị 'làm hỏng', chuyển sang mã nguồn mở",
+    "summary": "Một cây bút How-To Geek kể lý do ngày càng tin phần mềm mã nguồn mở: các app quen thuộc liên tục bị thêm quảng cáo, nhồi AI hoặc tăng giá. Ví dụ, sau khi Bending Spoons mua Evernote, tài khoản miễn phí bị giới hạn 50 ghi chú; Adobe Audition và Premiere thì đắt dần theo gói thuê bao. Anh chuyển sang các lựa chọn miễn phí: Joplin để ghi chú, Audacity để sửa âm thanh, Shotcut để dựng video, và Anytype (mã nguồn công khai) để thay một app viết tiểu thuyết đã khóa bản cũ. Bài viết là gợi ý hay cho ai muốn tự chủ dữ liệu và thoát phí thuê bao.",
+    "url": "https://x.com/howtogeek/status/2130497723967078681",
+    "published": "2026-12-09T10:00:14+07:00",
+    "tags": [
+      "opensource",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZEMY83XsAAfJaW?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154054",
+    "source": "vnexpress",
+    "title": "Miền Bắc đón không khí lạnh, chấm dứt đợt nóng như mùa hè",
+    "summary": "Không khí lạnh bắt đầu ảnh hưởng Đông Bắc Bộ từ chiều tối 9/12, rồi lan sang Tây Bắc, Bắc Trung Bộ và một phần Trung Trung Bộ, khép lại đợt nóng bất thường giữa mùa đông. Nhiệt độ thấp nhất ở Bắc Bộ phổ biến 16-19 độ C, vùng núi dưới 15 độ, Hà Nội 17-19 độ và có mưa rải rác đêm 9 đến ngày 10/12. Trước đó, ngày 6/12 có 39 trên 87 trạm khí tượng miền Bắc phá kỷ lục nhiệt độ tháng 12, Hà Đông lên tới 34,3 độ C. Vịnh Bắc Bộ sẽ có gió đông bắc giật cấp 7-8, sóng cao 2-3 m, nên tàu thuyền và người dân cần đề phòng lốc, sét, mưa đá.",
+    "url": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-cham-dut-dot-nong-nhu-mua-he-5154054.html",
+    "published": "2026-12-09T09:58:17+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/dsc04177-1796784287-6458-1796784346.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V73QKTw7-19Axsq-a4toOQ"
+  },
+  {
     "id": "x-2130482630797713827",
     "source": "x",
     "title": "5 app Google nên gỡ khi mua Samsung Galaxy mới",
@@ -207,6 +247,18 @@
       "cong-nghe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/55631871781372696189a-17967600-7874-7456-1796760382.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=z72jgzNBQGxd0iyI3CPYIA"
+  },
+  {
+    "id": "vnexpress-5153935",
+    "source": "vnexpress",
+    "title": "Bên trong trung tâm dữ liệu AI của Viettel",
+    "summary": "Viettel ngày 8/12 khai trương hai trung tâm dữ liệu mới ở An Khánh (Hà Nội) và TP HCM với tổng công suất thiết kế 60 MW, nâng số trung tâm dữ liệu của tập đoàn lên 17. Cơ sở An Khánh là tòa nhà bảy tầng, trong đó năm tầng đặt phòng máy chủ công suất cao dùng cho xử lý dữ liệu và huấn luyện AI, với hệ thống làm mát tương đương hàng nghìn tấn lạnh. Kỹ sư có thể giám sát từng dãy tủ rack theo thời gian thực trên điện thoại qua nền tảng bản sao số vDCIM do Viettel tự phát triển. Trung tâm đạt chứng nhận thiết kế Tier III Uptime, cho phép bảo trì mà không gián đoạn dịch vụ.",
+    "url": "https://vnexpress.net/ben-trong-trung-tam-du-lieu-ai-cua-viettel-5153935.html",
+    "published": "2026-12-09T05:30:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/wm1-lq-1796751769.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ERlbN54j0tSBUmmit9Lezw"
   },
   {
     "id": "x-2130425970020511909",
@@ -6045,50 +6097,6 @@
     "published": "2026-12-03T08:09:35+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151678",
-    "source": "vnexpress",
-    "title": "Ông Trump 'đang tìm ứng viên thay Bộ trưởng Hegseth'",
-    "summary": "Washington Post ngày 2/12, dẫn bốn nguồn tin, cho biết trong kỳ nghỉ Lễ Tạ ơn tại Mar-a-Lago, Tổng thống Trump đã hỏi trợ lý và đồng minh về người có thể thay Bộ trưởng Quốc phòng Pete Hegseth. Các tên được nhắc gồm Giám đốc CIA John Ratcliffe, Thống đốc Florida Ron DeSantis và Thượng nghị sĩ Alaska Dan Sullivan, người vừa thất bại ở bầu cử giữa kỳ. Một nguồn tin nói việc Hegseth rời nhiệm sở “khó tránh khỏi”, dù ông Trump nổi tiếng khó đoán về nhân sự và Hegseth vẫn đang được Nhà Trắng bày tỏ ủng hộ. Ông đang chịu chỉ trích và nguy cơ bị luận tội liên quan cuộc chiến Iran sau thất bại nặng của đảng Cộng hòa ở bầu cử giữa kỳ. Đây mới là tin từ nguồn ẩn danh, chưa phải quyết định chính thức.",
-    "url": "https://vnexpress.net/ong-trump-dang-tim-ung-vien-thay-bo-truong-hegseth-5151678.html",
-    "published": "2026-12-03T08:05:56+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128280613883162826",
-    "source": "x",
-    "title": "Claude và mô hình OpenAI chạy được trong trung tâm dữ liệu riêng qua AWS",
-    "summary": "Anthropic cho biết Claude đã chạy được ngay trong trung tâm dữ liệu của tổ chức, thông qua AWS AI Factories ở các khu vực được phê duyệt. Prompt và kết quả suy luận được giữ lại trong hạ tầng của khách hàng, còn AWS chịu trách nhiệm xây dựng và vận hành phần cứng. Cách làm này giúp các đơn vị không được phép đưa dữ liệu ra đám mây công cộng vẫn dùng được mô hình biên giới. Đây là bước đưa Claude vào mô hình on-premises, thay vì chỉ gọi qua API trên mây của nhà cung cấp.",
-    "url": "https://x.com/claudeai/status/2128280613883162826",
-    "published": "2026-12-03T07:10:14+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5151666",
-    "source": "vnexpress",
-    "title": "Bộ trưởng Vũ Hải Quân: 'Đất nước rất cần các nhà khoa học trẻ'",
-    "summary": "Chiều 2/12, trong chuyến công tác tại Nga và dự Đại hội các nhà khoa học trẻ lần thứ VI, Bộ trưởng Khoa học và Công nghệ Vũ Hải Quân thăm Trường Đại học Mỏ Saint Petersburg và gặp sinh viên, nghiên cứu sinh Việt Nam. Ông nhấn mạnh đất nước rất cần các nhà khoa học trẻ, đồng thời nói thẳng số sinh viên Việt sang Nga đã giảm và nhiều thỏa thuận hợp tác giữa các trường sau khi ký vẫn chưa được triển khai. Để hợp tác thực chất, ông đề xuất bắt đầu bằng vài đề tài nghiên cứu chung cụ thể, Bộ có thể tài trợ với điều kiện gắn nghiên cứu với đào tạo tiến sĩ, và muốn tổ chức hội thảo chuyên sâu từ tháng 6/2027 để hai bên cùng định hướng nghiên cứu, giảng dạy. Thông điệp là hợp tác phải có việc thật, không dừng ở văn bản đã ký.",
-    "url": "https://vnexpress.net/bo-truong-vu-hai-quan-dat-nuoc-rat-can-cac-nha-khoa-hoc-tre-5151666.html",
-    "published": "2026-12-03T06:05:40+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5151574",
-    "source": "vnexpress",
-    "title": "Loạt ngân hàng huy động hàng tỷ USD vốn ngoại",
-    "summary": "Nhiều ngân hàng Việt Nam đang đẩy mạnh huy động vốn quốc tế, thay vì chỉ dựa vào tiền gửi trong nước. Ngày 2/12, Techcombank công bố khoản vay hợp vốn 1,45 tỷ USD với 28 định chế, lớn nhất thị trường trong năm, sau khi nâng từ mục tiêu 1 tỷ USD, kỳ hạn 3 và 4 năm. Cùng ngày, SHB niêm yết tại Sở giao dịch Singapore lô trái phiếu 229 triệu đôla Singapore, khoảng 177 triệu USD, kỳ hạn 3 và 5 năm, được quỹ CGIF thuộc ADB bảo lãnh; đây là lần đầu một tổ chức phát hành Việt Nam huy động bằng SGD, và từ cuối 2025 SHB đã gọi tổng cộng 1,5 tỷ USD vốn quốc tế. Trước đó VPBank công bố khoản vay 730 triệu USD do IFC và SMBC thu xếp, và giữa năm có khoản hợp vốn 1,44 tỷ USD. Các thương vụ cho thấy nhà băng đang tìm vốn trung, dài hạn bằng ngoại tệ trên thị trường quốc tế.",
-    "url": "https://vnexpress.net/loat-ngan-hang-huy-dong-hang-ty-usd-von-ngoai-5151574.html",
-    "published": "2026-12-03T06:00:00+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
