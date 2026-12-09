@@ -1,5 +1,32 @@
 [
   {
+    "id": "x-2130482630797713827",
+    "source": "x",
+    "title": "5 app Google nên gỡ khi mua Samsung Galaxy mới",
+    "summary": "How-To Geek chia sẻ danh sách các app Google cài sẵn mà tác giả luôn gỡ hoặc tắt trên mỗi chiếc Samsung Galaxy mới để máy gọn hơn: Google TV, Google Meet, Google Home, Google One và tùy máy là Google Keep hay Gboard. Lý do là các app này trùng chức năng với app Samsung hoặc hiếm khi dùng trên điện thoại, ví dụ Google TV chỉ hữu ích ở tính năng điều khiển từ xa, còn họp Meet thường làm trên PC. Cách gỡ rất đơn giản: nhấn giữ biểu tượng trong ngăn ứng dụng rồi chọn Uninstall, app nào không gỡ được thì tắt. Mẹo này giúp tiết kiệm bộ nhớ và màn hình bớt rối.",
+    "url": "https://x.com/howtogeek/status/2130482630797713827",
+    "published": "2026-12-09T09:00:16+07:00",
+    "tags": [
+      "android",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZD-qb1WMAAZ1BT?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153695",
+    "source": "vnexpress",
+    "title": "'Điều khoản bảo mật' trong thỏa thuận giữa Nvidia với Trung Quốc năm 2020",
+    "summary": "Hạ viện Mỹ ngày 7/12 công bố biên bản buổi điều trần kín với Tim Teter, tổng cố vấn pháp lý của Nvidia, trong đó ông thừa nhận hãng đã ký thỏa thuận ràng buộc với cơ quan chống độc quyền Trung Quốc (SAMR) để được duyệt thương vụ mua Mellanox giá 6,9 tỷ USD năm 2020. Thỏa thuận có 7 điều khoản, như không ép mua kèm, tiếp tục cung cấp hàng cho Trung Quốc và giữ cam kết mã nguồn mở, nhưng hai điều khoản cuối bị Bắc Kinh giữ kín với lý do bảo mật. Mellanox khi đó thu 372 triệu USD từ Trung Quốc. Chi tiết này khiến giới lập pháp Mỹ chú ý giữa lúc xuất khẩu chip AI đang bị siết chặt.",
+    "url": "https://vnexpress.net/dieu-khoan-bao-mat-trong-thoa-thuan-giua-nvidia-voi-trung-quoc-nam-2020-5153695.html",
+    "published": "2026-12-09T09:00:00+07:00",
+    "tags": [
+      "the-gioi",
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/afp-v1-midres-nvidiaceojensenh-4323-5560-1796724574.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=nEAlPeAlI3XLGqpHjRqScA"
+  },
+  {
     "id": "vnexpress-5153955",
     "source": "vnexpress",
     "title": "New York tăng cường lực lượng tuần tra sau vụ đầu bếp gốc Hoa bị đánh chết",
@@ -296,6 +323,33 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/xe-cha-y-xa-ng-die-n-o-phu-o-n-4927-6667-1796737423.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-krGLBP2nZIMroIAoOZuKA"
+  },
+  {
+    "id": "x-2130361894791794973",
+    "source": "x",
+    "title": "CrossSync: chung clipboard giữa Android và Windows, miễn phí",
+    "summary": "CrossSync là ứng dụng miễn phí, mã nguồn mở giúp điện thoại Android và máy tính Windows dùng chung bộ nhớ tạm: copy trên máy này là dán được trên máy kia, khỏi phải tự gửi link cho mình qua Zalo hay WhatsApp. Theo MakeUseOf, app chạy hoàn toàn qua Wi-Fi trong nhà với máy tính làm trung tâm, kết nối được mã hóa TLS, không cần tài khoản và vẫn đồng bộ khi mất Internet. Một PC có thể nối với nhiều điện thoại, hỗ trợ Windows 10 và Android 8.0 trở lên, tải từ GitHub. Đây là lựa chọn gọn nhẹ thay cho Phone Link vốn chỉ hỗ trợ một số dòng máy.",
+    "url": "https://x.com/MUO_official/status/2130361894791794973",
+    "published": "2026-12-09T01:00:30+07:00",
+    "tags": [
+      "app",
+      "android",
+      "windows",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZCQ2rRWcAA99AW?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153911",
+    "source": "vnexpress",
+    "title": "Tiếp tục đề xuất cho xe buýt thường đi vào làn buýt nhanh BRT",
+    "summary": "Sau hơn 9 năm vận hành tuyến BRT Kim Mã - Yên Nghĩa, Sở Xây dựng Hà Nội đề nghị giữ tuyến từ 1/1/2027 nhưng tổ chức lại giao thông, cho xe buýt thường dùng chung làn riêng ở những đoạn phù hợp. Tuyến giúp rút ngắn thời gian đi lại khoảng 15% và được 63% khách hài lòng, song lưu lượng thực tế đã vượt 1,3 lần năng lực thiết kế, đoạn Lê Văn Lương - Tố Hữu tới 2,3 lần. Làn riêng cũng làm giảm khả năng thông xe giờ cao điểm. Tổng công ty Vận tải Hà Nội được giao nghiên cứu thay đoàn BRT bằng xe điện, báo cáo trong năm 2027.",
+    "url": "https://vnexpress.net/tiep-tuc-de-xuat-cho-xe-buyt-thuong-di-vao-lan-buyt-nhanh-brt-5153911.html",
+    "published": "2026-12-09T00:10:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/wm1-wm1-buy-t-nhanh-brt-1796749169-4392-1796749784.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KDA5OfZ5cNaL2LVrQZQATw"
   },
   {
     "id": "vnexpress-5153815",
@@ -6035,50 +6089,6 @@
     "published": "2026-12-03T06:00:00+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151368",
-    "source": "vnexpress",
-    "title": "Trải nghiệm loạt tính năng AI trên ColorOS 17 của Oppo",
-    "summary": "ColorOS 17, hệ điều hành của Oppo dựa trên Android 17, được giới thiệu toàn cầu đầu tháng 10 và bắt đầu cập nhật cho dòng flagship Find X10. Ngoài cải thiện độ mượt, phiên bản này đưa AI xuống cấp hệ thống, cho phép sắp xếp dữ liệu, hỗ trợ sáng tạo, nghiên cứu và thực hiện tác vụ phức tạp, gồm tác nhân AI và công cụ chỉnh ảnh. Bài trải nghiệm lưu ý nhiều tác vụ AI mới không dễ với người dùng thông thường; các việc sâu như AI Mind Pilot đòi hỏi đã quen dùng tác nhân AI mới đưa ra yêu cầu hiệu quả. Đây là hướng gắn trợ lý vào chính hệ điều hành, nhưng rào cản nằm ở cách ra lệnh chứ không chỉ ở việc có thêm tính năng.",
-    "url": "https://vnexpress.net/trai-nghiem-loat-tinh-nang-ai-tren-coloros-17-cua-oppo-5151368.html",
-    "published": "2026-12-03T05:00:00+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5151242",
-    "source": "vnexpress",
-    "title": "Sóng gió trên đường đua chọn Tổng thư ký LHQ mới",
-    "summary": "Tổng thư ký Liên Hợp Quốc António Guterres dự kiến rời nhiệm sở cuối tháng 12 sau hai nhiệm kỳ, nhưng LHQ vẫn chưa chọn được người kế nhiệm. Đại sứ Mỹ Mike Waltz nói sau vòng bỏ phiếu thăm dò kín thứ 10 ngày 30/11 rằng nếu không đạt đồng thuận sẽ phải tính phương án tổng thư ký tạm quyền hoặc lâm thời, kịch bản chưa có tiền lệ. Kết quả bị rò rỉ cho thấy cả 8 ứng viên đều bị ít nhất một trong năm ủy viên thường trực Hội đồng Bảo an (Mỹ, Nga, Trung Quốc, Anh, Pháp) bỏ phiếu “không khuyến khích”; chỉ một phiếu phủ quyết của nhóm này cũng đủ loại ứng viên. Cuộc đua lần này không còn theo thông lệ tham vấn để đạt đồng thuận, mà đẩy các khu vực và cường quốc vào thế đối đầu. Ngoại trưởng Marco Rubio còn nói nếu Mỹ công khai ủng hộ ai, người đó chắc chắn sẽ thất bại.",
-    "url": "https://vnexpress.net/song-gio-tren-duong-dua-chon-tong-thu-ky-lhq-moi-5151242.html",
-    "published": "2026-12-03T05:00:00+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151325",
-    "source": "vnexpress",
-    "title": "Nguy cơ đứt gãy vận tải hàng hóa nếu đóng ga Giáp Bát, chuyển về Phú Xuyên",
-    "summary": "UBND Hà Nội đề xuất chuyển vận tải khách tại ga Hà Nội và hàng hóa tại ga Giáp Bát về ga tạm Phú Xuyên, cách ga Hà Nội khoảng 35 km về phía nam, để giải phóng mặt bằng Trục không gian quốc lộ 1. Vingroup xin bố trí vốn xây ga tạm, xe buýt miễn phí 24 giờ kết nối Phú Xuyên – Hà Nội, và trung chuyển hàng miễn phí giữa Phú Xuyên và ga Yên Viên, cách nhau khoảng 50 km. Ngành đường sắt cảnh báo cần đánh giá kỹ năng lực hạ tầng: hàng từ phía Nam vốn qua Giáp Bát rồi đi tiếp bằng đường sắt, nếu chuyển phương án mới sẽ phải cẩu container xuống xe đầu kéo, chạy bộ khoảng 50 km rồi xếp lại lên tàu. Ông Hoàng Văn Triệu, nguyên Trưởng ga Giáp Bát, nói mỗi container cẩu xuống ôtô chỉ 5–7 phút nhưng các khâu bàn giao và xếp xe có thể kéo dài vài giờ, đội chi phí logistics và dồn thêm áp lực lên đường bộ cửa ngõ.",
-    "url": "https://vnexpress.net/nguy-co-dut-gay-van-tai-hang-hoa-neu-dong-ga-giap-bat-chuyen-ve-phu-xuyen-5151325.html",
-    "published": "2026-12-03T04:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151589",
-    "source": "vnexpress",
-    "title": "Tuổi nghỉ hưu tiếp tục tăng từ năm 2027",
-    "summary": "Từ 1/1/2027, tuổi nghỉ hưu của lao động nam trong điều kiện bình thường là 61 tuổi 9 tháng và nữ là 57 tuổi 4 tháng, tăng thêm 3 tháng với nam và 4 tháng với nữ so với năm nay. Đây là lộ trình theo Bộ luật Lao động từ 2021: nam tăng đến đủ 62 tuổi vào 2028, nữ tăng đến đủ 60 tuổi vào 2035, nghĩa là nam sẽ chạm trần chỉ hơn một năm nữa. Nghỉ sớm không quá 5 năm, không bị trừ tỷ lệ hưởng, áp dụng cho người có từ 15 năm đóng BHXH làm nghề nặng nhọc, độc hại, ở vùng đặc biệt khó khăn, hoặc giáo viên mầm non có nguyện vọng; người có từ 15 năm khai thác than hầm lò được nghỉ sớm 10 tuổi. Nghỉ sớm vì suy giảm khả năng lao động thì mỗi năm trước tuổi bị trừ 2% tỷ lệ hưởng, tối đa 10%. Một số nhà giáo và lao động chuyên môn cao có thể thỏa thuận nghỉ muộn hơn, không quá 5–7 năm tùy trình độ.",
-    "url": "https://vnexpress.net/tuoi-nghi-huu-tiep-tuc-tang-tu-nam-2027-5151589.html",
-    "published": "2026-12-03T04:00:00+07:00",
-    "tags": [
-      "thoi-su"
     ]
   }
 ]
