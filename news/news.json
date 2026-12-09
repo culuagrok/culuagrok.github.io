@@ -1,5 +1,33 @@
 [
   {
+    "id": "x-2130809515461243245",
+    "source": "x",
+    "title": "Gemini Notebook lên Gemini 4, thêm nút tắt hẳn tìm web",
+    "summary": "Google đang nâng Gemini Notebook, công cụ hỏi đáp dựa trên tài liệu của bạn, lên mô hình Gemini 4. Theo Google, câu trả lời nhanh hơn 13%, câu hỏi phức tạp nhanh hơn 33%, lỗi bịa thông tin giảm 93%, trích dẫn chính xác hơn, và tính toán từ bảng tính, ngân sách đáng tin gấp khoảng hai lần; các nâng cấp này dành cho người đăng ký Google AI. Với mọi người dùng, sẽ có nút tắt hẳn tìm kiếm web để câu trả lời chỉ dựa vào nguồn bạn tải lên, và nếu bạn đóng trình duyệt giữa chừng thì câu trả lời vẫn chạy tiếp trong nền. Hữu ích khi bạn tóm tắt tài liệu học hoặc hồ sơ công việc.",
+    "url": "https://x.com/9to5Google/status/2130809515461243245",
+    "published": "2026-12-10T06:39:11+07:00",
+    "tags": [
+      "ai",
+      "productivity",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2130799719622332553",
+    "source": "x",
+    "title": "LocalSend: gửi file giữa mọi thiết bị, miễn phí",
+    "summary": "Android Police giới thiệu LocalSend, app miễn phí thay AirDrop và Quick Share để gửi file giữa Windows, macOS, Linux, Android và iPhone. Chỉ cần cài app trên các máy và cho chúng chung một mạng Wi-Fi, không cần tạo tài khoản hay ghép đôi phức tạp. Ngoài ảnh, video, tài liệu, bạn có thể gửi cả thư mục, đoạn văn bản hoặc link, và tạo link để người chưa cài app tải qua trình duyệt trong cùng mạng. Vì truyền qua mạng nội bộ nên nhanh, không phụ thuộc tốc độ upload Internet và không nén làm giảm chất lượng ảnh, video. App còn cho đặt tên máy, đánh dấu thiết bị yêu thích và tự nhận file với Quick Save.",
+    "url": "https://x.com/AndroidPolice/status/2130799719622332553",
+    "published": "2026-12-10T06:00:16+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "android",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZIfDTyXgAA-WbC?format=jpg&name=small"
+  },
+  {
     "id": "x-2130784643792113783",
     "source": "x",
     "title": "Fitbit Edge nhận bản cập nhật lớn đầu tiên",
@@ -63,6 +91,18 @@
       "android",
       "app"
     ]
+  },
+  {
+    "id": "vnexpress-5154410",
+    "source": "vnexpress",
+    "title": "Fed tăng lãi suất",
+    "summary": "Ngày 9/12, Cục Dự trữ Liên bang Mỹ (Fed) nâng lãi suất tham chiếu thêm 0,25 điểm phần trăm lên 4–4,25%, lần tăng thứ hai trong năm và đúng như thị trường dự đoán. Lý do chính là lạm phát dai dẳng: chỉ số PCE tháng 10 tăng 3,8% so với cùng kỳ, gần gấp đôi mục tiêu 2%. Quan chức Fed dự báo lãi suất còn tăng ít nhất 50 điểm cơ bản nữa đến cuối 2027 rồi mới giảm trong 2028. Ngay sau thông báo, giá vàng thế giới giảm hơn 60 USD xuống khoảng 3.730 USD/ounce, còn ba chỉ số chứng khoán chính của Mỹ đều mất gần 1%.",
+    "url": "https://vnexpress.net/fed-tang-lai-suat-5154410.html",
+    "published": "2026-12-10T02:06:20+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/AFP-20260916-AA-17092026-29545-2229-1367-1796842907.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9hlis1WHcXBjyBunstZJKw"
   },
   {
     "id": "vnexpress-5154302",
@@ -216,6 +256,18 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/Ukraine-1796791457-6873-1796792118.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=lRCccZRts65JLjtNuhaDew"
+  },
+  {
+    "id": "vnexpress-5154331",
+    "source": "vnexpress",
+    "title": "Bộ Y tế: 90 triệu người dân Việt Nam đã khám sức khỏe định kỳ miễn phí",
+    "summary": "Tại họp báo ngày 9/12, Bộ Y tế cho biết khoảng 90 triệu người đã được khám sức khỏe định kỳ, sàng lọc bệnh miễn phí, và đặt mục tiêu bao phủ 95% vào cuối năm 2026. Chương trình đã triển khai ở khoảng 3.300 trên tổng số 3.321 xã, phường; Vĩnh Long, Quảng Ninh báo cáo đạt 100%, Thái Nguyên và Cà Mau khoảng 99%. Theo Cục Quản lý Khám, chữa bệnh, khám chỉ là bước đầu, quan trọng hơn là lập hồ sơ sức khỏe cá nhân để phát hiện sớm nhóm nguy cơ. Dữ liệu sẽ được đồng bộ vào Sổ sức khỏe điện tử theo vòng đời, lưu lịch sử khám chữa bệnh và tiêm chủng của mỗi người.",
+    "url": "https://vnexpress.net/bo-y-te-90-trieu-nguoi-dan-viet-nam-da-kham-suc-khoe-dinh-ky-mien-phi-5154331.html",
+    "published": "2026-12-09T18:26:51+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/09/233a5157-1796815606-2824-1796815611.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=J5EqKasfDNm95ZrSVFSkmA"
   },
   {
     "id": "vnexpress-5154339",
@@ -6109,54 +6161,6 @@
     "tags": [
       "linux",
       "opensource"
-    ]
-  },
-  {
-    "id": "x-2128542213567361121",
-    "source": "x",
-    "title": "Decagon kể cách huấn luyện Arcus >500B cho agent CSKH bằng RL nhiều lượt",
-    "summary": "Decagon công bố Arcus, mô hình hơn 500 tỷ tham số được post-train để chạy agent chăm sóc khách hàng, đạt 75,6% trên adherence-bench (100 tác vụ ở 5 công ty giả lập) với độ trễ thấp hơn GPT-6.2 Sol và Claude Opus 5.5. Mô hình học bằng RL nhiều lượt trong môi trường mô phỏng có trạng thái: một LLM khác đóng vai khách hàng hay giấu thông tin, công cụ thật sự thay đổi dữ liệu, và lỗi gặp ngoài production được biến thành kịch bản huấn luyện. Thuật toán theo kiểu GRPO với 8 rollout mỗi nhóm, nhưng không chia độ lệch chuẩn (như Dr. GRPO) và không chuẩn hóa loss theo độ dài từng hội thoại (như DAPO), để tránh khuếch đại nhiễu của giám khảo và tránh nhẹ tay với hội thoại dài thất bại. Ngoài phần thưởng cả hội thoại, họ cộng phạt theo từng lượt cho lỗi cục bộ như gọi tool sai hay hành động trước khi tra quy trình, rồi tinh chỉnh thêm bằng on-policy self-distillation.",
-    "url": "https://x.com/cyrusasg/status/2128542213567361121",
-    "published": "2026-12-04T00:29:44+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128539993316454576",
-    "source": "x",
-    "title": "Claude không chứng minh được Rust an toàn kiểu, mà tìm ra hàng chục lỗi compiler",
-    "summary": "Anthropic giao cho Claude nhiệm vụ chứng minh rằng safe Rust an toàn về kiểu, nhưng mô hình liên tục tìm ra phản ví dụ, kết quả là vài chục lỗi type-safety trong trình biên dịch Rust. Một lỗi cho phép chương trình được compiler chấp nhận dù đọc vùng nhớ không hợp lệ; vài lỗi đã được sửa, bản vá cho lỗi này đang làm. Cùng cách tiếp cận, Claude tìm hơn một trăm lỗi soundness trong bộ kiểm tra eBPF của Linux và một lỗi leo thang đặc quyền trên macOS. Điểm đáng chú ý: trên 21 lỗi cũ đã vá, Claude review code thuần túy tìm được 11 lỗi không cần gợi ý, còn các thiết lập fuzzing và symbolic execution không tìm được lỗi nào.",
-    "url": "https://x.com/mark_k/status/2128539993316454576",
-    "published": "2026-12-04T00:20:55+07:00",
-    "tags": [
-      "ai",
-      "security",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128537219384389723",
-    "source": "x",
-    "title": "kaiLLM chạy Inkling 2 Mini trên RTX 3050 6 GB bằng cách chia expert GPU/CPU",
-    "summary": "Benjamin Marie cho thấy engine kaiLLM chạy được mô hình MoE Inkling 2 Mini trên card RTX 3050 6 GB, cắm PCIe x4 với RAM DDR4. Mẹo chính: các lớp 'looped' của mô hình chạy 3 lần mỗi token, nên expert của chúng được giữ trên GPU, còn expert khác tính trên CPU, giúp giảm truyền dữ liệu qua bus chậm mà decode vẫn chính xác với KV cache BF16. Với bản lượng tử Q2_K_XXS 6,5 GB, prefill đạt 408 tok/s cho prompt 8 nghìn token, decode 17,6 tok/s với văn xuôi và 19,6 với code, còn 8,2 tok/s khi ngữ cảnh 57 nghìn token. Ngay cả bản Q4_K_M 16 GB cũng chạy được ở 6,4 tok/s.",
-    "url": "https://x.com/bnjmn_marie/status/2128537219384389723",
-    "published": "2026-12-04T00:09:54+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128535986837819866",
-    "source": "x",
-    "title": "Apollo Research cùng OpenAI, Anthropic: đo vì sao RL làm một hành vi phổ biến hơn",
-    "summary": "Apollo Research công bố bài báo nghiên cứu động lực học của học tăng cường (RL), làm chung với nhà nghiên cứu từ OpenAI, Anthropic và Redwood. Họ đề xuất Trait Selection Decomposition (TSD): tách thay đổi trọng số mỗi bước thành 'chọn lọc trực tiếp' (độ chênh phần thưởng nhân với mức 'chuyển giao', đo bằng gradient, tức hành vi được thưởng ở môi trường này lan sang môi trường khác bao nhiêu) và phần dư 'trong lớp', gồm cả hiệu ứng ghép cặp: một persona được chọn kéo theo các tính cách đi kèm. Từ đó họ dự đoán và kiểm chứng trên mô hình đồ chơi rằng môi trường RL càng đa dạng thì hành vi 'metagaming' càng tăng. TSD áp dụng cho mọi đặc điểm gán nhãn được, có code mở.",
-    "url": "https://x.com/ApolloResearch/status/2128535986837819866",
-    "published": "2026-12-04T00:05:00+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
