@@ -1,5 +1,58 @@
 [
   {
+    "id": "x-2130588299144163669",
+    "source": "x",
+    "title": "Whoop sắp tự nhận bài tập và đếm rep tập tạ",
+    "summary": "Vòng đeo sức khỏe Whoop sẽ có tính năng MotionTrace từ tháng 2/2027, tự nhận diện bài tập trong danh sách khoảng 200 động tác và đếm số lần lặp, thay vì bắt người dùng ghi tay. Video demo cho thấy điện thoại nhận ra hít đất, cuốn tạ tay và chùng chân lùi khi người tập đeo Whoop trên cổ tay. Công nghệ đến từ Motra, công ty Whoop vừa mua; app Motra trên Apple Watch sẽ ngừng bán gói mới từ 1/1/2027. Biên tập viên Lifehacker, vốn là huấn luyện viên, hào hứng nhưng vẫn dè dặt vì đếm rep trên đồng hồ khác như Garmin thường lúc đúng lúc sai.",
+    "url": "https://x.com/lifehacker/status/2130588299144163669",
+    "published": "2026-12-09T16:00:09+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZFexGFXEAAfHaa?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130588283147051486",
+    "source": "x",
+    "title": "Windows 11 bớt ngủ đông vô lý, mở máy nhanh hơn 30%",
+    "summary": "Microsoft thừa nhận chính sách Adaptive Hibernate trên laptop Windows 11 hoạt động chưa đúng: theo dữ liệu của hãng, 45,4% phiên ngủ khi pin trên 90% vẫn bị chuyển sang ngủ đông, khiến mở máy chậm. Chính sách mới ưu tiên chế độ ngủ: máy pin trên khoảng 80% sẽ không ngủ đông, còn khi pin dưới 10% thì ngủ đông sớm để không cạn sạch pin khi gập nắp. Microsoft cho biết thời gian thức dậy từ ngủ nhanh hơn tới 30% và lượng pin hao trong lúc ngủ giảm 6%. Thay đổi được đẩy qua cập nhật trong tháng 10 và 11, người dùng laptop chỉ cần cập nhật Windows là có.",
+    "url": "https://x.com/MUO_official/status/2130588283147051486",
+    "published": "2026-12-09T16:00:05+07:00",
+    "tags": [
+      "windows",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZFewOFWsAAqY3A?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154286",
+    "source": "vnexpress",
+    "title": "VN-Index tăng gần 30 điểm",
+    "summary": "VN-Index chốt phiên 9/12 ở 1.672 điểm, tăng 29 điểm, phiên tốt nhất hơn một tháng và cắt chuỗi hai phiên giảm. Buổi sáng chỉ số còn dưới tham chiếu, đúng như nhiều công ty chứng khoán dự báo một phiên giảm. Sau giờ nghỉ trưa, thông tin Việt Nam hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ khiến dòng tiền đổ vào, số mã tăng vọt từ 42 lên hơn 200, sàn TP HCM có 13 mã tăng trần. VN30 cũng lên 23 điểm, đạt 1.773 điểm. Diễn biến cho thấy tin thương mại với Mỹ có sức nặng lớn với tâm lý nhà đầu tư.",
+    "url": "https://vnexpress.net/vn-index-tang-gan-30-diem-5154286.html",
+    "published": "2026-12-09T15:39:16+07:00",
+    "tags": [
+      "kinh-doanh",
+      "chung-khoan"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/233A8061-9301-1796804706.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=4j0CoP_0HxwG1nINEsnoRw"
+  },
+  {
+    "id": "vnexpress-5153805",
+    "source": "vnexpress",
+    "title": "Hai sở Du lịch, An toàn thực phẩm TP HCM dừng hoạt động",
+    "summary": "Chiều 9/12, HĐND TP HCM thông qua nghị quyết sắp xếp lại hai cơ quan, có hiệu lực từ 1/1/2027. Sở Du lịch, lập năm 2014 khi tách khỏi ngành văn hóa, nay nhập trở lại để thành Sở Văn hóa, Thể thao và Du lịch, với 12 phòng chuyên môn (bớt ba phòng) và 22 đơn vị sự nghiệp. Sở mới tạm giữ 9 phó giám đốc rồi giảm dần trong 5 năm. Sở An toàn thực phẩm chuyển thành chi cục thuộc Sở Y tế, có con dấu và tài khoản riêng. Mục tiêu là gọn đầu mối, tránh chồng chéo nhiệm vụ và gắn du lịch với văn hóa.",
+    "url": "https://vnexpress.net/hai-so-du-lich-an-toan-thuc-pham-tp-hcm-dung-hoat-dong-5153805.html",
+    "published": "2026-12-09T15:20:28+07:00",
+    "tags": [
+      "thoi-su",
+      "tphcm"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/IMG5426-1796804617-7073-1796804623.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5FHPL9pTJqLHfZfruyuXRA"
+  },
+  {
     "id": "vnexpress-5153878",
     "source": "vnexpress",
     "title": "TP HCM chi gần 1.700 tỷ đồng hỗ trợ di dời cơ sở sản xuất",
@@ -6080,51 +6133,6 @@
     "tags": [
       "linux",
       "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5151979",
-    "source": "vnexpress",
-    "title": "Cổ phiếu bất động sản rung lắc mạnh",
-    "summary": "Thị trường chứng khoán có phiên giảm thứ hai liên tiếp khi VN-Index đóng cửa gần 1.650 điểm, mất tròn 20 điểm, với 227 mã giảm, gấp ba lần số mã tăng. Thanh khoản sàn HoSE còn gần 12.900 tỷ đồng, thấp hơn khoảng 6% so với phiên trước. Nhóm bất động sản giảm mạnh nhất, 1,76%; VHM có lúc chạm sàn rồi đóng cửa 55.000 đồng, giảm 6,8%, kéo chỉ số mất gần 7 điểm, còn VIC đóng cửa giảm 0,7%. Khối ngoại bán ròng khoảng 975 tỷ đồng, riêng VIC gần 404 tỷ và VHM gần 385 tỷ, cho thấy áp lực đến chủ yếu từ việc xả nhóm cổ phiếu họ Vin.",
-    "url": "https://vnexpress.net/co-phieu-bat-dong-san-rung-lac-manh-5151979.html",
-    "published": "2026-12-03T15:41:35+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128404724332503524",
-    "source": "x",
-    "title": "Nén KV cache theo nhóm, giải nén ngay trong thanh ghi: giảm 6 lần bộ nhớ",
-    "summary": "Một bài nghiên cứu mới giảm bộ nhớ KV cache khi suy luận LLM xuống khoảng 6 lần. Ý chính: giữ các token đầu và gần nhất ở độ chính xác cao, còn token cũ được nén theo khối; trong mỗi nhóm, phần chung (như giá trị trung bình) được lưu một lần và chỉ lượng tử hóa phần chênh lệch nhỏ, nên ít bit mà sai số thấp. Điểm thứ hai là kernel attention giải nén thẳng trong thanh ghi GPU rồi dùng luôn, tránh ghi bản giải nén ra bộ nhớ khiến băng thông bị tốn lại. Thử với vLLM, Qwen3-8B, ngữ cảnh 64K trên một H100, cấu hình 2-bit cho thông lượng giải mã đỉnh gấp 3,4 lần BF16, chủ yếu nhờ chạy được batch lớn hơn chứ không phải từng request nhanh hơn. Ở 3–4 bit chất lượng gần BF16, còn 2 bit thì độ chính xác giảm rõ.",
-    "url": "https://x.com/_avichawla/status/2128404724332503524",
-    "published": "2026-12-03T15:23:24+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5151928",
-    "source": "vnexpress",
-    "title": "Warren Buffett cảnh báo về chứng khoán trong các cuộc phỏng vấn cuối đời",
-    "summary": "Trước khi qua đời ngày 1/12, Warren Buffett nhiều lần cảnh báo về chứng khoán trong các cuộc phỏng vấn cuối cùng, nhận định đây không phải môi trường lý tưởng để Berkshire Hathaway đầu tư. Ông đã rời ghế CEO cuối năm ngoái và thôi Chủ tịch từ tháng 9, nhưng vẫn tham gia đầu tư. Trong phỏng vấn CNBC ngày 2/5, ông ví thị trường như “một nhà thờ nằm cạnh một sòng bài” và nói việc mua bán quyền chọn còn hạn một ngày không phải đầu tư hay đầu cơ mà là đánh bạc. Ông cho rằng tâm lý ưa rủi ro đang đạt đỉnh và “giá của nhiều tài sản sẽ trở nên rất vô lý”. Sau các phát biểu đó, S&P 500 vẫn lập đỉnh, có lúc 7.818 điểm, tăng 14% từ đầu năm, trước khi có đợt bán tháo gần đây.",
-    "url": "https://vnexpress.net/warren-buffett-canh-bao-ve-chung-khoan-trong-cac-cuoc-phong-van-cuoi-doi-5151928.html",
-    "published": "2026-12-03T15:09:00+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5151895",
-    "source": "vnexpress",
-    "title": "Giá xăng, dầu cùng giảm",
-    "summary": "Từ 15h ngày 3/12, liên Bộ Công Thương – Tài chính giảm giá hầu hết mặt hàng xăng dầu trong nước 180–550 đồng một lít, dù giá thành phẩm thế giới bình quân từ 26/11 đến 3/12 lại tăng. Xăng E10 RON 95-III giảm 470 đồng xuống 18.580 đồng một lít, E5 RON 92 giảm 550 đồng còn 17.840 đồng, diesel giảm 180 đồng còn 24.780 đồng; riêng mazut tăng 10 đồng lên 17.580 đồng một kg. Việc giá trong nước đi ngược giá thế giới là vì nhà điều hành trích lập trở lại Quỹ bình ổn 600 đồng mỗi lít xăng sinh học và ngừng chi quỹ với mọi mặt hàng. Diễn biến thế giới kỳ này chịu tác động từ căng thẳng Trung Đông, chính sách sản lượng 2027 của OPEC+ còn chưa rõ, và xung đột Nga – Ukraine.",
-    "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-3-12-5151895.html",
-    "published": "2026-12-03T14:44:18+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
