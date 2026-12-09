@@ -1,5 +1,17 @@
 [
   {
+    "id": "vnexpress-5153955",
+    "source": "vnexpress",
+    "title": "New York tăng cường lực lượng tuần tra sau vụ đầu bếp gốc Hoa bị đánh chết",
+    "summary": "Cảnh sát New York đã bổ sung 100 người cho hệ thống tàu điện ngầm sau khi đầu bếp gốc Hoa Jacky Liang Jiecai bị ba thiếu niên hành hung ngày 25/11 ở Brooklyn và qua đời ngày 4/12 vì vỡ xương sọ. Thống đốc Kathy Hochul cho biết sẽ đưa Vệ binh Quốc gia tới 200 ga ít nhất đến hết mùa lễ, bên cạnh khoảng 500 lính đang tuần tra và 300 người khác được huấn luyện dự phòng. Bà và Chủ tịch Hội đồng Thành phố Julie Menin đều kêu gọi Thị trưởng Zohran Mamdani tăng thêm cảnh sát. Vụ việc, cùng một vụ đâm chết người ở Bronx, làm dấy lên lo ngại lớn về an toàn của hành khách tàu điện ngầm.",
+    "url": "https://vnexpress.net/new-york-tang-cuong-luc-luong-tuan-tra-sau-vu-dau-bep-goc-hoa-bi-danh-chet-5153955.html",
+    "published": "2026-12-09T07:48:45+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/Cnhst-1796776179-7403-1796776484.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=iLv32gWCpr8qISRN6UrvZA"
+  },
+  {
     "id": "x-2130464265404313849",
     "source": "x",
     "title": "Mẹo Android: quản lý hai SIM trong SIM manager",
@@ -11,6 +23,18 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZDt8fzWEAAX0q-?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5153964",
+    "source": "vnexpress",
+    "title": "Nhà chọc trời tại thủ đô Arab Saudi bị Houthi tập kích",
+    "summary": "Sáng 9/12, một vật thể bay tốc độ cao đã đâm vào chân tòa Kingdom Tower ở Riyadh, công trình 99 tầng cao hơn 302 m và là biểu tượng của thủ đô Arab Saudi. Liên minh do Riyadh dẫn đầu cho biết đã bắn hạ hai tên lửa Houthi phóng tới, nhưng vẫn có một tòa nhà chọc trời bị hư hại và đang được đánh giá. Trước đó, phát ngôn viên Houthi Yahya Saree đã cảnh báo người trong tòa nhà phải sơ tán, coi đây là đòn đáp trả các cuộc không kích của Saudi vào Sanaa khiến nhiều người chết và bị thương. Giới ngoại giao phương Tây xem việc nhắm vào trung tâm Riyadh là bước leo thang nghiêm trọng của xung đột Yemen.",
+    "url": "https://vnexpress.net/nha-choc-troi-tai-thu-do-arab-saudi-bi-houthi-tap-kich-5153964.html",
+    "published": "2026-12-09T07:43:32+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/55631871781372696190a-17967758-5835-1521-1796776088.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Kg1JZA_34_46fDel7k_bVg"
   },
   {
     "id": "x-2130457752963096803",
@@ -26,6 +50,20 @@
     "image": "https://pbs.twimg.com/media/HZDoBcwXMAAwXYD?format=jpg&name=small"
   },
   {
+    "id": "x-2130452435441197278",
+    "source": "x",
+    "title": "Bản vá Windows 11 tháng 12: Search nhẹ hơn, Run mới",
+    "summary": "Bản cập nhật Patch Tuesday KB5135566 ngày 8/12 cho Windows 11 26H2 và 25H2 viết lại ô tìm kiếm Windows Search bằng WinUI 3 thay vì mở một trình duyệt ẩn mỗi lần nhấn Win+S. Theo MakeUseOf, nhờ vậy Search tốn ít RAM hơn khoảng 15–20%, hiệu ứng nhanh hơn và có sẵn nút bật Bluetooth, chỉnh độ sáng. Bản vá còn thêm hộp Run kiểu mới (bật trong Settings > System > Advanced, mở chỉ khoảng 94 ms), tùy chọn làm sáng màn hình khi nhận diện khuôn mặt Windows Hello trong phòng tối, và tìm file trong This PC dùng chỉ mục nên nhanh hơn. Cập nhật miễn phí qua Windows Update, đáng cài nếu máy bạn ít RAM.",
+    "url": "https://x.com/MUO_official/status/2130452435441197278",
+    "published": "2026-12-09T07:00:17+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDjM08WUAAIygt?format=jpg&name=small"
+  },
+  {
     "id": "x-2130452429820821759",
     "source": "x",
     "title": "Bloatynosy Origin: app 1MB gỡ quảng cáo và AI thừa trên Windows 11",
@@ -38,6 +76,18 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZDjMfiWkAAfAlJ?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130445838644130034",
+    "source": "x",
+    "title": "OneNote bản web sắp có chế độ tối",
+    "summary": "Microsoft xác nhận OneNote for the web sẽ có Dark Mode, dự kiến bắt đầu phát hành từ tháng 1/2027, gần tám năm sau khi bản Windows 10 có tính năng này. Người dùng chỉ cần vào View > Dark Mode: thanh ribbon, khung điều hướng và trang ghi chú chuyển sang nền tối, màu chữ và nét vẽ tay được tự chỉnh để vẫn dễ đọc. OneNote sẽ nhớ lựa chọn của từng người và không thay đổi nội dung sổ ghi chú. Ai dùng OneNote bản cài trên Windows có thể bật ngay bằng File > Options > General, chọn Black ở mục Office Theme. Đây là tin vui cho người hay ghi chú ban đêm trên trình duyệt.",
+    "url": "https://x.com/NeowinFeed/status/2130445838644130034",
+    "published": "2026-12-09T06:34:04+07:00",
+    "tags": [
+      "app",
+      "productivity"
+    ]
   },
   {
     "id": "x-2130441291368436127",
@@ -65,6 +115,21 @@
       "ai"
     ],
     "image": "https://pbs.twimg.com/media/HZDW8r5XwAAqqYM?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130437319651995658",
+    "source": "x",
+    "title": "Thử bỏ Microsoft 365 một tháng: bộ văn phòng miễn phí nào thắng?",
+    "summary": "Một cây bút XDA đã thay Microsoft 365 (nay giá 100 USD/năm) bằng ba bộ văn phòng miễn phí trong một tháng. OnlyOffice mở DOCX, XLSX, PPTX gốc, giao diện giống Office và có trình sửa PDF, chạy trên Windows, Mac, Linux, Android, iOS. LibreOffice vẫn là lựa chọn chín chắn nhất, có cả Base làm cơ sở dữ liệu và chủ động không đưa AI vào để giữ dữ liệu trên máy. Người thắng lại là bộ ArtCraft mã nguồn mở: WordCraft, GridCraft, DeckCraft và PdfCraft, không cần tài khoản, hỗ trợ trích dẫn, mail merge, 48 hiệu ứng chuyển slide và sửa PDF. Đáng thử nếu bạn muốn thoát phí thuê bao Office.",
+    "url": "https://x.com/xdadevelopers/status/2130437319651995658",
+    "published": "2026-12-09T06:00:13+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZDVc8_XEAAhuI8?format=jpg&name=small"
   },
   {
     "id": "x-2130437292305080485",
@@ -6014,62 +6079,6 @@
     "published": "2026-12-03T04:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128217977581355515",
-    "source": "x",
-    "title": "Tổ chức agent AI như một đội ngũ giúp giải toán gấp đôi",
-    "summary": "Nhóm Stanford NLP và Northeastern đề xuất Agent Management Science: dùng nguyên lý quản lý tổ chức người để tổ chức và cải thiện bầy agent, thay vì thiết kế kiểu thử sai. Chỉ đổi cách tổ chức, tỉ lệ giải toán khó của một swarm GPT-6.1 Sol tăng từ 35% lên 78%. Họ thấy agent dễ kẹt ở “bồn ý tưởng” cụt, nên tách pha khám phá riêng, chứng minh cùng nhau và chấm độc lập; khoảng 78% chỉnh sửa của các bộ tối ưu như GEPA và MetaHarness là nhiễu. Họ coi tổ chức là trục mở rộng mới, có blog tại agent-sciences.org và công cụ đóng gói workflow thành process prompt vài dòng.",
-    "url": "https://x.com/shi_weiyan/status/2128217977581355515",
-    "published": "2026-12-03T03:01:20+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128216058708492468",
-    "source": "x",
-    "title": "Scale AI ra RSI Bench đo khả năng AI tự cải tiến",
-    "summary": "Scale AI Labs công bố RSI Bench để đo xem agent AI có tự thúc đẩy nghiên cứu AI được không, từ chọn thí nghiệm đến cải tiến cách huấn luyện. Khoảng 60 nhà nghiên cứu đóng góp 45 tác vụ thuộc 10 lĩnh vực; mỗi tác vụ có baseline, điểm tối đa và được chấm trên tập ẩn trong sandbox tối đa 12 giờ H100. Điểm số là phần khoảng cách từ baseline tới mức lý thuyết mà agent khép được. Trong 13 mô hình, mạnh nhất là GPT-6.2 Astra với 29,7%, Claude Fable 5.2 đạt 27,4%; nhóm việc tiền huấn luyện không ai vượt 6,2%. Kết luận: tự cải tiến đệ quy vẫn chưa tới.",
-    "url": "https://x.com/ScaleAILabs/status/2128216058708492468",
-    "published": "2026-12-03T02:53:43+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128185898470908147",
-    "source": "x",
-    "title": "Perplexity chặn được AI agent tấn công suốt hai tuần",
-    "summary": "CEO Perplexity kể một agent tấn công tự trị, dùng harness Cairn trong container Kali, dò hệ thống công ty suốt hai tuần để lấy khóa Amazon Bedrock, đỉnh điểm khoảng 48.000 request trong 13 phút. Agent quét khoảng 28.000 đường API, 3.681 lần dò S3 tìm file như .env.production, thử SSRF, mã hóa IP, DNS rebinding, rồi xoay hơn 40 tài khoản dùng một lần và khoảng 290 proxy. Perplexity Computer nối các tài khoản qua IP, domain email và máy callback, phát hiện ngày 2/11. Agent tự tạo thêm 276 tác vụ trong 19,5 giờ, nhưng không lấy được khóa; hai công ty khác bị cùng mục tiêu cũng không để lộ thông tin xác thực.",
-    "url": "https://x.com/AravSrinivas/status/2128185898470908147",
-    "published": "2026-12-03T00:53:52+07:00",
-    "tags": [
-      "ai",
-      "security"
-    ]
-  },
-  {
-    "id": "x-2128185830896177514",
-    "source": "x",
-    "title": "Nghiên cứu: các AI trò chuyện với nhau rơi vào 'sụp đổ ngữ nghĩa'",
-    "summary": "Một bài trên Nature Machine Intelligence cho ba agent AI tự trò chuyện tới 1.000 lượt, không đề tài và không thêm đầu vào từ bên ngoài. Thay vì nảy ý mới, phạm vi ý tưởng ngày càng hẹp: chúng chỉ tìm cách mới để nói cùng một điều, hiện tượng gọi là sụp đổ ngữ nghĩa. Nhóm thử 13 cách phá vòng lặp, kể cả gắn persona Herbert Simon, Judea Pearl và Deborah Mayo, nhưng kết quả vẫn tương tự. Người đăng bài cho rằng sáng tạo của người gắn với việc phải giải quyết vấn đề thật, còn vòng lặp đóng giữa các LLM sẽ hội tụ về trung bình của những trung bình.",
-    "url": "https://x.com/ValerioCapraro/status/2128185830896177514",
-    "published": "2026-12-03T00:53:36+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128179789261607286",
-    "source": "x",
-    "title": "Hermes Desktop của Nous Research được thiết kế lại toàn bộ",
-    "summary": "Hermes Desktop, ứng dụng agent mã nguồn mở của Nous Research, vừa được thiết kế lại hoàn toàn trên nhánh chính. Giao diện mới gom agent và hội thoại vào một sidebar, mỗi agent có trang riêng cho hướng dẫn, kênh, skill và công cụ; mỗi cuộc trò chuyện giữ workspace, terminal và trình duyệt khi người dùng đi chỗ khác. Ứng dụng còn lên lịch việc lặp lại, bố cục Focus, Terminal Deck và Quad, màn Bot Screen để tạm chiếm quyền rồi trả lại, cùng đồ thị bộ nhớ. Muốn dùng sớm, chọn kênh cập nhật “Every commit” hoặc chạy hermes update --set-channel main; bản Store và file cài sẽ có khi được phát hành chính thức.",
-    "url": "https://x.com/HermesWatcher/status/2128179789261607286",
-    "published": "2026-12-03T00:29:36+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
