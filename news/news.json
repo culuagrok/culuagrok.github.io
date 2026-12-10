@@ -1,5 +1,31 @@
 [
   {
+    "id": "x-2130905392708239802",
+    "source": "x",
+    "title": "Điện thoại Samsung cho xem app nào hay đánh thức CPU",
+    "summary": "How-To Geek chỉ ra một mục ít người để ý trong phần pin của Samsung One UI: ngoài thời gian chạy nền và tiền cảnh, mỗi ứng dụng còn có số lần đánh thức máy (wake-ups), thời gian giữ CPU chạy khi tắt màn hình (wake lock) và mức dùng CPU. Cách xem: Cài đặt > Pin > mục Kể từ lần sạc cuối, chạm vào từng app để mở phần tài nguyên hệ thống, kèm thống kê dữ liệu di động, Wi-Fi, GPS và quét Bluetooth. Không cần cài app theo dõi pin bên thứ ba. Đây là cách nhanh để tìm app âm thầm ngốn pin và hạn chế hoạt động nền của nó.",
+    "url": "https://x.com/howtogeek/status/2130905392708239802",
+    "published": "2026-12-10T13:00:10+07:00",
+    "tags": [
+      "android",
+      "tips",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJ_KarXAAASjOX?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154565",
+    "source": "vnexpress",
+    "title": "Ngân hàng thứ ba giảm lãi suất trong hai tuần",
+    "summary": "VIB vừa hạ 0,5 điểm phần trăm lãi suất tiết kiệm trực tuyến cho kỳ hạn từ 6 tháng trở lên, đưa mức lãi về 5,5–6,5% một năm sau gần nửa năm giữ mức niêm yết 7%. Đây là ngân hàng thứ ba giảm lãi trong hai tuần, sau UOB (giảm 0,1 điểm, còn 5,6% cho kỳ 9–12 tháng) và Agribank (giảm 1,3–3 điểm, cao nhất còn 5,5%). Nhóm phân tích Techcombank dự báo lãi huy động có thể giảm thêm khoảng 0,5 điểm trong những tháng cuối năm rồi đi ngang trong 2027. Người gửi tiết kiệm nên so sánh kỹ, vì mức cao nhất hệ thống hiện vẫn là 7,9% kỳ 13 tháng tại Saigonbank.",
+    "url": "https://vnexpress.net/ngan-hang-thu-ba-giam-lai-suat-trong-hai-tuan-5154565.html",
+    "published": "2026-12-10T12:40:03+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/wm1-wm1-dsc-1796876936-3823-1796877059.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=FOfR_3WFOa5cJlrNTvlyCA"
+  },
+  {
     "id": "x-2130890282501558573",
     "source": "x",
     "title": "LayerPal: app điện thoại cho máy in 3D Bambu không cần cloud",
@@ -52,6 +78,18 @@
       "du-lich"
     ],
     "image": "https://vcdn1-dulich.vnecdn.net/2026/12/10/hanhly-1796872036-8528-1796872328.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=L8_CDY4HOnUF27nTo4hJKQ"
+  },
+  {
+    "id": "vnexpress-5154466",
+    "source": "vnexpress",
+    "title": "Kiều bào thấp thỏm vì thuế khi lên kế hoạch về nước dịp Tết",
+    "summary": "Sau những thông tin về người bị tạm hoãn xuất cảnh khi về Việt Nam vì vướng nợ thuế cũ, một số kiều bào đã đổi kế hoạch về quê ăn Tết. Một phụ nữ sống ở Seattle (Mỹ) phải dùng VPN mới vào được trang Cục Thuế để tra cứu, dù không thấy nợ thuế vẫn quyết định hẹn bố mẹ du lịch ở Đài Loan thay vì về nước. Một người khác định cư ở Mỹ gần 10 năm, chỉ còn số chứng minh nhân dân đã hết hạn nên không tự tra được tình trạng thuế. Câu chuyện cho thấy việc tra cứu và xử lý hồ sơ thuế từ xa vẫn còn nhiều vướng mắc với người ở nước ngoài.",
+    "url": "https://vnexpress.net/kieu-bao-thap-thom-vi-thue-khi-len-ke-hoach-ve-nuoc-dip-tet-5154466.html",
+    "published": "2026-12-10T11:53:05+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/td5-1796877797-1726-1796878133.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=nmgGrDFb_TQzamTL-IYMBA"
   },
   {
     "id": "vnexpress-5154507",
@@ -355,6 +393,19 @@
       "the-thao"
     ],
     "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/a-nh-ma-n-hi-nh-lu-c-179685354-1400-6546-1796853580.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=twFYo5-0y3C4cqRjnHmiPg"
+  },
+  {
+    "id": "x-2130786582898614323",
+    "source": "x",
+    "title": "Nhận miễn phí game Call of Juarez: Gunslinger trên Steam",
+    "summary": "Nhân dịp 35 năm thành lập, Techland tặng miễn phí game bắn súng miền Tây Call of Juarez: Gunslinger (2013) trên Steam, bình thường giá 15 USD. Chỉ cần vào trang game trên Steam và thêm vào thư viện, game sẽ thuộc về tài khoản vĩnh viễn. Hạn nhận là 10h sáng 11/12 giờ Thái Bình Dương, tức khoảng 1h sáng 12/12 giờ Việt Nam. Người chơi vào vai thợ săn tiền thưởng, đấu súng tay đôi và có cơ chế làm chậm thời gian; Techland cũng giảm tới 90% loạt game Dying Light.",
+    "url": "https://x.com/NeowinFeed/status/2130786582898614323",
+    "published": "2026-12-10T05:08:04+07:00",
+    "tags": [
+      "game",
+      "windows",
+      "free"
+    ]
   },
   {
     "id": "x-2130784643792113783",
@@ -6144,51 +6195,6 @@
     "published": "2026-12-04T11:00:00+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2128698884457402507",
-    "source": "x",
-    "title": "Tencent Hunyuan: Hy4 giải 52 bài toán mở, mở mã agent HyProver",
-    "summary": "Đội Tencent Hunyuan công bố kết quả thử mô hình mở Hy4 trên các bài toán toán học còn bỏ ngỏ: riêng Hy4 giải được 52 bài, và khi ghép với HyProver thì giải thêm 12 bài, trong đó có những bài tồn tại lâu trong hình học lồi và phương trình đạo hàm riêng. HyProver là một 'bầy agent' phối hợp nhiều tác tử quanh mô hình để tìm và kiểm tra lời giải, nay đã được mở mã nguồn. Điểm đáng chú ý là họ công bố toàn bộ chuỗi suy luận (CoT) thô cùng lời giải, nên cộng đồng có thể tự kiểm chứng thay vì chỉ tin con số. Đây là phép thử thực tế cho câu hỏi mô hình mã nguồn mở có làm được toán nghiên cứu hay không.",
-    "url": "https://x.com/TencentHunyuan/status/2128698884457402507",
-    "published": "2026-12-04T10:52:18+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152158",
-    "source": "vnexpress",
-    "title": "Moskva phóng thêm loạt vệ tinh cho mạng lưới 'Starlink của Nga'",
-    "summary": "Ngày 3/12, công ty Bureau 1440 của Nga thông báo phóng thành công lô vệ tinh Rassvet thứ ba bằng tên lửa Soyuz-2.1b từ Plesetsk, không nêu số lượng. Rassvet là mạng Internet vệ tinh quỹ đạo thấp được thiết kế cho tốc độ tới 1 Gbps, độ trễ dưới 70 ms, kèm thiết bị đầu cuối nội địa đạt 700 Mbps. Trước đó Nga đã phóng 32 vệ tinh Rassvet-3 trong năm nay, phần lớn đạt độ cao khoảng 500 km, chỉ hai chiếc rơi lại khí quyển. Kế hoạch là 292 vệ tinh vào năm 2027 và 900 vào năm 2035. Vụ phóng diễn ra một ngày sau khi Anh trừng phạt 5 công ty tham gia dự án.",
-    "url": "https://vnexpress.net/moskva-phong-them-loat-ve-tinh-cho-mang-luoi-starlink-cua-nga-5152158.html",
-    "published": "2026-12-04T10:13:33+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152166",
-    "source": "vnexpress",
-    "title": "Ông Trump 'bật đèn xanh' cho đảng Cộng hòa điều tra Jensen Huang",
-    "summary": "Trả lời phỏng vấn NY Times ngày 3/12, Tổng thống Trump nói các nghị sĩ Cộng hòa cứ thoải mái điều tra CEO Nvidia Jensen Huang và công ty nếu thấy cần, dù ông vẫn ủng hộ Huang. Phát biểu đến đúng lúc thượng nghị sĩ hai đảng chất vấn gay gắt Huang trong phiên điều trần ở Capitol. Ông Trump nhắc lại việc Bộ trưởng Tư pháp Todd Blanche từng nói Nvidia không bị điều tra, nhưng thừa nhận có thể đổi ý nếu xuất hiện tình tiết mới. Ông vẫn cho rằng Huang nên tiếp tục lãnh đạo Nvidia vì chip của hãng quan trọng với kinh tế Mỹ và cuộc đua AI, song né câu hỏi về khả năng ân xá. Nvidia từ chối bình luận.",
-    "url": "https://vnexpress.net/ong-trump-bat-den-xanh-cho-dang-cong-hoa-dieu-tra-jensen-huang-5152166.html",
-    "published": "2026-12-04T10:05:40+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152202",
-    "source": "vnexpress",
-    "title": "Cháy lớn làm sập 1.500 m2 nhà xưởng ở TP HCM",
-    "summary": "Khoảng 6h sáng 4/12, lửa bùng lên tại khu nhà xưởng trên đường Thuận Giao 2, phường Thuận Giao (Bình Dương cũ). Bên trong chứa nhiều vải, da và hóa chất nên đám cháy lan nhanh, cột khói cao hàng trăm mét; người dân và công nhân dập bằng bình tại chỗ không thành. Cảnh sát PCCC TP HCM điều 10 xe chuyên dụng cùng hàng trăm chiến sĩ, tiếp cận nhiều hướng để ngăn lửa lan sang nhà dân vì xưởng nằm giữa khu dân cư. Đến 9h đám cháy cơ bản được dập tắt, không có thương vong, nhưng khoảng 1.500 m2 xưởng của hai công ty đổ sập, nhiều hàng hóa phục vụ Tết bị thiêu rụi. Nguyên nhân đang được điều tra.",
-    "url": "https://vnexpress.net/chay-lon-lam-sap-1-500-m2-nha-xuong-o-tp-hcm-5152202.html",
-    "published": "2026-12-04T09:48:02+07:00",
-    "tags": [
-      "thoi-su"
     ]
   }
 ]
