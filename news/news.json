@@ -1,5 +1,69 @@
 [
   {
+    "id": "x-2130935591038496820",
+    "source": "x",
+    "title": "Flatseal: xem và chặn quyền của app Flatpak trên Linux",
+    "summary": "How-To Geek giới thiệu cách dùng Flatseal, ứng dụng miễn phí, mã nguồn mở có giao diện đồ họa để xem và chỉnh quyền của các app cài dạng Flatpak trên Linux. Cài từ Flathub hoặc kho phần mềm của distro như Linux Mint, mở ra là thấy danh sách app kèm các công tắc cho mạng, âm thanh, GPU, thiết bị và thư mục được phép truy cập. Tác giả thử với LibreOffice và Pinta: tắt mạng hay âm thanh không ảnh hưởng, nhưng tắt Wayland/X11 khiến app không mở cửa sổ và chỉnh quyền thư mục làm hộp thoại lưu file chậm hẳn. Công cụ đáng thử nếu bạn muốn biết app nào đang chạm được vào file và thiết bị của mình.",
+    "url": "https://x.com/howtogeek/status/2130935591038496820",
+    "published": "2026-12-10T15:00:10+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZKaoMeXMAAU3cr?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130935566652858507",
+    "source": "x",
+    "title": "OneNote đổi giao diện mới trên Windows 11 và iPad",
+    "summary": "Microsoft đang tung giao diện làm mới cho ứng dụng ghi chú OneNote trên Windows 11 và iPad, gọn gàng và hiện đại hơn. Phông mặc định đổi sang Aptos cho đồng bộ với các app Microsoft 365, còn ô việc cần làm chuyển từ hình tròn giống nút radio sang ô vuông bo góc, bớt màu tím chói. Nút Copilot luôn nằm góc trên bên phải; bản Copilot mới có thể tìm, tổng hợp ghi chú qua nhiều sổ, kể cả chữ viết tay và PDF đính kèm. Hiện bản mới dành cho người tham gia Microsoft 365 Insiders (Windows 16.0.20625.20102 trở lên, iPad 16.115.1108.0 trở lên); phông Aptos và biểu tượng thẻ mới cũng đến iPhone, Android, Mac.",
+    "url": "https://x.com/NeowinFeed/status/2130935566652858507",
+    "published": "2026-12-10T15:00:04+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity"
+    ]
+  },
+  {
+    "id": "vnexpress-5154601",
+    "source": "vnexpress",
+    "title": "Giá xăng dầu hôm nay 10/12: Giá xăng tăng, dầu giảm",
+    "summary": "Từ 15h chiều 10/12, liên Bộ Công Thương – Tài chính điều chỉnh giá nhiên liệu theo hai chiều ngược nhau. Xăng E10 RON 95-III tăng 150 đồng lên 18.730 đồng/lít, E5 RON 92 tăng 80 đồng lên 17.920 đồng/lít, trong khi dầu diesel giảm mạnh 980 đồng còn 23.800 đồng/lít; mazut tăng 780 đồng lên 18.360 đồng/kg. Kỳ này cơ quan quản lý không trích lập và không chi Quỹ bình ổn cho mặt hàng nào. Giá thế giới đi xuống sau khi tồn kho dầu thô Mỹ tăng 2,4 triệu thùng, gần gấp đôi dự báo, làm dấy lên lo ngại dư cung. Diesel rẻ hơn giúp giảm chi phí cho vận tải và sản xuất.",
+    "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-10-12-5154601.html",
+    "published": "2026-12-10T14:44:15+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/wm1-wm1-l1060867jpg-1796882518-8928-1796888520.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=962NCIwLkUKey4NOtyqJPQ"
+  },
+  {
+    "id": "vnexpress-5154576",
+    "source": "vnexpress",
+    "title": "Siêu tên lửa Trung Quốc có khả năng tái sử dụng hoàn toàn",
+    "summary": "Trung Quốc đang phát triển tên lửa hạng nặng Trường Chinh 9B, có thể đưa khoảng 50 tấn hàng lên quỹ đạo rồi thu hồi cả hai tầng để bay lại. Mô hình động cơ rộng khoảng 10 m được trưng bày tại triển lãm hàng không vũ trụ ở Quảng Đông từ 7 đến 13/12; bản hoàn chỉnh có thể cao hơn 100 m với 30 động cơ ở tầng đẩy. Cả hai tầng sẽ hạ cánh thẳng đứng, khác các tên lửa chỉ thu hồi tầng đẩy, nhờ đó giảm mạnh chi phí và tăng tần suất phóng. Tên lửa phục vụ các sứ mệnh Mặt Trăng có người lái, nhưng vẫn cần thêm nhiều thử nghiệm trước khi hoạt động.",
+    "url": "https://vnexpress.net/sieu-ten-lua-trung-quoc-co-kha-nang-tai-su-dung-hoan-toan-5154576.html",
+    "published": "2026-12-10T14:06:24+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/VNEMach-1796876327-9743-1796876568.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=C31k7Ed7aR-RIlM56MYmVQ"
+  },
+  {
+    "id": "x-2130920201160114529",
+    "source": "x",
+    "title": "Android 18 Beta 1 đã có cho máy Pixel",
+    "summary": "Google vừa phát hành bản beta đầu tiên của Android 18, tập trung vào quyền riêng tư, bảo mật và hiệu năng. Người dùng có điện thoại Pixel được hỗ trợ có thể đăng ký chương trình beta miễn phí để nhận bản cập nhật qua mạng (OTA); từ nay các bản beta ra khoảng hai tuần một lần thay vì chờ mốc hằng tháng. Điểm mới dễ thấy gồm trình chọn ảnh có thêm ô mở camera ngay bên trong, chế độ cửa sổ trên máy tính bảng hoặc màn hình ngoài giữ bố cục khi xoay máy, và hỗ trợ phím phần cứng mới. Đây vẫn là bản thử nghiệm, nên chỉ nên cài trên máy phụ; Google dự kiến ổn định nền tảng vào tháng 2.",
+    "url": "https://x.com/AlternativeTo/status/2130920201160114529",
+    "published": "2026-12-10T13:59:01+07:00",
+    "tags": [
+      "android",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZKMoYpbYAAxFog?format=jpg&name=small"
+  },
+  {
     "id": "x-2130905392708239802",
     "source": "x",
     "title": "Điện thoại Samsung cho xem app nào hay đánh thức CPU",
@@ -6140,61 +6204,6 @@
       "ai",
       "dev",
       "hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5151886",
-    "source": "vnexpress",
-    "title": "Vì sao Hà Nội chưa thoát khỏi ô nhiễm không khí?",
-    "summary": "Sáng 1/12, chỉ số AQI tại công viên Nhân Chính lên 165, mức xấu, dù số liệu Cục Môi trường cho thấy 73,28% số ngày ở Hà Nội đạt mức tốt và trung bình, nhỉnh hơn cùng kỳ 2025. PM2.5 trung bình vẫn ở khoảng 41 µg/m3, cao hơn hẳn giới hạn quốc gia 25 µg/m3. Nguồn lớn nhất (27%) là bụi thứ cấp, sinh ra khi khí thải giao thông, công nghiệp, nông nghiệp phản ứng hóa học trong khí quyển, cộng với nghịch nhiệt và gió yếu mùa đông. Thành phố đã chuyển 44,3% xe buýt sang điện và CNG, thí điểm vùng phát thải thấp ở Hoàn Kiếm, nhưng xe máy xăng vẫn chiếm 94-97% trong vành đai 1. Chuyên gia nhấn mạnh ô nhiễm vượt địa giới nên cần phối hợp kiểm soát phát thải cả vùng.",
-    "url": "https://vnexpress.net/vi-sao-ha-noi-chua-thoat-khoi-o-nhiem-khong-khi-5151886.html",
-    "published": "2026-12-04T13:00:39+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152107",
-    "source": "vnexpress",
-    "title": "Giá smartphone có thể tăng 30% năm 2027",
-    "summary": "IDC dự báo khủng hoảng chip nhớ sẽ kéo doanh số smartphone toàn cầu giảm 14% năm 2026 và thêm 12,6% năm 2027, xuống khoảng 953 triệu máy, lần đầu dưới một tỷ kể từ 2012. Nguyên nhân là các đơn hàng cho trung tâm dữ liệu AI đang chiếm khoảng một nửa công suất DRAM và NAND toàn cầu, đẩy giá linh kiện cho điện tử tiêu dùng tăng vọt. Giá bán trung bình smartphone có thể lên 682 USD, các hãng lớn tăng giá 10-30%; máy dưới 200 USD và điện thoại Android chịu thiệt nặng nhất, còn iPhone chỉ giảm nhẹ. PC cũng dự kiến xuống 227 triệu máy năm 2027, thấp nhất từ 2005, và nguồn cung bộ nhớ khó hạ nhiệt trước nửa cuối 2028.",
-    "url": "https://vnexpress.net/gia-smartphone-co-the-tang-30-nam-2027-5152107.html",
-    "published": "2026-12-04T12:00:00+07:00",
-    "tags": [
-      "cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5152274",
-    "source": "vnexpress",
-    "title": "Jensen Huang: Tôi từ chức CEO Nvidia vì ngoại tình với cấp dưới",
-    "summary": "Tại phiên điều trần của Ủy ban Ngân hàng Thượng viện Mỹ ngày 3/12, CEO Nvidia Jensen Huang lần đầu thừa nhận từng có quan hệ ngoài hôn nhân với một nhân viên cấp cao, vi phạm quy tắc ứng xử của công ty, và cho biết đó là lý do ông từ chức ngày 12/11. Ông nhấn mạnh quyết định này không liên quan Alice Huang, nữ doanh nhân từng quan hệ với ông và bị nghi là gián điệp Trung Quốc. Thượng nghị sĩ John Kennedy chỉ trích việc Huang được phục chức ngày 23/11 trong khi nhân viên liên quan đã nghỉ, gọi đó là tiêu chuẩn kép. Phiên chất vấn kéo dài khoảng 3 giờ với 24 thành viên ủy ban.",
-    "url": "https://vnexpress.net/jensen-huang-toi-tu-chuc-ceo-nvidia-vi-ngoai-tinh-voi-cap-duoi-5152274.html",
-    "published": "2026-12-04T11:43:16+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152293",
-    "source": "vnexpress",
-    "title": "Đề xuất chừa 6 m giữa quốc lộ 22 để bố trí metro",
-    "summary": "Sở Xây dựng TP HCM đề xuất khi mở rộng hơn 8 km quốc lộ 22 (từ nút An Sương đến Vành đai 3) lên 60 m sẽ chừa dải giữa rộng 6 m cho metro số 2 đoạn Tham Lương - An Hạ và metro 2S đến Khu đô thị Tây Bắc. Mỗi bên vẫn có 5 làn xe, hai làn sát tim đường chạy 80 km/h; tại hai nút giao lớn dải metro thu còn 3 m. Để nhường chỗ, cầu vượt ở 7 nút giao được tách thành hai kết cấu độc lập, khiến phần BOT tăng 1.030 tỷ lên khoảng 5.137 tỷ đồng. Tổng vốn dự án khoảng 11.371 tỷ, mục tiêu xong năm 2029, còn hai đoạn metro dự kiến hoàn thành năm 2030.",
-    "url": "https://vnexpress.net/de-xuat-chua-6-m-giua-quoc-lo-22-de-bo-tri-metro-5152293.html",
-    "published": "2026-12-04T11:11:24+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152201",
-    "source": "vnexpress",
-    "title": "Startup AI của 'quái kiệt' Lê Viết Quốc gọi vốn 1,2 tỷ USD",
-    "summary": "Discovery Loop, startup AI thành lập tháng 8 bởi Jeff Dean, Sanjay Ghemawat, Oriol Vinyals và nhà khoa học gốc Huế Lê Viết Quốc, vừa huy động 1,2 tỷ USD ở vòng hạt giống chỉ sau bốn tháng. Vòng vốn do Radical Ventures và Khosla Ventures dẫn đầu, có Alphabet cùng hơn 200 nhà đầu tư cá nhân như Geoffrey Hinton, Yann LeCun, Fei-Fei Li. Mục tiêu của công ty là tự động hóa nghiên cứu máy học, kỹ thuật và khoa học: AI tự chạy thí nghiệm, phân tích kết quả rồi cải tiến mô hình. Theo Jeff Dean, đội 39 người đã tự dựng hạ tầng riêng gồm hệ thống quản lý phiên bản, hệ tệp phân tán và bộ lập lịch cụm ngay những ngày đầu.",
-    "url": "https://vnexpress.net/startup-ai-cua-quai-kiet-le-viet-quoc-goi-von-1-2-ty-usd-5152201.html",
-    "published": "2026-12-04T11:00:00+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
     ]
   }
 ]
