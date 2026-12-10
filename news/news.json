@@ -1,5 +1,56 @@
 [
   {
+    "id": "x-2130845023541350824",
+    "source": "x",
+    "title": "Dùng VLC thay trình phát mặc định trên Google TV",
+    "summary": "How-To Geek khuyên người xem phim lưu sẵn trên Google TV nên cài VLC thay cho trình phát mặc định vốn hay báo \"định dạng không hỗ trợ\" và ít tùy chỉnh. VLC miễn phí, mã nguồn mở, không quảng cáo hay theo dõi, tải được ngay từ Play Store. Ứng dụng phát được MKV, MP4, AVI, MOV, FLV, cả video 4K HEVC nếu TV hỗ trợ giải mã phần cứng. Điểm đáng giá là duyệt được thư mục chia sẻ trong mạng nhà, xem phim từ máy tính mà không cần chép ra USB. VLC còn có chỉnh tốc độ, tỉ lệ khung hình, đổi phụ đề và âm thanh, xem tiếp chỗ cũ, danh sách phát.",
+    "url": "https://x.com/howtogeek/status/2130845023541350824",
+    "published": "2026-12-10T09:00:17+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJIQcOXoAA_SfZ?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154365",
+    "source": "vnexpress",
+    "title": "UAV Việt Nam kéo cờ bay qua khán đài",
+    "summary": "Sáng 10/12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 khai mạc tại sân bay Gia Lâm, Hà Nội, với Tổng Bí thư, Chủ tịch nước Tô Lâm tham dự. Lần đầu tiên, đội hình 19 máy bay không người lái do Việt Nam chế tạo kéo cờ Tổ quốc, cờ Đảng và cờ triển lãm bay qua khán đài. Chương trình nghệ thuật \"Bay lên Việt Nam\" dài 40 phút có gần 3.000 người tham gia, mở màn bằng hình tượng Thánh Gióng cưỡi ngựa sắt. Hàng trăm người dân đứng trên đê Xuân Quan chờ xem trực thăng bay chào mừng, gây ùn tắc cục bộ. Triển lãm mở cửa cho người dân tham quan trong hai ngày 12-13/12.",
+    "url": "https://vnexpress.net/khai-mac-trien-lam-quoc-phong-quoc-te-viet-nam-2026-5154365.html",
+    "published": "2026-12-10T08:45:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/wm1-wm1-uav-jpeg-1796870565-8111-1796870637.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=hWVhmiwqEcYOYyipOVC8fw"
+  },
+  {
+    "id": "x-2130834901821722696",
+    "source": "x",
+    "title": "WhatsApp sắp dùng AI dọn ảnh chụp màn hình",
+    "summary": "WhatsApp đang phát triển mục \"Review screenshots\" trong phần quản lý dung lượng, được WABetaInfo phát hiện trong bản beta Android 2.26.49.1. Tính năng dùng một mô hình AI nhỏ chạy ngay trên điện thoại để tìm các ảnh chụp màn hình tích tụ trong mọi cuộc trò chuyện, không gửi ảnh lên máy chủ. Bạn có thể xem gộp một chỗ, sắp xếp theo ngày hoặc dung lượng, rồi xóa hàng loạt hoặc giữ lại ảnh cần thiết, ảnh và video thường không bị đụng tới. Hiện tính năng chưa mở cho cả người dùng beta và chưa rõ khi nào có trên iOS, nhưng sẽ hữu ích cho máy hay đầy bộ nhớ.",
+    "url": "https://x.com/NeowinFeed/status/2130834901821722696",
+    "published": "2026-12-10T08:20:04+07:00",
+    "tags": [
+      "app",
+      "android",
+      "ai"
+    ]
+  },
+  {
+    "id": "vnexpress-5154391",
+    "source": "vnexpress",
+    "title": "Nút tắt nguồn ẩn ít người biết trên iPhone",
+    "summary": "Một video TikTok gần 7 triệu lượt xem chỉ ra rằng iPhone có nút tắt nguồn ảo trong Trung tâm điều khiển, ngoài cách bấm đồng thời phím nguồn và âm lượng. Chỉ cần vuốt từ góc trên bên phải xuống, nhấn giữ biểu tượng nguồn ở góc trên cùng rồi kéo thanh trượt để tắt máy. Nút này thực ra đã có từ iOS 18 năm 2024 nhưng nhiều người không để ý. Chuyên gia khuyên nên khởi động lại điện thoại mỗi tuần, theo khuyến nghị của NSA, để làm gián đoạn một số mã độc chạy ngầm, giải phóng bộ nhớ tạm và giảm hao pin do tiến trình nền.",
+    "url": "https://vnexpress.net/nut-tat-nguon-an-it-nguoi-biet-tren-iphone-5154391.html",
+    "published": "2026-12-10T08:08:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/wm1-dsc2366-1796827288-3865-17-4573-7104-1796864787.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=y-T2o4mlg1orxnLACOY0Wg"
+  },
+  {
     "id": "x-2130829932951474378",
     "source": "x",
     "title": "10 lệnh có sẵn trong Windows 11 để tự sửa lỗi",
@@ -11,6 +62,19 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZI6iEpWYAA32Gl?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130829872394117281",
+    "source": "x",
+    "title": "Biến ảnh chụp bảng thành bảng tính trên Windows 11",
+    "summary": "Neowin hướng dẫn chuyển ảnh chụp một bảng số liệu thành bảng sửa được mà không cần gõ lại, dùng công cụ miễn phí có sẵn. Với Snipping Tool trên Windows 11, bấm Win + Shift + S chụp vùng có bảng, mở ảnh, chọn Scan text rồi Copy as table và dán vào bảng tính. Nếu đã cài PowerToys (miễn phí trên GitHub hoặc Microsoft Store), bật Text Extractor, bấm Win + Shift + T, chọn biểu tượng bảng và kéo chuột quanh bảng. Cách này dán được vào Excel, Google Sheets hay LibreOffice Calc, tiết kiệm nhiều thời gian khi nhận dữ liệu dạng ảnh.",
+    "url": "https://x.com/NeowinFeed/status/2130829872394117281",
+    "published": "2026-12-10T08:00:05+07:00",
+    "tags": [
+      "windows",
+      "productivity",
+      "tips"
+    ]
   },
   {
     "id": "x-2130829606056063152",
@@ -6109,63 +6173,6 @@
     "tags": [
       "linux",
       "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5151386",
-    "source": "vnexpress",
-    "title": "Nỗi bất an khiến Estonia đóng cửa biên giới với Nga",
-    "summary": "Ngày 30/11, Estonia đóng Cầu Hữu nghị ở Narva cùng 4 cửa khẩu đường bộ khác trên đường biên giới dài 338 km với Nga trong ít nhất 6 tháng, viện dẫn lý do an ninh quốc gia. Quyết định đến sau hai vụ nhắm vào doanh nghiệp quốc phòng: vụ cháy tại Milrem Robotics, hãng làm xe mặt đất không người lái, ngày 15/8 và âm mưu đánh bom, phóng hỏa Threod Systems, hãng UAV, bị chặn ngày 14/11; cơ quan an ninh KAPO cáo buộc tình báo Nga đứng sau. Từ năm 2022, Estonia quy cho Nga ít nhất 30 vụ phá hoại, còn AP đếm hơn 225 vụ trên khắp châu Âu. Người dân nói tiếng Nga ở Narva, vốn qua lại hai bên để thăm người thân, sẽ chịu ảnh hưởng nặng nhất.",
-    "url": "https://vnexpress.net/noi-bat-an-khien-estonia-dong-cua-bien-gioi-voi-nga-5151386.html",
-    "published": "2026-12-04T05:00:00+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151640",
-    "source": "vnexpress",
-    "title": "Thiết kế iPhone 20 có thể không đột phá",
-    "summary": "Theo tài khoản rò rỉ yeux1122 dẫn nguồn chuỗi cung ứng Hàn Quốc, mẫu iPhone kỷ niệm 20 năm ra mắt mùa thu 2027 nhiều khả năng chưa đạt thiết kế không viền hoàn toàn. Lý do là linh kiện màn hình quá đắt và tỷ lệ sản xuất đạt chuẩn thấp, nên camera ẩn dưới màn hình cũng lỡ hẹn và Dynamic Island vẫn được giữ, chỉ thu nhỏ hơn. Trước đó, Apple được cho là đã bỏ ý tưởng vỏ gần như toàn kính vì khó ghép nối và bảo đảm độ bền, chuyển sang kính cong trước sau cùng khung kim loại mảnh. Máy có thể vẫn giữ viền khoảng 1 mm, dùng hiệu ứng khúc xạ của kính cong để tạo cảm giác gần như không viền.",
-    "url": "https://vnexpress.net/thiet-ke-iphone-20-co-the-khong-dot-pha-5151640.html",
-    "published": "2026-12-04T05:00:00+07:00",
-    "tags": [
-      "cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5152066",
-    "source": "vnexpress",
-    "title": "Sản xuất sôi động cuối năm",
-    "summary": "Nhiều nhà máy chạy hết công suất cuối năm nhờ đơn hàng tăng; ví dụ công ty may Dony ở TP HCM nhận đơn lớn bất ngờ từ châu Phi, giúp doanh thu cả năm có thể tăng khoảng 20%, gấp đôi kế hoạch. Chỉ số PMI của S&P Global cho thấy sản lượng và đơn hàng mới ngành sản xuất Việt Nam tiếp tục tăng mạnh, nối dài chuỗi 19 tháng đi lên. Cục Thống kê ước chỉ số sản xuất công nghiệp tháng 11 tăng 18,6% so với cùng kỳ, cộng dồn 11 tháng tăng 13%, cao nhất giai đoạn 2019-2026. Vasep dự báo xuất khẩu thủy sản năm nay đạt kỷ lục 12,5 tỷ USD nhờ nhu cầu mua sắm Tết.",
-    "url": "https://vnexpress.net/san-xuat-soi-dong-cuoi-nam-5152066.html",
-    "published": "2026-12-04T04:00:00+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128576391713300964",
-    "source": "x",
-    "title": "Render Attribution: truy từng pixel về dòng code đã vẽ nó để huấn luyện RL",
-    "summary": "Bài báo 'Who Drew That Pixel?' giải quyết vấn đề khi mô hình sinh code vẽ hình (SVG, TikZ, HTML): GRPO chấm một điểm chung cho cả đoạn code, nên mũi tên đúng và hộp sai bị thưởng phạt như nhau. Nhóm vẽ lại code với mỗi phần tử một màu riêng để biết pixel nào do dòng nào vẽ, ghép từng phần tử với phần tương ứng trong ảnh mẫu rồi chấm điểm riêng cho code của nó (RA-GRPO). Cùng reward và số bước, RA-GRPO thắng ở cả 5 benchmark, LPIPS tốt hơn 23% trên VFIG-Bench, chỉ tốn thêm tối đa 1,3% thời gian huấn luyện. Bộ công cụ who_draws(), fit(), findings() còn giúp Qwen3.8-27B sửa hình trong 4 lượt tốt hơn 16 lượt trước, ít hơn 84% token.",
-    "url": "https://x.com/HexuanMattWang/status/2128576391713300964",
-    "published": "2026-12-04T02:45:33+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128574509032804832",
-    "source": "x",
-    "title": "Vì sao inference LLM đang vượt khỏi PagedAttention",
-    "summary": "Một kỹ sư inference giải thích PagedAttention của vLLM mượn ý tưởng bộ nhớ ảo từ hệ điều hành: chia KV cache thành các block nhỏ cấp phát động, xóa bỏ phân mảnh do cấp phát liền khối. Nhưng cấp phát hiệu quả không có nghĩa là dùng ít bộ nhớ hay chạy nhanh hơn, vì lượng KV phải lưu và đọc vẫn vậy. Các nút cổ chai mới nằm ở băng thông bộ nhớ khi decode ngữ cảnh dài, kernel attention (FlashAttention), kích thước KV (GQA, MQA, MLA) và lập lịch (continuous batching, prefix caching, speculative decoding). Những kỹ thuật này hoạt động ở các tầng khác nhau chứ không thay thế nhau, nên tối ưu serving phải nhìn cả hệ thống để tìm đúng chỗ nghẽn.",
-    "url": "https://x.com/GonnabeNikhil/status/2128574509032804832",
-    "published": "2026-12-04T02:38:04+07:00",
-    "tags": [
-      "ai",
-      "dev"
     ]
   }
 ]
