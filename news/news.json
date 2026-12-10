@@ -1,5 +1,33 @@
 [
   {
+    "id": "x-2130890282501558573",
+    "source": "x",
+    "title": "LayerPal: app điện thoại cho máy in 3D Bambu không cần cloud",
+    "summary": "Tác giả How-To Geek chuyển máy in 3D Bambu Lab sang chế độ chỉ mạng LAN để Bambu không lưu lại lịch sử in, nhưng mất ứng dụng Bambu Handy. Anh dùng Bambuddy, phần mềm tự host quản lý máy in, rồi tự viết app iPhone tên LayerPal kết nối qua API của Bambuddy để nhận thông báo hết sợi, tắc đầu phun, in xong và xem nhanh trạng thái. LayerPal sẽ được mở mã nguồn, dự kiến lên App Store và có thể cả Play Store; dùng ngoài nhà được qua Tailscale hoặc reverse proxy. Đây là lựa chọn đáng thử cho ai muốn giữ quyền riêng tư.",
+    "url": "https://x.com/howtogeek/status/2130890282501558573",
+    "published": "2026-12-10T12:00:08+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJxa4RXMAAT5VZ?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130889830511046938",
+    "source": "x",
+    "title": "Firefox 162: nhập dữ liệu từ Arc trước khi Arc đóng cửa",
+    "summary": "Mozilla phát hành Firefox 162 miễn phí cho Windows, macOS và Linux. Điểm đáng chú ý nhất là nhập thẳng dữ liệu từ trình duyệt Arc, chuyển các Space và mục yêu thích thành dấu trang, đúng lúc Arc sẽ ngừng hoạt động hẳn vào ngày 22/12. Bản này còn có phím tắt sao chép URL đã lọc bỏ tham số theo dõi, tìm nhanh đoạn chữ đang chọn và sửa lỗi video HDR bị nhạt màu khi xem toàn màn hình trên Windows. Nếu đang dùng Arc, đây là lúc nên cập nhật Firefox để chuyển dữ liệu sang trước hạn chót.",
+    "url": "https://x.com/NeowinFeed/status/2130889830511046938",
+    "published": "2026-12-10T11:58:20+07:00",
+    "tags": [
+      "app",
+      "browser",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJw7ynaYAA-epw?format=jpg&name=small"
+  },
+  {
     "id": "x-2130889692401009127",
     "source": "x",
     "title": "Outlook mới sẽ không tự động thay Outlook cũ",
@@ -12,6 +40,18 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZJwxhibMAAOk6_?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154505",
+    "source": "vnexpress",
+    "title": "Khách đến sân bay Changi có thể không cần tự lấy hành lý",
+    "summary": "Sân bay Changi (Singapore) ra mắt dịch vụ Arrive & Go: khách nhập cảnh xong có thể đi thẳng, nhân viên sẽ nhận vali ở băng chuyền và chở đến khách sạn. Khách phải đặt trước từ 24 giờ đến 14 ngày, tải lên mã thẻ hành lý và ảnh vali chậm nhất một giờ trước cất cánh. Giá từ 42 SGD (khoảng 830.000 đồng) cho một kiện, 78 SGD cho hai kiện và 100 SGD cho ba kiện, áp dụng với chuyến hạ cánh từ 5h đến 13h30 và khách ở khách sạn trong danh sách. Dịch vụ hữu ích cho người muốn đi họp, tham quan ngay hoặc gia đình có con nhỏ.",
+    "url": "https://vnexpress.net/khach-den-san-bay-changi-co-the-khong-can-tu-lay-hanh-ly-5154505.html",
+    "published": "2026-12-10T11:53:52+07:00",
+    "tags": [
+      "du-lich"
+    ],
+    "image": "https://vcdn1-dulich.vnecdn.net/2026/12/10/hanhly-1796872036-8528-1796872328.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=L8_CDY4HOnUF27nTo4hJKQ"
   },
   {
     "id": "vnexpress-5154507",
@@ -48,6 +88,18 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/images-1796809722-8284-1796810077.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=a_0E4CnAEwBpbqHgRfP6Gw"
+  },
+  {
+    "id": "vnexpress-5154526",
+    "source": "vnexpress",
+    "title": "Số người ngộ độc thực phẩm tăng 182% trong 10 tháng đầu năm",
+    "summary": "Cục An toàn thực phẩm (Bộ Y tế) cho biết 10 tháng đầu 2026 cả nước có 102 vụ ngộ độc thực phẩm với 3.956 người mắc, số vụ tăng 45% còn số người mắc tăng 182% so với cùng kỳ. Số ca tử vong giảm 40%, nhưng các vụ ngộ độc tập thể ở bếp ăn trường học, khu công nghiệp và thức ăn đường phố khiến số người bị ảnh hưởng tăng vọt, như vụ bánh mì ở Đồng Tháp làm hơn 350 người nhập viện. Nguyên nhân chính là khâu sơ chế, bảo quản sai và nguyên liệu không rõ nguồn gốc. Đợt kiểm tra hơn 62.000 cơ sở phát hiện hơn 5.700 nơi vi phạm, 29 cơ sở bị đình chỉ.",
+    "url": "https://vnexpress.net/so-nguoi-ngo-doc-thuc-pham-tang-182-trong-10-thang-dau-nam-5154526.html",
+    "published": "2026-12-10T10:34:45+07:00",
+    "tags": [
+      "suc-khoe"
+    ],
+    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/10/anh-chup-man-hinh-luc-17968728-7590-9295-1796872877.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=-8smnaiT0ua2b8Eit2LlSw"
   },
   {
     "id": "vnexpress-5154493",
@@ -112,6 +164,20 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZJIQcOXoAA_SfZ?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130845006780944894",
+    "source": "x",
+    "title": "Wolf: cả nhà cùng stream game từ một GPU máy chủ",
+    "summary": "Một cây bút của XDA dùng Wolf, phần mềm chạy trong Docker thuộc dự án Games on Whales, để biến chiếc RTX 3080 trong máy chủ gia đình thành máy stream game cho nhiều người cùng lúc. Khác Sunshine chỉ chia sẻ một màn hình, Wolf tạo phiên riêng cho từng người, mỗi người có game và file lưu riêng; Steam, RetroArch hay cả desktop chạy trong container riêng. Phía người chơi chỉ cần ứng dụng Moonlight quen thuộc, nhập PIN là kết nối. Cài đặt cần chút công sức, nhất là với card Nvidia, nhưng tận dụng được GPU vốn để không.",
+    "url": "https://x.com/xdadevelopers/status/2130845006780944894",
+    "published": "2026-12-10T09:00:13+07:00",
+    "tags": [
+      "app",
+      "selfhosted",
+      "gaming"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJIPebWMAAd8rY?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5154365",
@@ -6123,63 +6189,6 @@
     "published": "2026-12-04T09:48:02+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128679483469414514",
-    "source": "x",
-    "title": "RSD: agent tự học từ thất bại mà không cần nhãn hay reward",
-    "summary": "Bài báo Retrospective Self-Distillation (RSD), đạt giải Best Paper Runner-up ở workshop NeurIPS 2026 về học liên tục, giải bài toán agent có nhiều trải nghiệm nhưng không có lời giải mẫu cho SFT hay reward cho RL. Ý tưởng là cùng một model đóng hai vai: học trò hành động chỉ với lịch sử hiện có, còn thầy được xem ngữ cảnh đặc quyền sau khi tập kết thúc, gồm quỹ đạo thành công của tác vụ tương tự, bài học rút ra, phản tư và diễn biến về sau, rồi chấm lại từng hành động của học trò. Sau đó chưng cất thầy vào học trò theo kiểu on-policy, không cần ground truth hay reward. Với Qwen3-8B/14B, ScienceWorld tăng từ 12,9% lên 20,6% (29,8% khi có model frontier gợi ý cách dựng ngữ cảnh), ALFWorld từ 62,9% lên 76,6%, nhỉnh hơn cả GRPO dùng reward ngoài.",
-    "url": "https://x.com/zhuokaiz/status/2128679483469414514",
-    "published": "2026-12-04T09:35:12+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128676466992754792",
-    "source": "x",
-    "title": "Qwen4-35B-A3B ra mắt: kết hợp DeltaNet, sparse attention và 4 dòng residual",
-    "summary": "Alibaba phát hành Qwen4-35B-A3B, mô hình MoE đa phương thức (văn bản, ảnh, video), ngữ cảnh 1M token, giấy phép Apache 2.0, được Hugging Face hỗ trợ ngay trong transformers, llama.cpp, vLLM, SGLang và MLX. Mô hình có khoảng 35B tham số chính, chỉ 3,8B kích hoạt mỗi token, cộng thêm bảng embedding n-gram theo lớp 20,5B mà mỗi token chỉ tra 16 dòng. Bộ giải mã lặp khối 4 lớp: ba lớp Gated DeltaNet cập nhật một bộ nhớ cố định, lớp thứ tư dùng Qwen Sparse Attention, trong đó bộ chỉ mục gom token theo nhóm 4 và chọn tối đa 512 nhóm, tức khoảng 2.048 token, để attention đọc. Mỗi token còn mang 4 dòng residual song song, được cổng học trộn trước mỗi khối; đây là cách giữ chi phí ngữ cảnh dài thấp mà vẫn tra được chi tiết ở bất kỳ đâu.",
-    "url": "https://x.com/mervenoyann/status/2128676466992754792",
-    "published": "2026-12-04T09:23:13+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152161",
-    "source": "vnexpress",
-    "title": "Thiết bị báo trộm khiến nhiều chìa khóa thông minh tại TP HCM tê liệt",
-    "summary": "Người dân quanh đường số 57B, phường Tân Tạo, TP HCM phản ánh smartkey ôtô, xe máy và remote cửa cuốn đồng loạt không dùng được. Trung tâm Tần số vô tuyến điện khu vực II dò ra nguồn nhiễu là một hệ thống báo trộm có wifi và sóng di động, lắp đã lâu nhưng bị lỗi nên phát liên tục ở tần số 433,9225 MHz, trùng dải mà các chìa khóa thông minh dùng. Chủ nhà đồng ý tháo thiết bị và mọi thứ hoạt động lại ngay. Cục Tần số cho biết đã gặp nhiều ca tương tự như bộ báo cháy không dây ở Hà Nội hồi tháng 4, và khuyên chỉ dùng thiết bị vô tuyến có chứng nhận hợp quy.",
-    "url": "https://vnexpress.net/thiet-bi-bao-trom-khien-nhieu-chia-khoa-thong-minh-tai-tp-hcm-te-liet-5152161.html",
-    "published": "2026-12-04T08:55:09+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2128659534038151459",
-    "source": "x",
-    "title": "Lỗi Netfilter 21 năm tuổi trong Linux cho phép vượt tường lửa bằng gói IPv6 phân mảnh",
-    "summary": "CVE-2026-139281 (CVSS 9.1) là lỗi trong conntrack của Netfilter, tồn tại khoảng 21 năm, cho phép kẻ tấn công từ xa không cần xác thực lách luật tường lửa có trạng thái. Nguyên nhân: khi ráp lại các mảnh IPv6, kernel lưu vị trí trường Next Header trong biến u8, nên chuỗi extension header dài quá byte 255 làm offset bị tràn và cắt cụt. Kết quả là conntrack ghi nhận một bộ tuple tầng vận chuyển khác với bộ mà tầng nhận gói thực sự dùng, khiến gói độc lọt tới dịch vụ bị chặn. Bản vá có trong 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 và 7.4-rc1; chưa vá được thì có thể tắt IPv6.",
-    "url": "https://x.com/securestep9/status/2128659534038151459",
-    "published": "2026-12-04T08:15:56+07:00",
-    "tags": [
-      "linux",
-      "security"
-    ]
-  },
-  {
-    "id": "vnexpress-5152106",
-    "source": "vnexpress",
-    "title": "Mỹ cảnh báo nguy cơ AI bẻ khóa hệ thống mã hóa toàn cầu",
-    "summary": "Ngày 3/12, NSA cảnh báo các phát hiện mới từ những công ty AI, nổi bật là Anthropic, là mối đe dọa đáng kể với hệ mật mã hiện hành, và thúc giục chuyển sang mật mã hậu lượng tử càng sớm càng tốt. Cả NSA lẫn Anthropic chưa công bố chi tiết kỹ thuật; giới bảo mật cho rằng Anthropic có thể đã tìm ra một hướng tấn công lượng tử trên lý thuyết nhắm vào các bài toán nền tảng của mật mã. NSA đưa ra danh sách việc cần làm như rà soát mọi ứng dụng dùng mã hóa và nâng máy chủ TLS lên chuẩn mới nhất. Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle cùng ủng hộ chuyển sang thuật toán chuẩn NIST, vì dữ liệu mã hóa bị thu thập hôm nay có thể bị giải mã sau này.",
-    "url": "https://vnexpress.net/my-canh-bao-nguy-co-ai-be-khoa-he-thong-ma-hoa-toan-cau-5152106.html",
-    "published": "2026-12-04T07:50:47+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
     ]
   }
 ]
