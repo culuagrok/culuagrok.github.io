@@ -1,5 +1,55 @@
 [
   {
+    "id": "vnexpress-5154493",
+    "source": "vnexpress",
+    "title": "Công chức Hải Phòng đi làm xa, phụ nữ sinh hai con được hỗ trợ tiền",
+    "summary": "HĐND TP Hải Phòng vừa thông qua loạt chính sách hỗ trợ từ ngân sách địa phương tại kỳ họp cuối năm 2026. Cán bộ, công chức phải đi làm xa sau sáp nhập được hỗ trợ 1,8 triệu, 2,7 triệu hoặc 3,6 triệu đồng mỗi tháng tùy quãng đường từ 15 km đến trên 45 km; người thuê nhà gần cơ quan nhận 2,7 triệu đồng. Chính sách áp dụng từ 1/1 đến 30/6/2027, dự kiến chi khoảng 60 tỷ đồng cho 3.000 người. Để khuyến khích sinh con, phụ nữ thường trú sinh đủ hai con trước 35 tuổi được hỗ trợ một lần 3 triệu đồng. Các nghị quyết còn hỗ trợ người cao tuổi khám bệnh và nhân viên nấu ăn mầm non.",
+    "url": "https://vnexpress.net/cong-chuc-hai-phong-di-lam-xa-phu-nu-sinh-hai-con-duoc-ho-tro-tien-5154493.html",
+    "published": "2026-12-10T10:28:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/1792545690945b11941319c9749b6b-7126-4730-1796869278.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=fuIBA3jhmOCbo-WaVZG3hA"
+  },
+  {
+    "id": "vnexpress-5154455",
+    "source": "vnexpress",
+    "title": "Nvidia lần đầu tiết lộ số tiền bán chip tại Trung Quốc",
+    "summary": "Trong báo cáo 10-Q gửi SEC ngày 9/12, Nvidia lần đầu công bố doanh thu tại Trung Quốc là 2,4 tỷ USD, chủ yếu từ chip AI H200. Hàng bán quốc tế chiếm 37% doanh thu quý III năm tài chính 2027, kết thúc ngày 26/10. H200 dùng bộ nhớ HBM3e 141 GB, băng thông 4,8 TB/s, từng được Mỹ cấp phép bán sang Trung Quốc nhưng đã ngừng từ tháng 11. Nvidia vẫn lỗ 0,4 tỷ USD hàng tồn kho H200 vì Bắc Kinh muốn doanh nghiệp ưu tiên chip nội địa, và hãng không thể tăng giá để bù khoản thuế 25% nộp cho Mỹ. Báo cáo này từng bị trì hoãn do bê bối liên quan CEO Jensen Huang.",
+    "url": "https://vnexpress.net/nvidia-lan-dau-tiet-lo-so-tien-ban-chip-tai-trung-quoc-5154455.html",
+    "published": "2026-12-10T10:10:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/afp-dpa-pa-1796871584-4682-1796871641.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=1s1ax60ztXyJA1Au9ihabQ"
+  },
+  {
+    "id": "x-2130860135245312245",
+    "source": "x",
+    "title": "ZimaOS: thay Google Drive bằng ổ lưu trữ tại nhà, miễn phí",
+    "summary": "ZDNET giới thiệu ZimaOS, hệ điều hành NAS miễn phí dựa trên Linux, giúp biến máy tính cũ, Raspberry Pi hoặc máy ảo thành kho lưu file riêng trong mạng nhà thay cho Google Drive. Cài đặt khá dễ: tải file .img, ghi ra USB bằng Balena Etcher, khởi động máy rồi làm theo vài bước, sau đó quản lý qua trình duyệt. Bạn tạo thư mục, chia sẻ qua Samba, phân quyền thành viên và có thể bật Time Machine để khôi phục; còn có ứng dụng khách cho macOS, iOS và Windows. Lợi ích chính là giấy tờ nhạy cảm như hợp đồng, tài khoản ngân hàng nằm tại nhà, không bị dùng để huấn luyện AI.",
+    "url": "https://x.com/ZDNET/status/2130860135245312245",
+    "published": "2026-12-10T10:00:20+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "selfhosted"
+    ]
+  },
+  {
+    "id": "x-2130860117893538096",
+    "source": "x",
+    "title": "LiberNT: hệ điều hành miễn phí giống Windows, không phải Linux",
+    "summary": "LiberNT là hệ điều hành miễn phí, mã nguồn mở tách từ ReactOS, mang giao diện kiểu Windows và hướng tới chạy được ứng dụng, driver của Windows 11. Người viết MUO cài thử trên máy ảo 2 nhân, 4 GB RAM: bước cài chỉ mất 14 giây, cài thêm Firefox và các thành phần khoảng 80 giây. 7-Zip, Process Explorer và PowerShell bản ZIP chạy được, nhưng Minecraft thì không cài nổi. Bản hiện tại 0.4.17 vẫn ở giai đoạn alpha, hợp để vọc thử trong máy ảo hơn là dùng hằng ngày. Tải tại libernt.com nếu bạn tò mò về một lựa chọn thay Windows.",
+    "url": "https://x.com/MUO_official/status/2130860117893538096",
+    "published": "2026-12-10T10:00:16+07:00",
+    "tags": [
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJV_D0XQAA0b8v?format=jpg&name=small"
+  },
+  {
     "id": "x-2130845023541350824",
     "source": "x",
     "title": "Dùng VLC thay trình phát mặc định trên Google TV",
@@ -6121,55 +6171,6 @@
     "summary": "OpenZFS 2.4.5 chính thức hỗ trợ Linux kernel 4.18 đến 7.3 cùng FreeBSD 13.3 và 14.x, sửa nhận diện write cache trên kernel từ 6.11 và lỗi phát hiện SHA-256 trên chip ARM. Khôi phục pool nhanh hơn nhờ tăng tốc rewind và chấp nhận hư hỏng nhỏ; luồng đồng bộ transaction group không còn đốt CPU liên tục khi pool bị treo. Phần RAID-Z expansion được vá quan trọng: từ chối ổ thay thế nhỏ hơn, dựng lại đúng dữ liệu ở các hàng chưa reflow, giữ dữ liệu khôi phục khi import thất bại. Bản này còn sửa use-after-free trong ARC/L2ARC, deadlock với extended attributes, lỗi receive khối nén Zstandard và thêm `zpool status -c phy` để xem thống kê SAS PHY, nên người chạy RAID-Z nên nâng cấp.",
     "url": "https://x.com/linuxiac/status/2128617751518630363",
     "published": "2026-12-04T05:29:54+07:00",
-    "tags": [
-      "linux",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128614808832630799",
-    "source": "x",
-    "title": "OpenRSI-AI-Infra-Bench: cho agent AI tự tối ưu hệ thống serving 24 giờ",
-    "summary": "OpenRSI cùng đội SGLang-Omni ra benchmark gồm 8 tác vụ serving đã kiểm chứng trên production, để đo agent AI tối ưu hạ tầng thật chứ không phải workload giả. Mỗi lượt: một agent, một GPU H100, 24 giờ không người hướng dẫn; agent tự profile, tìm nút cổ chai và sửa runtime, rồi một giám khảo niêm phong chạy lại trong container sạch. Để chống 'ăn gian', bài nộp phải giữ WER TTS ≤ 2%, độ trễ P95 ≤ 1,03 lần baseline và streaming thật. Bảng đầu: Gemini 4 Carbon tăng tốc trung bình 2,27 lần, Kimi K3.1 Pro và Claude Opus 5.5 cùng 1,77 lần. Bài học: agent chủ yếu sửa hệ thống quanh mô hình, như một dòng cho luồng encoder CosyVoice3 ngủ thay vì busy-spin, tăng 32,5% thông lượng.",
-    "url": "https://x.com/OpenRSI/status/2128614808832630799",
-    "published": "2026-12-04T05:18:12+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128613624021229888",
-    "source": "x",
-    "title": "Ai2 ra Molmo 3 4B/8B: mô hình thị giác không gian 3D mở hoàn toàn",
-    "summary": "Allen Institute for AI phát hành Molmo 3 bản 4B và 8B (model card ghi thực tế 9B tham số), giấy phép Apache 2.0, mở cả trọng số lẫn dữ liệu huấn luyện. Mô hình ước lượng độ sâu và hướng bề mặt, khớp cùng một điểm qua nhiều góc nhìn, vẽ hộp bao 3D và xuất mặt nạ phân đoạn; bản 4B cần khoảng 16 GB VRAM. Điểm đáng chú ý là model card nói thẳng việc dự đoán hành động robot nằm ngoài phạm vi. Nghĩa là dev làm robot gắp thả hay ứng dụng AR có sẵn một lớp nhận thức không gian miễn phí chạy trên một GPU, nhưng lập kế hoạch chuyển động và cầm nắm vẫn phải tự làm.",
-    "url": "https://x.com/MartinSzerment/status/2128613624021229888",
-    "published": "2026-12-04T05:13:30+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "3d"
-    ]
-  },
-  {
-    "id": "x-2128613366604124272",
-    "source": "x",
-    "title": "FrontierCS 2: xoá phần đóng góp của paper, bắt agent viết lại tốt hơn tác giả",
-    "summary": "Nhóm BAIR (UC Berkeley) ra benchmark FrontierCS 2 gồm 48 tác vụ từ 48 bài báo khoa học máy tính thuộc 13 lĩnh vực như ML systems, HPC, cơ sở dữ liệu, mật mã, robot. Cách dựng rất gọn: lấy repo gốc của tác giả, xoá đúng đoạn code hiện thực đóng góp chính, giữ nguyên phần còn lại; code bị xoá trở thành đáp án ẩn. Agent có 5 giờ, được chấm điểm từng patch trên bộ workload phát triển, nhưng chỉ đậu nếu bản cuối thắng code tác giả trên mọi chỉ số và mọi workload ẩn. Claude Opus 5.5 trong Claude Code đậu 28/48, Gemini 4 Carbon và Argon 26, GPT-6 Astra 22; một phần ba số bài chưa model nào làm được. Điểm đáng chú ý cho dev: harness cũng là một phần năng lực, và chi phí mỗi lượt chênh tới 400 lần giữa các model.",
-    "url": "https://x.com/kaivornxbt/status/2128613366604124272",
-    "published": "2026-12-04T05:12:28+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128613072969281543",
-    "source": "x",
-    "title": "Alpine Linux 3.25: lên kernel 7.3 LTS, PostgreSQL 19 mặc định",
-    "summary": "Alpine Linux 3.25, bản phân phối nhẹ không dùng systemd, xây trên musl libc và BusyBox, đã ra mắt. Thay đổi lớn nhất là chuyển từ kernel 6.18 LTS lên 7.3 LTS (riêng Raspberry Pi vẫn ở 6.18), cùng GNOME 51, KDE Plasma 6.8, COSMIC 1.12 và Qt 6.12. Phía máy chủ và container có Docker 29.10, Valkey 9.2, Xen 4.22; PostgreSQL 19 thành mặc định và PostgreSQL 16 bị gỡ khỏi kho. Bộ công cụ dev được nâng cấp: Go 1.27, Rust 1.100, LLVM 23, Node.js 26.13 LTS, .NET 11. Khi nâng cấp cần chạy lại grub-install vì GRUB lên 2.16, chuyển dữ liệu khỏi PostgreSQL 16 trước, và dùng apk upgrade --available.",
-    "url": "https://x.com/linuxiac/status/2128613072969281543",
-    "published": "2026-12-04T05:11:18+07:00",
     "tags": [
       "linux",
       "opensource"
