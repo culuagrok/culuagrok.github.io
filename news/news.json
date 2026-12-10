@@ -1,5 +1,55 @@
 [
   {
+    "id": "x-2130889692401009127",
+    "source": "x",
+    "title": "Outlook mới sẽ không tự động thay Outlook cũ",
+    "summary": "Microsoft xác nhận đợt chuyển từ Outlook cổ điển sang \"New Outlook\" dự kiến tháng 3/2027 sẽ không còn diễn ra tự động. Thay vào đó, quản trị viên dùng chính sách chuyển đổi có kiểm soát qua Group Policy, Cloud Policy hoặc khóa Registry DoNewOutlookAutoMigration. Khi bật, người dùng sẽ thấy ba lời nhắc qua ba lần mở ứng dụng và vẫn có quyền từ chối để ở lại bản cũ. Với người quen Outlook cổ điển trên Windows, đây là tin tốt vì không bị ép đổi giao diện; Microsoft cũng đang bổ sung Copilot cho bản cũ.",
+    "url": "https://x.com/NeowinFeed/status/2130889692401009127",
+    "published": "2026-12-10T11:57:47+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJwxhibMAAOk6_?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154507",
+    "source": "vnexpress",
+    "title": "Cổ đông Nhật nhận hơn 500 tỷ đồng cổ tức từ Nhựa Tiền Phong sau 9 năm",
+    "summary": "Nhựa Thiếu niên Tiền Phong (NTP) vừa duyệt tạm ứng cổ tức tiền mặt năm 2026 tỷ lệ 50%, tức 5.000 đồng mỗi cổ phiếu, dự kiến trả cuối tháng 1/2027. Với 15% vốn, tập đoàn hóa chất Nhật Sekisui Chemical sẽ nhận gần 154 tỷ đồng, khoản cổ tức lớn nhất kể từ khi đầu tư. Tính cả đợt này, Sekisui đã nhận khoảng 543 tỷ đồng, tương đương 55% số vốn 989 tỷ đồng bỏ ra năm 2017 để gom gần 13,4 triệu cổ phiếu. Hai bên hợp tác từ 2013 qua sản xuất OEM ống nhựa, và Sekisui giữ nguyên tỷ lệ sở hữu 15% suốt 9 năm qua.",
+    "url": "https://vnexpress.net/co-dong-nhat-nhan-hon-500-ty-dong-co-tuc-tu-nhua-tien-phong-sau-9-nam-5154507.html",
+    "published": "2026-12-10T11:17:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/5-1796870604-3227-1796870653.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=nC3tA-aakbhhQ97F4JfKhg"
+  },
+  {
+    "id": "x-2130875210148577650",
+    "source": "x",
+    "title": "Reddit tự đoán tuổi, hạn chế tài khoản bị coi là thiếu niên",
+    "summary": "Reddit bắt đầu áp dụng toàn cầu, gồm cả Mỹ, mô hình đoán độ tuổi dựa trên tuổi tài khoản, email, bài đăng, bình luận và các cộng đồng đã theo dõi. Tài khoản bị xếp vào nhóm 13-17 tuổi sẽ không nhận được lời mời chat mới, không xem được nội dung NSFW, không tắt được Safe Search và bị giới hạn hồ sơ công khai. Ở Mỹ và EU còn có \"quiet hours\" tắt thông báo đẩy. Nếu bạn là người lớn mà bị xếp nhầm, có thể xác minh tuổi qua kho ứng dụng trên điện thoại hoặc dịch vụ Persona; Reddit nói không nhận dữ liệu cá nhân bạn gửi cho bên xác minh.",
+    "url": "https://x.com/PCMag/status/2130875210148577650",
+    "published": "2026-12-10T11:00:14+07:00",
+    "tags": [
+      "app",
+      "privacy"
+    ]
+  },
+  {
+    "id": "vnexpress-5154324",
+    "source": "vnexpress",
+    "title": "EU công bố kế hoạch giảm đau khổ cho gà",
+    "summary": "Ngày 9/12, Ủy ban châu Âu trình dự thảo luật chấm dứt nuôi gà đẻ trứng trong lồng theo lộ trình 12 năm. Luật nhắm tới 143 triệu con gà đang bị nhốt lồng, chiếm 34,5% tổng đàn ở 27 nước thành viên, đồng thời đặt hạn chót chấm dứt việc tiêu hủy gà trống con mới nở. Gà thịt nuôi trên sàn không thuộc phạm vi luật. Đề xuất bắt nguồn từ sáng kiến công dân năm 2018 với 1,4 triệu chữ ký, từng bị trì hoãn đến khi tòa án EU yêu cầu đưa ra mốc thời gian. Tỷ lệ nuôi lồng vẫn chênh lệch lớn: Đức đã cấm hẳn, Pháp còn 22%, Ba Lan tới 62%; các nhóm bảo vệ động vật cho rằng 5 năm là đủ.",
+    "url": "https://vnexpress.net/eu-cong-bo-ke-hoach-giam-dau-kho-cho-ga-5154324.html",
+    "published": "2026-12-10T10:59:00+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/images-1796809722-8284-1796810077.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=a_0E4CnAEwBpbqHgRfP6Gw"
+  },
+  {
     "id": "vnexpress-5154493",
     "source": "vnexpress",
     "title": "Công chức Hải Phòng đi làm xa, phụ nữ sinh hai con được hỗ trợ tiền",
@@ -99,6 +149,18 @@
       "cong-nghe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/wm1-dsc2366-1796827288-3865-17-4573-7104-1796864787.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=y-T2o4mlg1orxnLACOY0Wg"
+  },
+  {
+    "id": "x-2130829931563159906",
+    "source": "x",
+    "title": "Cách dứt điểm email quảng cáo không mong muốn",
+    "summary": "PCMag hướng dẫn thoát khỏi các danh sách email quảng cáo thay vì chỉ xóa thư mỗi ngày. Cách gọn nhất là bấm liên kết hủy đăng ký, thường bị giấu nhỏ ở cuối thư; rủi ro đây là bẫy của kẻ gửi rác là thấp, nhưng thư nào trông đáng ngờ thì đánh dấu spam rồi xóa. Gmail tự hiện nút Unsubscribe cạnh tên người gửi khi phát hiện liên kết hợp lệ, trên điện thoại nằm trong menu ba chấm. Outlook.com và ứng dụng Outlook cũng có dòng nhắc hủy đăng ký ở đầu thư. Đây là mẹo miễn phí giúp hộp thư gọn hơn ngay hôm nay.",
+    "url": "https://x.com/PCMag/status/2130829931563159906",
+    "published": "2026-12-10T08:00:19+07:00",
+    "tags": [
+      "tips",
+      "productivity"
+    ]
   },
   {
     "id": "x-2130829932951474378",
@@ -6118,62 +6180,6 @@
     "published": "2026-12-04T07:50:47+07:00",
     "tags": [
       "khoa-hoc-cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5152151",
-    "source": "vnexpress",
-    "title": "Giá vàng thế giới lên cao nhất hai tuần",
-    "summary": "Phiên 3/12, vàng giao ngay tăng 73 USD lên 3.732 USD/ounce, có lúc chạm 3.778 USD, mức cao nhất kể từ giữa tháng 11. Lực đẩy đến từ số liệu việc làm tư nhân Mỹ của ADP yếu đi và giá dầu giảm, khiến thị trường bớt lo Fed phải siết lãi suất thêm. Dòng tiền cũng rời tiền số sau khi Bitcoin xuống thấp nhất hai năm, giữa lúc các hãng công nghệ kêu gọi gấp rút chuyển sang mã hóa hậu lượng tử. Bạc tăng hơn 3% lên 45,7 USD và bạch kim tăng 2% lên 1.360 USD; báo cáo việc làm chính thức của Mỹ ra ngày 4/12 sẽ là phép thử tiếp theo.",
-    "url": "https://vnexpress.net/gia-vang-the-gioi-len-cao-nhat-hai-tuan-5152151.html",
-    "published": "2026-12-04T07:44:05+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5152050",
-    "source": "vnexpress",
-    "title": "Doanh nghiệp lợi gì khi Việt Nam được nâng hạng tín nhiệm quốc gia?",
-    "summary": "Việt Nam hiện được Moody's xếp Ba1, S&P và Fitch xếp BB+, chỉ cách ngưỡng Đầu tư một bậc, còn R&I của Nhật đã nâng lên BBB- từ tháng 10. Theo VIS Ratings, việc Moody's nâng từ Ba2 lên Ba1 về lý thuyết giúp doanh nghiệp giảm khoảng 0,6 điểm phần trăm chi phí vay vốn ngoại, và nếu đạt hạng Đầu tư sẽ giảm thêm 0,8 điểm. Xếp hạng quốc gia đóng vai trò trần cho xếp hạng doanh nghiệp, nên khi trần nâng, doanh nghiệp dễ tiếp cận quỹ hưu trí, bảo hiểm quốc tế và các kênh như trái phiếu Panda lãi 1-3%. Điều này quan trọng vì tín dụng ngân hàng trong nước đã chạm giới hạn.",
-    "url": "https://vnexpress.net/doanh-nghiep-loi-gi-khi-viet-nam-duoc-nang-hang-tin-nhiem-quoc-gia-5152050.html",
-    "published": "2026-12-04T07:00:00+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128635040926171378",
-    "source": "x",
-    "title": "Kaggle ra mắt QualsBench: đo khả năng AI agent tự làm nghiên cứu tính toán",
-    "summary": "Kaggle hợp tác Quadrillion Labs công bố QualsBench, benchmark công khai đầu tiên kiểm tra AI agent có tự làm nghiên cứu tính toán trong điều kiện mơ hồ hay không, đặt tên theo kỳ thi qualifying của nghiên cứu sinh. Agent chỉ nhận đề ngắn, công cụ tìm kiếm web và tài nguyên tính toán, không có code mẫu hay gợi ý phương pháp; chúng phải tự khám phá dữ liệu, đọc tài liệu, chọn hướng và nộp mô hình chạy được, sau đó được chấm trên dữ liệu ẩn. Bộ gồm 160 tác vụ (118 công khai, 42 riêng tư), mỗi mô hình chạy 5 lần, xếp hạng bằng Elo kèm số token và thời gian. Kết luận: mô hình giỏi khi có hướng dẫn rõ, nhưng yếu khi phải tự chẩn đoán vì sao thí nghiệm kém; hiện Gemini 4 Neon dẫn đầu với 1.716 điểm.",
-    "url": "https://x.com/kaggle/status/2128635040926171378",
-    "published": "2026-12-04T06:38:36+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152128",
-    "source": "vnexpress",
-    "title": "Việt Nam thúc đẩy các dự án công nghệ hạt nhân, vũ trụ với Nga",
-    "summary": "Ngày 3/12 tại Saint Petersburg, Bộ trưởng Khoa học và Công nghệ Vũ Hải Quân làm việc với Rosatom và Roscosmos về hợp tác hạt nhân và vũ trụ. Với Rosatom, hai bên bàn việc đẩy nhanh dự án Trung tâm Nghiên cứu khoa học và công nghệ hạt nhân, duy trì lò phản ứng Đà Lạt và mở rộng sang công nghệ lượng tử; phía Nga gợi ý thêm y học hạt nhân, dược phẩm phóng xạ và bản sao số của trung tâm. Với Roscosmos, nội dung ưu tiên là hiệp định liên chính phủ về hệ thống định vị Glonass, hướng tới ký năm 2027, cùng hợp tác vệ tinh và đào tạo nhân lực.",
-    "url": "https://vnexpress.net/viet-nam-thuc-day-cac-du-an-cong-nghe-hat-nhan-vu-tru-voi-nga-5152128.html",
-    "published": "2026-12-04T06:05:21+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "x-2128617751518630363",
-    "source": "x",
-    "title": "OpenZFS 2.4.5: hỗ trợ kernel 7.3, sửa RAID-Z expansion và khôi phục pool",
-    "summary": "OpenZFS 2.4.5 chính thức hỗ trợ Linux kernel 4.18 đến 7.3 cùng FreeBSD 13.3 và 14.x, sửa nhận diện write cache trên kernel từ 6.11 và lỗi phát hiện SHA-256 trên chip ARM. Khôi phục pool nhanh hơn nhờ tăng tốc rewind và chấp nhận hư hỏng nhỏ; luồng đồng bộ transaction group không còn đốt CPU liên tục khi pool bị treo. Phần RAID-Z expansion được vá quan trọng: từ chối ổ thay thế nhỏ hơn, dựng lại đúng dữ liệu ở các hàng chưa reflow, giữ dữ liệu khôi phục khi import thất bại. Bản này còn sửa use-after-free trong ARC/L2ARC, deadlock với extended attributes, lỗi receive khối nén Zstandard và thêm `zpool status -c phy` để xem thống kê SAS PHY, nên người chạy RAID-Z nên nâng cấp.",
-    "url": "https://x.com/linuxiac/status/2128617751518630363",
-    "published": "2026-12-04T05:29:54+07:00",
-    "tags": [
-      "linux",
-      "opensource"
     ]
   }
 ]
