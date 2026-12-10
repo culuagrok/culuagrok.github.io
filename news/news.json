@@ -1,5 +1,42 @@
 [
   {
+    "id": "vnexpress-5154689",
+    "source": "vnexpress",
+    "title": "Volkswagen thưởng hơn 50.000 USD cho nhân viên nghỉ việc sớm",
+    "summary": "Volkswagen công bố khoản thưởng tới 50.000 euro (gần 54.000 USD) cho nhân viên tự nguyện chấm dứt hợp đồng trước cuối tháng 2/2027; nếu quyết định muộn hơn, mức thưởng tối đa chỉ còn 25.000 euro và chương trình kết thúc ngày 30/6/2027. Số tiền cụ thể tùy thu nhập và thâm niên. Hãng xe lớn nhất nước Đức muốn cắt giảm chi phí nhanh hơn trong bối cảnh cạnh tranh gay gắt từ xe Trung Quốc, chi phí năng lượng cao và quá trình chuyển sang xe điện gặp khó. Năm nay Volkswagen đã ghi nhận 3,5 tỷ euro chi phí liên quan đến cắt giảm việc làm, với kế hoạch đề xuất nghỉ việc cho khoảng 15.000 nhân sự.",
+    "url": "https://vnexpress.net/volkswagen-thuong-hon-50-000-usd-cho-nhan-vien-nghi-viec-som-5154689.html",
+    "published": "2026-12-10T15:42:52+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/2019t150241z-rc1a40430000-rtrm-2956-7736-1796891434.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=D3-yOWbxTocGd078_eZysQ"
+  },
+  {
+    "id": "x-2130939595579666499",
+    "source": "x",
+    "title": "Trợ lý AI Instinct chat được qua Google Messages",
+    "summary": "Instinct, trợ lý AI cá nhân dạng agent ra mắt từ tháng 8/2026, nay đã nhắn tin được qua Google Messages bằng RCS for Business tại Mỹ, và sẽ mở rộng toàn cầu. Trước đây người dùng chỉ chat với Instinct qua iMessage và WhatsApp; giờ app nhắn tin mặc định trên cả Android lẫn iPhone đều dùng được. Khi đổi qua lại giữa các app, Instinct vẫn giữ trí nhớ, tài khoản đã kết nối và các việc đang làm dở, không cần chuyển dữ liệu. Dịch vụ hiện vẫn chỉ vào được bằng mã mời, nên muốn thử bạn cần xin mã từ người đang dùng.",
+    "url": "https://x.com/NeowinFeed/status/2130939595579666499",
+    "published": "2026-12-10T15:16:05+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "android"
+    ]
+  },
+  {
+    "id": "vnexpress-5154643",
+    "source": "vnexpress",
+    "title": "Không khí lạnh tràn về, miền Bắc giảm 11 độ C",
+    "summary": "Khối không khí lạnh tràn về từ đêm 9/12 đã khiến nhiệt độ miền Bắc chiều 10/12 thấp hơn hôm trước 7–11 độ C, khép lại đợt nóng bất thường giữa mùa đông. Lạng Sơn từ 27,8 độ xuống còn 16,4 độ, Hải Dương giảm 10,6 độ, còn tại Hà Nội trạm Láng giảm 8,4 độ xuống 21,6 độ C; chỉ ba ngày trước, Hà Đông còn lên 34,3 độ. Đêm nay khí lạnh lan xuống Bắc Trung Bộ, nhiệt độ thấp nhất Bắc Bộ khoảng 16–19 độ, vùng núi dưới 14 độ. Vịnh Bắc Bộ và bắc Biển Đông có gió mạnh, sóng cao 2–5 m, tàu thuyền cần chú ý.",
+    "url": "https://vnexpress.net/khong-khi-lanh-tran-ve-mien-bac-giam-11-do-c-5154643.html",
+    "published": "2026-12-10T15:02:29+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/wm1-img-jpg-1796890007-6947-1796890021.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=btbtafvkN8DjLmUEkueHpA"
+  },
+  {
     "id": "x-2130935591038496820",
     "source": "x",
     "title": "Flatseal: xem và chặn quyền của app Flatpak trên Linux",
@@ -39,6 +76,19 @@
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/wm1-wm1-l1060867jpg-1796882518-8928-1796888520.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=962NCIwLkUKey4NOtyqJPQ"
   },
   {
+    "id": "x-2130924241495249259",
+    "source": "x",
+    "title": "Bitwarden: trình quản lý mật khẩu miễn phí vẫn rất đáng dùng",
+    "summary": "PCMag cập nhật bài đánh giá Bitwarden, chấm 4/5 và gọi đây là một trong những trình quản lý mật khẩu hào phóng nhất. Gói miễn phí cho tối đa hai người, lưu mật khẩu và passkey không giới hạn thiết bị, có tích hợp email ẩn danh (alias), quét rò rỉ dữ liệu theo tên người dùng, chia sẻ qua Bitwarden Send và xác thực hai lớp bằng tối đa năm khóa bảo mật. Bitwarden chạy trên Windows, Mac, Linux, Android, iOS và tiện ích trình duyệt, còn cho tự host bản Bitwarden Lite. Điểm trừ là gói trả phí đã tăng giá đáng kể và tính năng kiểm tra độ mạnh mật khẩu bị khóa sau paywall.",
+    "url": "https://x.com/PCMag/status/2130924241495249259",
+    "published": "2026-12-10T14:15:04+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "opensource"
+    ]
+  },
+  {
     "id": "vnexpress-5154576",
     "source": "vnexpress",
     "title": "Siêu tên lửa Trung Quốc có khả năng tái sử dụng hoàn toàn",
@@ -62,6 +112,19 @@
       "app"
     ],
     "image": "https://pbs.twimg.com/media/HZKMoYpbYAAxFog?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130905391923871984",
+    "source": "x",
+    "title": "Task Manager Windows 11 báo sai tốc độ CPU: đừng hoảng",
+    "summary": "Microsoft xác nhận đang điều tra lỗi Task Manager đứng yên con số tốc độ CPU (GHz) ở thẻ Performance trên bản Insider Experimental 26340.10147. Người dùng Windows 11 thường cũng gặp tình trạng tương tự sau khi cài bản cập nhật tùy chọn KB5132057: Task Manager chỉ hiện khoảng 1,33 GHz trong khi CPU-Z đo được hơn 4 GHz. Theo các báo cáo, chip vẫn tăng xung bình thường, chỉ là lỗi hiển thị. Nếu thấy số liệu lạ, hãy kiểm tra bằng công cụ miễn phí CPU-Z hoặc HWiNFO trước khi nghĩ máy chậm; một số người gỡ bản cập nhật thì hết lỗi.",
+    "url": "https://x.com/MUO_official/status/2130905391923871984",
+    "published": "2026-12-10T13:00:10+07:00",
+    "tags": [
+      "windows",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZJ_KVTXoAAScuG?format=jpg&name=small"
   },
   {
     "id": "x-2130905392708239802",
@@ -6144,66 +6207,6 @@
     "tags": [
       "the-gioi",
       "cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5152347",
-    "source": "vnexpress",
-    "title": "Sẽ dùng AI cảnh báo hàng giả trên nền tảng số",
-    "summary": "Thủ tướng ngày 3/12 phê duyệt đề án chống hàng giả trên nền tảng số giai đoạn 2027-2030, trong đó Bộ Công Thương sẽ xây dựng hệ thống cảnh báo gian lận dùng AI và phân tích dữ liệu. Hệ thống chuẩn hóa dữ liệu người bán, gian hàng, sản phẩm, lịch sử vi phạm và dùng mã số, mã vạch hợp pháp để đối chiếu hàng chào bán với lô hàng, nguồn gốc thật, từ đó chọn đối tượng kiểm tra theo mức rủi ro. Giai đoạn 2029-2030, hệ thống sẽ phân tích quan hệ giữa người bán và nguồn hàng, kết nối thêm dữ liệu thuế, hải quan, sở hữu trí tuệ. Toàn bộ người bán, người livestream và tiếp thị liên kết cũng phải xác thực danh tính điện tử trong 2027-2028, khi thị trường thương mại điện tử ước đạt 37 tỷ USD năm 2026.",
-    "url": "https://vnexpress.net/se-dung-ai-canh-bao-hang-gia-tren-nen-tang-so-5152347.html",
-    "published": "2026-12-04T14:11:20+07:00",
-    "tags": [
-      "kinh-doanh",
-      "cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2128739008419398065",
-    "source": "x",
-    "title": "Kimi K3.1 Pro chạy tới 90 tok/s trên 4 Mac Studio M5 Ultra nối RDMA",
-    "summary": "Theo @bebuu_ai, Kimi K3.1 Pro chạy được bằng trọng số gốc không lượng tử hóa trên bốn Mac Studio M5 Ultra 512 GB nối với nhau qua Thunderbolt 5 RDMA. Hệ thống dùng một server suy luận MLX tự viết kèm mô hình nháp DSpark cho speculative decoding, trong khi mlx-lm gốc chỉ đạt 2,9 tok/s trên cùng phần cứng. Kết quả: viết code 32-48 tok/s, toán 51-56 tok/s, sửa file nhiều đoạn chép lại 72-90 tok/s. Với context 119K token, prefill giảm từ khoảng 270 xuống 115 giây và decode vẫn giữ khoảng 30 tok/s; 8 người dùng đồng thời đạt tổng 76 tok/s. Điểm đáng học là RDMA giữa các máy cộng speculative decoding có thể biến cụm Mac thành nền tảng chạy mô hình lớn khả dụng.",
-    "url": "https://x.com/bebuu_ai/status/2128739008419398065",
-    "published": "2026-12-04T13:31:44+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128737819606835610",
-    "source": "x",
-    "title": "DeepSeek V4.1 Flash 748B chạy trên một RTX 4090 ở gần 79 tok/s",
-    "summary": "Theo @bebuu_ai, nhóm Axel Labs đã chạy DeepSeek V4.1 Flash 748B tham số bằng đúng bộ trọng số gốc 510 GB (FP8 + MXFP4), không lượng tử thêm, trên một RTX 4090. Cấu hình kết hợp GPU dùng 22,7 GiB VRAM với CPU AMD EPYC 9534 và khoảng 468 GiB RAM hệ thống, tức phần lớn trọng số nằm ở RAM và GPU chỉ gánh phần nóng. Mô hình sinh một file SVG động 6.862 token ở 78,76 tok/s, thời gian ra token đầu 4,5 giây, trung bình 42,8 tok/s trên 18 prompt code và viết. Điểm đáng chú ý là với MoE thưa, một GPU tiêu dùng cộng RAM máy chủ dồi dào có thể chạy mô hình cỡ trăm tỷ tham số ở tốc độ dùng được, dù GPU chỉ tốn khoảng 96W.",
-    "url": "https://x.com/bebuu_ai/status/2128737819606835610",
-    "published": "2026-12-04T13:27:00+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128736085123666120",
-    "source": "x",
-    "title": "GameDojo: benchmark agent thời gian thực qua 120 trận đánh boss",
-    "summary": "GameDojo là benchmark mới đo agent tương tác thời gian thực: model phải điều khiển bàn phím và chuột để đánh 120 boss nổi tiếng từ nhiều thể loại game, chia 3 mức khó, kèm khoảng 600 giờ dữ liệu gameplay. Kết quả cho thấy khoảng cách giữa giỏi suy luận và phản xạ: Claude Opus bị The Radiance (Hollow Knight) hạ sau 19 giây khi boss còn 97% máu, GPT thua Genichiro (Sekiro) sau 40 giây. Ngược lại, model GameDojo-4B nhỏ của nhóm, huấn luyện chuyên cho tác vụ này, gây sát thương cao hơn các model frontier trong các trận cùng seed. Bài học là độ trễ và vòng lặp quan sát-hành động liên tục vẫn là điểm yếu của LLM lớn, nơi model nhỏ chuyên biệt có lợi thế; paper, code, dataset và model đều được công bố.",
-    "url": "https://x.com/kuanzhang2004/status/2128736085123666120",
-    "published": "2026-12-04T13:20:07+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128735068805812656",
-    "source": "x",
-    "title": "Qwen4-35B-A3B đạt gần 320 tok/s trên một RTX 3090 với context 256K",
-    "summary": "Dev @superalesha chạy được Qwen4-35B-A3B trên một card RTX 3090 24 GB với tốc độ 319,6 tok/s khi sinh code, kèm context 256K, MTP và vision cùng lúc. Bí quyết là giữ toàn bộ 10.240 expert của MoE trong VRAM ở mức lượng tử UD-IQ4_XS với KV cache int8, còn bảng n-gram 20B để ở RAM và phần vision 858 MiB chạy trên CPU. Anh vá engine Strata: gộp bộ định tuyến MoE 256x8 và bộ lập lịch expert vào một CUDA kernel, bật các kernel fuse cho kiến trúc sm_86 và tối ưu Gated DeltaNet. Prefill tăng 52% lên khoảng 3.000 tok/s ở 8K token. Bài học: với MoE ít tham số kích hoạt, tối ưu kernel định tuyến và bố trí bộ nhớ hợp lý có thể giúp GPU đời 2020 vượt cả số liệu ngày đầu trên RTX 5090.",
-    "url": "https://x.com/superalesha/status/2128735068805812656",
-    "published": "2026-12-04T13:16:05+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "hardware"
     ]
   }
 ]
