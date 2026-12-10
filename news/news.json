@@ -1,5 +1,16 @@
 [
   {
+    "id": "x-2130823032688054461",
+    "source": "x",
+    "title": "Apple Maps mở rộng Look Around và Flyover",
+    "summary": "Apple Maps vừa mở rộng hai tính năng xem bản đồ trực quan sang nhiều nơi mới. Look Around, chế độ xem ảnh đường phố độ phân giải cao kiểu Street View với hiệu ứng chuyển cảnh 3D, nay phủ khắp Vương quốc Anh thay vì chỉ London và Edinburgh, và đã có mặt ở Ấn Độ từ tháng trước. Flyover, chế độ ngắm thành phố và địa danh từ trên cao bằng mô hình 3D chân thực, được bổ sung hoặc khôi phục ở hơn 150 địa điểm trên năm châu lục, như São Paulo, Freiburg, Galway hay hàng chục thành phố Pháp, Ý. Tính năng miễn phí trong app Bản đồ trên iPhone, iPad và Mac, tiện để xem trước nơi sắp đi du lịch.",
+    "url": "https://x.com/9to5mac/status/2130823032688054461",
+    "published": "2026-12-10T07:32:54+07:00",
+    "tags": [
+      "app"
+    ]
+  },
+  {
     "id": "x-2130809515461243245",
     "source": "x",
     "title": "Gemini Notebook lên Gemini 4, thêm nút tắt hẳn tìm web",
@@ -26,6 +37,31 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/media/HZIfDTyXgAA-WbC?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130799694964027751",
+    "source": "x",
+    "title": "Thử các bàn phím cho đồng hồ Galaxy Watch",
+    "summary": "How-To Geek thử các app bàn phím có thể cài trên đồng hồ Galaxy Watch (Wear OS) để gõ chữ dễ hơn trên màn hình nhỏ. WatchKeys rút còn 14 phím to hơn theo bố cục QWERTY, các chữ còn lại gõ bằng cách vuốt lên. T9Key mang lại kiểu gõ T9 của điện thoại cục gạch, có gợi ý từ học theo thói quen lưu ngay trên máy và cho tạo từ tắt riêng, rất hợp với ai còn quen tay. Giữa hai bàn phím phổ biến, tác giả thấy bàn phím Samsung có sẵn dễ dùng hơn Gboard trên đồng hồ vì vuốt lên để đổi sang số, emoji, giọng nói hay viết tay, nên đỡ chật. Một số app bàn phím cho Wear OS là bản trả phí.",
+    "url": "https://x.com/howtogeek/status/2130799694964027751",
+    "published": "2026-12-10T06:00:10+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZIfB6vWUAA8K8n?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154413",
+    "source": "vnexpress",
+    "title": "Mbappe giúp Real Madrid nhấn chìm Arsenal ở Champions League",
+    "summary": "Real Madrid thắng Arsenal 4-2 ngay trên sân khách ở lượt thứ sáu vòng phân hạng Champions League, với cú đúp của Kylian Mbappe. Mbappe mở tỷ số chỉ sau 87 giây từ đường chuyền của Yan Diomande, cầu thủ được Mourinho xếp đá cánh trái thay Vinicius, rồi Diomande tự ghi bàn ở phút thứ tư. Arsenal trở thành đội đầu tiên trong lịch sử giải bị dẫn 0-2 chỉ sau bốn phút trên sân nhà; Martin Odegaard rút ngắn tỷ số ở phút 13 nhưng không đủ để lội ngược dòng. Với trận này, Mbappe ghi bàn hoặc kiến tạo trong 12 trận đá chính liên tiếp tại Champions League, vượt kỷ lục 11 trận của Cristiano Ronaldo và Vinicius.",
+    "url": "https://vnexpress.net/mbappe-giup-real-madrid-nhan-chim-arsenal-o-champions-league-5154413.html",
+    "published": "2026-12-10T05:17:41+07:00",
+    "tags": [
+      "the-thao"
+    ],
+    "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/a-nh-ma-n-hi-nh-lu-c-179685354-1400-6546-1796853580.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=twFYo5-0y3C4cqRjnHmiPg"
   },
   {
     "id": "x-2130784643792113783",
@@ -103,6 +139,18 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/AFP-20260916-AA-17092026-29545-2229-1367-1796842907.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9hlis1WHcXBjyBunstZJKw"
+  },
+  {
+    "id": "vnexpress-5154404",
+    "source": "vnexpress",
+    "title": "Chứng minh 'tôi không nợ thuế'",
+    "summary": "Trong bài góc nhìn trên VnExpress, tác giả kể việc mở ứng dụng eTax Mobile và thấy bị báo nợ hơn 18,75 triệu đồng lệ phí trước bạ nhà đất, hạn nộp từ 7/10/2025. Thực tế ông đã nộp đủ từ tháng 9/2025, đã nhận sổ hồng và thậm chí sang tên căn hộ cho người khác; mã khoản nợ và số tiền khớp hoàn toàn với chứng từ đã nộp. Gửi phản hồi qua app, năm ngày sau ông chỉ nhận lời nhắn gọi số máy bàn để được hướng dẫn. Tác giả cho rằng khi dữ liệu sai do hệ thống, trách nhiệm kiểm tra phải thuộc về cơ quan thuế chứ không đẩy về người dân, nhất là khi nợ thuế có thể dẫn đến tạm hoãn xuất cảnh.",
+    "url": "https://vnexpress.net/chung-minh-toi-khong-no-thue-5154404.html",
+    "published": "2026-12-10T00:00:31+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/20261209PhanTatDuc1-1796835270-4572-1796835319.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=UmVXw7vMbh2KF7qDmQr1RA"
   },
   {
     "id": "vnexpress-5154302",
@@ -6112,55 +6160,6 @@
     "published": "2026-12-04T01:15:31+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2128552176729694556",
-    "source": "x",
-    "title": "FLUX 3.1 Image: tạo và sửa ảnh trong 3 giây, thêm sửa ảnh bằng mask",
-    "summary": "Black Forest Labs ra FLUX 3.1 Image, mô hình tạo và chỉnh sửa ảnh tạo ảnh 1 MP trong khoảng 3 giây và ảnh 16 MP (tới 4K) dưới 15 giây; theo hãng, nó tăng 14 bậc trên bảng Elo so với FLUX 3 và vượt Nano Banana 2.1. Điểm mới đáng chú ý là sửa ảnh bằng mask: vùng người dùng tô quyết định pixel nào được phép đổi, phần còn lại giữ nguyên, cùng khả năng chỉ định màu bằng mã hex và vẽ bounding box để đặt vật thể. Model ghép được tới 10 ảnh tham chiếu để giữ nhất quán sản phẩm hay nhân vật. API có hai chế độ cùng tính năng: fast giá 0,015 USD/ảnh 1 MP cho khối lượng lớn, quality 0,030 USD khi cần chữ, chi tiết nhỏ; doanh nghiệp có thể mua quyền dùng weights để fine-tune và tự host.",
-    "url": "https://x.com/bfl_ai/status/2128552176729694556",
-    "published": "2026-12-04T01:09:20+07:00",
-    "tags": [
-      "ai",
-      "3d"
-    ]
-  },
-  {
-    "id": "x-2128549832675496333",
-    "source": "x",
-    "title": "Engine Rust + CUDA chạy mô hình robot π0.5 3,3B trên Jetson 8GB giá 250 USD",
-    "summary": "Một lập trình viên tự viết engine Rust + CUDA để chạy mô hình điều khiển robot π0.5 3,3 tỷ tham số của Physical Intelligence trên Jetson 8GB giá 250 USD, dùng dưới 4,8GB bộ nhớ. Engine kết hợp lượng tử hóa SpinQuant của Meta, vốn xoay ma trận bằng phép biến đổi Hadamard để giảm giá trị ngoại lai trước khi lượng tử 8-bit, với kỹ thuật Real-Time Chunking. Các kernel đáng chú ý gồm phép xoay Hadamard 8-bit được fuse ngay trong thanh ghi, kernel int8 Tensor Core theo nhóm 128 nhanh hơn cuBLAS, và kernel GPU viết bằng Rust qua cuda-oxide chỉ chậm hơn nvcc trong khoảng 1%. Tác giả báo cáo tốc độ gấp 3 lần một mô hình nhỏ hơn 7 lần, không mất độ chính xác đo được qua gần 2.000 lần chạy thử.",
-    "url": "https://x.com/aryan559552/status/2128549832675496333",
-    "published": "2026-12-04T01:00:01+07:00",
-    "tags": [
-      "ai",
-      "hardware",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128548119159984575",
-    "source": "x",
-    "title": "llm.asm trên CPU: nhanh hơn llama.cpp, nhưng chỉ ở chế độ int8 gần đúng",
-    "summary": "llm.asm chạy Qwen3-0.6B bằng một binary 33,2 KB viết thuần assembly x86-64, không cần libc, và README nói decode trên CPU nhanh hơn llama.cpp 18–36%. Đọc kỹ bảng benchmark thì chế độ khớp chính xác q8_0 (FAST_Q8=0) lại chậm hơn llama.cpp ở mọi số luồng: 7,18 so với 16,63 tok/s ở 1 luồng, 98,50 so với 105,08 ở 40 luồng. Phần thắng đến từ FAST_Q8=1, kernel AVX2 nhân int8 x int8, vẫn đúng 64/64 token greedy nhưng cosine tụt còn 0,99965. Lợi thế cũng co lại khi tăng luồng (+35,6% ở 4 luồng, +18% ở 32), nhiều khả năng do băng thông bộ nhớ thành nút cổ chai. Bài học: công bố tốc độ nên kèm con số ở chế độ chính xác.",
-    "url": "https://x.com/jatingargiitk/status/2128548119159984575",
-    "published": "2026-12-04T00:53:12+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128544978398052497",
-    "source": "x",
-    "title": "Multikernel Linux có bản cho kernel stable 7.0.14 và 6.8.12",
-    "summary": "Multikernel Linux cho phép một máy chạy song song nhiều kernel Linux, mỗi kernel giữ CPU và bộ nhớ riêng, không cần hypervisor ở giữa. Trước đây dự án chỉ bám bản mainline 7.0; nay có hai bản dựa trên nhánh stable: v7.0.14-mk6 trên Linux 7.0.14 (bản stable cuối của dòng 7.0) và v6.8.12-mk6 backport về 6.8.12, dòng kernel của Ubuntu 24.04 LTS. Cả hai có gói deb và rpm cho x86_64 và arm64, dùng chung công cụ kerf và cùng giao diện user space. Bản 6.8 mới chỉ được xác nhận khởi động và sinh kernel trong CI, nhóm đang mời người dùng production thử và phản hồi.",
-    "url": "https://x.com/c0ngwang/status/2128544978398052497",
-    "published": "2026-12-04T00:40:43+07:00",
-    "tags": [
-      "linux",
-      "opensource"
     ]
   }
 ]
