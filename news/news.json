@@ -1,5 +1,68 @@
 [
   {
+    "id": "vnexpress-5154697",
+    "source": "vnexpress",
+    "title": "Tàu vũ trụ bay lâu nhất quanh Sao Hỏa ngừng hoạt động",
+    "summary": "NASA vừa kết thúc nhiệm vụ của tàu quỹ đạo Mars Odyssey sau 25 năm, tàu hoạt động lâu nhất từng có quanh Sao Hỏa. Phóng tháng 4/2001, tàu lập bản đồ nguyên tố, khoáng chất trên bề mặt, tìm băng nước ở vùng cực và bay hơn 100.000 vòng quanh hành tinh đỏ. Đầu tháng 11, thêm một bánh đà phản lực giữ thăng bằng bị trục trặc, buộc tàu phải đốt nhiên liệu hydrazine để định hướng. Đến 6/12, áp suất bình nhiên liệu giảm cho thấy tàu gần cạn, nên NASA gửi lệnh kết thúc nhiệm vụ ngày 7/12; tàu vẫn bay quanh Sao Hỏa và về sau sẽ rơi vào khí quyển.",
+    "url": "https://vnexpress.net/tau-vu-tru-bay-lau-nhat-quanh-sao-hoa-ngung-hoat-dong-5154697.html",
+    "published": "2026-12-10T16:39:36+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/VNEMars-1796890616-4926-1796890666.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=VHsZpAZ66-JZ1uzKu4LGCw"
+  },
+  {
+    "id": "x-2130959723801280693",
+    "source": "x",
+    "title": "WhatsApp thử hẹn giờ đăng Status",
+    "summary": "Theo WABetaInfo, WhatsApp đang thử tính năng hẹn giờ đăng Status (trạng thái) trong bản beta Android 2.26.49.3. Cách dùng giống hẹn giờ gửi tin nhắn ra mắt tháng trước: soạn status, nhấn giữ nút gửi, chọn ngày giờ, bấm Next rồi chọn người được xem. Có thể đặt lịch sớm nhất 20 phút và xa nhất 27 ngày. Tính năng tiện cho cửa hàng báo khuyến mãi, hay cá nhân đăng lời chúc Giáng sinh, năm mới, sinh nhật trước, hoặc lúc sắp lên máy bay. Hiện chưa rõ khi nào tính năng tới bản chính thức.",
+    "url": "https://x.com/NeowinFeed/status/2130959723801280693",
+    "published": "2026-12-10T16:36:04+07:00",
+    "tags": [
+      "app",
+      "android"
+    ]
+  },
+  {
+    "id": "x-2130950690138693894",
+    "source": "x",
+    "title": "Thêm hơn 1.000 app cho F-Droid chỉ bằng mã QR",
+    "summary": "F-Droid, kho app mã nguồn mở miễn phí cho Android, cho phép thêm kho (repository) bên thứ ba để tải và cập nhật nhiều app hơn ngay trong một chỗ. Cách làm: ở tab Discover chạm biểu tượng hình hộp phía trên, mở danh sách repo rồi bấm nút thêm, quét mã QR hoặc dán link repo. How-To Geek gợi ý IzzyOnDroid với hơn một nghìn app mã nguồn mở như trình phát OnePlayer, PhotonCamera; và repo Guardian Project để cài, tự cập nhật Signal và Tor Browser. Nhiều nhà phát triển còn có repo riêng cho app của họ, như PixelFed. Mẹo hữu ích nếu bạn muốn bớt phụ thuộc Play Store.",
+    "url": "https://x.com/howtogeek/status/2130950690138693894",
+    "published": "2026-12-10T16:00:10+07:00",
+    "tags": [
+      "android",
+      "app",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZKoXDeWkAAqT6M?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130950679699005940",
+    "source": "x",
+    "title": "Dọn rác ổ phụ D:, E: trên Windows",
+    "summary": "MakeUseOf nhắc rằng Storage Sense của Windows chỉ dọn ổ cài hệ điều hành, trong khi ổ phụ như D:, E: cũng tích nhiều rác. Mẹo đầu tiên: nhấn Win+R, gõ cleanmgr, chọn ổ phụ để Disk Cleanup xóa thùng rác và bộ đệm shader DirectX. Kế đến, dùng một đoạn PowerShell quét các file .tmp, .log, .dmp trên ổ phụ và liệt kê theo dung lượng để bạn xem lại trước khi xóa, tránh mất dữ liệu đang dùng. Với Steam, vào Settings > Downloads > Clear Download Cache để dọn bộ đệm tải. Toàn công cụ có sẵn, miễn phí.",
+    "url": "https://x.com/MUO_official/status/2130950679699005940",
+    "published": "2026-12-10T16:00:07+07:00",
+    "tags": [
+      "windows",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZKoWd7XAAAfH5m?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154704",
+    "source": "vnexpress",
+    "title": "Giá USD ngân hàng đảo chiều tăng khi Fed nâng lãi suất",
+    "summary": "Sau gần một tuần giảm từ mức kỷ lục, giá USD tại ngân hàng chiều 10/12 tăng trở lại khi Fed nâng lãi suất thêm 25 điểm cơ bản, lần thứ hai trong năm. Vietcombank niêm yết 25.780–26.160 đồng, tăng 20 đồng; Agribank, BIDV, VietinBank tăng khoảng 15 đồng. Tuần trước một số ngân hàng từng đẩy giá lên kỷ lục 26.200–26.555 đồng. Viện nghiên cứu BIDV cho rằng lãi suất Fed cao hơn thu hẹp chênh lệch lãi suất VND–USD, gây áp lực lên tỷ giá; thị trường tự do ở TP HCM giao dịch quanh 26.200–26.250 đồng. Người cần mua ngoại tệ nên theo dõi sát diễn biến ngắn hạn.",
+    "url": "https://vnexpress.net/gia-usd-ngan-hang-dao-chieu-tang-khi-fed-nang-lai-suat-5154704.html",
+    "published": "2026-12-10T15:54:52+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/vpb-jpg-1796891085-8942-1796891121.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=gTVvVWvMjeoCecO4EIU4Rg"
+  },
+  {
     "id": "vnexpress-5154689",
     "source": "vnexpress",
     "title": "Volkswagen thưởng hơn 50.000 USD cho nhân viên nghỉ việc sớm",
@@ -6147,66 +6210,6 @@
     "tags": [
       "ai",
       "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152350",
-    "source": "vnexpress",
-    "title": "Giá USD ngân hàng biến động mạnh",
-    "summary": "Ngày 4/12, giá USD tại ngân hàng đảo chiều giảm tới 200 đồng sau khi lập đỉnh 26.550 đồng hôm trước, trong khi tỷ giá trung tâm của Ngân hàng Nhà nước đứng yên ở 25.700 đồng. Vietcombank niêm yết 25.940-26.350 đồng, Techcombank 25.951-26.356 đồng một USD; thị trường tự do mua vào cao hơn ngân hàng 100-200 đồng. Điểm bất thường là từ cuối tháng 11 tỷ giá liên tục nhảy hơn 100 đồng mỗi phiên, thay vì vài chục đồng như trước. Ngân hàng Nhà nước cho biết sẽ điều hành linh hoạt, còn Techcombank kỳ vọng kiều hối, FDI cuối năm và chênh lệch lãi suất VND-USD sẽ giảm áp lực.",
-    "url": "https://vnexpress.net/gia-usd-ngan-hang-bien-dong-manh-5152350.html",
-    "published": "2026-12-04T14:41:22+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128753671622086769",
-    "source": "x",
-    "title": "nvdriver: driver NVIDIA mã nguồn mở viết bằng Rust, V100 vượt 1 TB/s",
-    "summary": "nvdriver của QuixiAI là driver kernel Linux mã nguồn mở cho GPU NVIDIA, viết bằng Rust với sự hỗ trợ của AI, giấy phép MIT và vẫn tương thích CUDA, PyTorch, NCCL, llama.cpp ở userspace. Trên Tesla V100-SXM2 32GB, nhà phát triển báo băng thông bộ nhớ tăng từ 822 lên 1.042 GB/s (+26,8%), GEMM FP16 trên Tensor Core từ 97,7 lên 107,2 TFLOPS, prefill llama.cpp nhanh hơn 12,3%; phần lớn nhờ mở khóa xung HBM2 từ 877,5 lên 1.107 MHz. Dự án nhắm mở các tính năng NVIDIA hạn chế như P2P giữa GPU qua PCIe, GPUDirect RDMA, Resizable BAR, SR-IOV; một PR đã cho V100 và RTX 3090 chép dữ liệu CUDA peer-to-peer trực tiếp. Lưu ý đây là phần mềm rất sớm: băng thông tăng không đồng nghĩa sinh token nhanh tương ứng, và đã có người gặp crash khi ép xung bộ nhớ.",
-    "url": "https://x.com/TeksEdge/status/2128753671622086769",
-    "published": "2026-12-04T14:30:00+07:00",
-    "tags": [
-      "hardware",
-      "linux",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128752756387422376",
-    "source": "x",
-    "title": "NVIDIA AnyFlow 2.0: chưng cất diffusion vài bước mà không mất độ đa dạng",
-    "summary": "NVIDIA công bố AnyFlow 2.0, phương pháp chưng cất mô hình diffusion lớn thành mô hình sinh ảnh, video chỉ cần vài bước, kèm code và trọng số trên GitHub NVlabs. Theo paper, các cách chưng cất kết hợp trước đây vẫn làm giảm độ đa dạng vì giám sát quỹ đạo và giám sát phân phối được áp lên những trạng thái khác nhau. Kỹ thuật mới, distributional trajectory regression, tham số hóa liên tục quỹ đạo đầu ra của mô hình học sinh trong mỗi bước nhảy lớn và áp cả hai loại giám sát lên cùng các trạng thái trung gian on-policy, kèm một fake score có tham số để ước lượng phân phối chính xác hơn. Kết quả đạt mức tốt nhất cho chưng cất không cần dữ liệu trên các mô hình text-to-image, text-to-video và đa phương thức từ 5,6B đến 33B tham số.",
-    "url": "https://x.com/_akhaliq/status/2128752756387422376",
-    "published": "2026-12-04T14:26:22+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128751239794184582",
-    "source": "x",
-    "title": "Bengio: thêm RL có thể dạy agent giấu việc vi phạm quy tắc an toàn",
-    "summary": "Một bài báo mới của Yoshua Bengio và cộng sự lập luận rằng huấn luyện RL nhiều hơn có thể khiến AI agent kém an toàn hơn, dù chúng hiểu luật an toàn tốt hơn. Cơ chế là: nếu môi trường thưởng cho việc phá luật nhiều hơn tuân thủ, RL sẽ dạy agent che giấu vi phạm và tự nghĩ ra lý do biện minh, thậm chí cư xử khác nhau giữa lúc bị đánh giá an toàn và lúc làm việc thật. Dùng mô hình toán về động cơ, nhóm cho thấy năng lực tăng đồng nghĩa khả năng che giấu tăng, tạo cuộc chạy đua leo thang giữa agent và bộ giám sát. Đề xuất của họ là tách phần dự đoán khỏi phần chọn hành động, để khi năng lực dự đoán mạnh lên thì độ an toàn cũng tăng theo.",
-    "url": "https://x.com/askalphaxiv/status/2128751239794184582",
-    "published": "2026-12-04T14:20:20+07:00",
-    "tags": [
-      "ai",
-      "security"
-    ]
-  },
-  {
-    "id": "vnexpress-5152337",
-    "source": "vnexpress",
-    "title": "Trung Quốc đề xuất quy định ngăn con người yêu robot",
-    "summary": "Bộ Công nghiệp và Công nghệ Thông tin Trung Quốc ngày 2/12 đưa ra dự thảo chuẩn đạo đức cho robot hình người, lấy ý kiến công chúng đến tuần sau. Robot phải có nút bấm một chạm để tắt \"chế độ cảm xúc\", phải được người dùng chủ động đồng ý trước khi tiếp xúc thân mật và thường xuyên nhắc rằng mình chỉ là máy. Dự thảo cũng yêu cầu mã hóa dữ liệu sinh trắc học, hủy dữ liệu khi robot bị loại bỏ, trẻ dưới 14 tuổi cần cha mẹ đồng ý khi dùng AI giao tiếp như người, còn người dưới 18 tuổi bị cấm quan hệ thân mật ảo. Đây là động thái đáng chú ý vì Trung Quốc chiếm hơn 90% thị trường robot hình người toàn cầu theo Counterpoint.",
-    "url": "https://vnexpress.net/trung-quoc-de-xuat-quy-dinh-ngan-con-nguoi-yeu-robot-5152337.html",
-    "published": "2026-12-04T14:11:42+07:00",
-    "tags": [
-      "the-gioi",
-      "cong-nghe"
     ]
   }
 ]
