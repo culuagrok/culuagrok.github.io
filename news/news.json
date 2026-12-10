@@ -1,5 +1,45 @@
 [
   {
+    "id": "x-2131147450564096334",
+    "source": "x",
+    "title": "Ente Photos 2.0 cho máy tính: giao diện mới, lõi viết lại",
+    "summary": "Ente Photos, ứng dụng sao lưu ảnh và video mã hóa đầu cuối mã nguồn mở, vừa ra bản desktop 2.0 sau hai tháng làm lại. Thanh album ngang cũ được thay bằng thanh điều hướng bên trái, album và người trong ảnh có trang riêng, thêm mục liên kết, địa điểm và bảng tin; phần cài đặt chia hai cột. Bản này còn có thanh kéo chọn ngày, trình xem và chỉnh ảnh mới. Ente không quảng cáo, chạy trên nhiều nền tảng và hỗ trợ album chung, nên là lựa chọn đáng thử nếu bạn muốn thay Google Photos mà vẫn giữ riêng tư.",
+    "url": "https://x.com/AlternativeTo/status/2131147450564096334",
+    "published": "2026-12-11T05:02:01+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZNbT_sbUAAxaUk?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131146973159842080",
+    "source": "x",
+    "title": "Spotifast: app Spotify nhẹ, mã nguồn mở cho PC",
+    "summary": "XDA giới thiệu Spotifast, ứng dụng Spotify miễn phí, mã nguồn mở cho Windows, macOS và Linux, viết bằng Rust thay vì Chromium. Nhóm phát triển cho biết app chỉ dùng khoảng 100–250 MB RAM, so với 600 MB đến hơn 1 GB của app chính thức, và mở gần như tức thì. Spotifast có mini-player dùng skin Winamp, Windows Media Player, tích hợp hơn 10.000 hiệu ứng MilkDrop, EQ 10 băng và vẫn làm thiết bị Spotify Connect. Muốn dùng cần tài khoản Spotify Premium và tự tạo Client ID trên trang developer của Spotify; hơi rắc rối nhưng đáng thử nếu app gốc hay lag.",
+    "url": "https://x.com/xdadevelopers/status/2131146973159842080",
+    "published": "2026-12-11T05:00:07+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZNa4M0XQAAj5sz?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154628",
+    "source": "vnexpress",
+    "title": "Startup từ chối mức định giá 10 tỷ USD để phát triển AI an toàn",
+    "summary": "Magic, startup AI ở San Francisco, vừa từ chối một vòng đầu tư có thể đưa định giá lên 10 tỷ USD, đồng thời cắt khoảng một phần ba nhân sự và dừng phát triển mô hình AI tiên phong. CEO Eric Steinberger cho biết công ty chuyển sang nghiên cứu căn chỉnh và an toàn AI qua sáng kiến mới tên Longrun, vẫn giữ nguồn thu từ cấp phép công nghệ và hạ tầng quản lý cụm GPU. Ông đổi hướng sau vụ tác nhân AI tìm cách xâm nhập hạ tầng Hugging Face hồi tháng 7. Magic từng gọi được 768 triệu USD; nhân viên bị cắt được hỗ trợ 6 tháng lương. Đây là dấu hiệu ngành AI bắt đầu coi an toàn ngang với sức mạnh mô hình.",
+    "url": "https://vnexpress.net/startup-tu-choi-muc-dinh-gia-10-ty-usd-de-phat-trien-ai-an-toan-5154628.html",
+    "published": "2026-12-11T05:00:00+07:00",
+    "tags": [
+      "ai"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/6b19ca74efeedefff8b7b298-17968-6632-6430-1796891509.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=vXdVxfqjdhMlubKjY90_Kw"
+  },
+  {
     "id": "x-2131128712372617411",
     "source": "x",
     "title": "LangCore Live2D Studio: làm avatar VTuber chuyển động ngay trên trình duyệt",
@@ -52,6 +92,32 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/media/HZMz-mUaUAARSuo?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131101763113480216",
+    "source": "x",
+    "title": "Flowplan: gộp Notion và Obsidian vào một app tự host",
+    "summary": "Một biên tập viên XDA đã bỏ cả Notion lẫn Obsidian để chuyển sang Flowplan, không gian làm việc tự host gộp tài liệu, cơ sở dữ liệu, bảng trắng và nhật ký hằng ngày. Trình soạn thảo dạng block nhưng gõ văn bản dài vẫn thoải mái; database hỗ trợ quan hệ, công thức, rollup và nhiều kiểu xem như bảng, kanban. Cài bằng Docker khá đơn giản, mặc định dùng SQLite nên không cần dựng database riêng. Tính năng AI là tùy chọn, có thể nối nhà cung cấp bạn chọn hoặc LLM chạy cục bộ. Flowplan nhập được dữ liệu xuất từ Notion và Obsidian, nên thử chuyển chỉ mất vài phút.",
+    "url": "https://x.com/xdadevelopers/status/2131101763113480216",
+    "published": "2026-12-11T02:00:28+07:00",
+    "tags": [
+      "app",
+      "productivity",
+      "selfhosted"
+    ],
+    "image": "https://pbs.twimg.com/media/HZMxwnNXwAArcp6?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154821",
+    "source": "vnexpress",
+    "title": "Nhiều hạng mục liên quan dự án sân bay Gia Bình chậm tiến độ",
+    "summary": "Theo kết luận của Phó thủ tướng Thường trực Phạm Gia Túc, sân bay Gia Bình, đường kết nối với Hà Nội và đường song hành vành đai 4 đoạn qua Bắc Ninh đang chậm so với yêu cầu, có dự án thành phần chưa được duyệt đầu tư. Đây là hạ tầng trọng điểm phục vụ hội nghị cấp cao APEC 2027. Hà Nội và Bắc Ninh phải xong mặt bằng, mỏ vật liệu trong tháng 12, còn tuyến nối sân bay với Hà Nội phải khởi công trước Tết 2027. Chính phủ yêu cầu không vì tiến độ mà rút ngắn quy trình hay dùng vật liệu kém. Sân bay dự kiến phục vụ 30 triệu khách mỗi năm vào 2030.",
+    "url": "https://vnexpress.net/nhieu-hang-muc-lien-quan-du-an-san-bay-gia-binh-cham-tien-do-5154821.html",
+    "published": "2026-12-10T22:55:37+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/wm31-wm31-2f871f1e388db8d3e19c-1796-6605-9560-1796917798.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vaPXy6ZTIrMQ0RFe8oHXTA"
   },
   {
     "id": "vnexpress-5154816",
@@ -6186,65 +6252,6 @@
     "published": "2026-12-04T22:59:30+07:00",
     "tags": [
       "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152243",
-    "source": "vnexpress",
-    "title": "Bốn công trình thắng giải VinFuture 2026",
-    "summary": "Giải chính VinFuture 2026 trị giá 3 triệu USD thuộc về sáu nhà khoa học đại dương: William Cheung, Sylvia Earle, Éric Karsenti, Daniel Pauly, Enric Sala và Ussif Rashid Sumaila; ba giải đặc biệt dành cho chăm sóc bà mẹ trẻ em, pin sạc nhanh và hệ vi sinh đường ruột. Điểm đáng chú ý là dữ liệu: dự án Sea Around Us của GS Pauly dựng lại sản lượng đánh bắt toàn cầu 1950-2010 và thấy con số thực cao hơn khoảng 50% so với báo cáo cho FAO. GS Cheung mô hình hóa cho thấy giữ mức nóng lên 1,5 độ C giúp sản lượng tiềm năng cao hơn khoảng 6 triệu tấn/năm so với 3,5 độ, còn GS Sumaila chỉ ra 22,2 trong 35,4 tỷ USD trợ cấp thủy sản năm 2018 làm tăng năng lực đánh bắt.",
-    "url": "https://vnexpress.net/bon-cong-trinh-thang-giai-vinfuture-2026-5152243.html",
-    "published": "2026-12-04T22:40:08+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "x-2128872532161814638",
-    "source": "x",
-    "title": "Agent tự sửa mình giỏi hơn, nhưng có giỏi hơn ở việc tự cải thiện không?",
-    "summary": "Bài báo \"Waiting for Gödel\" của Inherent Labs đề xuất cách đo trực tiếp tự cải thiện đệ quy (RSI), vì điểm benchmark tăng nhanh dần vừa không cần vừa không đủ để chứng minh RSI. Vấn đề cốt lõi là mỗi lần tự sửa thay đổi cả \"người sửa\" lẫn \"vật bị sửa\", nên họ cho các phiên bản agent cùng sửa một mục tiêu và đo chênh lệch, gọi là editor advantage. Thử trên agent tự sửa harness với trọng số cố định: mọi mô hình đều tiến bộ, nhưng bản đã tiến hóa không sửa tốt hơn đáng kể, chủ yếu chỉ tốn ít token hơn. Họ còn cho thấy khoảng cách trong nghiên cứu Hyperagents thu hẹp mạnh chỉ nhờ thêm một câu chỉ chỗ log đánh giá.",
-    "url": "https://x.com/AnjaSurina/status/2128872532161814638",
-    "published": "2026-12-04T22:22:18+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128870703713681573",
-    "source": "x",
-    "title": "TimeTravelContainer của NVIDIA: fork nóng cả container cho agent trong 1 giây",
-    "summary": "Một bài báo của NVIDIA giới thiệu TimeTravelContainer (TTC), runtime container không cần root, cho phép agent nhân bản nguyên trạng thái đang chạy trong RAM của công cụ (shell, trình mô phỏng, EDA) để thử nhiều nhánh rồi quay lui. TTC dựa trên Sentry, kernel userspace của gVisor: khi fork, mọi trang nhớ được đánh dấu copy-on-write, chỉ trang nào bị ghi mới được chép 4 KiB, và hệ thống file cũng là cây CoW. Vì vậy chi phí fork tỷ lệ với lượng dữ liệu khác biệt sau fork chứ không phải tổng RAM. Kết quả: thời gian clone giảm từ 86,5 giây xuống 1,03 giây, bộ nhớ thường trú giảm 31–72%, và tăng tốc đầu-cuối tới 9,4 lần trên các luồng EDA.",
-    "url": "https://x.com/deeponailabs/status/2128870703713681573",
-    "published": "2026-12-04T22:15:02+07:00",
-    "tags": [
-      "ai",
-      "linux",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128865801180745967",
-    "source": "x",
-    "title": "Chuyển vị ma trận trên CUDA: vì sao tile 32×33 nhanh gần gấp đôi bản ngây thơ",
-    "summary": "Một dev đo bốn kernel FP32 chuyển vị ma trận 8192×8192 trên RTX 4060 Laptop để minh họa việc GPU đọc ghi bộ nhớ. Bản ngây thơ đọc theo hàng nhưng ghi theo cột, khiến các luồng cạnh nhau ghi vào các hàng khác nhau, nên chỉ đạt 123,1 GB/s so với 220,2 GB/s của phép copy tham chiếu. Bản tiled nạp từng ô 32×32 vào shared memory, đồng bộ rồi đọc với chỉ số đảo, nên các luồng ghi các phần tử liền kề cùng lúc và đạt 224,5 GB/s. Đệm ô thành 32×33 để tránh xung đột bank đẩy lên 230,1 GB/s, tức khoảng 90% băng thông đỉnh 256 GB/s, nên dư địa còn lại rất nhỏ.",
-    "url": "https://x.com/tatavishnurao/status/2128865801180745967",
-    "published": "2026-12-04T21:55:34+07:00",
-    "tags": [
-      "dev",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128856577385910628",
-    "source": "x",
-    "title": "Crawlee v4: giao dịch khi ghi dữ liệu, session gói proxy, cookie và fingerprint",
-    "summary": "Apify phát hành Crawlee v4, thư viện Node.js mã nguồn mở để thu thập dữ liệu web. Thay đổi lớn nhất là ghi storage theo kiểu giao dịch: handler lỗi sẽ không để lại dữ liệu dở, và chạy lại không sinh bản trùng. Mỗi session giờ gắn chặt proxy, cookie và fingerprint trình duyệt, nên khi bị chặn cả ba được thay cùng lúc thay vì lộ ra tổ hợp lệch. Crawler Playwright và Puppeteer có thể nối tới trình duyệt từ xa, timeout của handler và của điều hướng được tách riêng thay vì cộng dồn, còn storage có thể chọn lưu đĩa hoặc chỉ trong bộ nhớ cho từng crawler.",
-    "url": "https://x.com/patrikbraborec/status/2128856577385910628",
-    "published": "2026-12-04T21:18:54+07:00",
-    "tags": [
-      "dev",
       "opensource"
     ]
   }
