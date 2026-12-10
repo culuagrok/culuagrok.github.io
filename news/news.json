@@ -1,5 +1,32 @@
 [
   {
+    "id": "x-2130829932951474378",
+    "source": "x",
+    "title": "10 lệnh có sẵn trong Windows 11 để tự sửa lỗi",
+    "summary": "How-To Geek gom 10 lệnh có sẵn trong Windows 11 giúp sửa lỗi mà không cần cài thêm phần mềm, chỉ cần mở PowerShell bằng quyền quản trị. Chạy DISM /RestoreHealth rồi sfc /scannow để sửa tệp hệ thống khi máy treo, màn hình xanh hoặc tắt máy lâu. Lỗi mạng có thể xử lý bằng ipconfig /release và /renew, netsh winsock reset hoặc ipconfig /flushdns khi gặp lỗi DNS. Ngoài ra còn có chkdsk /r kiểm tra ổ đĩa, powercfg /requests tìm thứ chặn máy ngủ, w32tm /resync chỉnh giờ, wsreset.exe sửa Microsoft Store. Đây là bộ mẹo miễn phí, đáng lưu lại để tự xử lý trước khi mang máy đi sửa.",
+    "url": "https://x.com/howtogeek/status/2130829932951474378",
+    "published": "2026-12-10T08:00:19+07:00",
+    "tags": [
+      "windows",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZI6iEpWYAA32Gl?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130829606056063152",
+    "source": "x",
+    "title": "Tails 7.19: cảnh báo khi bộ nhớ lưu trữ sắp đầy",
+    "summary": "Tails là hệ điều hành miễn phí, mã nguồn mở chạy trực tiếp từ USB, giúp lướt web ẩn danh qua mạng Tor mà không để lại dấu vết trên máy. Bản 7.19 vừa ra thêm cảnh báo khi phân vùng Persistent Storage (nơi lưu tệp và cài đặt giữa các lần dùng) sắp đầy, tránh mất dữ liệu bất ngờ. Bản này cũng cập nhật Tor Browser 16.0.4, Tor 0.4.9.18, nhân Linux 6.12.121 và LibreOffice 26.8.3, đồng thời đổi tên nhãn và sửa liên kết trong công cụ sao lưu. Ai cần một USB riêng tư mang theo có thể tải bản mới ở trang chính thức tails.net.",
+    "url": "https://x.com/AlternativeTo/status/2130829606056063152",
+    "published": "2026-12-10T07:59:01+07:00",
+    "tags": [
+      "privacy",
+      "opensource",
+      "linux"
+    ],
+    "image": "https://pbs.twimg.com/media/HZI6PAfaMAAUGzK?format=jpg&name=small"
+  },
+  {
     "id": "x-2130823032688054461",
     "source": "x",
     "title": "Apple Maps mở rộng Look Around và Flyover",
@@ -7,6 +34,30 @@
     "url": "https://x.com/9to5mac/status/2130823032688054461",
     "published": "2026-12-10T07:32:54+07:00",
     "tags": [
+      "app"
+    ]
+  },
+  {
+    "id": "vnexpress-5154349",
+    "source": "vnexpress",
+    "title": "'Mặt Trời nhân tạo' Trung Quốc lập kỷ lục duy trì plasma hơn 3 giờ",
+    "summary": "Startup Energy Singularity ở Thượng Hải cho biết lò tokamak siêu dẫn nhiệt độ cao HH70 đã giữ plasma ổn định 11.339 giây, tức khoảng 3 giờ 9 phút. Đây là lần đầu một lò nhiệt hạch do công ty thương mại phát triển vượt mốc 10.000 giây vận hành liên tục. Nhiệt độ electron đạt khoảng 0,9 keV, tương đương 10 triệu độ C, vẫn thấp hơn mức trên 100 triệu độ C mà nhà máy điện nhiệt hạch cần. Để đạt kỷ lục, nhóm kỹ sư phải xử lý tương tác plasma với thành lò, tản nhiệt, làm mát và điều khiển thời gian thực bằng AI. Kết quả cho thấy hệ nam châm siêu dẫn chạy bền bỉ, một bước cần thiết để điện nhiệt hạch có thể cấp ổn định cho lưới điện.",
+    "url": "https://vnexpress.net/mat-troi-nhan-tao-trung-quoc-lap-ky-luc-duy-tri-plasma-hon-3-gio-5154349.html",
+    "published": "2026-12-10T07:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/mat-troi-nhan-tao-jpeg-1796817-4145-1974-1796817380.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=bPBF5xzruY7-FX4PJV3VFQ"
+  },
+  {
+    "id": "x-2130812984188371192",
+    "source": "x",
+    "title": "ChatGPT thử tính năng gọi điện thay bạn",
+    "summary": "OpenAI đang thử cho trợ lý ChatGPT Dots tự gọi điện thoại thay người dùng, hợp với ai bận rộn hoặc ngại nói chuyện qua điện thoại. Khi gọi, Dots luôn tự giới thiệu mình là trợ lý AI. Tính năng hiện chỉ mở cho một nhóm nhỏ người dùng thử, chưa có lịch phát hành rộng. Trước đó Dots vừa mở cho gói Plus và có thêm Dotmail, cho trợ lý một địa chỉ email riêng để bạn chuyển tiếp việc, thư và tệp đính kèm mà không phải kết nối hộp thư. Nếu đang dùng ChatGPT, bạn có thể để ý tính năng này để nhờ AI gọi đặt lịch hay hỏi cửa hàng.",
+    "url": "https://x.com/9to5mac/status/2130812984188371192",
+    "published": "2026-12-10T06:52:58+07:00",
+    "tags": [
+      "ai",
       "app"
     ]
   },
@@ -151,6 +202,18 @@
       "kinh-doanh"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/20261209PhanTatDuc1-1796835270-4572-1796835319.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=UmVXw7vMbh2KF7qDmQr1RA"
+  },
+  {
+    "id": "vnexpress-5154372",
+    "source": "vnexpress",
+    "title": "Thị trường ôtô điện Việt Nam tăng gần 20 lần sau 3 năm",
+    "summary": "Theo số liệu Cục Đăng kiểm Việt Nam được chia sẻ tại một sự kiện ngày 9/12, năm 2025 có gần 185.000 ôtô điện mới được bán ra, gấp khoảng 20 lần con số 9.300 xe của năm 2022. Mức tăng chủ yếu đến từ nhóm xe kinh doanh vận tải, trong đó taxi và xe công nghệ gần như đã điện hóa hoàn toàn. Ước tính cứ 3 ôtô bán ra thì có một chiếc chạy điện. Báo cáo của IEA cũng xếp Việt Nam là thị trường xe điện lớn nhất Đông Nam Á, vượt Thái Lan, với tỷ trọng xe điện bán mới khoảng 40%. VinFast gần như chiếm trọn thị phần nhờ các mẫu nhỏ, giá rẻ như VF3, VF5.",
+    "url": "https://vnexpress.net/thi-truong-oto-dien-viet-nam-tang-gan-20-lan-sau-3-nam-5154372.html",
+    "published": "2026-12-10T00:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/gp-1796820175-6877-1796820223.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=oSkGeSwCd1Yzqilu24o0Ig"
   },
   {
     "id": "vnexpress-5154302",
@@ -6103,63 +6166,6 @@
     "tags": [
       "ai",
       "dev"
-    ]
-  },
-  {
-    "id": "x-2128573482417967556",
-    "source": "x",
-    "title": "Paper: agent AI lập hồ sơ cá nhân rẻ hơn thám tử 18 lần",
-    "summary": "Bài báo 'AI Agents Enable Mass Profiling' thử cho agent AI điều tra người tham gia từ dữ liệu công khai. Trong một phép thử, agent thắng điều tra viên chuyên nghiệp với chi phí thấp hơn 18 lần; hồ sơ giá 100 USD được người tham gia ước tính cần trung bình 30 giờ công người làm. Agent biết nối các mảnh rời rạc: ghép ảnh và bài cũ, đoán subdomain theo họ để lần ra người thân, hay duyệt bạn chung rồi so ảnh để nhận diện người yêu dù tài khoản để riêng tư. Khoảng 3% thông tin bị đánh dấu sai. Bài học chính: quyền riêng tư xưa nay được bảo vệ nhờ chi phí điều tra cao, và AI đang xóa rào cản đó.",
-    "url": "https://x.com/SimonLermenAI/status/2128573482417967556",
-    "published": "2026-12-04T02:33:59+07:00",
-    "tags": [
-      "ai",
-      "security"
-    ]
-  },
-  {
-    "id": "x-2128568480337383857",
-    "source": "x",
-    "title": "JAZ: biến LLM thành hàm invoke trong ngôn ngữ, bỏ hẳn harness",
-    "summary": "Nhóm JAZ đề xuất xem LLM như một primitive `invoke` gắn thẳng vào ngôn ngữ lập trình: nhận đối tượng Python và trả về đối tượng Python, thân hàm do model tự viết code mỗi lần gọi, nên không cần parse chuỗi. Vì đầu vào là đối tượng bất kỳ, tool chỉ là các hàm Python truyền vào; code sinh ra lại có thể gọi `invoke` đệ quy, nên subagent có sẵn, và gọi đệ quy đuôi kèm lịch sử chính là vòng lặp agent. Compaction và bộ nhớ cũng làm ngay trong vòng lặp: khi context gần đầy, agent tự giao việc cho subagent kèm bản tóm tắt và toàn bộ lịch sử dưới dạng biến. Trên benchmark StuLife, cách này vượt cửa sổ context hơn 50 lần mà vẫn nhớ chính xác chi tiết cũ, tốt hơn CodeAct+subagent và Letta/MemGPT.",
-    "url": "https://x.com/jaz_lang_ai/status/2128568480337383857",
-    "published": "2026-12-04T02:14:07+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5151867",
-    "source": "vnexpress",
-    "title": "Tăng tuổi nghỉ hưu, lương hưu được tính thế nào?",
-    "summary": "Từ 1/1/2027, lao động làm việc trong điều kiện bình thường được nghỉ hưu khi nam đủ 61 tuổi 9 tháng, nữ đủ 57 tuổi 4 tháng, với ít nhất 15 năm đóng bảo hiểm xã hội. Lương hưu bằng tỷ lệ hưởng nhân với bình quân tiền lương đóng BHXH: nam đủ 15 năm được 40%, lên 45% ở năm thứ 20, sau đó mỗi năm cộng 2 điểm, tối đa 75% khi đủ 35 năm; nữ bắt đầu 45% và đạt 75% khi đủ 30 năm. Ví dụ cùng 30 năm đóng với mức bình quân 10 triệu đồng, nam nhận 6,5 triệu, nữ 7,5 triệu mỗi tháng. Nghỉ sớm do suy giảm khả năng lao động bị trừ 2 điểm phần trăm mỗi năm.",
-    "url": "https://vnexpress.net/tang-tuoi-nghi-huu-luong-huu-duoc-tinh-the-nao-5151867.html",
-    "published": "2026-12-04T02:00:00+07:00",
-    "tags": [
-      "xa-hoi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152112",
-    "source": "vnexpress",
-    "title": "Các nền tảng số bị giục mở quyền chọn đơn vị giao hàng cho người dùng",
-    "summary": "Cục Thương mại điện tử yêu cầu các nền tảng số lớn, tức trên 3 triệu người dùng, phải thực hiện nghiêm việc cho người mua tự chọn đơn vị giao hàng từ ngày 1/1/2027. Việt Nam hiện có 9 nền tảng thuộc nhóm này, gồm Shopee, TikTok Shop, Lazada, Tiki, Grab, ShopeeFood, Xanh SM, Be và Zalo mini app. Theo phản ánh từ Viettel Post và VNPost, các sàn vẫn ưu tiên hiển thị hãng vận chuyển trong hệ sinh thái của mình, đẩy đơn ở tỉnh xa, ít, kém hiệu quả cho nhà vận chuyển Việt rồi lại phạt khi giao chậm. Quy định này đã có trong Luật Thương mại điện tử 2025 và Nghị định 248, nhằm tạo cạnh tranh công bằng khi thương mại điện tử bán lẻ năm nay ước đạt 37 tỷ USD.",
-    "url": "https://vnexpress.net/cac-nen-tang-so-bi-giuc-mo-quyen-chon-don-vi-giao-hang-cho-nguoi-dung-5152112.html",
-    "published": "2026-12-04T01:55:28+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128553734695166449",
-    "source": "x",
-    "title": "Bengio và cộng sự: độ bất định lớn nhất chưa chắc là cái quyết định phụ thuộc",
-    "summary": "Bài báo mới trên Nature Machine Intelligence (có Yoshua Bengio) xem lại cách đo bất định bằng ensemble: huấn luyện cùng một mô hình nhiều lần trên mẫu dữ liệu khác nhau, các bản càng bất đồng thì càng bất định. Phương pháp mới tách sự bất đồng của vài chục bản sao thành các thành phần chính, mỗi thành phần có hai con số: chiếm bao nhiêu phần bất đồng và quyết định cuối phụ thuộc vào nó bao nhiêu. Với mô hình dự đoán hiệu suất phản ứng Buchwald-Hartwig, hai con số trùng nhau; nhưng với reward model chấm 8 câu trả lời LLM, 93% bất đồng chỉ là dịch đều điểm mọi câu, vô hại, còn phần ảnh hưởng tới lựa chọn nằm ở 7% còn lại. Bài học: trước khi tốn tiền thu thêm dữ liệu, hãy kiểm tra bạn đang giảm đúng loại bất định mà quyết định cần.",
-    "url": "https://x.com/bravo_abad/status/2128553734695166449",
-    "published": "2026-12-04T01:15:31+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
