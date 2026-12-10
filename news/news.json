@@ -1,5 +1,45 @@
 [
   {
+    "id": "vnexpress-5154744",
+    "source": "vnexpress",
+    "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
+    "summary": "Tại họp báo ngày 10/12, người phát ngôn Bộ Ngoại giao Phạm Thu Hằng cho biết cơ quan chức năng sẽ hỗ trợ xử lý vướng mắc về thuế để kiều bào yên tâm về nước đón Tết. Ngành thuế đã lập \"luồng xanh\" ưu tiên, bố trí đầu mối tiếp nhận và hướng dẫn nhanh các vấn đề nghĩa vụ thuế, mã số thuế, đồng thời phối hợp với công an và quản lý xuất nhập cảnh. Bộ khuyến cáo kiều bào chủ động kiểm tra thông tin thuế trước khi về, nhất là người từng lập doanh nghiệp, hộ kinh doanh hoặc đứng tên đại diện doanh nghiệp. Điều này giúp tránh rủi ro bị tạm hoãn xuất cảnh vì nợ thuế cũ.",
+    "url": "https://vnexpress.net/viet-nam-se-thao-go-vuong-mac-ve-thue-cho-kieu-bao-ve-an-tet-5154744.html",
+    "published": "2026-12-10T17:10:17+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/25412-1796895926-1166-1796895982.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=R8yKSq7Ew75KUiRf8KOkOw"
+  },
+  {
+    "id": "x-2130966508570558802",
+    "source": "x",
+    "title": "BookStack 26.12: wiki tự host có trình soạn thảo mới",
+    "summary": "BookStack, nền tảng wiki và ghi chép tài liệu mã nguồn mở, miễn phí, tự host được, vừa ra bản 26.12. Trình soạn thảo WYSIWYG viết lại nay là mặc định cho bản cài mới, còn bản cài cũ giữ trình soạn thảo hiện tại cho đến đợt chuyển sau. Bản này cho phép mở lại phiên đăng nhập ở tab khác mà không mất nội dung đang viết dở, gọn lại menu changelog phiền phức và cải thiện trợ năng. API nay thêm quản lý lịch sử chỉnh sửa trang (xem, khôi phục, so sánh). Lưu ý: cần PHP 8.3 trở lên vì chuyển sang Laravel 13, nên kiểm tra máy chủ trước khi nâng cấp.",
+    "url": "https://x.com/AlternativeTo/status/2130966508570558802",
+    "published": "2026-12-10T17:03:01+07:00",
+    "tags": [
+      "opensource",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZK2vzNb0AEvhej?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130965796134264977",
+    "source": "x",
+    "title": "Mark: app Android tự xóa ảnh chụp màn hình",
+    "summary": "How-To Geek giới thiệu Mark — Auto Screenshot Deleter, app Android tự xóa ảnh chụp màn hình sau một khoảng thời gian để thư viện ảnh không bị đầy những tấm chỉ cần vài phút như mã vận đơn, mã OTP hay thực đơn. Cài xong và cấp vài quyền, app mặc định xóa mỗi ảnh chụp sau 45 phút. Bản miễn phí có quảng cáo và không chỉnh được thời gian; gói premium dùng thử 40 ngày, sau đó khoảng 2,99 USD/năm, cho chọn thời hạn, thêm nút gia hạn và chế độ xóa im lặng. Tác giả cho biết chỉ vài ngày app đã dọn 24 ảnh.",
+    "url": "https://x.com/howtogeek/status/2130965796134264977",
+    "published": "2026-12-10T17:00:11+07:00",
+    "tags": [
+      "android",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZK2GWhWkAAEOY7?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5154697",
     "source": "vnexpress",
     "title": "Tàu vũ trụ bay lâu nhất quanh Sao Hỏa ngừng hoạt động",
@@ -22,6 +62,18 @@
       "app",
       "android"
     ]
+  },
+  {
+    "id": "vnexpress-5154720",
+    "source": "vnexpress",
+    "title": "Hỗ trợ 50% lãi suất cho doanh nghiệp vay vốn đổi mới công nghệ",
+    "summary": "Quỹ Đổi mới công nghệ quốc gia (NATIF) thuộc Bộ Khoa học và Công nghệ đang nhận hồ sơ hỗ trợ lãi suất vay đợt 3 năm 2026, hạn chót hết ngày 31/12. Doanh nghiệp vay ngân hàng để chuyển giao, ứng dụng, đổi mới công nghệ được hỗ trợ 50% lãi suất nhưng tối đa 6% một năm, trong thời gian không quá 5 năm; ví dụ vay lãi 10% thì được bù 5%. Chương trình triển khai cùng VPBank, BIDV và HDBank, áp dụng cho chi phí mua máy móc, dây chuyền, phần mềm, chuyển giao công nghệ, sản xuất thử nghiệm, thuê chuyên gia. Đây là cách giảm đáng kể chi phí vốn cho doanh nghiệp muốn nâng cấp công nghệ.",
+    "url": "https://vnexpress.net/ho-tro-50-lai-suat-cho-doanh-nghiep-vay-von-doi-moi-cong-nghe-5154720.html",
+    "published": "2026-12-10T16:11:30+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/minh-hoa-1796892984-9806-1796892991.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JsnvSYare0rimkbAwf4JXQ"
   },
   {
     "id": "x-2130950690138693894",
@@ -6165,51 +6217,6 @@
     "published": "2026-12-04T16:27:18+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152332",
-    "source": "vnexpress",
-    "title": "Bánh xe thám hiểm Mặt Trăng 40.000 USD bị trộm rao bán trên Facebook",
-    "summary": "Christopher Garcia, 28 tuổi, cựu nhân viên hợp đồng ở Trung tâm Vũ trụ Johnson của NASA, đã nhận tội lấy trộm một bánh xe trị giá 40.000 USD của robot tự hành VIPER rồi rao bán 2.000 USD trên Facebook Marketplace. Một nhân viên NASA phát hiện tin rao vào tháng 6/2025; Garcia đối mặt mức án tối đa 10 năm tù, phiên tuyên án dự kiến 25/2/2027. Bánh xe này được thiết kế riêng: đường kính khoảng 50 cm, gờ cao 2,5 cm để bám đất, bốn bánh lái độc lập giúp xe đi ngang hoặc chéo, và có thể nhấc từng bánh như bước chân để thoát khỏi đất lún. VIPER sẽ tìm băng nước ở cực nam Mặt Trăng, dự kiến được đưa lên cuối 2027 bằng tàu Blue Moon Mark 1.",
-    "url": "https://vnexpress.net/banh-xe-tham-hiem-mat-trang-40-000-usd-bi-trom-rao-ban-tren-facebook-5152332.html",
-    "published": "2026-12-04T16:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "vnexpress-5152227",
-    "source": "vnexpress",
-    "title": "UAV trợ chiến Mỹ tự bay hàng nghìn km để tham gia diễn tập",
-    "summary": "Không quân Mỹ xác nhận biên đội UAV trợ chiến thuộc chương trình Chiến đấu cơ Phối hợp (CCA) đã tự bay từ căn cứ Creech ở Nevada sang Florida, quãng đường gần 2.900 km, để dự diễn tập Emerald Flag. Dữ liệu bay dân sự cho thấy có hai chiếc YFQ-42 và hai chiếc YFQ-44, lần đầu tham gia diễn tập quy mô lớn. Vì hai mẫu này chưa có khả năng tiếp dầu trên không, chuyến bay thẳng hé lộ phần nào tầm bay của chúng, đồng thời phải xin nhiều giấy phép FAA và có máy bay có người lái hộ tống. Emerald Flag tập trung vào mạng kết nối trên không và chỉ huy - kiểm soát, đúng những năng lực UAV tích hợp AI này cần khi bay cạnh tiêm kích thế hệ mới.",
-    "url": "https://vnexpress.net/uav-tro-chien-my-tu-bay-hang-nghin-km-de-tham-gia-dien-tap-5152227.html",
-    "published": "2026-12-04T15:13:37+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2128760792598417538",
-    "source": "x",
-    "title": "Group Evolution: 10 agent bình đẳng giải bài toán mở SODA 2026, chứng minh bằng Lean",
-    "summary": "Phương pháp Group Evolution cho 10 agent ngang hàng (chạy Claude Opus 5.5) cùng đề xuất kết quả và review lẫn nhau, không có agent trưởng hay điểm số. Mỗi kết quả phải qua kernel Lean kiểm tra máy, rồi ba agent review; phản bác có bằng chứng kiểm chứng được sẽ chặn nó, còn kết quả sống sót vào thư viện chung. Sau 15,6 giờ và khoảng 4.465 USD, nhóm tìm ra thuật toán bandit đối kháng chỉ dùng polylog(nT) bit bộ nhớ, đạt cận tối ưu Õ(√(nT)); bước then chốt là tính chi phí khám phá vào một bản sao đệ quy của chính thuật toán, và ý tưởng này đến từ người review. Khi bỏ khâu review, nhóm chỉ đạt Õ(n^3/8 T^5/8). Bài học: review chéo có kiểm chứng giúp agent tiến trên bài toán không có thước đo tiến độ, và giữ agent không bỏ cuộc giữa chừng.",
-    "url": "https://x.com/SimmaGus/status/2128760792598417538",
-    "published": "2026-12-04T14:58:18+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128759174896955876",
-    "source": "x",
-    "title": "RAG: xử lý tài liệu mâu thuẫn ngay lúc nạp thay vì lúc truy vấn",
-    "summary": "@yeemio tóm tắt một benchmark trên arXiv (2611.41367) kiểm tra pipeline RAG khi kho vector chứa nhiều phiên bản mâu thuẫn của cùng tài liệu. Nếu không kiểm tra xung đột lúc nạp, đoạn văn lỗi thời lọt vào context ở 85% câu hỏi bị ảnh hưởng, kéo độ chính xác từ 62,5% xuống 51% và tỷ lệ từ chối trả lời tăng từ 32% lên 42,5%. Dùng LLM làm giám khảo lúc truy vấn tốn trung bình 9,7 lần gọi mỗi câu hỏi mà chỉ đạt precision 69,2% và recall 65,3% trên 2.902 cặp đoạn. Chuyển việc giải quyết xung đột sang lúc nạp, loại bỏ phát biểu đã bị thay thế, giảm context bị nhiễm xuống còn 18%. Bài học cho dev: đừng trông chờ reranker hay mô hình mạnh tự đoán đâu là bản mới nhất.",
-    "url": "https://x.com/yeemio/status/2128759174896955876",
-    "published": "2026-12-04T14:51:52+07:00",
-    "tags": [
-      "ai",
-      "dev"
     ]
   }
 ]
