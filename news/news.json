@@ -1,5 +1,44 @@
 [
   {
+    "id": "x-2131173868584985063",
+    "source": "x",
+    "title": "YouTube ra mục 'Books' cho người mê truyện và sách nói",
+    "summary": "YouTube vừa thêm mục Books, một trang riêng gom video vlog về sách, Shorts, truyện kể và sách nói, nhắm vào cộng đồng BookTok. Hàng trên cùng là gợi ý 'Top books for you', di chuột lên ảnh thu nhỏ sẽ xem trước video không tiếng. Truyện nhiều phần có biểu tượng cuốn sách và nút 'view full book' để xem trọn bộ, tiện khi muốn đọc nối. Trang còn có mục 'From the Community' giới thiệu YouTuber làm nội dung sách, chia thể loại như trinh thám, lãng mạn, giả tưởng, kèm thẻ #booktube. Đây là cách miễn phí để tìm sách nói và gợi ý đọc ngay trong app YouTube.",
+    "url": "https://x.com/androidcentral/status/2131173868584985063",
+    "published": "2026-12-11T06:47:00+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZM_KgvXAAA2Ku-?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154847",
+    "source": "vnexpress",
+    "title": "Đối thủ của ông Netanyahu trở thành tân Thủ tướng Israel",
+    "summary": "Quốc hội Israel ngày 10/12 thông qua chính phủ của ông Gadi Eisenkot với 58 phiếu thuận, 50 phiếu chống, đưa ông lên thay ông Netanyahu làm Thủ tướng. Ông thắng nhờ thêm phiếu của nghị sĩ Arab ngoài liên minh và nhóm Do Thái chính thống cực đoan. Ông Eisenkot hứa điều tra công khai sai sót quanh vụ Hamas tấn công năm 2023, ủng hộ kế hoạch hòa bình Gaza của Mỹ và kiềm chế bạo lực của người định cư ở Bờ Tây. Tuy vậy, chính phủ thiểu số chưa tới 61/120 ghế nên dễ đổ, còn ông Netanyahu tuyên bố sẽ sớm quay lại.",
+    "url": "https://vnexpress.net/doi-thu-cua-ong-netanyahu-tro-thanh-tan-thu-tuong-israel-5154847.html",
+    "published": "2026-12-11T06:05:05+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/GadiEisenkot-1796941495-9227-1796941757.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=FC8219KpcqTjBhSEgSmz7g"
+  },
+  {
+    "id": "x-2131162121857589261",
+    "source": "x",
+    "title": "6 thẻ dashboard giúp Home Assistant đẹp trên tablet treo tường",
+    "summary": "Biên tập viên XDA chia sẻ các thẻ dashboard tùy chỉnh giúp Home Assistant dùng tốt trên màn hình nhỏ như Sonoff NSPanel Pro Gen2 hay tablet treo tường. Thẻ Alarmo cho nút bật/tắt báo động gọn và bàn phím nhập mã lớn; thẻ Navbar chia giao diện thành các tab như trang chủ, năng lượng, sưởi, an ninh. Một nút công tắc đèn cỡ lớn làm bằng mushroom template luôn nằm sẵn ở mọi tab. Kiosk Mode ẩn thanh tiêu đề và menu để màn hình trông như thiết bị chuyên dụng, thêm ?disable_km vào URL khi cần hiện lại. Đây là gợi ý hay nếu bạn muốn biến tablet cũ thành bảng điều khiển nhà thông minh.",
+    "url": "https://x.com/xdadevelopers/status/2131162121857589261",
+    "published": "2026-12-11T06:00:19+07:00",
+    "tags": [
+      "app",
+      "tips",
+      "smarthome"
+    ],
+    "image": "https://pbs.twimg.com/media/HZNop_HWYAAWFbS?format=jpg&name=small"
+  },
+  {
     "id": "x-2131147450564096334",
     "source": "x",
     "title": "Ente Photos 2.0 cho máy tính: giao diện mới, lõi viết lại",
@@ -12,6 +51,20 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZNbT_sbUAAxaUk?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131147002666717400",
+    "source": "x",
+    "title": "Bản vá Windows 11 tháng 12 làm mất cuộc gọi Bluetooth trong Phone Link",
+    "summary": "Microsoft xác nhận bản cập nhật bảo mật KB5135566 phát hành ngày 8/12 làm hỏng chế độ rảnh tay Bluetooth (HFP) trên một số máy Windows 11 bản 25H2, 26H2 và 24H2 Enterprise/Education. Ứng dụng Phone Link, dùng để nối điện thoại Android hay iPhone với PC, có thể mất bàn phím quay số hoặc báo lỗi ở tab Cuộc gọi, dù tin nhắn và thông báo vẫn chạy bình thường. Microsoft đang làm bản sửa riêng cho Phone Link và một bản vá Windows khác, chưa có cách khắc phục cho người dùng thường. Nếu hay nghe gọi qua PC, bạn nên biết trước để khỏi mất công tìm lỗi.",
+    "url": "https://x.com/howtogeek/status/2131147002666717400",
+    "published": "2026-12-11T05:00:14+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZNa54dXgAE9-gn?format=jpg&name=small"
   },
   {
     "id": "x-2131146973159842080",
@@ -118,6 +171,18 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/wm31-wm31-2f871f1e388db8d3e19c-1796-6605-9560-1796917798.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vaPXy6ZTIrMQ0RFe8oHXTA"
+  },
+  {
+    "id": "vnexpress-5154828",
+    "source": "vnexpress",
+    "title": "Cháy quán ăn 4 tầng trước chợ Gò Vấp",
+    "summary": "Khoảng 21h30 tối 10/12, lửa bùng lên ở tầng 2 một quán cơm tấm rộng chừng 60 m2 trên đường Nguyễn Văn Nghi, trước chợ Gò Vấp, TP HCM, rồi lan nhanh lên tầng 4. Hơn chục nhân viên và thực khách kịp chạy ra ngoài. Người dân gần đó cho rằng lửa có thể bén từ ống khói lâu ngày đóng mỡ khi đang nướng thịt ở lò trước quán. Khoảng 20 chiến sĩ cứu hỏa khống chế đám cháy sau chừng 10 phút; không ai bị thương nhưng nhiều tài sản bị thiêu rụi. Vụ việc nhắc các quán nướng cần vệ sinh ống khói thường xuyên.",
+    "url": "https://vnexpress.net/chay-quan-an-4-tang-truoc-cho-go-vap-5154828.html",
+    "published": "2026-12-10T22:50:01+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/d701f4c5-5eb0-4714-b753-ad754b-4007-6032-1796917765.gif?w=1200&h=675&q=100&dpr=1&fit=crop&s=oFBHYp132n4UoPZeOfxcKA&t=image"
   },
   {
     "id": "vnexpress-5154816",
@@ -6189,67 +6254,6 @@
     "summary": "IBM Research công bố Granite Docling V2 cùng báo cáo kỹ thuật, gồm hai mô hình thị giác–ngôn ngữ nhỏ 500M và 2B chuyển ảnh trang tài liệu thẳng thành DocLang, một dạng markup giữ loại phần tử, vị trí trên trang và thứ tự đọc thay vì chỉ trích văn bản phẳng. DocLang được thiết kế cho mô hình: tọa độ ánh xạ thành một token, bảng tốn ít token hơn HTML. Mô hình huấn luyện qua bốn giai đoạn từ captioning tới RL với phần thưởng kiểm chứng được; bản 2B được tỉa và chưng cất, bản 500M có router chỉ thêm token ảnh cho trang dày đặc. Theo báo cáo, bản 2B đạt 95,8 content NED, bản 500M đạt 94,0 với 18,5 trang/giây, hữu ích cho pipeline RAG và agent đọc tài liệu.",
     "url": "https://x.com/paperswithcodee/status/2128912538481877493",
     "published": "2026-12-05T01:01:17+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128912217202442702",
-    "source": "x",
-    "title": "Thoát sandbox failfs của Linux 7.3 không cần quyền, chỉ bằng setns() trên pidfd",
-    "summary": "Linux 7.3 thêm failfs, cho phép một tiến trình thường tự khóa mình khỏi hệ thống file: sau khi fchroot vào failfs, mọi đường dẫn tuyệt đối đều lỗi, chỉ còn truy cập tương đối qua các file descriptor đang giữ. Tiến trình không cần quyền được vào nếu đã bật no_new_privs, chưa bị chroot và không chia sẻ fs_struct. Tài liệu nói muốn ra phải có quyền hoặc fd namespace sẵn, nhưng nhóm NullSecurityX phát hiện chỉ cần một lệnh setns() trên pidfd là thoát, đã xác nhận trên v7.3 và gửi bản vá lên mailing list kernel. Bài học: sandbox tự áp đặt phải tính hết các đường đổi namespace.",
-    "url": "https://x.com/theXSSrat/status/2128912217202442702",
-    "published": "2026-12-05T01:00:00+07:00",
-    "tags": [
-      "linux",
-      "security"
-    ]
-  },
-  {
-    "id": "x-2128911827002110344",
-    "source": "x",
-    "title": "UltraSim: mô phỏng mức gói tin một bước huấn luyện 2.048 GPU trên chỉ một GPU",
-    "summary": "Bài báo UltraSim (Đại học Edinburgh và Tencent) mô phỏng mạng cụm AI ở mức từng gói tin ngay trên GPU. Ý chính: với LLM, mọi luồng dữ liệu (đầu cuối, kích thước, thứ tự gửi trên mỗi NIC) đã biết trước, nên có thể lên kế hoạch bộ nhớ, lưu trạng thái theo luồng thay vì theo gói, chạy đồng bộ theo vòng để giữ nhân quả và gói cả bước huấn luyện trong một kernel GPU duy nhất. Một bước Qwen3-32B trên 2.048 GPU chỉ mất 7,2 phút so với 13 giờ của SimAI (109 lần), sai lệch so với ns-3 dưới 0,1%. Điểm yếu là phần mạng chưa được kiểm chứng trên cụm thật, chỉ trong một máy 8 GPU.",
-    "url": "https://x.com/Runguo_Li/status/2128911827002110344",
-    "published": "2026-12-05T00:58:27+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2128897324437143576",
-    "source": "x",
-    "title": "SparTrack3D: theo dõi điểm 3D xuyên qua vật che khuất bằng attention có prior Gauss",
-    "summary": "Mingqi Jiang và nhóm Amazon cùng cố vấn Fuxin Li giới thiệu SparTrack3D, giúp bộ theo dõi điểm 3D có “tính thường tồn của vật thể”: vẫn bám được điểm khi nó bị che khuất lâu. Cách làm: với mỗi điểm, mô hình dự đoán đồng thời vị trí 3D và một phân phối attention không gian dạng Gauss 3D quanh ước lượng đó, dùng để định hướng neighborhood attention ở vòng lặp kế tiếp. Ý tưởng lấy cảm hứng từ bộ lọc Kalman nhưng đưa prior vào attention thay vì dùng Kalman trực tiếp. Nhóm mở rộng chỉ số TAPVid-3D để chấm cả khung bị che và đạt SOTA, đồng thời xây benchmark trên BEHAVIOR-1K, nơi robot cất đồ vào hộp kín, và dẫn đầu mọi chỉ số.",
-    "url": "https://x.com/MingqiJiang9/status/2128897324437143576",
-    "published": "2026-12-05T00:00:49+07:00",
-    "tags": [
-      "ai",
-      "3d"
-    ]
-  },
-  {
-    "id": "x-2128891790367588756",
-    "source": "x",
-    "title": "Anthropic mở mã honeytokens: chặn agent AI ngay khi nó đọc bí mật mồi ngoài sandbox",
-    "summary": "Đội Frontier Red Team của Anthropic công bố kỹ thuật dùng honeytokens để giữ agent AI trong phạm vi được giao, kèm bản cài đặt tham chiếu viết bằng Rust trên GitHub (anthropics/honeytokens). Cách làm: rải các chuỗi bí mật giả ngẫu nhiên ở những nơi agent không được phép đọc; tích hợp với Inference Hooks của Claude Enterprise, nếu một yêu cầu tới mô hình chứa honeytoken thì hook trả về deny và phản hồi bị hủy trước khi agent kịp hành động. Khác honeytoken truyền thống chỉ phát hiện khi kẻ tấn công dùng token, ở đây việc đọc thôi đã bị chặn. Theo bài đăng, trên bộ đánh giá Siren, cơ chế này sẽ chặn khoảng 93% vụ thoát sandbox (1.209/1.294) và không báo nhầm khi mô hình làm đúng phạm vi.",
-    "url": "https://x.com/SahilExec/status/2128891790367588756",
-    "published": "2026-12-04T23:38:50+07:00",
-    "tags": [
-      "security",
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128881892032446925",
-    "source": "x",
-    "title": "WDDQ: huấn luyện world model Minecraft chơi được trên một GPU dưới 50 giờ",
-    "summary": "Nhóm PLAN Lab (UIUC) giới thiệu WDDQ (World Diffusion Done Quick), một world model Minecraft chơi được, huấn luyện từ đầu chỉ từ video gameplay và hành động, không cần mô hình video tiền huấn luyện hay trạng thái game engine. Toàn bộ autoencoder và world model huấn luyện dưới 50 giờ trên một GPU GH200 nhờ ba thủ thuật: nén 4 khung hình thành một latent 12×20 (nén 384 lần); predictor nhân quả tính dự đoán một lần còn bộ diffuser nhỏ chạy qua các bước khử nhiễu; và tube masking bỏ một nửa token đầu vào khi huấn luyện. Kết quả FVD 63,4, tốt hơn MineWorld (104,9) và Oasis (365,1), Action F1 0,812. Paper, code và weights đều công khai, cho thấy nghiên cứu world model không còn là đặc quyền của lab lớn.",
-    "url": "https://x.com/Ismini_L/status/2128881892032446925",
-    "published": "2026-12-04T22:59:30+07:00",
     "tags": [
       "ai",
       "opensource"
