@@ -1,5 +1,70 @@
 [
   {
+    "id": "vnexpress-5154773",
+    "source": "vnexpress",
+    "title": "Ba anh em khai tử 8 người thân, chiếm nhà 77 tỷ đồng bị tuyên án nặng",
+    "summary": "Chiều 10/12, TAND TP HCM tuyên ông Võ Doãn Tấn, 67 tuổi, tù chung thân, hai em gái mỗi người 30 năm tù vì làm giả giấy tờ, khai tử 8 người thân để chiếm căn nhà thừa kế trên đường Bạch Đằng rồi bán với giá thực tế hơn 77 tỷ đồng. Các bị cáo phạm tội lừa đảo chiếm đoạt tài sản, đưa hối lộ và rửa tiền. Luật sư Lê Minh Thái lĩnh 16 năm, một nhân viên 14 năm, còn cựu cán bộ văn thư phường 6, Bình Thạnh nhận 3 năm tù. Tòa tuyên hợp đồng chuyển nhượng vô hiệu, buộc các bị cáo bồi thường người mua 77 tỷ đồng và kiến nghị hủy việc sang tên căn nhà.",
+    "url": "https://vnexpress.net/ba-anh-em-khai-tu-8-nguoi-than-chiem-nha-77-ty-dong-bi-tuyen-an-nang-5154773.html",
+    "published": "2026-12-10T18:34:55+07:00",
+    "tags": [
+      "phap-luat"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/2aoborixhf08ygs7rq6jpzofgbpxiv-1136-6215-1796901744.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=gY_yH85mgmRaPtR2E6643g"
+  },
+  {
+    "id": "x-2130989409088770291",
+    "source": "x",
+    "title": "Canva ra mắt trợ lý AI Cora, có cho cả gói miễn phí",
+    "summary": "Canva vừa ra mắt Cora, trợ lý AI gộp mọi tính năng AI trước đây của Canva vào một chỗ. Bạn chỉ cần mô tả, kể cả bằng giọng nói, Cora sẽ tạo poster, website, bảng tính, slide, biểu đồ có thể chỉnh sửa ngay trong Canva, và lấy thông tin từ Slack, Gmail, Google Calendar, Google Drive đã kết nối. Cora chạy trên các mô hình riêng của Canva, giúp hãng giảm 90% chi phí AI, và bám sát quy chuẩn thiết kế hơn. Trợ lý bắt đầu đến với cả người dùng miễn phí lẫn trả phí trong tuần này, với ba mức mô hình Standard, Premium và Ultra.",
+    "url": "https://x.com/AlternativeTo/status/2130989409088770291",
+    "published": "2026-12-10T18:34:01+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZLLkx6asAIAhfn?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154779",
+    "source": "vnexpress",
+    "title": "Man Utd đồng ý sang Việt Nam thi đấu hè 2027",
+    "summary": "Theo The Athletic, Man Utd đã đạt thỏa thuận sang Việt Nam du đấu hè 2027, với điểm nhấn là trận giao hữu gặp PSG, đội vừa hai lần liên tiếp vô địch Champions League. Các trận nhiều khả năng diễn ra tại sân VinFast đang xây ở Hà Nội, dự kiến mở cửa hè 2027 với sức chứa khoảng 135.000 chỗ, có thể vượt sân Narendra Modi 132.000 chỗ của Ấn Độ. Sân thuộc tổ hợp đô thị thể thao Olympic hơn 9.000 ha, vốn đầu tư được Reuters đưa là 35 tỷ USD. Nếu thành hiện thực, đây sẽ là sự kiện lớn đầu tiên tại sân và cơ hội hiếm để người hâm mộ Việt xem hai đội bóng hàng đầu.",
+    "url": "https://vnexpress.net/man-utd-dong-y-sang-viet-nam-thi-dau-he-2027-5154779.html",
+    "published": "2026-12-10T18:33:27+07:00",
+    "tags": [
+      "the-thao"
+    ],
+    "image": "https://vcdn1-thethao.vnecdn.net/2026/12/10/man-utd-da-i-tha-ng-1796901941-7905-1796902065.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=2pe6z7sCS_8SQU_GTXUMcQ"
+  },
+  {
+    "id": "x-2130980890108981314",
+    "source": "x",
+    "title": "Nhờ Claude viết wiki sửa lỗi nhà thông minh cho cả nhà",
+    "summary": "Một tác giả How-To Geek dùng Home Assistant kể rằng khi anh đi vắng, hệ thống sưởi tự động hỏng và gia đình không biết sửa. Anh kết nối Claude với Home Assistant qua Home Assistant MCP, chỉ cho xem thiết bị, script và automation chứ không cho thấy mật khẩu. Claude đọc lịch sử để ưu tiên các thiết bị dùng nhiều, rồi tự viết wiki theo kiểu \"lỗi gì, sửa thế nào\", như điều khiển TV không chạy thì kiểm tra bộ phát IR có rơi không. Chỗ nào chỉ chủ nhà biết, Claude đánh dấu [ASK ADAM] để bổ sung. Mẹo hay cho ai muốn người nhà tự xử lý sự cố.",
+    "url": "https://x.com/howtogeek/status/2130980890108981314",
+    "published": "2026-12-10T18:00:10+07:00",
+    "tags": [
+      "ai",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZLD05QWYAAUaj6?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130980869770780716",
+    "source": "x",
+    "title": "Gemini, ChatGPT hay Claude: ai biến ảnh thành PDF tốt nhất?",
+    "summary": "Android Police thử nhờ Gemini, ChatGPT và Claude gộp nhiều ảnh chụp tài liệu thành một file PDF. Gemini cho trang lệch, chữ mờ, có lúc tự chép lại nội dung thay vì giữ ảnh, và chỉ cho tải lên 10 file mỗi lần. ChatGPT cho ảnh nét hơn nhưng cắt xén, xoay trang kém, cũng giới hạn 10 file. Claude chậm hơn, mất hai phút trở lên, nhưng cho PDF sạch nhất: trang được cắt đều, khử ám màu, chữ dễ đọc, và nhận cả 17–20 ảnh một lần. Nếu cần scan giấy tờ bằng chatbot, Claude là lựa chọn đáng thử, dù tích hợp Android kém Gemini.",
+    "url": "https://x.com/AndroidPolice/status/2130980869770780716",
+    "published": "2026-12-10T18:00:05+07:00",
+    "tags": [
+      "ai",
+      "productivity",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZLDzvcXwAANkFo?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5154744",
     "source": "vnexpress",
     "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
@@ -6161,62 +6226,6 @@
       "opensource",
       "linux",
       "3d"
-    ]
-  },
-  {
-    "id": "vnexpress-5152440",
-    "source": "vnexpress",
-    "title": "Nepal chứng tử cho gần 4.000 người mất tích trong thảm họa lũ quét",
-    "summary": "Cơ quan quản lý thiên tai Nepal ngày 3/12 chính thức xác nhận 3.915 người mất tích trong trận lũ quét ngày 26/8 đã thiệt mạng, vì thi thể bị vùi sâu dưới đất đá hoặc cuốn trôi. Trong số này có 623 người nước ngoài từ 19 quốc gia, đông nhất là Ấn Độ, Trung Quốc và Mỹ. Để làm được việc này, Nepal phải sửa luật, rút thời gian chờ tuyên bố một nạn nhân thảm họa đã chết từ 12 năm xuống khoảng 6 tuần. Giấy chứng tử giúp gia đình nhận bồi thường, bảo hiểm và làm thủ tục thừa kế. Tổng số người chết ở Nepal hiện là 4.027; thảm họa bắt nguồn từ việc sông băng ở vùng biên giới Nepal - Trung Quốc sụp đổ.",
-    "url": "https://vnexpress.net/nepal-chung-tu-cho-gan-4-000-nguoi-mat-tich-trong-tham-hoa-lu-quet-5152440.html",
-    "published": "2026-12-04T17:00:32+07:00",
-    "tags": [
-      "thế-giới"
-    ]
-  },
-  {
-    "id": "x-2128790949241176259",
-    "source": "x",
-    "title": "Tự viết engine inference LLM từ đầu: từ 150 lên 2.143 tok/s trên RTX 3060",
-    "summary": "Theo @wangyafang6, dev @GuyOnWifi tự viết một engine suy luận LLM từ đầu để hiểu tốc độ của vLLM và SGLang đến từ đâu, nâng tổng thông lượng trên RTX 3060 từ 150 lên 2.143 tok/s. Mức tăng lớn nhất không đến từ kernel nhanh hơn mà từ quản lý bộ nhớ: Paged KV Cache đẩy thông lượng từ 577 lên 1.315 tok/s. Continuous batching giảm thời gian ra token đầu nhưng có thể làm luồng sinh token kém đều. Prefix caching cắt TTFT trung vị từ 47 xuống 17,8 ms với các prompt chung tiền tố, rất hữu ích cho agent và hội thoại nhiều lượt. Bài học: khi GPU đã đủ nhanh, nút thắt tiếp theo chuyển sang bộ lập lịch phía CPU.",
-    "url": "https://x.com/wangyafang6/status/2128790949241176259",
-    "published": "2026-12-04T16:58:07+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128789678036013559",
-    "source": "x",
-    "title": "VERVE: dạy mô hình thị giác nhận ra khi vật cần tìm không có trong ảnh",
-    "summary": "Nhóm nghiên cứu ở TU München công bố VERVE, chỉ ra các MLLM giỏi tìm vật nhỏ trong ảnh độ phân giải cao lại hay trả lời sai khi vật đó không tồn tại. Họ dựng benchmark VERVE-MCQ và VERVE-Binary với câu hỏi tiền đề sai do người kiểm duyệt, và thấy các phương pháp visual search mã nguồn mở còn kém hơn mô hình gốc, gọi là hiện tượng mất khả năng phân biệt. Cách khắc phục là post-training với dữ liệu âm tạo bằng pipeline agent, kèm chế độ tự kiểm chứng on-policy: mô hình tự đặt câu hỏi phản biện rồi đối chiếu với ảnh. VERVE-9B đạt 55,3 so với 41,5 của Gemini-3.7-Flash; trên Qwen3.5-9B, điểm chống ảo giác tăng từ 76,2 lên 84,1 trong khi khả năng nhận thức vẫn tăng.",
-    "url": "https://x.com/RuiXiao99/status/2128789678036013559",
-    "published": "2026-12-04T16:53:04+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152448",
-    "source": "vnexpress",
-    "title": "Phát hiện nhiều hóa thạch sinh vật biển ở cao nguyên đá Đồng Văn",
-    "summary": "Đoàn khảo sát của Ban quản lý Công viên địa chất toàn cầu UNESCO cao nguyên đá Đồng Văn vừa phát hiện nhiều mẫu hóa thạch nghi là huệ biển tại xã Lũng Phìn, Tuyên Quang. Huệ biển là động vật da gai, họ hàng với sao biển và cầu gai, sống bám đáy biển và lọc sinh vật phù du để ăn từ hàng trăm triệu năm trước. Sự hiện diện của chúng trong các lớp đá vôi cho thấy vùng núi đá này từng là đáy biển cổ. Trước đó, hóa thạch huệ biển đã được ghi nhận ở Lũng Pù (nay là xã Khâu Vai) và được xếp hạng di tích quốc gia năm 2014. Chủng loại và niên đại của các mẫu mới vẫn cần giới chuyên môn xác định.",
-    "url": "https://vnexpress.net/phat-hien-nhieu-hoa-thach-sinh-vat-bien-o-cao-nguyen-da-dong-van-5152448.html",
-    "published": "2026-12-04T16:39:52+07:00",
-    "tags": [
-      "khoa-học"
-    ]
-  },
-  {
-    "id": "vnexpress-5152416",
-    "source": "vnexpress",
-    "title": "Sự cố nghiêm trọng xảy ra tại cơ sở hạt nhân Nga",
-    "summary": "Tối 3/12, một sự cố xảy ra tại cơ sở sản xuất của Trung tâm Hạt nhân Liên bang Nga RFNC-VNIIEF ở thị trấn Sarov, tỉnh Nizhny Novgorod, gây hỏa hoạn và làm 5 người thiệt mạng theo cơ quan tình trạng khẩn cấp địa phương. Đơn vị thuộc Rosatom cho biết đây là cơ sở sản xuất vũ khí phi hạt nhân, sự cố đã được khống chế, không đe dọa môi trường hay kho vật liệu phân hạch. RFNC-VNIIEF là nơi phát triển, thử nghiệm vũ khí hạt nhân và nghiên cứu vật lý năng lượng cao, laser, siêu máy tính. Cùng đêm đó, tỉnh trưởng địa phương nói hơn 80 UAV Ukraine bị đánh chặn trong khu vực, nhưng không nêu liên hệ với sự cố.",
-    "url": "https://vnexpress.net/su-co-nghiem-trong-xay-ra-tai-co-so-hat-nhan-nga-5152416.html",
-    "published": "2026-12-04T16:27:18+07:00",
-    "tags": [
-      "the-gioi"
     ]
   }
 ]
