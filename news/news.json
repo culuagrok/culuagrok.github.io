@@ -1,5 +1,17 @@
 [
   {
+    "id": "vnexpress-5154771",
+    "source": "vnexpress",
+    "title": "Kỷ luật 5 cán bộ phường Hòa Khánh liên quan vụ 'bảo kê' xây nhà trái phép",
+    "summary": "Ngày 10/12, Đảng ủy phường Hòa Khánh (Đà Nẵng) công bố kỷ luật 5 cán bộ cùng chi ủy, chi bộ Trung tâm Cung ứng dịch vụ sự nghiệp công vì để xảy ra sai phạm nghiêm trọng về trật tự xây dựng. Phó giám đốc trung tâm Đặng Văn Kiên bị cách chức chi ủy viên, Giám đốc Nguyễn Thiện Chương bị cảnh cáo, còn Phó chủ tịch thường trực UBND phường Đặng Ngọc Tuấn cùng hai cán bộ khác bị khiển trách. Chi ủy bị cảnh cáo, chi bộ bị khiển trách do buông lỏng kiểm tra, giám sát. Trước đó, công an đã bắt 8 cán bộ Tổ Trật tự đô thị vì nhận hối lộ để làm ngơ công trình xây trái phép; tổng cộng 17 người liên quan đã bị khởi tố.",
+    "url": "https://vnexpress.net/ky-luat-5-can-bo-phuong-hoa-khanh-lien-quan-vu-bao-ke-xay-nha-trai-phep-5154771.html",
+    "published": "2026-12-10T18:54:25+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/2aobor0e6qgvsunwtffkryanojtlgk-3195-1935-1796900432.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=iSREn76OmazOsAluy0uU5Q"
+  },
+  {
     "id": "vnexpress-5154773",
     "source": "vnexpress",
     "title": "Ba anh em khai tử 8 người thân, chiếm nhà 77 tỷ đồng bị tuyên án nặng",
@@ -65,6 +77,20 @@
     "image": "https://pbs.twimg.com/media/HZLDzvcXwAANkFo?format=jpg&name=small"
   },
   {
+    "id": "x-2130977046235111898",
+    "source": "x",
+    "title": "Claude ra trang Explore để tìm và chỉnh lại công cụ AI người khác làm",
+    "summary": "Anthropic vừa thêm trang Explore vào Claude, nơi bạn duyệt các artifact (công cụ, ứng dụng nhỏ) do người khác chia sẻ rồi tạo phiên bản của riêng mình. Ví dụ có tấm thiệp cả nhóm cùng ký hay khu vườn lớn dần mỗi khi đồng nghiệp được khen trên Slack. Trang công khai xem được mà không cần đăng nhập tại claude.ai/explore, nhưng chưa mở cho EU và Anh. Tính năng đang ở bản beta trên web và ứng dụng desktop; gói Team và Enterprise có trang Explore riêng cho công ty. Đây là cách nhanh để bắt đầu từ một mẫu có sẵn thay vì viết prompt từ đầu.",
+    "url": "https://x.com/AndroidAuth/status/2130977046235111898",
+    "published": "2026-12-10T17:44:54+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5154744",
     "source": "vnexpress",
     "title": "Việt Nam sẽ tháo gỡ vướng mắc về thuế cho kiều bào về ăn Tết",
@@ -103,6 +129,19 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZK2GWhWkAAEOY7?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154340",
+    "source": "vnexpress",
+    "title": "MoMo trở thành lựa chọn thanh toán trên ChatGPT tại Việt Nam",
+    "summary": "Người dùng Việt Nam giờ có thể trả tiền các gói ChatGPT trả phí bằng ví MoMo ngay trên chatgpt.com, không cần thẻ thanh toán quốc tế. Sau lần liên kết đầu tiên, các kỳ gia hạn chỉ cần một chạm và giao dịch được theo dõi trong ứng dụng MoMo. Gói ChatGPT Go hiện giá 132.000 đồng mỗi tháng; lần đầu thanh toán qua MoMo được giảm 10%, tối đa 15.000 đồng, khi nhập mã MOMOCHATGPT trong mục Ưu đãi trước khi trả tiền. Gói Plus cũng thanh toán được theo cách này. Đây là tin đáng chú ý với người không có thẻ Visa/Mastercard nhưng muốn dùng AI trả phí.",
+    "url": "https://vnexpress.net/momo-tro-thanh-lua-chon-thanh-toan-tren-chatgpt-tai-viet-nam-5154340.html",
+    "published": "2026-12-10T17:00:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "ai"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/1796807165087-g155059978201560-6556-1405-1796896321.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=wfpIbK0843MvAumIGAHtag"
   },
   {
     "id": "vnexpress-5154697",
@@ -256,6 +295,20 @@
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/wm1-wm1-l1060867jpg-1796882518-8928-1796888520.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=962NCIwLkUKey4NOtyqJPQ"
   },
   {
+    "id": "x-2130929901805187426",
+    "source": "x",
+    "title": "Gemini for Home mở rộng sang thêm 6 nước, biết nhớ thói quen gia đình",
+    "summary": "Gemini for Home, trợ lý AI thay Google Assistant trên loa và màn hình thông minh Google, sẽ mở truy cập sớm từ 15/12 tại Brazil, Colombia, Ấn Độ, Singapore, Hàn Quốc và Đài Loan. Ở Mỹ, người đăng ký Google Home Premium giờ có thể để Gemini ghi nhớ sở thích và thông tin riêng của gia đình để trả lời sát hơn. Bản cập nhật mới cũng sửa lỗi nhắc việc, điều chỉnh âm lượng và một số vấn đề khác. Việt Nam chưa có trong danh sách, nhưng việc mở rộng sang châu Á cho thấy trợ lý nhà thông minh dùng Gemini đang dần phổ biến và ổn định hơn.",
+    "url": "https://x.com/AndroidAuth/status/2130929901805187426",
+    "published": "2026-12-10T14:37:34+07:00",
+    "tags": [
+      "ai",
+      "smarthome",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZKVbh1asAA-7U4?format=jpg&name=small"
+  },
+  {
     "id": "x-2130924241495249259",
     "source": "x",
     "title": "Bitwarden: trình quản lý mật khẩu miễn phí vẫn rất đáng dùng",
@@ -292,6 +345,20 @@
       "app"
     ],
     "image": "https://pbs.twimg.com/media/HZKMoYpbYAAxFog?format=jpg&name=small"
+  },
+  {
+    "id": "x-2130910146335567926",
+    "source": "x",
+    "title": "Tiện ích mở rộng tự nhận game miễn phí trên Epic, Steam, GOG",
+    "summary": "Free Game Claimer là tiện ích mở rộng mã nguồn mở cho Chrome và Firefox, tự động nhận game miễn phí trên Epic Games Store, Steam, GOG, IndieGala và Prime Gaming. Bạn chỉ cần đăng nhập các cửa hàng trên cùng trình duyệt, chọn cửa hàng và lịch kiểm tra (khi mở trình duyệt, mỗi 1, 6, 12 giờ hoặc một giờ cố định trong ngày); lần nhận đầu chạy sau 30 phút. Tiện ích liệt kê game miễn phí hiện tại và sắp tới, giữ lại mã chưa đổi được để bạn tự sao chép. Nó dùng phiên đăng nhập sẵn có, không đụng tới mật khẩu và không theo dõi. Mã nguồn ở github.com/spin311/epic-free-games-claim, cài miễn phí từ Chrome Web Store hoặc Firefox Add-ons.",
+    "url": "https://x.com/rammcodes/status/2130910146335567926",
+    "published": "2026-12-10T13:19:03+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "game"
+    ],
+    "image": "https://pbs.twimg.com/media/HZKDexSbUAA-Zgq?format=jpg&name=small"
   },
   {
     "id": "x-2130905391923871984",
@@ -6165,67 +6232,6 @@
       "linux",
       "security",
       "opensource"
-    ]
-  },
-  {
-    "id": "x-2128807627421372793",
-    "source": "x",
-    "title": "Patch Linux xác nhận CPU AMD Zen 6 miễn nhiễm lỗ hổng VMScape",
-    "summary": "Một patch mới gửi lên mailing list nhân Linux đánh dấu CPU AMD Zen 6 không bị ảnh hưởng bởi VMScape, nên không cần bật biện pháp giảm thiểu. VMScape là lỗ hổng kiểu Spectre BTI xuyên ảo hóa công bố năm ngoái, cho phép máy ảo độc hại làm rò rỉ dữ liệu nhạy cảm từ hypervisor chạy ở user space trên host; Zen 1 đến Zen 5 và nhiều đời CPU Intel đều dính. Zen 6 tránh được nhờ tính năng BTB CTX isolation, cô lập bộ đệm dự đoán nhánh theo ngữ cảnh, đồng thời giúp chống lỗ hổng SRSO. Linux 7.4 đã thêm hỗ trợ BTB CTX isolation, và patch này cho phép bỏ qua mitigation tốn hiệu năng trên các CPU có tính năng đó.",
-    "url": "https://x.com/phoronix/status/2128807627421372793",
-    "published": "2026-12-04T18:04:24+07:00",
-    "tags": [
-      "linux",
-      "security",
-      "hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5152494",
-    "source": "vnexpress",
-    "title": "'Không hợp thức hóa sai phạm' ở 12 dự án Mường Thanh",
-    "summary": "Tại họp báo trước kỳ họp HĐND TP Hà Nội chiều 4/12, Trưởng Ban Đô thị Trần Hợp Dũng khẳng định việc xử lý vi phạm ở 12 dự án liên quan Tập đoàn Mường Thanh phải bảo đảm quyền lợi người dân nhưng thượng tôn pháp luật, không hợp thức hóa sai phạm. Việc thực hiện dựa trên Nghị quyết 96 về cơ chế đặc thù xử lý vi phạm đất đai, trật tự xây dựng, và UBND thành phố đã ban hành kế hoạch triển khai. Phiên xử vụ án liên quan Công ty Bemes tại dự án CT6 Kiến Hưng được coi là tiền đề để tính bồi thường, hỗ trợ. Mỗi dự án sẽ có cách xử lý riêng: tòa nhà không bảo đảm phòng cháy chữa cháy bắt buộc phải di dời, còn nơi thiếu trường học, tiện ích công cộng cũng phải được khắc phục.",
-    "url": "https://vnexpress.net/khong-hop-thuc-hoa-sai-pham-o-12-du-an-muong-thanh-5152494.html",
-    "published": "2026-12-04T18:01:19+07:00",
-    "tags": [
-      "thời-sự"
-    ]
-  },
-  {
-    "id": "vnexpress-5152407",
-    "source": "vnexpress",
-    "title": "Jensen Huang coi hành vi 'chưng cất' AI là cạnh tranh",
-    "summary": "Tại phiên điều trần ở Thượng viện Mỹ ngày 3/12, CEO Nvidia Jensen Huang cho rằng hầu hết công ty làm mô hình AI đều \"chưng cất\" sản phẩm của đối thủ ở mức độ nào đó. Khi Thượng nghị sĩ Andy Kim dẫn trường hợp Claude bị khai thác qua hơn 160 triệu lượt trao đổi từ 24.000 tài khoản gian lận, ông Huang nói không nắm rõ và đề nghị hỏi Anthropic, đồng thời coi đây là việc nghiên cứu sản phẩm đối thủ nhưng có thể ngăn chặn được. Chưng cất (distillation) là kỹ thuật chuyển kiến thức từ một mô hình lớn (thầy) sang mô hình nhỏ hơn (trò) để đạt chất lượng gần tương đương với chi phí suy luận thấp hơn. Tranh cãi nằm ở chỗ dùng đầu ra của mô hình đối thủ để huấn luyện có phải là đánh cắp hay không.",
-    "url": "https://vnexpress.net/jensen-huang-coi-hanh-vi-chung-cat-ai-la-canh-tranh-5152407.html",
-    "published": "2026-12-04T18:00:00+07:00",
-    "tags": [
-      "công-nghệ",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128806410524000403",
-    "source": "x",
-    "title": "Tự viết engine BitNet 1,58-bit bằng C/AVX2: nút thắt là LM head F16",
-    "summary": "Một dev tự viết engine inference cho BitNet b1.58 (2 tỷ tham số) bằng C và AVX2, không dùng PyTorch hay ggml, để tìm nút thắt thật trên CPU laptop. Trọng số ba giá trị (-1, 0, +1) lưu 2 bit theo định dạng I2_S, nên phép nhân ma trận-vector chỉ còn cộng, bỏ qua hoặc trừ. Trên i7-9750H 6 nhân, engine đạt 13,79 tok/s, mỗi token đọc 1,18 GB, tức khoảng 85% băng thông DRAM đo được. Điểm bất ngờ: 56% lưu lượng đến từ LM head F16 chưa lượng tử hóa, chỉ 44% từ ma trận 2-bit, và sau 4 luồng hệ thống đã nghẽn bộ nhớ. Bài học: lượng tử hóa nốt các phần xung quanh mô hình.",
-    "url": "https://x.com/YuvrajInfer/status/2128806410524000403",
-    "published": "2026-12-04T17:59:34+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128792626782445697",
-    "source": "x",
-    "title": "Xbox dùng trình biên dịch shader ACO của Mesa: biên dịch nhanh gấp 4-5 lần",
-    "summary": "Microsoft đưa vào GDK tháng 10/2026 một trình biên dịch shader thử nghiệm cho Xbox Series X|S dựa trên ACO, compiler của dự án mã nguồn mở Mesa do kỹ sư Valve khởi xướng cho driver AMD trên Linux. Compiler này dịch shader, các chương trình nhỏ quyết định ánh sáng, bóng và texture, sang mã máy của GPU. Theo thông tin chia sẻ, thời gian biên dịch nhanh hơn 4-5 lần, hiệu năng shader tăng trung bình 8% và tới 20% trong một số thử nghiệm, nhưng không đồng nghĩa FPS tăng tương ứng. Cùng lúc, AMD FSR 4.1.2 và bản Lite cũng có cho dev Xbox. Đây là ví dụ hiếm hoi một compiler sinh ra từ cộng đồng Linux được đưa vào bộ công cụ console thương mại, dù từng studio phải tự tích hợp.",
-    "url": "https://x.com/We_are_XBOX/status/2128792626782445697",
-    "published": "2026-12-04T17:04:47+07:00",
-    "tags": [
-      "opensource",
-      "linux",
-      "3d"
     ]
   }
 ]
