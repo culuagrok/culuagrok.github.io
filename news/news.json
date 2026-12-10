@@ -1,5 +1,58 @@
 [
   {
+    "id": "x-2131011807540330848",
+    "source": "x",
+    "title": "Spotube 6.2: thêm crossfade, cân bằng âm lượng và EQ 10 băng",
+    "summary": "Spotube, trình nghe nhạc mã nguồn mở miễn phí cho máy tính và điện thoại, vừa lên bản 6.2 với loạt nâng cấp phát nhạc. Crossfade cho phép chuyển bài mượt trong 2 đến 12 giây (mặc định tắt), còn tính năng chuyển bài thông minh tự bỏ khoảng lặng và phát album liền mạch. Bản mới có chuẩn hóa âm lượng ba mức, bộ EQ 10 băng có preset chạy giống nhau trên mọi nền tảng, và tùy chọn chọn đầu ra âm thanh kèm EQ riêng cho loa, tai nghe hay DAC. Playlist giờ nhập/xuất được dạng M3U8, JSPF và CSV, tiện khi chuyển thư viện nhạc sang app khác.",
+    "url": "https://x.com/AlternativeTo/status/2131011807540330848",
+    "published": "2026-12-10T20:03:01+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "music"
+    ],
+    "image": "https://pbs.twimg.com/media/HZLf8haa0AAdMxL?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131011119053459595",
+    "source": "x",
+    "title": "Soranix: trình nghe nhạc kiểu Winamp, phát Spotify, YouTube Music",
+    "summary": "Soranix là trình nghe nhạc miễn phí, mã nguồn mở cho Windows, mang giao diện hoài cổ của Winamp thời 2000 nhưng phát được nhạc từ Spotify, YouTube Music và SoundCloud. Ứng dụng cũng chơi file nhạc trên máy, có hiệu ứng hình ảnh MilkDrop, lời bài hát chạy đồng bộ và tải bài ngay trong app. Tác giả mixraz làm nó bằng Electron với sự trợ giúp của Claude Code, và cho biết đang làm thêm bản viết bằng Rust để nhẹ hơn. Bạn có thể tải về từ trang GitHub của dự án Soranix; đáng thử nếu bạn nhớ Winamp mà nhạc giờ toàn nằm trên dịch vụ streaming.",
+    "url": "https://x.com/xdadevelopers/status/2131011119053459595",
+    "published": "2026-12-10T20:00:17+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZLfUfgXYAEYcdD?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154780",
+    "source": "vnexpress",
+    "title": "Ông Putin tuyên bố tăng cường phòng thủ Kaliningrad trong họp báo cuối năm",
+    "summary": "Trong họp báo cuối năm truyền hình trực tiếp ngày 10/12, Tổng thống Nga Vladimir Putin tuyên bố sẽ tăng cường thế trận quân sự và triển khai thêm khí tài ở Kaliningrad, vùng lãnh thổ hải ngoại của Nga nằm giữa các nước NATO. Ông cũng cam kết củng cố căn cứ quân sự ở Crimea và nêu ba trụ cột an ninh của Nga: kinh tế, sức mạnh quân đội và sự đoàn kết của người dân. Phát biểu đưa ra sau khi một bản chép lời được cho là cuộc điện đàm giữa lãnh đạo Pháp và Anh về Kaliningrad gây căng thẳng; London và Paris gọi đó là tài liệu giả. Ông Putin còn cho rằng ô hạt nhân của Pháp không thể thay thế Mỹ để bảo vệ châu Âu.",
+    "url": "https://vnexpress.net/ong-putin-tuyen-bo-tang-cuong-phong-thu-kaliningrad-trong-hop-bao-cuoi-nam-5154780.html",
+    "published": "2026-12-10T19:33:36+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/putin-1796906112-4616-1796906154.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=3AlRez7x1bT3x4JCPr99fA"
+  },
+  {
+    "id": "x-2130996035908481066",
+    "source": "x",
+    "title": "SimpleLogin trên Android: tạo email bí danh để chặn spam",
+    "summary": "ZDNET giới thiệu SimpleLogin, dịch vụ email bí danh mã nguồn mở thuộc Proton, có app Android trên Google Play. Thay vì đưa email thật khi đăng ký dịch vụ, bạn tạo một địa chỉ bí danh tự chuyển thư về hộp thư chính; khi bị spam chỉ cần một chạm để tắt hoặc xóa bí danh đó. Gói miễn phí cho tối đa 10 bí danh, gói Premium giá 36 USD/năm hoặc 4 USD/tháng nếu cần nhiều hơn. Có thể đăng nhập bằng tài khoản Proton hoặc Google, tạo bí danh ngẫu nhiên hoặc tự đặt tên, hiệu quả hơn hẳn việc cố hủy đăng ký các danh sách thư quảng cáo.",
+    "url": "https://x.com/ZDNET/status/2130996035908481066",
+    "published": "2026-12-10T19:00:21+07:00",
+    "tags": [
+      "app",
+      "android",
+      "privacy"
+    ]
+  },
+  {
     "id": "vnexpress-5154771",
     "source": "vnexpress",
     "title": "Kỷ luật 5 cán bộ phường Hòa Khánh liên quan vụ 'bảo kê' xây nhà trái phép",
@@ -89,6 +142,18 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154685",
+    "source": "vnexpress",
+    "title": "Chuyển đổi một ha rừng để xử lý sạt lở núi ở Quy Nhơn",
+    "summary": "Ngày 10/12, HĐND tỉnh Gia Lai thông qua chủ trương chuyển đổi một ha rừng trồng để làm công trình khắc phục sạt lở núi Một, phường Quy Nhơn, trên phạm vi khoảng 6,88 ha. Sườn núi dốc, đất đá phong hóa mạnh, từng sạt trượt tràn xuống khu dân cư sau bão số 13 và mưa lũ cuối năm 2025. Tỉnh yêu cầu di dời ngay khoảng 87 hộ có nguy cơ cao trong tổng số 228 hộ quanh khu vực, sơ bộ chuẩn bị khoảng 224 lô tái định cư. Khảo sát địa chất và di dời khẩn cấp làm trong quý IV/2026, phương án tổng thể gồm hạ một phần mái núi dự kiến lập năm 2027.",
+    "url": "https://vnexpress.net/chuyen-doi-mot-ha-rung-de-xu-ly-sat-lo-nui-o-quy-nhon-5154685.html",
+    "published": "2026-12-10T17:19:21+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/djifly202610220843387641792633-5693-3779-1796890289.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vga3k9GeniihXHSRDjFFHA"
   },
   {
     "id": "vnexpress-5154744",
@@ -6173,65 +6238,6 @@
     "published": "2026-12-04T19:20:48+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128823293675450462",
-    "source": "x",
-    "title": "dartc 0.6: trình biên dịch AOT cho Dart tự biên dịch được chính nó",
-    "summary": "Dev @shiweidu giới thiệu dartc, trình biên dịch AOT cho Dart viết hoàn toàn bằng Dart, và bản 0.6 là lần đầu nó tự biên dịch được chính mình (self-hosting) trong khi hỗ trợ gần hết tính năng ngôn ngữ mới. Thay vì viết lại thư viện chuẩn, dartc dùng trực tiếp thư viện của Dart SDK để giữ nguyên hành vi quen thuộc. Điểm mạnh hiện tại là file nhị phân nhỏ, có ca Hello World chỉ bằng 1,67% kích thước bản của compiler chính thức, cộng với gọi C trực tiếp hơn và xuất thẳng ra object file, thư viện tĩnh hoặc thư viện chia sẻ. Đổi lại, ở nhiều ứng dụng thực tế, mã sinh ra vẫn chạy chậm hơn Dart SDK; bước tiếp theo là thêm target, hỗ trợ WebAssembly/WASI và tối ưu tốc độ.",
-    "url": "https://x.com/shiweidu/status/2128823293675450462",
-    "published": "2026-12-04T19:06:39+07:00",
-    "tags": [
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152530",
-    "source": "vnexpress",
-    "title": "Mỗi nhà khoa học trẻ người Việt về nước được hỗ trợ đến 1,5 triệu USD",
-    "summary": "Bộ Khoa học và Công nghệ và Vingroup ký thỏa thuận triển khai đề án VFS giai đoạn 2027-2035 nhằm thu hút nhà khoa học trẻ người Việt xuất sắc trên toàn cầu về nước làm việc. Mỗi người được hỗ trợ tối đa khoảng 1,5 triệu USD trong ba năm đầu, hai bên đóng góp khoảng 50:50, mỗi bên tối đa 750.000 USD, dùng cho nghiên cứu và xây dựng nhóm. Ứng viên phải dưới 40 tuổi, có thành tích nghiên cứu được quốc tế ghi nhận, có năng lực dẫn dắt nhóm và cam kết làm việc toàn thời gian tại Việt Nam. Họ sẽ được kết nối với các trường đại học, viện nghiên cứu trong nước để thống nhất vị trí và chế độ đãi ngộ.",
-    "url": "https://vnexpress.net/moi-nha-khoa-hoc-tre-nguoi-viet-ve-nuoc-duoc-ho-tro-den-1-5-trieu-usd-5152530.html",
-    "published": "2026-12-04T18:50:21+07:00",
-    "tags": [
-      "khoa-học"
-    ]
-  },
-  {
-    "id": "x-2128814910595358983",
-    "source": "x",
-    "title": "Mô hình 135M không có lớp cố định: một lõi ODE lặp theo thời gian, tự dừng sớm từng token",
-    "summary": "Một dev huấn luyện từ đầu mô hình ngôn ngữ 135 triệu tham số với khoảng 60 USD, bỏ hẳn chồng lớp transformer. Thay vào đó, một lõi ODE chung 61 MB lặp theo thời gian, mỗi nhịp chọn một trong bốn phép: gated DeltaNet, sparse MQA 4 bank, SwiGLU hoặc dừng; nhờ vậy token dễ như \"):\" dừng sau khoảng 5 ms, token khó chạy đủ 16 nhịp. KV cache chỉ 1.024 byte mỗi token, đủ chứa 2,1 triệu token trong 2,03 GB VRAM. Bản int4 97,3 MB chạy 101–187 tok/s trên Mac mini M4 không cần PyTorch; repo MIT, kèm paper 27 trang, đây là số liệu tác giả tự báo cáo.",
-    "url": "https://x.com/thebasedcapital/status/2128814910595358983",
-    "published": "2026-12-04T18:33:20+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152488",
-    "source": "vnexpress",
-    "title": "Bạo loạn lan rộng ở Indonesia, 64 người thiệt mạng",
-    "summary": "Cảnh sát Indonesia cho biết bạo loạn ngày 1-2/12 ở tỉnh Papua và một số khu vực khác đã làm ít nhất 64 người chết, 69 người bị thương và hơn 11.000 người phải sơ tán. Bất ổn bùng phát sau vụ tấn công, phóng hỏa ký túc xá sinh viên Papua tại Kendari làm hai sinh viên thiệt mạng, chỉ vài giờ sau các cuộc tuần hành kỷ niệm 65 năm Papua tuyên bố độc lập. Tin đồn \"18 sinh viên Papua thiệt mạng\" lan nhanh, châm ngòi cho đốt phá nhà cửa, cửa hàng và xe cộ; riêng thị trấn Wamena có 39 người chết. Hai người đã bị bắt vì tung tin giả dẫn tới bạo lực, trong khi Ân xá Quốc tế kêu gọi chính quyền xử lý theo hướng bảo vệ nhân quyền.",
-    "url": "https://vnexpress.net/bao-loan-lan-rong-o-indonesia-64-nguoi-thiet-mang-5152488.html",
-    "published": "2026-12-04T18:24:27+07:00",
-    "tags": [
-      "thế-giới"
-    ]
-  },
-  {
-    "id": "x-2128811709229838560",
-    "source": "x",
-    "title": "WireGuard v2 đang được phát triển để chuẩn bị cho mật mã hậu lượng tử",
-    "summary": "Theo Phoronix, Jason Donenfeld, tác giả WireGuard, xác nhận trên mailing list rằng ông đã bắt đầu nghiên cứu WireGuard v2 trước lo ngại tiến bộ của AI có thể làm suy yếu các chuẩn mật mã hiện nay. Trước mắt, ông khuyên người dùng bật tùy chọn pre-shared key 256 bit, nhất là khi khóa được trao đổi an toàn ngoài mạng, vì như vậy rất khó phá WireGuard. Giao thức vốn được thiết kế theo kiểu \"versioned crypto\": khi một primitive bị phá, chỉ cần tăng số phiên bản và thay thuật toán mới thay vì đàm phán linh hoạt dễ sinh lỗi. Thách thức kỹ thuật là các primitive hậu lượng tử hiện có kém gọn gàng hơn ECC, nên giữ được sự đơn giản và các tính chất của WireGuard sẽ không dễ.",
-    "url": "https://x.com/phoronix/status/2128811709229838560",
-    "published": "2026-12-04T18:20:37+07:00",
-    "tags": [
-      "linux",
-      "security",
-      "opensource"
     ]
   }
 ]
