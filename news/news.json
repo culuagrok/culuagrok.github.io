@@ -1,5 +1,46 @@
 [
   {
+    "id": "x-2131277866893443129",
+    "source": "x",
+    "title": "Underlay: chạy Arch Linux toàn màn hình trên Mac như một app",
+    "summary": "Underlay là ứng dụng miễn phí, mã nguồn mở cho Mac chip Apple, giúp chạy Arch Linux ARM chiếm trọn màn hình mà không cần cài song song hai hệ điều hành. Chỉ cần kéo app vào Applications, chọn tên người dùng và môi trường desktop, app tự tải và cài Linux. Linux dùng toàn bộ màn hình, bàn phím, trackpad và GPU của Mac với Vulkan 1.4, OpenGL 4.6; bấm Ctrl+Option+Cmd+H để quay về macOS trong khi Linux vẫn chạy. Bên dưới là một máy ảo nhẹ, khởi động tới màn hình đăng nhập chỉ 0,75 giây trên MacBook Pro M4 Pro. Bản 0.1.0 đã ra, yêu cầu macOS 26, hợp với ai muốn thử Linux trên Mac.",
+    "url": "https://x.com/sysxplore/status/2131277866893443129",
+    "published": "2026-12-11T13:40:15+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "linux"
+    ],
+    "image": "https://pbs.twimg.com/media/HZPR60fWAAAIlTY?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154928",
+    "source": "vnexpress",
+    "title": "Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên",
+    "summary": "Nghị định 436 sửa đổi Nghị định 52/2024 về thanh toán không dùng tiền mặt, có hiệu lực từ tháng 3/2027, cho phép ngân hàng đóng tài khoản thanh toán không phát sinh giao dịch từ 3 năm trở lên nếu hồ sơ khách đã hết hiệu lực hoặc chưa đối chiếu sinh trắc học. Số dư còn lại vẫn được ngân hàng theo dõi và trả khi chủ tài khoản yêu cầu. Ngân hàng Nhà nước cho biết mục tiêu là dọn tài khoản \"rác\", hạn chế bị lợi dụng để nhận, chuyển tiền lừa đảo. Hiện mỗi nhà băng có chính sách riêng, như BIDV đóng tài khoản không số dư, không giao dịch 6 tháng; NCB đóng tài khoản ngủ quên 2 năm có số dư dưới 20.000 đồng. Ai còn tài khoản cũ ít dùng nên kiểm tra và cập nhật sinh trắc học.",
+    "url": "https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html",
+    "published": "2026-12-11T13:08:59+07:00",
+    "tags": [
+      "kinh-doanh",
+      "ngan-hang"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/huy-1796959567-9675-1796959849.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kEUtpqXN8H0lFgoam7NGaQ"
+  },
+  {
+    "id": "x-2131267776916369832",
+    "source": "x",
+    "title": "Biến USB cũ thành trình duyệt mang theo, cắm máy nào cũng dùng",
+    "summary": "Một cây bút của MakeUseOf biến ổ USB 2.0 cũ, chậm thành nơi chứa nguyên trình duyệt cùng tiện ích, cookie và cài đặt, cắm vào PC nào cũng mở ra đúng chỗ cũ. Cách dễ nhất là tải Firefox Portable hoặc Chrome Portable miễn phí từ PortableApps.com, mỗi bản chỉ chiếm khoảng 360–390 MB; tác giả cài thêm uBlock Origin, Dark Reader và Bitwarden. Lần đầu mở trên máy mới hơi chậm (Firefox 9,8 giây, Chrome 13,6 giây) nhưng các lần sau chỉ khoảng 1,5–1,7 giây. Firefox mang theo được đăng nhập, còn Chrome khóa cookie và mật khẩu theo tài khoản Windows nên khó dùng sang máy khác. Nên tắt bộ nhớ đệm đĩa của Firefox để đỡ hao USB.",
+    "url": "https://x.com/MUO_official/status/2131267776916369832",
+    "published": "2026-12-11T13:00:09+07:00",
+    "tags": [
+      "tips",
+      "windows",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZPIv9LWMAAta7Y?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155015",
     "source": "vnexpress",
     "title": "Siết kiểm tra rau quả sau vụ quýt, dâu tây nhập vượt ngưỡng thuốc trừ sâu",
@@ -23,6 +64,19 @@
       "tips",
       "privacy"
     ]
+  },
+  {
+    "id": "vnexpress-5155011",
+    "source": "vnexpress",
+    "title": "Vietjet mở đường bay kết nối Hà Nội, Almaty và Berlin",
+    "summary": "Vietjet công bố đường bay Hà Nội – Almaty (Kazakhstan) – Berlin (Đức) ngày 10/12 tại Trung tâm Tài chính Quốc tế Astana, nhân chuyến thăm Kazakhstan của Chủ tịch Quốc hội Trần Thanh Mẫn. Đây là tuyến thứ hai nối Hà Nội với châu Âu qua Kazakhstan, sau tuyến Hà Nội – Almaty – Praha mở hồi tháng 10. Hãng cho biết đã chở gần 800.000 lượt khách giữa Việt Nam và Kazakhstan với gần 20 chuyến mỗi tuần, còn liên doanh Vietjet Qazaqstan khai thác khoảng 10.000 chuyến mỗi năm trên 16 đường bay. Tuyến mới tạo thêm lựa chọn cho người đi du lịch, thăm thân, du học hay làm ăn tại Đức, với điểm nối chuyến ở Trung Á.",
+    "url": "https://vnexpress.net/vietjet-mo-duong-bay-ket-noi-ha-noi-almaty-va-berlin-5155011.html",
+    "published": "2026-12-11T12:00:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "du-lich"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/photo-1796964278-9038-1796964370.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=WD-0GJNcvrhDl-PMk1oW9g"
   },
   {
     "id": "vnexpress-5154962",
@@ -427,6 +481,20 @@
       "ai"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/6b19ca74efeedefff8b7b298-17968-6632-6430-1796891509.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=vXdVxfqjdhMlubKjY90_Kw"
+  },
+  {
+    "id": "x-2131136461093347612",
+    "source": "x",
+    "title": "Aside: tiện ích Chrome đưa gia sư AI &Tutor vào thanh bên",
+    "summary": "Nhóm humans& vừa ra &Tutor v0.2, mô hình AI chuyên đóng vai gia sư, nhanh và tốt hơn bản trước, kèm tiện ích Chrome mới tên Aside. Aside mở &Tutor trong thanh bên cạnh bất kỳ trang nào bạn đang đọc: bôi đen một đoạn, chọn câu hỏi mà nó gợi ý cho trang đó hoặc tự đặt câu hỏi, rồi học cùng AI mà không phải rời tab. Theo nhóm phát triển, &Tutor đang dẫn đầu bài đánh giá gia sư TutorMoments và v0.2 nới rộng khoảng cách. Tiện ích tải từ Chrome Web Store, hợp với sinh viên hay người tự học tài liệu dài. Như mọi tiện ích đọc nội dung trang, nên cân nhắc quyền riêng tư trước khi cài.",
+    "url": "https://x.com/humansand/status/2131136461093347612",
+    "published": "2026-12-11T04:18:21+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/tweet_video_thumb/HZNRCtLasAA64ND?format=jpg&name=small"
   },
   {
     "id": "x-2131128712372617411",
@@ -6239,70 +6307,6 @@
     "published": "2026-12-05T09:39:00+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2129041322766180649",
-    "source": "x",
-    "title": "Forma: engine dựng hình 3D bằng Rust cho agent AI, thay headless Blender",
-    "summary": "Forma là engine dựng hình 3D mã nguồn mở viết thuần Rust, thiết kế cho agent AI thay cho việc viết script bpy chạy Blender headless. Agent mô tả vật thể bằng ngôn ngữ pipe ngắn như box | bevel | shell | cut, dùng bộ chọn ngữ nghĩa (top_rim, sides…) thay vì chỉ số đỉnh dễ vỡ, nhận về lưới kín (watertight) cùng ảnh xem trước 4 góc render không cần GPU, rồi xuất GLB, STL, 3MF hay STEP. Engine chạy dạng CLI, WASM hoặc MCP server, file chỉ khoảng 1,7 MB so với 953 MB của Blender. Theo số liệu tự đo của dự án, khởi động và xuất GLB nhanh hơn khoảng 80 lần, agent tốn ít token hơn 3,5 lần và tỉ lệ thành công 95–100% so với 79% khi dùng bpy.",
-    "url": "https://x.com/Axylusion/status/2129041322766180649",
-    "published": "2026-12-05T09:33:01+07:00",
-    "tags": [
-      "3d",
-      "opensource",
-      "dev",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2129041270865564074",
-    "source": "x",
-    "title": "Quail: chạy LLM judge ngay trong SQL, rẻ hơn GPT-5 nano 4,7 lần",
-    "summary": "Shreya Shankar giới thiệu Quail, engine mã nguồn mở của Full Stack Data Lab (CMU) cho phép gọi mô hình AI như hàm SQL. Quail là extension của Apache DataFusion, thêm các hàm như AI.IF, AI.CLASSIFY, AI.SCORE, AI.EXTRACT, AI.MAP; ví dụ một câu SELECT lọc review có nói về đoạn kết rồi phân loại khen/chê bằng Qwen3 4B trên một H100. Điểm hay là engine tối ưu cả truy vấn: đọc mỗi dòng một lần cho nhiều hàm và chỉ phân loại những dòng đã qua bộ lọc. Theo tác giả, chạy 2 LLM judge trên 100.000 review chỉ tốn 0,37 USD, rẻ hơn GPT-5 nano 4,7 lần và có truy vấn nhanh hơn vLLM tới 14 lần. Bài học: phần lớn việc chấm điểm eval là phân loại, mô hình mở nhỏ đã đủ dùng.",
-    "url": "https://x.com/sh_reya/status/2129041270865564074",
-    "published": "2026-12-05T09:32:49+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129039489129652655",
-    "source": "x",
-    "title": "AI phá kỷ lục phân tích RSA-896, nhưng RSA-2048 và mật mã lưới vẫn an toàn",
-    "summary": "Tháng 9/2026, hai kỷ lục phân tích thừa số RSA bị phá: agent Devin giúp Eric Lu phân tích RSA-260 (862 bit) với khoảng 13,5 năm GPU, còn Steve Weis dùng Claude phân tích RSA-896 trong 10 ngày trên tới 2.048 H100. Cả hai vẫn dùng thuật toán sàng trường số tổng quát (GNFS); AI không đổi thuật toán mà chỉ giảm khoảng 10 lần chi phí bước sàng nhờ tối ưu kernel GPU. Theo ước tính, RSA-1024 giờ tốn khoảng 30 triệu USD mỗi khóa nên nên bỏ ngay, nhưng RSA-2048 khó hơn cỡ một tỷ lần. Kết quả lượng tử của Anthropic với bài toán lưới module chỉ cải thiện theo bậc vòng n, trong khi ML-KEM cố định n=256, chi phí vẫn trên 2^1000 phép toán. Bài học: AI hạ hằng số, chưa hạ số mũ.",
-    "url": "https://x.com/Fintech03/status/2129039489129652655",
-    "published": "2026-12-05T09:25:44+07:00",
-    "tags": [
-      "security",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2129039046647415044",
-    "source": "x",
-    "title": "Datasette Lite: chạy trọn ứng dụng Python phía server ngay trong trình duyệt bằng WebAssembly",
-    "summary": "Simon Willison đăng video demo Datasette Lite, phiên bản chạy toàn bộ ứng dụng web Datasette, vốn là server Python để khám phá và xuất bản dữ liệu SQLite, ngay trong trình duyệt nhờ WebAssembly và Pyodide. Không cần máy chủ: trình duyệt tải trình thông dịch Python đã biên dịch sang WASM, chạy Datasette và SQLite cục bộ. Đáng chú ý, nó hỗ trợ cả plugin; theo Willison, các gói plugin được chính trình duyệt tải về từ PyPI. Trong ví dụ, ông nạp bộ dữ liệu Squirrel Census 2019 và hiển thị lên bản đồ bằng plugin datasette-maplibre. Đây là minh họa cho cách đưa công cụ Python phía server thành ứng dụng tĩnh, dễ chia sẻ chỉ bằng một đường link.",
-    "url": "https://x.com/simonw/status/2129039046647415044",
-    "published": "2026-12-05T09:23:59+07:00",
-    "tags": [
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129033589861822512",
-    "source": "x",
-    "title": "llama.cpp giảm tới 91% bộ nhớ cho speculative decoding nhiều luồng",
-    "summary": "Một tối ưu mới trong llama.cpp cắt mạnh phần bộ nhớ dùng để giữ trạng thái speculative decoding: với 32 chuỗi chạy đồng thời, mức dùng giảm từ 37,4 GiB xuống 5,5 GiB (khoảng 85%), tối đa tới 91%. Speculative decoding cho một mô hình nháp nhỏ đoán trước vài token, rồi mô hình lớn kiểm tra một lượt và nhận những token khớp, nhờ đó giảm số vòng sinh tuần tự. Vấn đề là mỗi chuỗi cần trạng thái riêng cho token đề xuất và dữ liệu kiểm tra, nên khi phục vụ nhiều agent trên một GPU, phần phụ này có thể chiếm hết VRAM dù trọng số vẫn vừa. Bản tối ưu không nén hay đổi mô hình, chỉ quản lý lại bộ nhớ đó, và bước kiểm tra theo lô còn nhanh hơn 34,5% trên RTX PRO 6000; tốc độ thực tế vẫn tùy tỉ lệ token được chấp nhận và mô hình nháp.",
-    "url": "https://x.com/Oluwaphilemon1/status/2129033589861822512",
-    "published": "2026-12-05T09:02:18+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
     ]
   }
 ]
