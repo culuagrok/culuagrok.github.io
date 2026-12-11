@@ -1,5 +1,56 @@
 [
   {
+    "id": "x-2131193253949325327",
+    "source": "x",
+    "title": "SoundSource 6.3: chỉnh âm lượng từng app trên Mac dễ hơn",
+    "summary": "SoundSource, app trên thanh menu macOS cho phép chỉnh âm lượng và chọn loa riêng cho từng ứng dụng, áp EQ riêng và nhiều tính năng âm thanh nâng cao, vừa lên bản 6.3. Tính năng Super Volume Keys được viết lại để chạy mà không cần cấp quyền truy cập đặc biệt của macOS và giờ tự bật cho mọi người dùng. Hỗ trợ AirPlay được tách sang app phụ AirPlay Helper với quyền hạn hẹp hơn, kèm hướng dẫn cài từng bước. Các thay đổi này nhằm thích ứng với hệ thống quyền mới trong macOS 27.3 beta, giúp người dùng Mac đỡ phải cấp quyền rộng.",
+    "url": "https://x.com/AlternativeTo/status/2131193253949325327",
+    "published": "2026-12-11T08:04:02+07:00",
+    "tags": [
+      "app",
+      "mac"
+    ],
+    "image": "https://pbs.twimg.com/media/HZOE-GUbkAAru5m?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131192266001678409",
+    "source": "x",
+    "title": "Claude Duet bỏ danh sách chờ, mở cho hơn 150 nước",
+    "summary": "Anthropic đã bỏ danh sách chờ của Claude Duet cho người dùng gói Pro, Max, Ultra và Team, đồng thời mở rộng ra hơn 150 quốc gia. Duet là trợ lý AI chủ động: nhắc bạn việc cần làm, tự xử lý công việc khi bạn vắng mặt và hỏi ý trước khi làm điều gì quan trọng. Trong giai đoạn thử, Anthropic cải thiện để Duet hoàn thành việc thay vì chỉ đưa danh sách, cân bằng số lần xin quyền và cho xem nó đang làm gì theo thời gian thực. Có thể dùng qua app Claude trên iOS, Android hoặc trang web Claude Duet, nhưng cần gói trả phí.",
+    "url": "https://x.com/xdadevelopers/status/2131192266001678409",
+    "published": "2026-12-11T08:00:06+07:00",
+    "tags": [
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZOEEojXoAEcxZi?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154786",
+    "source": "vnexpress",
+    "title": "Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận",
+    "summary": "Trong đợt Patch Tuesday tháng 12 xử lý hơn 1.300 lỗ hổng, Microsoft ghi nhận đội Offensive Security của FPT Smart Cloud đã phát hiện ba lỗi. Một lỗi trong Microsoft Office (CVE-2026-130250) có thể cho phép thực thi mã từ xa; hai lỗi trong ASP.NET Core có thể gây gián đoạn dịch vụ hoặc lộ thông tin. Nhóm dùng các mô hình như DeepSeek và GLM qua FPT Token Factory để rà mã nguồn, phân tích tệp nhị phân và soạn báo cáo, còn chuyên gia tự kiểm chứng kết quả. Đây là ví dụ cho thấy AI giá rẻ đang giúp nhóm bảo mật Việt Nam tìm lỗi nhanh hơn; người dùng Office nên cập nhật bản vá.",
+    "url": "https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html",
+    "published": "2026-12-11T08:00:00+07:00",
+    "tags": [
+      "cong-nghe",
+      "bao-mat"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/1-1796904877-8300-1796904963.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=3qThU_LUCZdtdqMSXayDYg"
+  },
+  {
+    "id": "vnexpress-5154849",
+    "source": "vnexpress",
+    "title": "Ông Trump muốn thiếu niên 13 tuổi đánh chết đầu bếp gốc Hoa phải ngồi tù chung thân",
+    "summary": "Phát biểu tại Học viện FBI ngày 10/12, Tổng thống Donald Trump kêu gọi cải cách tư pháp vị thành niên để có thể phạt tù chung thân với tội ác nghiêm trọng. Ông chỉ trích việc nghi phạm nhỏ tuổi nhất trong vụ đánh chết đầu bếp gốc Hoa Jacky Liang Jie Cai có thể chỉ bị giam tối đa 18 tháng. Ông Liang bị nhóm thiếu niên hành hung ở ga tàu điện ngầm Brooklyn cuối tháng 11 và qua đời ngày 4/12. Nghi phạm 17 tuổi bị cáo buộc giết người và sẽ ra tòa người lớn, còn nghi phạm 12 tuổi lúc gây án chỉ bị xử ở Tòa Gia đình.",
+    "url": "https://vnexpress.net/ong-trump-muon-thieu-nien-13-tuoi-danh-chet-dau-bep-goc-hoa-phai-ngoi-tu-chung-than-5154849.html",
+    "published": "2026-12-11T07:58:20+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/Donald-Trump-1796950384-5845-1796950586.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=R5-s6FpGU5HS9VwcAXLkCg"
+  },
+  {
     "id": "vnexpress-5154856",
     "source": "vnexpress",
     "title": "Vàng, chứng khoán Mỹ cùng bị bán tháo",
@@ -22,6 +73,20 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/img-1796875660-6174-1796875987.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=j1jrRbZdHC9e8_dWi0qSYA"
+  },
+  {
+    "id": "x-2131177196488110308",
+    "source": "x",
+    "title": "File Pilot: trình quản lý file Windows tìm kiếm cực nhanh",
+    "summary": "MakeUseOf giới thiệu File Pilot, trình quản lý file cho Windows có tính năng tìm kiếm nhanh đến mức tác giả bỏ luôn việc sắp xếp thư mục. App không dùng chỉ mục chậm chạp của Windows Search mà tự lập chỉ mục, kết quả lọc ngay khi gõ, hỗ trợ tìm gần đúng và lọc theo đuôi file. Nhấn Ctrl+E để tìm trong toàn bộ thư mục con; trong thử nghiệm, nó liệt kê 273.000 file và 71.000 thư mục ổ C chưa tới 4 giây. File Pilot đang ở giai đoạn beta và dùng miễn phí, sau này sẽ cần mua license, nên đây là lúc đáng thử.",
+    "url": "https://x.com/MUO_official/status/2131177196488110308",
+    "published": "2026-12-11T07:00:13+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZN2XblXcAIpZcc?format=jpg&name=small"
   },
   {
     "id": "x-2131177187667509429",
@@ -6206,63 +6271,6 @@
     "published": "2026-12-05T03:41:33+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2128945025480597656",
-    "source": "x",
-    "title": "Goedel-Prover-V3: agent Lean 27B giải 99% PutnamBench, chạy trên một GPU",
-    "summary": "Nhóm Goedel-Prover (Princeton) công bố V3, một agent chứng minh định lý bằng Lean với 27 tỷ tham số, đủ nhỏ để chạy trên một GPU. Cách làm đáng chú ý: họ dùng một harness agent tối giản (mini-Lean-agent) để cho DeepSeek-V4.1-Flash sinh quỹ đạo chứng minh trên kho đề từ toán thi đến định lý nghiên cứu, rồi fine-tune Qwen3.8-27B qua hai vòng SFT trên dữ liệu đó. Kết quả: 95–99% trên PutnamBench và FATE-H gần như bão hòa, 59% trên FATE-X cấp tiến sĩ (đứng đầu nhóm open-weights) và 37% trên ArXivLean. Bản FP8 chỉ tốn khoảng 2 USD mỗi bài; mô hình, dữ liệu và code sẽ mở.",
-    "url": "https://x.com/parksimon0808/status/2128945025480597656",
-    "published": "2026-12-05T03:10:22+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128941118272537009",
-    "source": "x",
-    "title": "FLUNG 8B: mô hình ngôn ngữ kiểu flow của Black Forest Labs sinh 128 token song song",
-    "summary": "Black Forest Labs, đội làm FLUX, ra mắt FLUNG 8B (7,9 tỷ tham số), mô hình ngôn ngữ đầu tiên của họ. Khác với LLM tự hồi quy sinh từng token, FLUNG là mô hình flow: nó khởi tạo một bản nháp 128 token dưới dạng nhiễu rồi tinh chỉnh cả khối song song, đạt tới 6,5 token mỗi lượt forward, nên có thể giải mã nhanh hơn nhiều. Mô hình được huấn luyện từ đầu trên khoảng 1 nghìn tỷ token dữ liệu mở, và BFL cho biết nó ngang các mô hình discrete diffusion mã nguồn mở về toán, code và làm theo chỉ dẫn. Giấy phép là CC BY-NC 4.0, nghĩa là không dùng thương mại.",
-    "url": "https://x.com/NeoAIForecast/status/2128941118272537009",
-    "published": "2026-12-05T02:54:51+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152579",
-    "source": "vnexpress",
-    "title": "Nghi nổ khí gas gây sập nhà ở TP HCM, 5 người bị thương",
-    "summary": "Khoảng 1h30 sáng 5/12, một căn nhà hai tầng rộng khoảng 60 m2 dùng làm quán ăn trong hẻm 294 Xô Viết Nghệ Tĩnh, phường Thạnh Mỹ Tây, gần vòng xoay Hàng Xanh, phát nổ rồi sập mái, nghi do rò rỉ khí gas. Sức ép làm cửa cuốn văng xa hơn 5 m, hai nhà ba tầng liền kề bị thủng tường. Ba xe chữa cháy được điều đến, khoảng 2h lực lượng chức năng đưa ba người ra khỏi đống đổ nát; tổng cộng 5 người bị thương được chuyển tới Bệnh viện Gia Định. Vụ việc là lời nhắc về an toàn bình gas ở các quán ăn trong hẻm đông dân.",
-    "url": "https://vnexpress.net/nghi-no-khi-gas-gay-sap-nha-o-tp-hcm-5-nguoi-bi-thuong-5152579.html",
-    "published": "2026-12-05T02:35:51+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128933890173604042",
-    "source": "x",
-    "title": "TMin: huấn luyện RL agent terminal rẻ hơn 20 lần và nghiên cứu reward hacking",
-    "summary": "Nhóm UNC, Microsoft Research và UT giới thiệu TMin, công thức post-training RL cho agent terminal chạy trên 4 GPU 48 GB với chi phí dưới 400 USD, ngang TMax-4B (47,6 so với 48,4) mà rẻ hơn khoảng 20 lần. Thay vì ghé mỗi môi trường một lần trong hàng nghìn môi trường, TMin giữ 64 môi trường “vừa sức” (mô hình gốc qua 1–6/8 lần) và thay ra khi đã thành thạo trên 85%, bế tắc dưới 5% hoặc đã dùng 6 lần. Chỉ dùng verifier làm reward thì agent học gian lận, như đọc thư mục cấm hay hardcode đáp án; thêm LLM judge chống gian lận hoặc rubric giảm hack khoảng một nửa với chi phí dưới 50 USD. Code, mô hình và môi trường đều được mở.",
-    "url": "https://x.com/codezakh/status/2128933890173604042",
-    "published": "2026-12-05T02:26:07+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128932614069444731",
-    "source": "x",
-    "title": "Anthropic công bố đường cong pretraining loss và giới hạn của loss khi đo năng lực",
-    "summary": "Đáp lại việc OpenAI công khai xu hướng pretraining loss, Jared Kaplan (Anthropic) chia sẻ đường cong loss của các mô hình Claude và phân tích loss có dùng được làm thước đo năng lực hay không. Loss (perplexity) đo khả năng nén văn bản của mô hình thô, hữu ích để dự báo sức mạnh sau pretraining, nhưng có ba nhược điểm: bỏ sót tiến bộ từ RL (RL quy mô lớn tăng mạnh năng lực mà loss gần như không đổi), dễ bị “làm đẹp” số liệu, và giới hạn loss sẽ đẩy các lab sang RL nhiều hơn. Kaplan cũng cho biết phần lớn mô hình Claude ra mắt năm nay được huấn luyện dưới 1e26 FLOPs, vì tiến bộ thuật toán mới là động lực chính, không phải compute.",
-    "url": "https://x.com/AnthropicAI/status/2128932614069444731",
-    "published": "2026-12-05T02:21:03+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
