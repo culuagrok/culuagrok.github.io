@@ -1,5 +1,59 @@
 [
   {
+    "id": "x-2131302486732427339",
+    "source": "x",
+    "title": "Edge và Chrome giúp cài web app thành ứng dụng dễ hơn",
+    "summary": "Microsoft cùng cộng đồng Chromium vừa ra Web Install API, cho phép trang web tự đặt nút \"Cài đặt\" ngay trong giao diện để người dùng biến nó thành ứng dụng riêng. Khi bấm nút, trình duyệt sẽ hỏi xác nhận, nên web không thể tự cài lén. App cài xong có biểu tượng ở Start menu, thanh tác vụ và chạy trong cửa sổ riêng như phần mềm thường. Các trang danh mục ứng dụng cũng có thể dùng API này để cài web app khác ngay tại chỗ. Tính năng đã bật sẵn trên Edge và Chrome từ bản 158 trên Windows, macOS, Linux và ChromeOS; người dùng sẽ thấy nút cài dần xuất hiện khi các trang web hỗ trợ.",
+    "url": "https://x.com/NeowinFeed/status/2131302486732427339",
+    "published": "2026-12-11T15:18:05+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2131297969592738067",
+    "source": "x",
+    "title": "Thay bàn phím, trình duyệt Samsung bằng app mã nguồn mở từ F-Droid",
+    "summary": "Một cây bút How-To Geek thay bàn phím và trình duyệt mặc định của Samsung bằng các app mã nguồn mở tải từ F-Droid, kho ứng dụng miễn phí cho Android, và thấy máy mượt hơn, dù tác giả thừa nhận chưa có số đo cụ thể. Về bàn phím, HeliBoard không xin quyền Internet nên chạy hoàn toàn offline, còn FlorisBoard nhẹ, chỉ khoảng 15 MB. Về trình duyệt, Fennec F-Droid dựa trên nhân Firefox, bỏ các bộ theo dõi và vẫn cài được uBlock Origin để chặn quảng cáo. Đổi lại, bạn mất đồng bộ tài khoản Samsung, dự đoán chữ trên mây, GIF và công cụ viết AI. Đáng thử nếu muốn điện thoại riêng tư, gọn hơn.",
+    "url": "https://x.com/howtogeek/status/2131297969592738067",
+    "published": "2026-12-11T15:00:08+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZPkNXqWIAAZZru?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155053",
+    "source": "vnexpress",
+    "title": "Thanh Hóa tính xây khu liên hợp thể thao hơn 2.100 tỷ đồng",
+    "summary": "Thanh Hóa đang tính xây khu liên hợp thể thao rộng 152 ha tại khu đô thị Đông Nam, phường Quảng Phú, vốn dự kiến khoảng 2.100 tỷ đồng. Tổ hợp gồm sân vận động 30.000 chỗ, nhà thi đấu 3.000–5.000 chỗ, khu thể thao dưới nước, trung tâm đào tạo vận động viên cho vùng Bắc Trung Bộ cùng khu thương mại, vui chơi và lưu trú. Để không dùng ngân sách, Sở Tài chính đề xuất hai cách: gộp cả khu đô thị khoảng 822 ha thành một dự án đấu thầu chọn nhà đầu tư, hoặc làm theo hợp đồng BT và trả bằng quỹ đất. Nếu thành, Thanh Hóa có thể đăng cai các giải đấu tầm quốc gia, quốc tế.",
+    "url": "https://vnexpress.net/thanh-hoa-tinh-xay-khu-lien-hop-the-thao-hon-2-100-ty-dong-5155053.html",
+    "published": "2026-12-11T14:44:49+07:00",
+    "tags": [
+      "thoi-su",
+      "the-thao"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/san-thanh-hoa-1796971015-9457-1796971040.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=8WVJ1plm9ai86IwvucCkiQ"
+  },
+  {
+    "id": "vnexpress-5155023",
+    "source": "vnexpress",
+    "title": "Kỹ sư Google từ chức do lo ngại về an toàn AI",
+    "summary": "Jeff Klingner, kỹ sư làm 14 năm tại Google, chủ yếu trong nhóm Google Translate, vừa công khai thư từ chức ngày 10/12 vì cho rằng công ty phát triển AI thiếu thận trọng. Ông nói nhiều người có ảnh hưởng hơn đã cố kéo Google chậm lại nhưng thất bại, và lo ngại AI tự cải tiến tiến nhanh hơn khả năng kiểm soát, có thể bị dùng tạo đại dịch nhân tạo hay gây xáo trộn kinh tế xã hội. Klingner cũng cáo buộc Google phá lời hứa không làm AI cho vũ khí tự động; phía Google đáp vẫn cam kết AI không dùng cho vũ khí tự động nếu thiếu giám sát con người. Ông là người mới nhất trong làn sóng chuyên gia rời các phòng thí nghiệm AI hàng đầu vì lo ngại an toàn.",
+    "url": "https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html",
+    "published": "2026-12-11T14:19:27+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "ai"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/img07181-1796966035-9333-1796966711.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=1N2JuJCM8XYTEPjsQZFMsQ"
+  },
+  {
     "id": "x-2131282593064865812",
     "source": "x",
     "title": "DEVONthink 4.5: quản lý tài liệu trên Mac nhanh gấp đôi, tìm kiếm toàn hệ thống",
@@ -6263,55 +6317,6 @@
     "summary": "Ngày 4/12, Chủ tịch Thượng viện Campuchia Hun Sen cho biết ông đang thúc đẩy các đơn hàng khí tài trị giá khoảng 300 triệu USD, gồm vũ khí, xe tăng, UAV và đạn dược, để chuẩn bị cho kịch bản xấu nhất. Theo ông, Thủ tướng Hun Manet trực tiếp lo các thương vụ mua sắm khác, còn việc công khai là cần thiết vì phía bên kia cũng đang mua sắm và tự sản xuất UAV, dù ông không nêu tên quốc gia nào. Ông Hun Sen khẳng định Campuchia có thể huy động ngay 1 tỷ USD cho quốc phòng mà không phải vay hay rút dự trữ, và kêu gọi dân chúng không lo về tài chính quốc gia. Phát biểu này cho thấy căng thẳng khu vực vẫn đang đẩy chi tiêu quân sự của Phnom Penh lên cao.",
     "url": "https://vnexpress.net/campuchia-tinh-chi-300-trieu-usd-mua-vu-khi-cho-tinh-huong-xau-nhat-5152666.html",
     "published": "2026-12-05T11:39:39+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129069811904708813",
-    "source": "x",
-    "title": "OpenAI mcpfs: gắn MCP server thành filesystem Linux chỉ đọc",
-    "summary": "OpenAI đăng repo mcpfs, công cụ viết bằng Rust biến một hay nhiều MCP server thành một filesystem chỉ đọc, mount qua FUSE trên Linux hoặc cấp cho máy ảo khách qua virtio-fs (vhost-user). Resource và skill hiện ra dưới dạng file đọc được bằng cat, grep; mỗi tool là một script Bash, chạy với --help để xem schema hoặc truyền tham số dạng tên hay JSON để gọi thật. Ý tưởng là agent vốn giỏi dùng shell có thể khám phá và gọi MCP bằng lệnh Unix quen thuộc thay vì client riêng. Lưu ý: mount chỉ đọc nhưng tool vẫn thực thi hành động, hỗ trợ cả HTTP streamable lẫn stdio, token bearer nên đi qua https, và OpenAI ghi rõ đây là bản demo chưa dùng cho production.",
-    "url": "https://x.com/prathamesh2_/status/2129069811904708813",
-    "published": "2026-12-05T11:26:14+07:00",
-    "tags": [
-      "ai",
-      "linux",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129068487436013662",
-    "source": "x",
-    "title": "MiniMax M4 trên KernelBench-Mega: tự viết megakernel CUDA nhanh 17,7 lần",
-    "summary": "KernelBench-Mega yêu cầu mô hình thay toàn bộ một bước decode 4 lớp của Kimi-Linear (ba lớp linear-attention MoE và một lớp multi-head latent attention) bằng một megakernel GPU duy nhất. MiniMax M4 tạo được một kernel CUDA persistent chỉ cần một lần launch mỗi bước, nhanh 17,7 lần so với bản PyTorch đã tối ưu. Điểm đáng học là quy trình: mô hình đo băng thông thực tế với các kiểu truy cập trọng số int4 trước khi viết kernel, và tự rollback khi tối ưu làm chậm đi, ví dụ thay broadcast bằng warp shuffle tốn ngang lệnh MUFU nên chuyển phép exp vào bước tính score. Bản này qua cả 12 kiểm tra một bước, nhưng audit sau đó phát hiện lỗi cắt cache khi decode nhiều bước, và nó vẫn chậm hơn Gemini 4 Neon và Claude Opus 5.5.",
-    "url": "https://x.com/elliotarledge/status/2129068487436013662",
-    "published": "2026-12-05T11:20:58+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5152366",
-    "source": "vnexpress",
-    "title": "Áo giáp sắt 2.200 năm trong khu lăng mộ Tần Thủy Hoàng",
-    "summary": "Các nhà khảo cổ Trung Quốc và Đại học College London phục dựng bộ áo giáp sắt được cho là hoàn chỉnh nhất từng tìm thấy ở nước này, khai quật từ mộ M1 thuộc quần thể lăng Tần Thủy Hoàng (221–206 TCN); kết quả đăng trên tạp chí Antiquity ngày 27/11. Phân tích luyện kim cho thấy các vảy giáp làm từ thép carbon thấp: kim loại nhiều khả năng xuất phát từ gang lỏng, được khử bớt carbon rồi rèn lặp lại thành tấm mỏng. Mỗi vảy cỡ 33×29 mm, dày 1,5 mm, có 10 lỗ, và cả bộ có thể gồm 800–1.200 mảnh. Phát hiện cho thấy trình độ chế tác kim loại thời Tần đã rất cao từ hơn 2.200 năm trước.",
-    "url": "https://vnexpress.net/ao-giap-sat-2-200-nam-trong-khu-lang-mo-tan-thuy-hoang-5152366.html",
-    "published": "2026-12-05T11:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "vnexpress-5152636",
-    "source": "vnexpress",
-    "title": "Nga công bố nguyên nhân 'sự cố nghiêm trọng' ở cơ sở hạt nhân",
-    "summary": "Trung tâm Hạt nhân Liên bang Nga RFNC-VNIIEF ở Sarov cho biết ngày 4/12, một khối thuốc phóng đã tự kích nổ tại phân xưởng sản xuất đạn dược thông thường, không phải sự cố phóng xạ. Khu vực được cách ly ngay, đám cháy nhanh chóng được kiểm soát, không ảnh hưởng đến nơi chứa vật liệu phân hạch; Bộ Tình trạng khẩn cấp và Rosatom xác nhận phóng xạ nền vẫn ở mức tự nhiên. Sarov, từng mang mật danh Arzamas-16, là nơi phát triển bom nguyên tử đầu tiên của Liên Xô và vẫn là trung tâm vũ khí hạt nhân quan trọng. Các chuyên gia phương Tây cho rằng việc Nga công bố chi tiết là đáng chú ý, nhưng bác bỏ khả năng xảy ra thảm họa như Chernobyl.",
-    "url": "https://vnexpress.net/nga-cong-bo-nguyen-nhan-su-co-nghiem-trong-o-co-so-hat-nhan-5152636.html",
-    "published": "2026-12-05T10:21:40+07:00",
     "tags": [
       "the-gioi"
     ]
