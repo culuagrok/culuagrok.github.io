@@ -1,5 +1,57 @@
 [
   {
+    "id": "vnexpress-5154856",
+    "source": "vnexpress",
+    "title": "Vàng, chứng khoán Mỹ cùng bị bán tháo",
+    "summary": "Phiên 10/12, vàng thế giới mất 149 USD xuống 3.682 USD một ounce, mức thấp nhất hơn một tháng, sáng 11/12 còn khoảng 3.665 USD. CPI tháng 11 của Mỹ giảm 0,1% nhưng vẫn tăng 3,7% so với năm trước, khiến nhà đầu tư lo Fed tiếp tục nâng lãi suất; đồng USD lên cao nhất nhiều tháng. Dow Jones mất hơn 1.500 điểm, khoảng 3,1%, S&P 500 và Nasdaq cũng giảm quanh 3%. Cổ phiếu AI và chip bị bán mạnh sau khi Nscale dừng xây trung tâm dữ liệu liên quan Anthropic, Nvidia mất hơn 5%. Diễn biến này có thể ảnh hưởng giá vàng trong nước những ngày tới.",
+    "url": "https://vnexpress.net/vang-chung-khoan-my-cung-bi-ban-thao-5154856.html",
+    "published": "2026-12-11T07:26:09+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/goldreu8-1796948549-5093-1796948597.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=HYTwP6rZ2_L9K6Lg3MgbFw"
+  },
+  {
+    "id": "vnexpress-5154312",
+    "source": "vnexpress",
+    "title": "Sức ép nghìn tỷ của hàng nhập online giá thấp",
+    "summary": "Hàng nhập khẩu giá dưới một triệu đồng mua qua sàn thương mại điện tử đang mang về doanh số hàng nghìn tỷ đồng mỗi năm. Theo Metric, trong 11 tháng, khoảng 33.800 shop quốc tế trên Shopee bán được 52,8 triệu đơn loại này, GMV gần 6.268 tỷ đồng, dù chỉ chiếm chưa tới 5% tổng doanh số. Theo Nghị định 417, từ 1/3/2027 đơn dưới 1 triệu đồng vẫn được miễn thuế nhập khẩu, hạn mức 48 triệu đồng mỗi người mỗi năm. Giới chuyên gia cảnh báo các nhóm như thời trang nhanh, ốp lưng, phụ kiện điện tử, chăm sóc cá nhân sẽ chịu cạnh tranh mạnh từ hàng Trung Quốc.",
+    "url": "https://vnexpress.net/suc-ep-nghin-ty-cua-hang-nhap-online-gia-thap-5154312.html",
+    "published": "2026-12-11T07:02:36+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/img-1796875660-6174-1796875987.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=j1jrRbZdHC9e8_dWi0qSYA"
+  },
+  {
+    "id": "x-2131177187667509429",
+    "source": "x",
+    "title": "ReactOS: hệ điều hành miễn phí chạy app Windows trên máy cũ",
+    "summary": "How-To Geek giới thiệu ReactOS, hệ điều hành miễn phí, mã nguồn mở được viết lại từ đầu để tương thích với phần mềm và driver Windows NT mà không dùng mã độc quyền của Microsoft. Dự án đã phát triển 30 năm, kết hợp nhân tương thích NT với nhiều thành phần của WINE, nhưng vẫn ở giai đoạn alpha. Điểm hay là bạn có thể chạy app Windows đời cũ hợp pháp mà không cần tìm bản Windows XP lậu. Tác giả khuyên chỉ nên thử trên máy ảo hoặc một chiếc PC cũ không quan trọng; mã nguồn và bản tải có sẵn trên GitHub.",
+    "url": "https://x.com/howtogeek/status/2131177187667509429",
+    "published": "2026-12-11T07:00:11+07:00",
+    "tags": [
+      "opensource",
+      "windows",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZN2W8TXgAAEZbB?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131177187285823797",
+    "source": "x",
+    "title": "Chuyển chat riêng tư sang AI chạy cục bộ để khỏi bị 'nhớ' mọi thứ",
+    "summary": "Một tác giả XDA phát hiện ChatGPT và Claude đã tự ghi nhớ tên, tuổi, nơi ở, nghề nghiệp và cả gu âm nhạc của mình, nên chuyển các cuộc trò chuyện riêng tư sang mô hình AI chạy trên máy. Họ dùng LM Studio với Qwen 3.5 9B hoặc Bonsai 27B; mỗi chat mới bắt đầu trống trơn trừ khi chủ động nối vào một thư mục ghi chú Obsidian. Nếu cần trí nhớ, các app miễn phí như AnythingLLM, Jan hay Cherry Studio cho bật theo từng workspace và sửa được bộ nhớ. Đây là cách đơn giản để tự quyết điều gì AI được nhớ, thay vì để dữ liệu nằm trên máy chủ.",
+    "url": "https://x.com/xdadevelopers/status/2131177187285823797",
+    "published": "2026-12-11T07:00:11+07:00",
+    "tags": [
+      "ai",
+      "privacy",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZN2W6QXEAEZPqv?format=jpg&name=small"
+  },
+  {
     "id": "x-2131173868584985063",
     "source": "x",
     "title": "YouTube ra mục 'Books' cho người mê truyện và sách nói",
@@ -6211,52 +6263,6 @@
     "published": "2026-12-05T02:21:03+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2128929835808661922",
-    "source": "x",
-    "title": "TypeScript 7.1 RC: build nhanh hơn 25%, thêm content mapper và import attribute cho ambient module",
-    "summary": "Microsoft phát hành TypeScript 7.1 RC, hứa hẹn build dự án nhanh hơn 25% và dùng ít hơn 25% bộ nhớ. Điểm mới đáng chú ý là ambient module giờ khớp được theo import attribute: thay vì khai báo riêng *.md, *.txt, bạn có thể gán kiểu theo with { type: \"text\" }, \"bytes\" hay \"css\", đúng với cách runtime thực sự quyết định nội dung import. Bản này cũng thêm content mapper, cơ chế chính thức để công cụ như Volar ánh xạ file component Vue, Svelte, Astro về TypeScript, cùng API mới, cờ --disableDynamicImportExtensionRewriting và gói WebAssembly thử nghiệm để chạy compiler trong trình duyệt hoặc WASI.",
-    "url": "https://x.com/typescript/status/2128929835808661922",
-    "published": "2026-12-05T02:10:01+07:00",
-    "tags": [
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128925302676238615",
-    "source": "x",
-    "title": "Google huấn luyện mô hình suy luận không cần lời giải mẫu, gộp SFT và RL vào một tham số",
-    "summary": "Một bài báo của Google Research nhắm vào lĩnh vực không có sẵn chuỗi suy luận mẫu, như waypoint robot, thao tác ứng dụng hay hóa học. Thông thường phải SFT trên lời giải sạch trước vì RL khởi động lạnh bị kẹt ở 0: GRPO không gợi ý đạt 0% trên mọi mô hình và benchmark. Phương pháp GARL gộp hai giai đoạn thành một tham số q từ 0 đến 1; với q = 0,75 gradient được khuếch đại khoảng 5,6 triệu lần, và trên Gemma 4 E4B tăng tới 29,7 điểm so với GRPO có gợi ý. Đáng chú ý, khi tráo 20% đáp án FinQA thành sai, q = 0,75 vẫn đạt 29,6% pass@1, hơn q = 1 trên dữ liệu sạch (21,9%); tuy vậy thí nghiệm chỉ tới 8B và phần lớn một seed.",
-    "url": "https://x.com/TekonBurns/status/2128925302676238615",
-    "published": "2026-12-05T01:52:00+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128921789572993309",
-    "source": "x",
-    "title": "Lỗi Turso: đọc thiếu byte khi phục hồi WAL làm mất âm thầm dữ liệu đã commit",
-    "summary": "Turso, bản viết lại SQLite bằng Rust, vừa merge PR #12272 sửa lỗi do công cụ Perfloop tìm ra trong bước phục hồi write-ahead log. Khi mở database, nếu một lần đọc header 32 byte hoặc frame WAL trả về ít byte hơn yêu cầu, Turso coi đó là hết log và bỏ qua các giao dịch đã commit phía sau mà không báo lỗi. Tệ hơn, lần ghi kế tiếp thấy WAL như chưa khởi tạo, ghi header mới và cắt file còn 32 byte, xóa hẳn các frame cũ. Bản sửa giờ trả lỗi ShortReadWalFrame như các đường đọc khác; bài học là short read không đồng nghĩa với EOF.",
-    "url": "https://x.com/tsenart/status/2128921789572993309",
-    "published": "2026-12-05T01:38:02+07:00",
-    "tags": [
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128912538481877493",
-    "source": "x",
-    "title": "IBM Granite Docling V2: mô hình 500M và 2B chuyển ảnh trang thành markup có cấu trúc",
-    "summary": "IBM Research công bố Granite Docling V2 cùng báo cáo kỹ thuật, gồm hai mô hình thị giác–ngôn ngữ nhỏ 500M và 2B chuyển ảnh trang tài liệu thẳng thành DocLang, một dạng markup giữ loại phần tử, vị trí trên trang và thứ tự đọc thay vì chỉ trích văn bản phẳng. DocLang được thiết kế cho mô hình: tọa độ ánh xạ thành một token, bảng tốn ít token hơn HTML. Mô hình huấn luyện qua bốn giai đoạn từ captioning tới RL với phần thưởng kiểm chứng được; bản 2B được tỉa và chưng cất, bản 500M có router chỉ thêm token ảnh cho trang dày đặc. Theo báo cáo, bản 2B đạt 95,8 content NED, bản 500M đạt 94,0 với 18,5 trang/giây, hữu ích cho pipeline RAG và agent đọc tài liệu.",
-    "url": "https://x.com/paperswithcodee/status/2128912538481877493",
-    "published": "2026-12-05T01:01:17+07:00",
-    "tags": [
-      "ai",
-      "opensource"
     ]
   }
 ]
