@@ -1,5 +1,71 @@
 [
   {
+    "id": "vnexpress-5154949",
+    "source": "vnexpress",
+    "title": "Mỹ lập hạm đội chuyên răn đe hạt nhân",
+    "summary": "Hải quân Mỹ vừa công bố thành lập Hạm đội 9, đơn vị chuyên phụ trách lực lượng chiến lược gồm tàu ngầm hạt nhân mang tên lửa đạn đạo và phi cơ chỉ huy E-6B Mercury, thường gọi là \"máy bay ngày tận thế\". Hạm đội mới thay thế Lực lượng Đặc nhiệm 114, có khoảng 6.000 quân nhân, đặt trụ sở ở quân cảng Norfolk, bang Virginia. Đơn vị này hỗ trợ Bộ tư lệnh Chiến lược (STRATCOM), vốn trước đây thiếu một hạm đội làm đầu mối chỉ huy trên biển. Tàu ngầm hạt nhân chiếm khoảng 70% năng lực răn đe hạt nhân đang triển khai của Mỹ, nên việc đổi mô hình tổ chức cho thấy Washington muốn thống nhất và hiện đại hóa chuỗi chỉ huy lực lượng quan trọng này.",
+    "url": "https://vnexpress.net/my-lap-ham-doi-chuyen-ran-de-hat-nhan-5154949.html",
+    "published": "2026-12-11T11:10:10+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/5563187178137269349a-179695773-2445-5324-1796957999.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=s4jxzH3YTACxLcB_TRMfNQ"
+  },
+  {
+    "id": "x-2131238299448819833",
+    "source": "x",
+    "title": "KDE Gear 26.12: Dolphin, Kdenlive, Okular cùng loạt app miễn phí được nâng cấp",
+    "summary": "KDE vừa phát hành Gear 26.12, gói cập nhật cho hơn 150 ứng dụng miễn phí, mã nguồn mở. Trình quản lý file Dolphin có thêm chế độ cột kiểu Finder trên macOS, ghim tab và kéo tab ra thành cửa sổ riêng. Trình đọc PDF Okular có con trỏ laser khi trình chiếu, file sau khi ký hay điền form nhỏ hơn; app thư Merkuro Mail hỗ trợ hẹn giờ gửi, xem theo luồng; Kdenlive có hoàn tác trong công cụ chèn chữ; Elisa phát nhạc liền mạch; Arianna đọc thêm PDF, CBZ, MOBI, AZW3. Người dùng Linux sẽ nhận bản mới qua kho của bản phân phối trong vài ngày tới, nhiều app cũng có bản cho Windows.",
+    "url": "https://x.com/AlternativeTo/status/2131238299448819833",
+    "published": "2026-12-11T11:03:01+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "linux"
+    ],
+    "image": "https://pbs.twimg.com/media/HZOt8GSb0AAyT4h?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131237625197433009",
+    "source": "x",
+    "title": "5 thói quen trình duyệt nên bỏ để máy nhanh và an toàn hơn",
+    "summary": "ZDNET gợi ý 5 thay đổi nhỏ áp dụng được cho Chrome, Edge, Firefox và hầu hết trình duyệt. Thứ nhất, tách hồ sơ (profile) công việc và cá nhân để trang độc hại không chạm được tài khoản bên kia. Thứ hai, đừng để trình duyệt lưu mật khẩu mà dùng trình quản lý riêng như KeePassXC hay Bitwarden. Thứ ba, gỡ bớt tiện ích mở rộng không cần, nhất là tiện ích săn mã giảm giá vốn hay làm chậm máy. Thứ tư, thỉnh thoảng xóa bộ nhớ đệm khi trang lỗi hoặc ổ đầy. Cuối cùng, thử tab dọc, ghim tab và workspace để quản lý nhiều tab gọn hơn. Đều miễn phí, làm được ngay hôm nay.",
+    "url": "https://x.com/ZDNET/status/2131237625197433009",
+    "published": "2026-12-11T11:00:20+07:00",
+    "tags": [
+      "tips",
+      "privacy",
+      "productivity"
+    ]
+  },
+  {
+    "id": "x-2131237584357511597",
+    "source": "x",
+    "title": "iDroid v0.3: app iPhone trên Android đã vào được mạng",
+    "summary": "iDroid là dự án mã nguồn mở trên GitHub của nhà phát triển tiann, cho phép khởi động iOS ngay bên trong một app Android để chạy ứng dụng iPhone, không cần root. Bản v0.3 vừa ra giúp app iOS truy cập Internet bằng cách mượn kết nối mạng và bộ phân giải DNS của Android, đồng thời hỗ trợ thêm chip Tensor G1 trên Pixel 6. Nếu đã có sẵn file firmware IPSW trong máy, bộ cài dùng luôn file đó, giảm dung lượng trống cần từ 50 GB xuống khoảng 39 GB. Dự án mới ra từ 9/12 nên còn lỗi như kẹt khởi động hay chậm trên vài GPU; hợp để người tò mò thử trên máy phụ, làm theo hướng dẫn cài trên trang GitHub.",
+    "url": "https://x.com/howtogeek/status/2131237584357511597",
+    "published": "2026-12-11T11:00:11+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZOtSZZWgAEuhAp?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154938",
+    "source": "vnexpress",
+    "title": "Cựu CEO Volkswagen: Xe điện Trung Quốc có thể 'gần như vô giá trị' sau 5 năm",
+    "summary": "Ông Herbert Diess, người điều hành Volkswagen giai đoạn 2018–2022, khuyên người mua châu Âu thận trọng với xe điện Trung Quốc. Theo ông, thị trường này có thể dư thừa công suất 50–100%, khiến các hãng lao vào cuộc chiến giảm giá không lời và nhiều doanh nghiệp đứng bên bờ phá sản. Nếu hãng xe biến mất sau vài năm, chiếc xe đã bán có thể mất gần hết giá trị. Ông cũng chỉ trích việc liên tục tung mẫu mới và khai tử dòng cũ, làm xe cũ mất giá nhanh, trong khi khấu hao vốn là chi phí lớn nhất khi sở hữu ôtô, cao hơn cả nhiên liệu hay bảo hiểm. Đây là góc nhìn đáng cân nhắc khi chọn xe điện giá rẻ.",
+    "url": "https://vnexpress.net/cuu-ceo-volkswagen-xe-dien-trung-quoc-co-the-gan-nhu-vo-gia-tri-sau-5-nam-5154938.html",
+    "published": "2026-12-11T10:57:30+07:00",
+    "tags": [
+      "kinh-doanh",
+      "xe"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/e59bbee78987-e1796869325809-17-2398-9280-1796956908.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=pX_Lfxs2Jb5nk2TlhdP11A"
+  },
+  {
     "id": "vnexpress-5154955",
     "source": "vnexpress",
     "title": "Mitsubishi rót vốn vào hệ sinh thái Masan của tỷ phú Nguyễn Đăng Quang",
@@ -6229,64 +6295,6 @@
     "published": "2026-12-05T08:01:08+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152586",
-    "source": "vnexpress",
-    "title": "Tiêm kích F-16 Mỹ rơi ở Hormuz, có khả năng bị Iran bắn hạ",
-    "summary": "Một tiêm kích F-16 của Mỹ rơi xuống eo biển Hormuz khi đang tuần tra ngày 4/12, theo các quan chức Mỹ giấu tên được Washington Post và Wall Street Journal dẫn lời. Nguyên nhân chưa rõ, nhưng Lầu Năm Góc đang xem xét khả năng máy bay trúng tên lửa phòng không Iran; một tài khoản theo dõi chiến sự đăng video cho thấy vật thể phát nổ và rơi trong đêm. Phi công đã phóng ghế thoát hiểm và được cứu với sự tham gia của xuồng không người lái, còn Tổng thống Trump nói chưa chắc máy bay bị bắn hay trục trặc. Vụ việc xảy ra khi căng thẳng Mỹ - Iran có nguy cơ leo thang sau các đợt không kích gần đảo Qeshm.",
-    "url": "https://vnexpress.net/tiem-kich-f-16-my-roi-o-hormuz-co-kha-nang-bi-iran-ban-ha-5152586.html",
-    "published": "2026-12-05T07:33:03+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129009645079695859",
-    "source": "x",
-    "title": "NVIDIA NIM: agent tự tinh chỉnh cấu hình phục vụ, tăng tới 2 lần throughput cho 37 mô hình mở",
-    "summary": "NVIDIA cho biết NIM giờ đi kèm cấu hình đã tinh chỉnh và kiểm chứng cho 37 mô hình mở, đạt tới 2 lần throughput token đầu ra mỗi GPU so với thiết lập mặc định của engine mã nguồn mở. Điểm thú vị là quy trình: một agent thử các cấu hình runtime, benchmark, kiểm tra độ trễ (ITL ≤ 20 ms, TTFT ≤ 10 s) và độ chính xác, chỉ giữ cấu hình thực sự tốt hơn, trong khi trọng số, độ chính xác số, số GPU và độ dài context được giữ nguyên. Các núm được vặn gồm KV cache FP8, token budget khi batching, CUDA graph lớn hơn, chọn kernel attention/MoE và speculative decoding bằng MTP hay EAGLE3. Trung bình hình học tăng 1,39 lần; Gemma 4 26B đạt 2,01 lần trên H200. Mô hình MoE hưởng lợi nhiều từ speculative decoding.",
-    "url": "https://x.com/NVIDIAAI/status/2129009645079695859",
-    "published": "2026-12-05T07:27:09+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5152592",
-    "source": "vnexpress",
-    "title": "Giá vàng thế giới tiếp tục tăng, lên sát 3.800 USD",
-    "summary": "Chốt phiên 4/12, vàng giao ngay tăng 61 USD lên 3.794 USD/ounce, phiên tăng thứ ba liên tiếp và cả tuần tăng gần 4%. Động lực chính là báo cáo việc làm Mỹ: tháng 11 số việc làm phi nông nghiệp giảm 6.000, trái với dự báo, làm giảm kỳ vọng lãi suất neo cao lâu. Vàng còn được hưởng lợi khi tiền số bị bán tháo sau lời kêu gọi đẩy nhanh chuyển sang mật mã hậu lượng tử, gợi lo ngại máy tính lượng tử phá được mã hóa bảo vệ tài sản số. Tuần tới Fed họp và gần như chắc chắn nâng thêm 0,25 điểm phần trăm, nhưng thị trường dự báo năm sau chỉ nâng 2 lần thay vì 3.",
-    "url": "https://vnexpress.net/gia-vang-the-gioi-tiep-tuc-tang-len-sat-3-800-usd-5152592.html",
-    "published": "2026-12-05T07:27:05+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2129003710517063989",
-    "source": "x",
-    "title": "SGLang 1.0: cam kết tương thích, router mới và tới 59% throughput",
-    "summary": "Dự án serving LLM SGLang phát hành bản ổn định v1.0.0, với 1.835 PR từ 418 người đóng góp. Điểm đáng chú ý nhất là bộ luật tương thích: cấu hình nào SGLang không thực hiện được thì phải báo lỗi chứ không âm thầm ghi đè, các flag, biến môi trường, route và API đã có tài liệu sẽ có cảnh báo deprecate trước khi bị gỡ, còn tính năng mới chỉ là experimental cho tới khi có test. Về kỹ thuật, sgl-router 0.1.0 thay sgl-model-gateway, có frontend server viết bằng Rust (thử nghiệm), plugin có thể thêm kernel và backend mà không phải vá mã nguồn, và memory pool hợp nhất cho mô hình lai. Throughput mỗi GPU tăng tới 59% với DeepSeek-V4.1-Flash trên GB300, thêm 12 mô hình và hỗ trợ chip Cambricon MLU.",
-    "url": "https://x.com/sgl_project/status/2129003710517063989",
-    "published": "2026-12-05T07:03:34+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2128995983769928156",
-    "source": "x",
-    "title": "RWEFM: flow matching sinh cả phân phối trên đa tạp Riemann",
-    "summary": "Rishabh và cộng sự giới thiệu Riemannian Wasserstein Entropic Flow Matching (RWEFM), một framework sinh mô hình hóa “phân phối của các phân phối” trên đa tạp. Các mô hình sinh thông thường tạo ra từng mẫu riêng lẻ, nhưng nhiều bài toán cần sinh cả một tập hợp như tổ hợp cấu dạng phân tử hay dữ liệu scRNA-seq của một bệnh nhân. Ý tưởng chính là nâng flow matching lên không gian Wasserstein của các phân phối xác suất, trong đó mỗi điểm là một đám mây điểm. Để tính ánh xạ vận chuyển tối ưu giữa các đám mây điểm trên đa tạp Riemann, nhóm đề xuất “Riemannian Entropic Map” tối ưu cho GPU. Bài báo có trên arXiv (2609.25659).",
-    "url": "https://x.com/rishabh16_/status/2128995983769928156",
-    "published": "2026-12-05T06:32:52+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
