@@ -1,5 +1,56 @@
 [
   {
+    "id": "x-2131509420987167189",
+    "source": "x",
+    "title": "Ventoy: một USB chứa nhiều bộ cài Windows, Linux",
+    "summary": "How-To Geek giới thiệu Ventoy, công cụ miễn phí, mã nguồn mở giúp biến một chiếc USB thành ổ khởi động chứa cùng lúc nhiều file ISO. Thay vì phải ghi lại USB mỗi lần cài hệ điều hành, bạn chỉ cần cài Ventoy một lần rồi chép các file ISO như Ubuntu, Fedora, Linux Mint, Debian hay Windows vào như chép file thường. Khi khởi động máy, Ventoy hiện menu để chọn bộ cài muốn chạy, thêm hay xoá ISO lúc nào cũng được. Tác giả dùng một USB 32 GB thay cho cả đống USB cài đặt, rất tiện cho người hay cài lại máy hoặc cứu hộ Windows.",
+    "url": "https://x.com/howtogeek/status/2131509420987167189",
+    "published": "2026-12-12T05:00:22+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSkhfJW4AAEzdW?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155216",
+    "source": "vnexpress",
+    "title": "Cán bộ TP HCM canh 3h sáng để cập nhật KPI",
+    "summary": "Hệ thống chấm điểm KPI quý 4 của TP HCM mở khoảng một tuần từ cuối tháng 11 nhưng liên tục quá tải, nhiều cán bộ phải đặt báo thức lúc 3h sáng để đăng nhập và tải minh chứng. Từ quý này, viên chức giáo dục, y tế cũng tham gia đánh giá, trong khi riêng khối chính quyền đã có khoảng 139.400 người. Thang điểm 100 gồm 30 điểm phẩm chất, đạo đức và 70 điểm kết quả nhiệm vụ, mỗi việc phải lượng hóa và có bằng chứng. Kết quả dùng để xếp loại, khen thưởng và xem xét công tác cán bộ, nên áp lực hạ tầng phần mềm đang ảnh hưởng trực tiếp tới người làm.",
+    "url": "https://vnexpress.net/can-bo-tp-hcm-canh-3h-sang-de-cap-nhat-kpi-5155216.html",
+    "published": "2026-12-12T05:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/2aoboriooxasjrkgxxoerycyl6os3e-4929-1702-1797005017.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jYWUqDmYhvBJ4nwiyvHDEQ"
+  },
+  {
+    "id": "vnexpress-5154181",
+    "source": "vnexpress",
+    "title": "Giá đầu vào giảm, nhiều hàng quán vẫn tăng giá",
+    "summary": "Từ đầu tháng 11, rau củ ở chợ giảm 15-50%, thịt heo giảm 10-15%, cà phê Robusta còn khoảng 73.000 đồng/kg, còn xăng E10 RON95-III chỉ 18.582 đồng/lít, thấp hơn khoảng 45% so với đỉnh tháng 3. Dù vậy, nhiều hàng quán ở TP HCM vẫn tăng giá 5.000-10.000 đồng mỗi phần, ví dụ một quán bún chả ở Bến Thành nay bán 70.000 đồng, cơm văn phòng gần đó lên 65.000 đồng. Chủ quán giải thích giá bán được tính theo chi phí cả thời gian dài, cộng thêm tiền mặt bằng và chi phí nâng cấp quán. Điều này cho thấy giá ăn uống thường tăng nhanh nhưng rất khó giảm lại, người tiêu dùng chịu thiệt.",
+    "url": "https://vnexpress.net/gia-dau-vao-giam-nhieu-hang-quan-van-tang-gia-5154181.html",
+    "published": "2026-12-12T05:00:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/09/wm1-wm1-1796785298700-1796802722-9099-1796803995.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Jg_K0oAdaKmgMgGJ8Xw13g"
+  },
+  {
+    "id": "x-2131508831352156548",
+    "source": "x",
+    "title": "Tuta Drive: lưu trữ đám mây mã hoá đầu cuối",
+    "summary": "Tuta, dịch vụ email bảo mật của Đức, vừa mở bản beta Tuta Drive cho người dùng gói trả phí Legend và Unlimited. Đây là kho lưu trữ đám mây mã hoá kết hợp thuật toán truyền thống và kháng lượng tử, che cả nội dung, tên và loại file nên chính Tuta cũng không xem được. Drive gắn liền với Tuta Mail: lưu tệp đính kèm thẳng vào Drive, gửi file mà không cần tải về, chia sẻ bằng link mã hoá có mật khẩu, hạn dùng và thu hồi. Hiện dùng qua bản web, ứng dụng Windows, macOS, Linux, Android và iOS sẽ có trong vài ngày tới, là lựa chọn riêng tư thay Google Drive.",
+    "url": "https://x.com/AlternativeTo/status/2131508831352156548",
+    "published": "2026-12-12T04:58:01+07:00",
+    "tags": [
+      "app",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSj_JObsAAdW8N?format=jpg&name=small"
+  },
+  {
     "id": "x-2131492735911600172",
     "source": "x",
     "title": "Hiren's BootCD PE 2.0: USB cứu hộ Windows làm lại từ đầu",
@@ -24,6 +75,18 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/media/HZR8KbFagAEHZAw?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131450373189566499",
+    "source": "x",
+    "title": "YouTube Music Android thêm màn hình chia đôi cho lời bài hát",
+    "summary": "YouTube Music trên Android đang nhận giao diện Now Playing mới, cho phép xem lời bài hát ở dạng chia đôi màn hình mà vẫn giữ đủ nút điều khiển phát nhạc. Trước đây kiểu chia đôi này chỉ có cho danh sách Up Next, nay mở rộng thêm cho Lyrics và mục Related với gợi ý bài, playlist và nghệ sĩ tương tự. Ảnh bìa thu nhỏ thành nền vuông, kéo thanh trượt để mở lời bài hát toàn màn hình và chia sẻ như cũ. Tính năng được bật từ phía máy chủ trên bản 9.49.53, miễn phí cho mọi người dùng Android, iOS chưa có.",
+    "url": "https://x.com/9to5Google/status/2131450373189566499",
+    "published": "2026-12-12T01:05:44+07:00",
+    "tags": [
+      "app",
+      "android"
+    ]
   },
   {
     "id": "vnexpress-5155177",
@@ -6305,66 +6368,6 @@
     "published": "2026-12-05T19:27:36+07:00",
     "tags": [
       "thoisu"
-    ]
-  },
-  {
-    "id": "vnexpress-5152797",
-    "source": "vnexpress",
-    "title": "Hải cẩu trôi dạt vào bờ biển Đăk Lăk",
-    "summary": "Khoảng 17h30 chiều 5/12, một người tắm biển ở phường Hòa Hiệp (Đăk Lăk) phát hiện xác một con hải cẩu màu đen dài hơn một mét, nặng khoảng 45 kg, trôi dạt vào bờ. Chính quyền phường cùng Đồn Biên phòng Hòa Hiệp Nam đã chôn xác con vật theo quy định. Biên phòng cho biết đây là lần đầu hải cẩu được ghi nhận ở vùng biển địa phương, và loài này không nằm trong danh mục nguy cấp của Việt Nam. Theo PGS.TS Nguyễn Tác An, nguyên viện trưởng Viện Hải dương học Nha Trang, hải cẩu sống ở Bắc bán cầu nhưng có thể bị thời tiết và sóng gió đẩy lệch hướng, nên việc chúng trôi vào biển Việt Nam không quá hiếm.",
-    "url": "https://vnexpress.net/hai-cau-troi-dat-vao-bo-bien-dak-lak-5152797.html",
-    "published": "2026-12-05T19:23:32+07:00",
-    "tags": [
-      "thoisu"
-    ]
-  },
-  {
-    "id": "vnexpress-5152739",
-    "source": "vnexpress",
-    "title": "Xuất bản khoa học cần thấu hiểu 'mạch đập' thị trường",
-    "summary": "Tại Hội nghị Cộng tác viên khu vực phía Nam ngày 5/12 ở Học viện Công nghệ Bưu chính Viễn thông TP HCM, Thứ trưởng Khoa học và Công nghệ Trần Trung Tính cho rằng xuất bản khoa học phải chuyển từ in những gì sẵn có sang đáp ứng đúng nhu cầu bạn đọc. Theo ông, trong thời đại số, người đọc chủ động tìm nội dung thiết thực, cập nhật và hợp với nghề nghiệp, việc học của mình. Nhà xuất bản Khoa học - Công nghệ - Truyền thông được yêu cầu bớt chạy theo số đầu sách, tập trung vào giá trị học thuật, khả năng ứng dụng và độ lan tỏa. Đề tài cần bám sát các vấn đề thực tiễn, nhất là ở các lĩnh vực công nghệ chiến lược.",
-    "url": "https://vnexpress.net/xuat-ban-khoa-hoc-can-thau-hieu-mach-dap-thi-truong-5152739.html",
-    "published": "2026-12-05T19:00:00+07:00",
-    "tags": [
-      "khoahoc"
-    ]
-  },
-  {
-    "id": "x-2129183826341474515",
-    "source": "x",
-    "title": "Firecrawl: công cụ mở biến website thành Markdown và dữ liệu có cấu trúc cho LLM",
-    "summary": "Firecrawl (github.com/firecrawl/firecrawl) là công cụ mã nguồn mở giải quyết khâu khó nhất khi cho agent đọc web: biến trang HTML lộn xộn thành dữ liệu sạch mà LLM dùng được. Nó crawl cả website, chuyển từng trang thành Markdown gọn và trích xuất dữ liệu có cấu trúc theo yêu cầu. Nhờ vậy, đầu vào cho hệ thống RAG hay công cụ nghiên cứu tự động ít nhiễu hơn và tốn ít token hơn so với đưa HTML thô vào mô hình. Đây là lựa chọn đáng xem nếu bạn đang làm pipeline tìm kiếm, thu thập dữ liệu hoặc agent cần truy cập web.",
-    "url": "https://x.com/OTWAICOMMUNITY/status/2129183826341474515",
-    "published": "2026-12-05T18:59:17+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129182473108234551",
-    "source": "x",
-    "title": "Recurloop Transformer: dùng lại trọng số theo cả chiều sâu lẫn theo token",
-    "summary": "Bài báo Recurloop Transformer (arXiv 2612.03907) kết hợp hai cách tái sử dụng trọng số: lặp lại các lớp nhiều lần cho cùng một token (looped model) và truyền hidden state ngang qua các token. Gộp hai thứ vào một luồng thường cho kết quả tệ hơn mô hình lặp thường, vì phần lịch sử mang theo làm nhòe danh tính của token hiện tại. Nhóm tác giả tách thành hai luồng bất đối xứng: một luồng giữ nguyên cho token hiện tại, luồng kia lo trí nhớ giữa các token, kèm phản hồi có cổng được chuẩn hóa RMS và lịch chạy nhiều lượt định kỳ. Kết quả là hiệu quả FLOP cao hơn tới 2,39 lần, nhanh hơn 1,85 lần trên H100, và bản 1,3B vượt Qwen3.5-2B-Base về toán và code. Trọng số, dữ liệu và mã đều được mở.",
-    "url": "https://x.com/gurtej__gill_/status/2129182473108234551",
-    "published": "2026-12-05T18:53:54+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129174637577912472",
-    "source": "x",
-    "title": "txtai: một stack mã nguồn mở gộp vector, graph và SQL cho RAG và agent",
-    "summary": "txtai là framework mã nguồn mở cho tìm kiếm ngữ nghĩa, RAG và agent, xoay quanh một cơ sở dữ liệu embeddings. Điểm đáng chú ý là nó kết hợp chỉ mục vector dày và thưa với mạng đồ thị và cơ sở dữ liệu quan hệ, nên việc truy xuất không chỉ dừng ở tìm láng giềng gần nhất. Bạn có thể vừa tìm theo nghĩa, vừa truy vấn dữ liệu có cấu trúc bằng SQL, vừa đi theo các quan hệ trong đồ thị, rồi dùng cùng lớp tri thức đó bên trong agent. Lớp agent dựa trên smolagents, hỗ trợ model qua Hugging Face, llama.cpp, LiteLLM và các API lớn, đọc được agents.md và skill.md, có API web và MCP và chạy được cục bộ với mô hình mở.",
-    "url": "https://x.com/Sumanth_077/status/2129174637577912472",
-    "published": "2026-12-05T18:22:46+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
     ]
   }
 ]
