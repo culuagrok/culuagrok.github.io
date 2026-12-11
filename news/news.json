@@ -1,5 +1,69 @@
 [
   {
+    "id": "x-2131492735911600172",
+    "source": "x",
+    "title": "Hiren's BootCD PE 2.0: USB cứu hộ Windows làm lại từ đầu",
+    "summary": "Hiren's BootCD PE, bộ USB cứu hộ miễn phí giúp sửa, khôi phục dữ liệu và chẩn đoán máy khi Windows không khởi động được, vừa ra bản 2.0.0 sau gần một thập kỷ. Bản mới dựng lại trên nền Windows 11 PE, có taskbar, Start menu cổ điển, File Explorer và Control Panel, tự nhận bàn phím, độ phân giải theo Windows đang cài. Kho driver mở rộng cho NVMe, RAID, Intel RST, Wi-Fi, đồ họa, âm thanh; có thể bỏ driver riêng vào thư mục CustomDrivers. Bộ công cụ thêm Everything, Dism++, CrystalDiskMark, HeavyLoad, BlueScreenView, chạy được cả trên máy UEFI, Secure Boot lẫn BIOS cũ. Rất nên có sẵn một USB phòng khi máy hỏng.",
+    "url": "https://x.com/NeowinFeed/status/2131492735911600172",
+    "published": "2026-12-12T03:54:04+07:00",
+    "tags": [
+      "app",
+      "windows"
+    ]
+  },
+  {
+    "id": "x-2131465044894572645",
+    "source": "x",
+    "title": "iMazing 3.7 hỗ trợ điện thoại Android",
+    "summary": "iMazing, phần mềm quản lý iPhone quen thuộc trên Windows và macOS, vừa lên bản 3.7 và lần đầu hỗ trợ điện thoại Android qua cáp USB. Bạn có thể xem và xuất tin nhắn SMS, MMS, RCS (kể cả chat nhóm), ảnh và video gồm Motion Photo và RAW, danh bạ, lịch, nhật ký cuộc gọi và duyệt file trong máy. Điểm đáng chú ý là xuất được chat, ảnh và kênh WhatsApp từ bản sao lưu mã hóa. Người đã có giấy phép iMazing 3 được cập nhật miễn phí, Android không tính thêm tiền; sao lưu toàn máy và quản lý nhạc sẽ có vào đầu 2027. Hữu ích khi cần lưu trữ tin nhắn hoặc chuyển sang máy mới.",
+    "url": "https://x.com/AlternativeTo/status/2131465044894572645",
+    "published": "2026-12-12T02:04:02+07:00",
+    "tags": [
+      "app",
+      "android",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZR8KbFagAEHZAw?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155177",
+    "source": "vnexpress",
+    "title": "TP HCM dự kiến khởi công 7 dự án hơn 246.000 tỷ đồng cuối tháng 12",
+    "summary": "UBND TP HCM giao Sở Xây dựng chuẩn bị lễ khởi công 7 công trình trọng điểm, tổng vốn hơn 246.000 tỷ đồng, với mốc dự kiến ngày 31/12. Phần lớn là dự án giao thông, như đường liên cảng Cát Lái - Phú Hữu dài 6 km (khoảng 6.490 tỷ đồng, dự kiến xong năm 2028) và nút giao Gò Công trên Vành đai 3. Quốc lộ 22 sẽ mở rộng lên 10 làn trên đoạn 8 km từ ngã tư An Sương, chừa 6 m giữa tuyến cho metro số 2, còn trục Bắc - Nam được nâng cấp gần 9 km theo hợp đồng BOT. Thành phố yêu cầu mỗi dự án phải xong thủ tục trước khi khởi công, nhằm giảm ùn tắc ở các cửa ngõ và khu cảng lớn nhất nước.",
+    "url": "https://vnexpress.net/tp-hcm-du-kien-khoi-cong-7-du-an-hon-246-000-ty-dong-cuoi-thang-12-5155177.html",
+    "published": "2026-12-12T00:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/CrispAerialBridgeInterchangeRe-5896-8052-1796988615.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=UtFoMu4HJAPs8XKSAiSgIw"
+  },
+  {
+    "id": "x-2131419727704817849",
+    "source": "x",
+    "title": "PixelPerch: Dynamic Island và dock kính cho Windows 11",
+    "summary": "PixelPerch là app mã nguồn mở viết bằng Rust, thêm một \"Dynamic Island\" kiểu iPhone và một dock kính thay thanh taskbar cho Windows 11. Đảo nhỏ trên màn hình hiện điều khiển nhạc kèm lời bài hát đồng bộ, lịch, cài đặt nhanh, kệ chứa file và lịch sử clipboard. Toàn bộ chỉ là một file khoảng 2 MB, tải miễn phí trên GitHub (Rover1218/PixelPerch). Người dùng trong thread khen tiện, nhất là clipboard và bộ chuyển đổi, nhưng cũng có người cài xong taskbar vẫn như cũ nên cần chỉnh thêm. Đáng thử nếu muốn làm mới giao diện Windows mà không cài bộ theme nặng.",
+    "url": "https://x.com/DroidAesthetics/status/2131419727704817849",
+    "published": "2026-12-11T23:03:57+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131418982142066689/img/RFJ7XWHcFIJ3kE0l.jpg?name=small"
+  },
+  {
+    "id": "vnexpress-5155193",
+    "source": "vnexpress",
+    "title": "Nổ bom xe ở Kiev, tướng hàng đầu Ukraine có thể đã thiệt mạng",
+    "summary": "Một quả bom cài trên ôtô phát nổ trước trung tâm thương mại trên đường Velyka Zhytomyrska ở trung tâm Kiev, khiến 4 người chết và một người bị thương theo Thị trưởng Vitali Klitschko. Sức nổ hất văng chiếc xe hàng chục mét, làm vỡ kính cả dãy nhà và tạo hố sâu trên mặt đường. Interfax dẫn nguồn tin thực thi pháp luật cho biết chuẩn tướng Serhiy Sirchenko, cựu tư lệnh Quân đoàn 11 và từng được phong Anh hùng Ukraine, nằm trong số nạn nhân cùng hai sĩ quan đi kèm. Công tố viên đang điều tra vụ việc như một vụ tấn công khủng bố, dù danh tính nạn nhân chưa được công bố chính thức.",
+    "url": "https://vnexpress.net/no-bom-xe-o-kiev-tuong-hang-dau-ukraine-co-the-da-thiet-mang-5155193.html",
+    "published": "2026-12-11T21:09:54+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/anh2-1796996224-1254-1796996715.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7ZcBeyjq2exMiKNeTdNnTA"
+  },
+  {
     "id": "vnexpress-5155190",
     "source": "vnexpress",
     "title": "Viettel sẽ tham gia chuỗi sản xuất trực thăng toàn cầu",
@@ -6300,64 +6364,6 @@
     "tags": [
       "ai",
       "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129174608310161777",
-    "source": "x",
-    "title": "Vì sao suy luận LLM là hai khối việc tranh nhau một GPU: prefill và decode",
-    "summary": "Bài giải thích gọn cách các engine phục vụ LLM hiện đại hoạt động. Prefill xử lý cả prompt song song nên bị giới hạn bởi sức tính toán, còn decode sinh từng token và phải nạp lại trọng số cùng KV cache mỗi bước nên bị giới hạn bởi băng thông bộ nhớ. Xếp lịch hai việc này ngây thơ thì một prompt dài có thể làm khựng việc sinh token của mọi người dùng khác. Các cách xử lý gồm chia prefill thành từng khúc xen kẽ với decode, tách hai pha ra hai nhóm GPU rồi chuyển KV cache, PagedAttention lưu KV theo khối như trang bộ nhớ, và continuous batching cho request vào ra batch ở mỗi vòng. Các chỉ số cần theo dõi là TTFT, độ trễ giữa các token, throughput và goodput.",
-    "url": "https://x.com/ratishtwts/status/2129174608310161777",
-    "published": "2026-12-05T18:22:39+07:00",
-    "tags": [
-      "ai",
-      "inference",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152682",
-    "source": "vnexpress",
-    "title": "Hài cốt 6 thổ dân trong 'sở thú người' được hồi hương sau 134 năm",
-    "summary": "Ngày 3/12, tại Bảo tàng Nhân loại ở Paris, Tổng thống Pháp Emmanuel Macron chủ trì lễ trao trả hài cốt của 6 thổ dân thuộc bộ tộc Kali'na và Arawak vùng Amazon. Năm 1892, 33 người của hai bộ tộc được đưa từ Guiana sang Pháp với lời hứa về tiền bạc và cuộc sống tốt hơn. Thực tế họ bị trưng bày gần như khỏa thân cho khách mua vé xem tại công viên Jardin d'Acclimatation, và 8 người từ 18 đến 25 tuổi đã chết vì viêm phổi, cúm giữa mùa đông. Ông Macron gọi đây là hành động của sự thật và thừa nhận một chương đen tối của nước Pháp; hiện mới tìm thấy hài cốt của 6 trong 8 người.",
-    "url": "https://vnexpress.net/hai-cot-6-tho-dan-trong-so-thu-nguoi-duoc-hoi-huong-sau-134-nam-5152682.html",
-    "published": "2026-12-05T17:48:34+07:00",
-    "tags": [
-      "thegioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152685",
-    "source": "vnexpress",
-    "title": "Tìm ý tưởng ứng dụng 5G từ sinh viên cả nước",
-    "summary": "Sáng 5/12, Cục Tần số vô tuyến điện và Hội Vô tuyến - Điện tử Việt Nam phát động cuộc thi WIC 2026 với thông điệp \"Đánh thức tiềm năng 5G\", dành cho sinh viên đại học, cao đẳng cả nước. Các đội được khuyến khích đưa 5G vào các bài toán sản xuất công nghiệp, giao thông và cảnh báo sớm thiên tai; hơn 40 đội đã đăng ký từ khi cổng mở ngày 1/12. Bộ trưởng Vũ Hải Quân kêu gọi doanh nghiệp viễn thông hỗ trợ để các ý tưởng sớm được thử nghiệm. Cục trưởng Lê Văn Tuấn cho biết tốc độ tải xuống di động của Việt Nam đã tăng từ khoảng 50 Mbps lúc mới thương mại hóa 5G lên hơn 230 Mbps vào tháng 9.",
-    "url": "https://vnexpress.net/tim-y-tuong-ung-dung-5g-tu-sinh-vien-ca-nuoc-5152685.html",
-    "published": "2026-12-05T17:37:45+07:00",
-    "tags": [
-      "congnghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5152768",
-    "source": "vnexpress",
-    "title": "Elon Musk: Phiên điều trần Jensen Huang là trò giả dối",
-    "summary": "Ngày 4/12, Elon Musk viết trên X rằng các phiên điều trần như buổi chất vấn CEO Nvidia Jensen Huang chỉ là trò giả dối, và nếu là ông thì ông sẽ biến nó thành một màn trình diễn thú vị. Musk đang đáp lại bài đăng của Benji Taylor, người chỉ trích phiên điều trần ngày 3/12 tại Ủy ban Ngân hàng Thượng viện Mỹ, nơi Huang liên tục bị thượng nghị sĩ Elizabeth Warren ngắt lời. CEO Epic Games Tim Sweeney và Shaun Maguire của Sequoia Capital cũng lên tiếng chê cách chất vấn. Phản ứng này cho thấy giới công nghệ đang dồn sự chú ý vào cách Quốc hội Mỹ đối xử với các lãnh đạo ngành chip.",
-    "url": "https://vnexpress.net/elon-musk-phien-dieu-tran-jensen-huang-la-tro-gia-doi-5152768.html",
-    "published": "2026-12-05T17:26:06+07:00",
-    "tags": [
-      "congnghe"
-    ]
-  },
-  {
-    "id": "x-2129154365151666202",
-    "source": "x",
-    "title": "Vì sao kết nối tắt của ResNet khiến học sâu thực sự 'sâu' được",
-    "summary": "Bài viết kèm video 17 phút giải thích ResNet, bài báo được trích dẫn nhiều nhất thế kỷ 21, chỉ với một thay đổi: cộng đầu vào của khối vào đầu ra của nó. Trước đó, mạng càng sâu càng tệ ngay trên dữ liệu huấn luyện; đây không phải overfitting mà là suy thoái, ví dụ mạng 74 lớp thua mạng 8 lớp. Lý do là lan truyền ngược nhân một hệ số ở mỗi lớp: 0,94 qua 150 lớp thì gradient gần như biến mất, 1,025 thì bùng nổ. Kết nối tắt cho gradient một đường đi thẳng qua phép đồng nhất, nên tỷ lệ gradient giữa lớp đầu và lớp cuối giảm từ khoảng 7.000 lần xuống dưới 10 lần. Chính dòng residual này nay chạy trong mọi transformer và LLM.",
-    "url": "https://x.com/0xEronn/status/2129154365151666202",
-    "published": "2026-12-05T17:02:13+07:00",
-    "tags": [
-      "ai",
       "dev"
     ]
   }
