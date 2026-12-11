@@ -75,6 +75,19 @@
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/10/img-1796875660-6174-1796875987.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=j1jrRbZdHC9e8_dWi0qSYA"
   },
   {
+    "id": "x-2131177243267285026",
+    "source": "x",
+    "title": "ZimaOS: tự dựng 'Google Drive' riêng tại nhà, miễn phí",
+    "summary": "ZDNET thử ZimaOS, một hệ điều hành NAS miễn phí dựa trên Linux, như phương án thay Google Drive để giữ file quan trọng ngay trong mạng nhà mình, không đưa lên đám mây. Bạn có thể cài nó lên máy tính cũ, Raspberry Pi hoặc máy ảo: tải file .img, ghi ra USB bằng Balena Etcher, khởi động rồi làm theo vài bước, sau đó quản lý qua trình duyệt. Từ giao diện Files có thể tạo thư mục, chia sẻ qua Samba cho người trong nhà, phân quyền và bật Time Machine để khôi phục khi lỡ tay. Có ứng dụng khách cho Windows, macOS và iOS, và có thể cài thêm app media, năng suất hay AI, hợp với ai muốn bảo mật giấy tờ ngân hàng, hợp đồng.",
+    "url": "https://x.com/ZDNET/status/2131177243267285026",
+    "published": "2026-12-11T07:00:24+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "selfhosted"
+    ]
+  },
+  {
     "id": "x-2131177196488110308",
     "source": "x",
     "title": "File Pilot: trình quản lý file Windows tìm kiếm cực nhanh",
@@ -117,6 +130,18 @@
     "image": "https://pbs.twimg.com/media/HZN2W6QXEAEZPqv?format=jpg&name=small"
   },
   {
+    "id": "vnexpress-5154853",
+    "source": "vnexpress",
+    "title": "Sindarov trở thành Vua cờ thứ 19",
+    "summary": "Kỳ thủ Uzbekistan Javokhir Sindarov, 21 tuổi, đã đăng quang Vua cờ thế giới thứ 19 sau khi hòa Gukesh ở ván 13 tại Geneva, thắng chung cuộc 7,5-5,5 và kết thúc trận sớm một ván. Ván quyết định kéo dài 69 nước, hơn 5 tiếng; Gukesh cầm quân đen tấn công quyết liệt nhưng Sindarov phòng thủ chắc để giữ hòa. Anh tạo cách biệt nhờ hai trận thắng liên tiếp ở ván 5 và 6, trước khi Gukesh gỡ một ván ở ván 11. Sindarov trở thành nhà vô địch thế giới trẻ thứ hai lịch sử, chỉ sau chính Gukesh, và đã leo từ hạng 25 lên hạng 4 thế giới chỉ trong một năm.",
+    "url": "https://vnexpress.net/sindarov-tro-thanh-vua-co-thu-19-5154853.html",
+    "published": "2026-12-11T06:47:29+07:00",
+    "tags": [
+      "the-thao"
+    ],
+    "image": "https://vcdn1-thethao.vnecdn.net/2026/12/11/sindarov-1796945651-8263-1796946379.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=B573Clu-lL-nYbpwDZR0gA"
+  },
+  {
     "id": "x-2131173868584985063",
     "source": "x",
     "title": "YouTube ra mục 'Books' cho người mê truyện và sách nói",
@@ -154,6 +179,19 @@
       "smarthome"
     ],
     "image": "https://pbs.twimg.com/media/HZNop_HWYAAWFbS?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5154554",
+    "source": "vnexpress",
+    "title": "Sinh viên IT mới ra trường hẹp cửa xin việc, lương lùi về 8-14 triệu đồng",
+    "summary": "Báo cáo của nền tảng tuyển dụng JobOKO, dựa trên gần 595.000 tin tuyển dụng trong 10 tháng năm 2026, cho thấy nhu cầu tuyển nhân sự IT - Phần mềm dưới một năm kinh nghiệm giảm 26% so với cùng kỳ. Mức lương khởi điểm phổ biến cho sinh viên IT mới ra trường cũng hạ từ 10-15 triệu xuống còn 8-14 triệu đồng mỗi tháng. Bất động sản, kinh doanh - bán hàng và marketing cũng giảm tuyển người mới, trong khi pháp lý, sản xuất, khách sạn - nhà hàng và xây dựng lại tăng. Hơn một nửa người trẻ được khảo sát cho rằng yêu cầu kinh nghiệm là rào cản lớn nhất, và nhiều doanh nghiệp cho biết năm 2027 vẫn ưu tiên người đã có kinh nghiệm.",
+    "url": "https://vnexpress.net/sinh-vien-it-moi-ra-truong-hep-cua-xin-viec-luong-lui-ve-8-14-trieu-dong-5154554.html",
+    "published": "2026-12-11T05:51:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "viec-lam"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/dao-tao-lap-trinh-vien-tai-da-9563-7044-1796878188.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=eHfjxFEXs9RZuuYrvx-cNA"
   },
   {
     "id": "x-2131147450564096334",
@@ -196,6 +234,18 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZNa4M0XQAAj5sz?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131146959062778252",
+    "source": "x",
+    "title": "Mẹo Android: xem app nào đang 'ngốn' RAM bằng công cụ có sẵn",
+    "summary": "Android Authority nhắc một công cụ có sẵn trong Android mà ít người để ý: xem ứng dụng nào đang chiếm nhiều bộ nhớ RAM nhất. Cách làm là bật Tùy chọn nhà phát triển (chạm nhiều lần vào Số bản dựng trong Giới thiệu điện thoại), rồi vào mục Bộ nhớ và chọn Bộ nhớ ứng dụng sử dụng, trên những máy có hỗ trợ. Bạn có thể xem mức dùng RAM trung bình và tối đa trong 3, 6, 12 hoặc 24 giờ gần nhất. Mẹo này miễn phí, không cần cài thêm gì, giúp tìm app chạy ngầm làm máy chậm hay hao pin để gỡ hoặc hạn chế.",
+    "url": "https://x.com/AndroidAuth/status/2131146959062778252",
+    "published": "2026-12-11T05:00:04+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ]
   },
   {
     "id": "vnexpress-5154628",
@@ -247,6 +297,21 @@
       "app",
       "productivity"
     ]
+  },
+  {
+    "id": "x-2131108244651155476",
+    "source": "x",
+    "title": "OpenTubeX: gom Twitch, PeerTube, SoundCloud vào một app mã nguồn mở",
+    "summary": "OpenTubeX là ứng dụng mã nguồn mở, miễn phí, cho phép theo dõi kênh trên nhiều nền tảng video và âm thanh như Twitch, SoundCloud, PeerTube, Rumble, Odysee và Dailymotion trong cùng một nơi mà không cần tạo tài khoản. App xem được livestream kèm khung chat Twitch, tải video, nhạc và cả playlist về máy để xem offline. Nó còn tích hợp SponsorBlock để bỏ qua đoạn quảng cáo lồng trong video, cùng tùy chọn ẩn Shorts và mục đề xuất. Ứng dụng có cho Android, Windows, Linux và macOS, tải tại GitHub (github.com/OpenTubeX/OpenTubeX); hiện vẫn đang beta nhưng đáng thử nếu bạn muốn bớt phụ thuộc vào thuật toán và nhiều app riêng lẻ.",
+    "url": "https://x.com/Sans_Google/status/2131108244651155476",
+    "published": "2026-12-11T02:26:14+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "android",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZM2lWUWgAA3zUq?format=jpg&name=small"
   },
   {
     "id": "x-2131104209496121550",
@@ -6213,64 +6278,6 @@
     "published": "2026-12-05T05:00:00+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128970863181807934",
-    "source": "x",
-    "title": "Postgres 19 có REPACK CONCURRENTLY: nhanh gấp 17 lần pg_repack nhưng cẩn thận khóa cuối",
-    "summary": "Postgres 19 đưa lệnh REPACK (CONCURRENTLY) vào lõi để thu gọn bảng phình mà không chặn ghi suốt quá trình. Trong 35 bài stress test của Postgres.FM, REPACK thu gọn một bảng 24 GiB đang chịu 30.000 TPS trong 61 giây, còn pg_repack mất 17 phút; độ trễ cũng thấp hơn pg_squeeze 336 lần. Nhưng lệnh chưa hỗ trợ giới hạn tốc độ nên ghi đĩa và WAL có thể tăng vọt, và ở bước cuối nó cần khóa độc quyền để tráo bảng. Nếu đang có một SELECT dài 60 giây: không đặt lock_timeout thì ứng dụng treo khoảng 57 giây, đặt lock_timeout=2s thì REPACK bỏ cuộc và mất trắng công việc đã làm.",
-    "url": "https://x.com/PostgresFM/status/2128970863181807934",
-    "published": "2026-12-05T04:53:02+07:00",
-    "tags": [
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128967597127238056",
-    "source": "x",
-    "title": "Tự viết engine suy luận bằng C trong 4 ngày, nhanh gấp 23 lần bản đầu",
-    "summary": "Một lập trình viên tự viết engine suy luận bằng C trong 4 ngày để công cụ vlog cá nhân làm mờ phông nền phía sau mình, dùng trọng số pretrained của mô hình RVM. Phiên bản chạy được đầu tiên chỉ đạt 0,28 fps với video 1080p, tức gần 1 giờ 45 phút cho một phút video. Sau khi tối ưu phép tích chập bằng AVX2 và chia việc ra cả 8 luồng của CPU i5, tốc độ lên 6,36 fps, nhanh gấp 23 lần. Toàn bộ khoảng 4.000 dòng C, tự định dạng mô hình, không phụ thuộc gì ngoài libc, libm và pthreads; kết quả ngang OpenVINO trên CPU, còn onnxruntime nhanh hơn 10–20%. Bước tiếp theo là chuyển sang GPU bằng Vulkan.",
-    "url": "https://x.com/mewset/status/2128967597127238056",
-    "published": "2026-12-05T04:40:04+07:00",
-    "tags": [
-      "dev",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2128953499480158380",
-    "source": "x",
-    "title": "CellGemma: mô hình mở dự đoán tế bào người phản ứng với thuốc, chạy trên một GPU",
-    "summary": "Google DeepMind ra mắt CellGemma, mô hình mở dựa trên Gemma 4 E4B, dự đoán biểu hiện gen của tế bào thay đổi thế nào khi gặp thuốc, cytokine, chỉnh sửa CRISPR hay phác đồ điều trị thật. Thay vì để tokenizer cắt nhỏ tên gen, họ thêm khoảng 20.000 token, mỗi gen người là một token, và biểu diễn tế bào thành \"câu tế bào\" gồm các gen hoạt động mạnh nhất. Mô hình chỉ dự đoán phần dư so với phản ứng trung bình chung, xuất danh sách gen +/- theo mức độ, rồi một MLP riêng cho từng bộ dữ liệu dựng lại biểu hiện liên tục. Huấn luyện trên hơn 564 triệu trạng thái tế bào, nó bắt được nhiều hơn khoảng 50% tín hiệu sinh học so với mức trung bình thống kê.",
-    "url": "https://x.com/NewsFromGoogle/status/2128953499480158380",
-    "published": "2026-12-05T03:44:02+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2128952880363176304",
-    "source": "x",
-    "title": "PixelProof: tạo dữ liệu ảnh tổng hợp có thể tự kiểm chứng để huấn luyện VLM",
-    "summary": "RL với phần thưởng kiểm chứng được đã giúp LLM giỏi code và toán, nhưng với thị giác thì thiếu dữ liệu có đáp án chắc chắn. PixelProof cho LLM viết code vẽ ảnh kèm câu hỏi và đáp án, rồi thay vì dùng một VLM làm giám khảo vừa chậm vừa đắt, mô hình phải viết thêm code kiểm tra ngược đáp án từ chính ảnh đã vẽ. Vòng ngược này bắt được lỗi render thật, ví dụ GPT-5.6 Sol vẽ 5 phím đen thay vì 4. Fine-tune ba mô hình open-weight trên dữ liệu này tăng 10,7 điểm trên câu hỏi PixelProof giữ lại và 6,6% trên các benchmark thị giác bên ngoài.",
-    "url": "https://x.com/septisum/status/2128952880363176304",
-    "published": "2026-12-05T03:41:35+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152572",
-    "source": "vnexpress",
-    "title": "SpaceX muốn đưa Việt Nam thành trung tâm sản xuất thiết bị Starlink",
-    "summary": "Ngày 4/12, Phó thủ tướng Hồ Quốc Dũng tiếp ông Ryan Goodnight, Phó chủ tịch phát triển thị trường của SpaceX, người cho biết tập đoàn muốn biến Việt Nam thành trung tâm sản xuất thiết bị Starlink cho khu vực và thế giới. Phía Việt Nam đề nghị SpaceX lập lộ trình tăng tỷ lệ nội địa hóa, hàm lượng công nghệ và kéo doanh nghiệp trong nước vào chuỗi cung ứng. SpaceX cũng muốn dùng Internet vệ tinh để phủ sóng vùng sâu, biên giới, hải đảo và giữ liên lạc khi thiên tai, đồng thời mở rộng hợp tác về AI và kinh tế không gian. Điều này đáng chú ý vì từ tháng 3/2025 SpaceX mới chỉ được thí điểm có kiểm soát dịch vụ vệ tinh quỹ đạo thấp tại Việt Nam.",
-    "url": "https://vnexpress.net/spacex-muon-dua-viet-nam-thanh-trung-tam-san-xuat-thiet-bi-starlink-5152572.html",
-    "published": "2026-12-05T03:41:33+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
