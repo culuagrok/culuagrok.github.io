@@ -1,5 +1,57 @@
 [
   {
+    "id": "vnexpress-5154955",
+    "source": "vnexpress",
+    "title": "Mitsubishi rót vốn vào hệ sinh thái Masan của tỷ phú Nguyễn Đăng Quang",
+    "summary": "Tập đoàn Nhật Bản Mitsubishi Corporation đã trở thành cổ đông của Masan Consumer (MCH) bằng cách mua lại cổ phần từ cổ đông hiện hữu, nên tỷ lệ sở hữu của Masan tại MCH không đổi. Số cổ phiếu và giá trị thương vụ không được công bố. Hai bên đã ký biên bản ghi nhớ hợp tác chiến lược ngày 27/11, nhằm đổi mới sản phẩm và đưa thương hiệu của Masan Consumer sang Nhật Bản cùng các thị trường quốc tế. Hợp tác có thể mở rộng sang Masan MEATLife và WinCommerce (chuỗi WinMart), thậm chí lập liên doanh mới, cho thấy dòng vốn Nhật tiếp tục đổ vào ngành tiêu dùng Việt Nam.",
+    "url": "https://vnexpress.net/mitsubishi-rot-von-vao-he-sinh-thai-cua-ty-phu-nguyen-dang-quang-5154955.html",
+    "published": "2026-12-11T10:28:13+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/11/chin-su-cu-ng-la-thu-o-ng-hie-1837-1257-1796958105.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=08O-k6Vc272hqXw9yPhSMA"
+  },
+  {
+    "id": "vnexpress-5154894",
+    "source": "vnexpress",
+    "title": "Sở Y tế TP HCM chấn chỉnh việc chụp ảnh cấp cứu tính vào KPI",
+    "summary": "Giám đốc Sở Y tế TP HCM Tăng Chí Thượng cho biết sẽ rà soát cách các bệnh viện chấm KPI, sau phản ánh bác sĩ phải chụp ảnh minh chứng công việc ngay trong lúc cấp cứu bệnh nhân. Theo ông, nếu đúng vậy thì đây là cách làm chưa phù hợp và cần sửa ngay, vì khi cấp cứu êkíp phải dồn sức cứu người, thủ tục hành chính không được chen vào. Thay vì bắt nhân viên y tế nộp thêm ảnh hay báo cáo, bệnh viện nên khai thác dữ liệu sẵn có trong hồ sơ, bệnh án điện tử và phần mềm quản lý. Việc này giúp KPI đánh giá công bằng hơn mà không làm tăng áp lực cho bác sĩ.",
+    "url": "https://vnexpress.net/so-y-te-tp-hcm-chan-chinh-viec-chup-anh-cap-cuu-tinh-vao-kpi-5154894.html",
+    "published": "2026-12-11T10:06:43+07:00",
+    "tags": [
+      "suc-khoe",
+      "thoi-su"
+    ],
+    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/11/wm1-wm1-233a6148-1796953507-2978-1796953875.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ngvdZ2u34o8_JuoWCM_0Wg"
+  },
+  {
+    "id": "x-2131222507885642199",
+    "source": "x",
+    "title": "Zorin OS 18.2: Linux dễ dùng hơn cho người muốn bỏ Windows",
+    "summary": "Zorin OS 18.2, bản Linux được thiết kế cho người chuyển từ Windows, bắt đầu phát hành từ ngày 9/12; ai đang dùng 18.1 có thể nâng cấp khi máy nhắc. Theo ZDNET, bản mới chạy app và font Windows tốt hơn, cải thiện bảo mật, hỗ trợ phần cứng, cập nhật loạt ứng dụng và làm mượt Zorin Connect để kết nối với điện thoại. Trình duyệt mặc định đổi sang Brave, kèm cách chọn trình duyệt khác dễ hơn. Zorin OS 18 đã vượt 6 triệu lượt tải, 74% từ người dùng Windows, nên đây là lựa chọn đáng thử cho máy cũ không lên được Windows 11, dù không phải app Windows nào cũng chạy trơn tru.",
+    "url": "https://x.com/ZDNET/status/2131222507885642199",
+    "published": "2026-12-11T10:00:16+07:00",
+    "tags": [
+      "opensource",
+      "linux",
+      "windows"
+    ]
+  },
+  {
+    "id": "x-2131222499698360510",
+    "source": "x",
+    "title": "OneCommander: trình quản lý file miễn phí thay File Explorer",
+    "summary": "MakeUseOf giới thiệu OneCommander, một ứng dụng quản lý file miễn phí trên Windows, làm File Explorer trông lỗi thời. App có giao diện hiện đại với nhiều theme sáng tối, cho chỉnh sidebar, icon, nhóm dự án và chạy script tùy biến. Điểm hay là tô màu file theo thời gian sửa gần nhất, giúp nhận ra ngay file mới đổi mà không phải đọc cột ngày. OneCommander có ba kiểu bố cục: một khung như Explorer, hai khung song song để kéo thả giữa hai thư mục, và dạng cột cho thư mục lồng sâu. Đáng thử nếu bạn thấy Explorer chậm khi mở thư mục lớn hay chuyển file nhiều.",
+    "url": "https://x.com/MUO_official/status/2131222499698360510",
+    "published": "2026-12-11T10:00:14+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZOfkdbXQAAh_ef?format=jpg&name=small"
+  },
+  {
     "id": "x-2131193253949325327",
     "source": "x",
     "title": "SoundSource 6.3: chỉnh âm lượng từng app trên Mac dễ hơn",
@@ -341,6 +393,20 @@
       "selfhosted"
     ],
     "image": "https://pbs.twimg.com/media/HZMxwnNXwAArcp6?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131057357098754437",
+    "source": "x",
+    "title": "Little Snitch 7 có trợ lý AI giải thích app nào đang kết nối mạng",
+    "summary": "Little Snitch, tường lửa báo mỗi khi ứng dụng định kết nối Internet và cho bạn chặn hoặc cho phép, vừa lên bản 7 cho macOS và Linux. Điểm mới lớn là trợ lý AI giải thích ngay trong cảnh báo tiến trình đó là gì, vì sao nó gọi tới máy chủ kia và chặn thì có gì hỏng. Bản này còn có trung tâm điều khiển làm lại, nhật ký kết nối thời gian thực, biểu đồ lưu lượng mới, hỗ trợ blocklist lớn hơn và DNS mã hóa ổn định hơn. Giá mua đứt 59 USD, nâng cấp từ 39 USD; không có license vẫn dùng được theo phiên tối đa 3 giờ, hợp cho ai muốn biết máy mình đang 'gửi gì ra ngoài'.",
+    "url": "https://x.com/AlternativeTo/status/2131057357098754437",
+    "published": "2026-12-10T23:04:01+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "ai"
+    ],
+    "image": "https://pbs.twimg.com/media/HZMJX3_aQAAFMw-?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5154821",
@@ -6221,63 +6287,6 @@
     "published": "2026-12-05T06:32:52+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2128991450822008841",
-    "source": "x",
-    "title": "Horizon3 dùng Mythos tìm lỗi RCE trong Rejetto HFS chỉ trong 72 giờ",
-    "summary": "Horizon3 cho biết CVE-2026-61500 trong Rejetto HTTP File Server là lỗ hổng đầu tiên tìm qua Project Glasswing (dùng mô hình Mythos của Anthropic) được CISA đưa vào danh mục KEV. Họ chọn mục tiêu bằng phân tích “placement-and-access”: dựa trên dữ liệu pentest để tìm phần mềm phổ biến, lộ ra mạng mà kẻ tấn công hay nhắm tới. Nhà nghiên cứu Zach Hanley cùng Mythos tìm ra chuỗi lỗi cho phép kẻ tấn công không cần đăng nhập giả mạo cookie phiên admin rồi thực thi mã từ xa. Việc ước tính mất 2–3 tháng nghiên cứu thủ công xong trong khoảng 72 giờ, tốn chừng 5.000 USD token. Bản vá có ở HFS 3.2.1 từ tháng 7, trước khi GreyNoise thấy khai thác thật vào tháng 10.",
-    "url": "https://x.com/Horizon3ai/status/2128991450822008841",
-    "published": "2026-12-05T06:14:51+07:00",
-    "tags": [
-      "security",
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5150543",
-    "source": "vnexpress",
-    "title": "Hà Nội tính lấy vốn từ đâu để phát triển mạng lưới metro?",
-    "summary": "Năm tuyến metro số 1, 2, 8, 10 và 14 của Hà Nội cần hơn 1 triệu tỷ đồng; các tuyến này làm theo hình thức chìa khóa trao tay do liên danh của Vingroup thực hiện. Hơn 80% vốn (khoảng 893.300 tỷ) đến từ ngân sách thành phố, phần còn lại khoảng 190.300 tỷ do Trung ương cấp. Để bù vốn, thành phố dự kiến phát hành tối đa hơn 121.660 tỷ đồng trái phiếu năm 2027, kỳ hạn 5–20 năm, lãi dự kiến 8%/năm, và trông vào khoảng 450.000 tỷ từ mô hình TOD, tức khai thác quỹ đất quanh nhà ga và depot. Kế hoạch này cho thấy metro phụ thuộc lớn vào khả năng vay nợ và giá trị đất đô thị.",
-    "url": "https://vnexpress.net/ha-noi-tinh-lay-von-tu-dau-de-phat-trien-mang-luoi-metro-5150543.html",
-    "published": "2026-12-05T06:00:00+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5152209",
-    "source": "vnexpress",
-    "title": "Nhóm nào được đóng BHXH một lần cho thời gian thiếu để hưởng lương hưu?",
-    "summary": "Luật Bảo hiểm xã hội 2024 giảm thời gian đóng tối thiểu để hưởng lương hưu từ 20 xuống 15 năm và cho phép đóng một lần phần còn thiếu trong một số trường hợp. Người đủ tuổi nghỉ hưu, đã đóng BHXH bắt buộc từ 14 năm 6 tháng, được đóng nốt tối đa 6 tháng với mức 22% tiền lương (8% phần người lao động, 14% phần chủ sử dụng); người tham gia tự nguyện được đóng bù tối đa 5 năm. Ví dụ lương đóng 10 triệu, thiếu ba tháng thì đóng tổng 6,6 triệu đồng. Từ 1/1/2027, tuổi nghỉ hưu là 61 tuổi 9 tháng với nam và 57 tuổi 4 tháng với nữ; thời gian đóng bù không tính vào điều kiện nghỉ hưu sớm.",
-    "url": "https://vnexpress.net/nhom-nao-duoc-dong-bhxh-mot-lan-cho-thoi-gian-thieu-de-huong-luong-huu-5152209.html",
-    "published": "2026-12-05T06:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2128977838825242788",
-    "source": "x",
-    "title": "PandaProbe: agent tự đọc trace lỗi của mình để sửa luật hoạt động, không cần train lại",
-    "summary": "Báo cáo kỹ thuật PandaProbe thử hỏi: nếu cho agent công cụ để hiểu thất bại của chính nó, nó có tiến bộ được không. Hệ thống ghi trace và chấm điểm mọi lần chạy; khi thất bại, bằng chứng được trả lại cho chính agent để nó đào trace, tìm nguyên nhân và đề xuất sửa bộ luật vận hành. Agent không tự duyệt được thay đổi: luật mới chỉ áp dụng sau khi qua replay hoặc chạy thử, không cập nhật trọng số. Trên 4 mô hình open-weight với τ²-bench và Terminal-Bench, nó thắng cả 16 cặp so sánh; Kimi K2.5 ở retail tăng tỷ lệ giải được cả 4 lần thử từ 7,9% lên 21,1%, đổi lại tốn khoảng 2,8 lần chi phí và chậm 7 lần.",
-    "url": "https://x.com/sinatayebat/status/2128977838825242788",
-    "published": "2026-12-05T05:20:45+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5151750",
-    "source": "vnexpress",
-    "title": "'Hà Nội cần phối hợp liên vùng để giảm ô nhiễm không khí'",
-    "summary": "Ông Đỗ Đức Hồng Hà, Phó chủ nhiệm Ủy ban Khoa học, Công nghệ và Môi trường của Quốc hội, cho rằng Hà Nội phải kiểm soát đồng bộ các nguồn thải và phối hợp với các tỉnh lân cận mới cải thiện được chất lượng không khí. Dù năm 2026 có cải thiện bước đầu, các đợt ô nhiễm vẫn quay lại cuối năm, một phần do hiện tượng nghịch nhiệt mùa đông giữ chất ô nhiễm sát mặt đất. Ông đề xuất chuyển từ ứng phó sang kiểm soát thường xuyên, mở rộng mạng quan trắc và nối với dữ liệu kiểm kê phát thải để biết nguồn nào gây ô nhiễm ở đâu, lúc nào. Luật Bảo vệ môi trường sửa đổi vừa thông qua đã bổ sung kiểm kê, dự báo và vùng phát thải thấp.",
-    "url": "https://vnexpress.net/ha-noi-can-phoi-hop-lien-vung-de-giam-o-nhiem-khong-khi-5151750.html",
-    "published": "2026-12-05T05:00:00+07:00",
-    "tags": [
-      "thoi-su"
     ]
   }
 ]
