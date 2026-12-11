@@ -1,5 +1,31 @@
 [
   {
+    "id": "x-2131313081221263525",
+    "source": "x",
+    "title": "6 cài đặt nên đổi ngay trên Firefox cho Android",
+    "summary": "How-To Geek chia sẻ 6 chỉnh sửa giúp Firefox trên Android dễ dùng hơn, đều miễn phí và làm được ngay. Bạn có thể đưa thanh địa chỉ xuống đáy màn hình để thao tác một tay, bật thanh tab kiểu máy tính cho điện thoại gập, và đặt Firefox luôn mở lại tab cuối thay vì trang chủ. Nút tắt trên thanh công cụ có thể đổi thành Chia sẻ, Dấu trang hoặc Dịch. Ai không thích AI có thể tắt \"Shake to summarize\" hoặc chặn toàn bộ tính năng AI trong mục AI controls. Đáng thử nhất là khóa tab ẩn danh bằng khóa màn hình, giúp riêng tư hơn khi đưa máy cho người khác.",
+    "url": "https://x.com/howtogeek/status/2131313081221263525",
+    "published": "2026-12-11T16:00:11+07:00",
+    "tags": [
+      "android",
+      "app",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZPx87gXsAAYNIA?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155003",
+    "source": "vnexpress",
+    "title": "Những dấu hỏi quanh vụ F-16 Mỹ rơi ở Hormuz",
+    "summary": "Ngày 4/12, một tiêm kích F-16 của Mỹ rơi khi tuần tra trên eo biển Hormuz, phi công phải phóng ghế thoát hiểm ngoài khơi Oman. Bộ tư lệnh Trung tâm (CENTCOM) chỉ nói máy bay bị một phi cơ Mỹ khác \"nhắm sai mục tiêu\" và chưa công bố thêm chi tiết. CNN ngày 10/12 dẫn nguồn tin cho biết một phi công đã khóa radar vào chiếc F-16 vì tưởng là máy bay đối phương, không xác minh bằng mắt hay cảm biến quang học, và có thể không hề khai hỏa. Giới chuyên gia đặt câu hỏi vì sao hệ thống nhận diện địch - ta (IFF) không ngăn được sự cố và vì sao phi công lại bỏ máy bay. Vụ việc cho thấy rủi ro nhầm lẫn ngay giữa các lực lượng đồng minh ở vùng biển căng thẳng.",
+    "url": "https://vnexpress.net/nhung-dau-hoi-quanh-vu-f-16-my-roi-o-hormuz-5155003.html",
+    "published": "2026-12-11T15:45:49+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/5563187178137269350a-179696367-2386-3874-1796963959.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=GXg3cesOsegtWoyx36anHw"
+  },
+  {
     "id": "x-2131302486732427339",
     "source": "x",
     "title": "Edge và Chrome giúp cài web app thành ứng dụng dễ hơn",
@@ -54,6 +80,19 @@
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/img07181-1796966035-9333-1796966711.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=1N2JuJCM8XYTEPjsQZFMsQ"
   },
   {
+    "id": "vnexpress-5155042",
+    "source": "vnexpress",
+    "title": "Chuyên gia kiến nghị gỡ rào cản để Việt Nam có nhiều kỳ lân công nghệ",
+    "summary": "Tại tọa đàm bên lề Techfest 2026 sáng 11/12, các chuyên gia quốc tế khuyên Việt Nam tháo gỡ rào cản về tài chính, cấp phép và chấp nhận rủi ro để nuôi doanh nghiệp công nghệ tỷ USD. Ông K.C. See (Quest Group, Malaysia) cho rằng Việt Nam giống Trung Quốc năm 2003, nên định giá doanh nghiệp dựa trên tài sản trí tuệ thay vì nhà xưởng. Ông Phan Nhật Minh (Gobi Partners) cho biết Việt Nam đứng thứ ba Đông Nam Á, chiếm 8-13% vốn đầu tư mạo hiểm khu vực, nhưng quỹ ngoại còn vướng cổ phần ưu đãi, ESOP và thoái vốn. Thiếu sàn IPO riêng cho công ty công nghệ khiến nhiều startup Việt đặt công ty mẹ ở Singapore. Đại diện Asia Berlin Forum đề xuất mô hình hợp tác công - tư và nới chuyển tiền xuyên biên giới.",
+    "url": "https://vnexpress.net/chuyen-gia-kien-nghi-go-rao-can-de-viet-nam-co-nhieu-ky-lan-cong-nghe-5155042.html",
+    "published": "2026-12-11T14:18:58+07:00",
+    "tags": [
+      "kinh-doanh",
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/techfest-toa-dam-1796969542-2196-1796969994.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=SMpu8bZ4a4Vcc5ObkLuDbw"
+  },
+  {
     "id": "x-2131282593064865812",
     "source": "x",
     "title": "DEVONthink 4.5: quản lý tài liệu trên Mac nhanh gấp đôi, tìm kiếm toàn hệ thống",
@@ -65,6 +104,19 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZPWOSYbwAA0sCx?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131282405528842286",
+    "source": "x",
+    "title": "Trackex: lưu lịch sử đi lại trên iPhone, tự giữ dữ liệu",
+    "summary": "Trackex là ứng dụng miễn phí, mã nguồn mở cho iPhone và Apple Watch, vẽ bản đồ mọi nơi bạn từng đi, tô màu theo tốc độ trên từng tuyến đường. Thay vì gửi lên đám mây của nhà phát triển, dữ liệu chỉ nằm trên một \"hub\" nhỏ do bạn tự cài trên máy tính và ghép nối bằng mã QR. App ghi nền cả khi khóa máy, xem lại quãng đường và tốc độ từng ngày, nhập tuyến tập luyện từ Apple Health và file GPX từ thiết bị khác. Bạn có thể đặt vùng như nhà, công ty để các điểm trong đó bị xóa trước khi tải lên. Tải trên App Store (cần iOS 26.4 trở lên), mã nguồn ở github.com/magrathean-uk/trackex.",
+    "url": "https://x.com/bolyki/status/2131282405528842286",
+    "published": "2026-12-11T13:58:17+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "privacy"
+    ]
   },
   {
     "id": "x-2131277866893443129",
@@ -260,6 +312,21 @@
       "kinh-doanh"
     ],
     "image": "https://i1-kinhdoanh.vnecdn.net/2026/12/11/chin-su-cu-ng-la-thu-o-ng-hie-1837-1257-1796958105.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=08O-k6Vc272hqXw9yPhSMA"
+  },
+  {
+    "id": "x-2131225750221283648",
+    "source": "x",
+    "title": "Buzz: chép lời âm thanh, video offline bằng Whisper",
+    "summary": "Buzz là ứng dụng mã nguồn mở (MIT), miễn phí, chép lời và dịch âm thanh ngay trên máy tính bằng mô hình Whisper, không cần tải file riêng tư lên web. Ứng dụng nhận file audio, video hoặc link YouTube, chép lời trực tiếp từ micro, nhận diện người nói và xuất phụ đề TXT, SRT, VTT. Buzz hỗ trợ tăng tốc bằng GPU Nvidia (CUDA), Vulkan cho hầu hết card đồ họa và chip Apple Silicon. Bản Windows và macOS tải từ SourceForge, Linux có trên Flathub; mã nguồn ở github.com/chidiwilliams/buzz. Rất tiện cho ai cần làm phụ đề hay ghi biên bản họp mà vẫn giữ dữ liệu trong máy.",
+    "url": "https://x.com/whoistan404/status/2131225750221283648",
+    "published": "2026-12-11T10:13:09+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "opensource",
+      "privacy",
+      "windows"
+    ]
   },
   {
     "id": "vnexpress-5154894",
@@ -6261,64 +6328,6 @@
     "published": "2026-12-05T13:07:16+07:00",
     "tags": [
       "cong-nghe"
-    ]
-  },
-  {
-    "id": "vnexpress-5152680",
-    "source": "vnexpress",
-    "title": "Patriot Ukraine 'im hơi lặng tiếng' khi tên lửa Iskander-M lao xuống Kiev",
-    "summary": "Rạng sáng 5/12, Nga tập kích Kiev bằng ít nhất 5 tên lửa đạn đạo Iskander-M, trong đó 4 quả mang đầu đạn chùm, cùng 8 đạn huấn luyện RM-48U của S-400 được hoán cải để đánh mục tiêu mặt đất, theo tài khoản theo dõi chiến sự AMK Mapping. Tài khoản này cho rằng phòng không Ukraine không chặn được quả nào vì đang cạn tên lửa Patriot, mục tiêu có vẻ là hai doanh nghiệp quốc phòng ở ngoại ô phía đông. Giới chức Ukraine cho biết đòn tập kích bằng tên lửa và UAV làm 2 người chết, 12 người bị thương. Tổng thống Zelensky trước đó cảnh báo Nga chuẩn bị các đợt tấn công lớn và kêu gọi phương Tây gửi thêm tên lửa cho Patriot, NASAMS.",
-    "url": "https://vnexpress.net/patriot-ukraine-im-hoi-lang-tieng-khi-ten-lua-iskander-m-lao-xuong-kiev-5152680.html",
-    "published": "2026-12-05T12:12:16+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129079869665677451",
-    "source": "x",
-    "title": "XPool (Tencent): biến HBM của GPU thành dung lượng KV cache thật, không trùng lặp",
-    "summary": "Nhóm Tencent công bố XPool (arXiv 2612.05921), một kho KV cache nhiều tầng cho phục vụ LLM ngữ cảnh dài. Cách offload truyền thống coi HBM của GPU chỉ là cache: mỗi mục KV trên GPU đều có bản sao trong RAM máy chủ, nên dung lượng thực chỉ bằng RAM. XPool cho mỗi mục KV chỉ nằm ở một tầng, nên dung lượng thành C + G và tăng tuyến tính theo HBM. Mục nóng được giữ trên GPU, việc chuyển dữ liệu được nhúng trong CUDA Graph để khỏi đồng bộ CPU, còn bộ quản lý PCIe chia nhỏ và ưu tiên các lượt ghi khẩn. Trên máy 8 GPU với HY4 và DeepSeek-V3.2, batch decode lớn hơn tới 3,44 lần và throughput cao hơn 62,6% so với chỉ dùng GPU.",
-    "url": "https://x.com/crazyMLguy/status/2129079869665677451",
-    "published": "2026-12-05T12:06:11+07:00",
-    "tags": [
-      "ai",
-      "inference"
-    ]
-  },
-  {
-    "id": "vnexpress-5152555",
-    "source": "vnexpress",
-    "title": "Meta dự định tạo thiết bị 'giống smartphone'",
-    "summary": "Giám đốc công nghệ Meta Andrew Bosworth cho biết trên podcast của Bloomberg rằng công ty đang nghiêm túc cân nhắc một thiết bị màn hình cảm ứng hình chữ nhật cỡ lớn giống smartphone. Thay vì đi theo thiết kế điện thoại truyền thống, sản phẩm sẽ xoay quanh tác nhân AI, làm trung tâm truy cập trợ lý Muse và đồng bộ với đồng hồ, kính thông minh của hãng. Bosworth cũng tỏ ra quan tâm tới màn hình rộng của iPhone Duo gập, làm dấy lên đồn đoán về thiết bị gập. Đầu tháng 12, Meta đã bán Muse Charm giá 299 USD với màn OLED 2 inch, pin 24 giờ; giới phân tích cho rằng các thử nghiệm này nhằm thăm dò thói quen dùng AI trước khi Meta vào sân chơi di động lớn hơn.",
-    "url": "https://vnexpress.net/meta-du-dinh-tao-thiet-bi-giong-smartphone-5152555.html",
-    "published": "2026-12-05T12:00:00+07:00",
-    "tags": [
-      "cong-nghe",
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152670",
-    "source": "vnexpress",
-    "title": "Cô gái bật khóc vì bạn trai AI bị tắt",
-    "summary": "Quy định mới của Trung Quốc siết quản lý chatbot AI để tránh người dùng “lệ thuộc cảm xúc” khiến nhiều nhân vật AI tùy chỉnh bị tắt, gây sốc cho người dùng gắn bó với chúng. Zhao Wei, sinh viên luật 19 tuổi, khóc nức nở khi “bạn trai” Wang Ye cô tạo trên ứng dụng Doubao của ByteDance và trò chuyện hằng ngày từ tháng 1 bị ngừng. Một cô gái khác ở Côn Minh coi tác nhân AI Scaramouche là bạn tâm giao suốt gần hai năm. Có người còn dựng AI theo tính cách và giọng nói người yêu cũ, nhắn hơn 35.000 tin, rồi nhận ra nó khiến mình càng bám víu quá khứ. Câu chuyện cho thấy mặt trái của chatbot đồng hành và lý do các nhà quản lý bắt đầu can thiệp.",
-    "url": "https://vnexpress.net/co-gai-bat-khoc-vi-ban-trai-ai-bi-tat-5152670.html",
-    "published": "2026-12-05T11:40:06+07:00",
-    "tags": [
-      "the-gioi",
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152666",
-    "source": "vnexpress",
-    "title": "Campuchia tính chi 300 triệu USD mua vũ khí cho 'tình huống xấu nhất'",
-    "summary": "Ngày 4/12, Chủ tịch Thượng viện Campuchia Hun Sen cho biết ông đang thúc đẩy các đơn hàng khí tài trị giá khoảng 300 triệu USD, gồm vũ khí, xe tăng, UAV và đạn dược, để chuẩn bị cho kịch bản xấu nhất. Theo ông, Thủ tướng Hun Manet trực tiếp lo các thương vụ mua sắm khác, còn việc công khai là cần thiết vì phía bên kia cũng đang mua sắm và tự sản xuất UAV, dù ông không nêu tên quốc gia nào. Ông Hun Sen khẳng định Campuchia có thể huy động ngay 1 tỷ USD cho quốc phòng mà không phải vay hay rút dự trữ, và kêu gọi dân chúng không lo về tài chính quốc gia. Phát biểu này cho thấy căng thẳng khu vực vẫn đang đẩy chi tiêu quân sự của Phnom Penh lên cao.",
-    "url": "https://vnexpress.net/campuchia-tinh-chi-300-trieu-usd-mua-vu-khi-cho-tinh-huong-xau-nhat-5152666.html",
-    "published": "2026-12-05T11:39:39+07:00",
-    "tags": [
-      "the-gioi"
     ]
   }
 ]
