@@ -1,5 +1,31 @@
 [
   {
+    "id": "vnexpress-5155190",
+    "source": "vnexpress",
+    "title": "Viettel sẽ tham gia chuỗi sản xuất trực thăng toàn cầu",
+    "summary": "Ngày 11/12, Tổng công ty Sản xuất thiết bị Viettel ký thỏa thuận với Airbus Helicopters (Pháp) để xây dựng lộ trình hợp tác dài hạn trong ngành trực thăng. Bước đầu, hai bên cùng khảo sát nhu cầu phương tiện bay tại Việt Nam và mức sẵn sàng của doanh nghiệp trong nước về chế tạo kết cấu, tích hợp thiết bị và bảo dưỡng, đại tu máy bay. Viettel đã có hệ thống quản lý chất lượng AS9100D của ngành hàng không và 20 quy trình đặc biệt đạt chứng nhận NADCAP như xử lý nhiệt, hàn kết cấu, kiểm tra không phá hủy. Airbus Helicopters đang nắm 51% thị phần trực thăng dân dụng thế giới, nên nếu được nhận làm linh kiện, Viettel sẽ bước chân vào chuỗi cung ứng hàng không toàn cầu và tiến gần chuẩn nhà sản xuất gốc (OEM).",
+    "url": "https://vnexpress.net/viettel-se-tham-gia-chuoi-san-xuat-truc-thang-toan-cau-5155190.html",
+    "published": "2026-12-11T20:16:41+07:00",
+    "tags": [
+      "kinh-doanh",
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/1796873400485e192131290834bc78-6796-3655-1796994646.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=4Otx6Pu5Cfsz8-o6Nycgcg"
+  },
+  {
+    "id": "x-2131375468603441594",
+    "source": "x",
+    "title": "Google Drive cho sửa file HTML bằng Google Sites",
+    "summary": "Google Drive vừa thêm tùy chọn \"Edit with Google Sites\" cho file HTML, theo Neowin. Trên Drive bản web, bạn mở file HTML rồi bấm nút này, hoặc nhấp chuột phải chọn Open with > Google Sites, để chỉnh sửa ngay mà không cần chuyển đổi định dạng. File gốc trong Drive được giữ nguyên vì Sites mở nó thành một bản nháp mới. Tính năng nối tiếp việc Google Docs cho sửa thẳng file Markdown (.md); nó bắt đầu triển khai từ 10/12/2026 và có thể mất tới 15 ngày mới hiện với mọi tài khoản. Tiện cho ai muốn biến một trang HTML có sẵn thành website Sites nhanh chóng.",
+    "url": "https://x.com/NeowinFeed/status/2131375468603441594",
+    "published": "2026-12-11T20:08:05+07:00",
+    "tags": [
+      "app",
+      "productivity",
+      "web"
+    ]
+  },
+  {
     "id": "vnexpress-5155182",
     "source": "vnexpress",
     "title": "Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam",
@@ -127,6 +153,19 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/5563187178137269350a-179696367-2386-3874-1796963959.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=GXg3cesOsegtWoyx36anHw"
+  },
+  {
+    "id": "vnexpress-5155071",
+    "source": "vnexpress",
+    "title": "85.000 phim ngắn bị chặn, xóa bỏ",
+    "summary": "Hongguo, ứng dụng phim ngắn dạng micro drama lớn nhất Trung Quốc, cho biết trong hơn một tháng kể từ tháng 11 đã từ chối phát hành 27.000 dự án và xóa gần 60.000 sản phẩm vi phạm như thô tục, khiêu dâm, vi phạm bản quyền hay trùng lặp. Nền tảng cũng chặn hơn 300 series bị cho là có hại cho trẻ vị thành niên. Đợt thanh lọc diễn ra sau khi cơ quan quản lý phát thanh truyền hình Trung Quốc yêu cầu mọi phim ngắn phải được con người duyệt trước khi chiếu, thay vì để thuật toán tự lọc. Hongguo có hơn 170 triệu người dùng mỗi ngày, nên quy định mới được cho là sẽ chấm dứt cảnh phim ngắn làm bằng AI ra hàng loạt chạy theo số lượng.",
+    "url": "https://vnexpress.net/85-000-phim-ngan-bi-chan-xoa-bo-5155071.html",
+    "published": "2026-12-11T15:37:53+07:00",
+    "tags": [
+      "the-gioi",
+      "giai-tri"
+    ],
+    "image": "https://vcdn1-giaitri.vnecdn.net/2026/12/11/hong-lau-mong-png-1796975719-6076-1796976110.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=GhhKqbyAyGP8pUSBHFxY0g"
   },
   {
     "id": "x-2131302486732427339",
@@ -795,6 +834,19 @@
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/dao-tao-lap-trinh-vien-tai-da-9563-7044-1796878188.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=eHfjxFEXs9RZuuYrvx-cNA"
   },
   {
+    "id": "x-2131153244244091307",
+    "source": "x",
+    "title": "YouTube cho đổi icon app, có cả logo cổ điển",
+    "summary": "YouTube bắt đầu cho người dùng Android và iPhone đổi biểu tượng ứng dụng trên màn hình chính, theo 9to5Google. Có tám lựa chọn: icon đỏ trắng tiêu chuẩn cùng vài bản có vân, hai bản màu đen và hai icon hoài cổ gồm hình chiếc TV của app iPhone đời đầu và logo thời 2010. Tính năng chỉ dành cho người đăng ký YouTube Premium (trả phí), vào Cài đặt > Chung > Biểu tượng ứng dụng Premium để chọn, rồi khởi động lại app để thấy icon mới. Đây là thay đổi phía máy chủ nên có thể chưa hiện ngay với mọi người, nhưng ai đang trả Premium thì đáng thử để làm mới màn hình.",
+    "url": "https://x.com/9to5Google/status/2131153244244091307",
+    "published": "2026-12-11T05:25:02+07:00",
+    "tags": [
+      "app",
+      "android",
+      "ios"
+    ]
+  },
+  {
     "id": "x-2131147450564096334",
     "source": "x",
     "title": "Ente Photos 2.0 cho máy tính: giao diện mới, lõi viết lại",
@@ -1022,6 +1074,21 @@
       "ai"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/10/Time-1796913323-2826-1796913392.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=a6p9vfVHuQi7Eyuowrhx4w"
+  },
+  {
+    "id": "x-2131026179066847306",
+    "source": "x",
+    "title": "AFFiNE: thay Notion miễn phí, mã nguồn mở",
+    "summary": "XDA Developers giới thiệu AFFiNE như một lựa chọn thay Notion khi gói miễn phí của Notion bị siết: không gian cá nhân chỉ còn 5.000 block, tổng dung lượng file 512MB và lịch sử trang 7 ngày. AFFiNE là ứng dụng ghi chú mã nguồn mở có giao diện quen thuộc với lệnh gạch chéo (/), bảng, checklist, liên kết tài liệu, cơ sở dữ liệu dạng bảng và Kanban, kèm công cụ nhập dữ liệu từ Notion. Điểm đáng giá nhất là chế độ Edgeless, biến trang thành bảng vẽ vô hạn để dán ghi chú, vẽ sơ đồ tư duy. Bạn có thể tải app desktop, tạo workspace cục bộ không cần tài khoản, hoặc tự host bằng Docker để giữ toàn quyền dữ liệu.",
+    "url": "https://x.com/xdadevelopers/status/2131026179066847306",
+    "published": "2026-12-10T21:00:08+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZLtBArWcAAjEt9?format=jpg&name=small"
   },
   {
     "id": "x-2131011807540330848",
@@ -6292,64 +6359,6 @@
     "tags": [
       "ai",
       "dev"
-    ]
-  },
-  {
-    "id": "x-2129152298538746043",
-    "source": "x",
-    "title": "EKA-1 của Soket Labs: Mamba-2 + MLA, phiên 64K chỉ tốn 0,257 GiB",
-    "summary": "Soket Labs phát hành EKA-1 (Apache-2.0), dựa trên kiến trúc RASLNet 26,3B tham số với 3,6B hoạt động, sửa 52 lớp của Nemotron-3-Nano thành 23 lớp Mamba-2, 23 lớp Latent MoE nửa độ rộng và chỉ 6 lớp Multi-Latent Attention. Vì chỉ 6 lớp MLA cần KV cache (3,75 KiB/token) còn Mamba-2 giữ trạng thái cố định khoảng 23 MiB, một phiên 64K token BF16 chỉ tốn 0,257 GiB, nên một H100 80 GB có thể phục vụ khoảng 96 phiên cùng lúc. Với 100 yêu cầu đồng thời, vLLM đạt 3.087 tok/s và tokenizer 256K giảm 48,5% số token cho ngôn ngữ Ấn Độ. Hạn chế: mô hình mới chỉ SFT chưa RL, yếu ở IFEval, chậm hơn GPT-OSS-20B ở ngữ cảnh ngắn, cần bản vá vLLM chưa merge và giới hạn cứng 64K.",
-    "url": "https://x.com/ajeetkrup401/status/2129152298538746043",
-    "published": "2026-12-05T16:54:00+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152724",
-    "source": "vnexpress",
-    "title": "Hà Nội dự kiến xây cầu nối xã đảo Minh Châu với Phú Thọ",
-    "summary": "UBND TP Hà Nội đã trình HĐND dự án cầu Minh Châu 2, nối xã đảo Minh Châu với xã Vĩnh Phú của Phú Thọ, dùng ngân sách Hà Nội với tổng vốn sơ bộ hơn 300 tỷ đồng. Tuyến dài khoảng 690 m, cầu rộng 16,5 m với 4 làn xe, gồm cầu chính 318 m và cầu dẫn hai phía 280 m, dự kiến làm trong giai đoạn 2026–2027. Minh Châu là xã đảo duy nhất của Thủ đô, nằm trên bãi bồi sông Hồng gần nơi hợp lưu với sông Đà và sông Lô, có hơn 6.600 dân. Mùa lũ đường bộ bị ngập nên người dân phải đi thuyền, phà; cây cầu sẽ giúp đi lại quanh năm và mở đường cho nông nghiệp, du lịch sinh thái. Tờ trình sẽ được xem xét tại kỳ họp ngày 7–10/12.",
-    "url": "https://vnexpress.net/ha-noi-du-kien-xay-cau-noi-xa-dao-minh-chau-voi-phu-tho-5152724.html",
-    "published": "2026-12-05T16:06:48+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152728",
-    "source": "vnexpress",
-    "title": "Iran nói tiêm kích F-16 Mỹ bị đồng đội bắn nhầm",
-    "summary": "Bộ tư lệnh Trung tâm Khatam al-Anbiya của Iran tuyên bố chiếc F-16 Mỹ rơi ở khu vực eo biển Hormuz ngày 4/12 đã trúng tên lửa do một chiếc F-16 Mỹ khác phóng, dựa trên dữ liệu từ hệ thống phòng không Iran. Phía Iran cho rằng nguyên nhân là sai sót nghiêm trọng trong tác chiến và nhận diện của CENTCOM; hải quân IRGC cũng nói đã bắt một xuồng không người lái của Mỹ trong eo biển. CENTCOM chưa bình luận, trước đó chỉ cho biết đã cứu được phi công phóng ghế gần bờ biển Oman và đang điều tra nguyên nhân. Tổng thống Trump nói ông không chắc máy bay bị bắn trúng hay gặp trục trặc kỹ thuật, khiến sự việc vẫn chưa rõ ràng.",
-    "url": "https://vnexpress.net/iran-noi-tiem-kich-f-16-my-bi-dong-doi-ban-nham-5152728.html",
-    "published": "2026-12-05T16:05:32+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129138675300581866",
-    "source": "x",
-    "title": "HarnessTax (Berkeley): bật subagent cho Codex tốn gấp 3 lần mà không giải tốt hơn",
-    "summary": "Bài báo HarnessTax (Berkeley, arXiv 2612.05657) đo cái giá của việc cho agent lập trình gọi subagent. Khi bật subagent trong Codex với GPT-5.6 Sol ở mức high effort trên Terminal-Bench 2.0, trung bình mỗi lần chạy sinh khoảng 3 subagent, chi phí tăng 3 lần và thời gian dài hơn 24% (5,4 so với 4,4 phút). Tỷ lệ thành công 60,0% so với 63,3% của Codex gốc, chênh lệch không có ý nghĩa thống kê. Ở mức max effort trên Terminal-Bench Science, số subagent lên 60,8 mỗi lần chạy và chi phí gấp 14,2 lần, trong khi thành công chỉ nhích từ 26,7% lên 31,1%, cũng không đáng kể. Bài học: trước khi chia việc cho nhiều agent, hãy đo chi phí cho mỗi tác vụ giải được.",
-    "url": "https://x.com/RobotsTJ500/status/2129138675300581866",
-    "published": "2026-12-05T15:59:52+07:00",
-    "tags": [
-      "ai",
-      "agents",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152714",
-    "source": "vnexpress",
-    "title": "Xây mới công trình tưởng niệm lớn phải báo cáo Bộ Chính trị, Ban Bí thư",
-    "summary": "Chỉ thị 19 ngày 2/12 của Bộ Chính trị yêu cầu các công trình kỷ niệm, tưởng niệm xây mới có quy mô lớn, ý nghĩa quốc gia phải xin chủ trương của Bộ Chính trị, Ban Bí thư. Hướng ưu tiên là bảo tồn, tu bổ các công trình hiện có thay vì xây mới. Mọi dự án phải nêu rõ mục tiêu, quy mô, nguồn vốn, chi phí vận hành và phương án khai thác sau đầu tư để tránh phô trương, lãng phí. Chỉ thị cũng phân định quy mô lễ kỷ niệm: cấp quốc gia dành cho ngày lễ lớn, dấu mốc lịch sử đặc biệt và các mốc gắn với Chủ tịch Hồ Chí Minh; cấp bộ, ngành, tỉnh dành cho các sự kiện hẹp hơn.",
-    "url": "https://vnexpress.net/xay-moi-cong-trinh-tuong-niem-lon-phai-bao-cao-bo-chinh-tri-ban-bi-thu-5152714.html",
-    "published": "2026-12-05T15:52:19+07:00",
-    "tags": [
-      "thoisu"
     ]
   }
 ]
