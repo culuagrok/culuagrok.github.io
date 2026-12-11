@@ -1,5 +1,43 @@
 [
   {
+    "id": "vnexpress-5155128",
+    "source": "vnexpress",
+    "title": "Lập cơ sở dữ liệu quốc gia chống tham nhũng, lãng phí",
+    "summary": "Bộ Chính trị đã phê duyệt đề án xây dựng Cơ sở dữ liệu quốc gia về phòng chống tham nhũng, lãng phí, tiêu cực do Ban Nội chính Trung ương đề xuất, yêu cầu hoàn thành trong quý III/2027. Hệ thống sẽ kết nối, kế thừa các cơ sở dữ liệu sẵn có thay vì thay thế, không tăng biên chế hay sinh thêm chế độ báo cáo riêng. Thông tin người tố cáo phải được giữ bí mật, dữ liệu kiểm tra, giám sát chỉ chia sẻ khi đã có kết luận chính thức, và mọi thao tác đều được ghi nhật ký, truy vết. Dữ liệu về các vi phạm lặp lại sẽ được dùng để tìm kẽ hở trong chính sách, pháp luật. Ban Nội chính Trung ương chủ trì xây dựng và quản lý hệ thống.",
+    "url": "https://vnexpress.net/lap-co-so-du-lieu-quoc-gia-chong-tham-nhung-lang-phi-5155128.html",
+    "published": "2026-12-11T17:17:45+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/31-1796983344-7932-1796983532.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=thH6rCVqD8tHbxoAE32nig"
+  },
+  {
+    "id": "x-2131328896171966712",
+    "source": "x",
+    "title": "OpenShot 4.3: dựng video 4K nhanh hơn nhờ GPU",
+    "summary": "OpenShot, trình dựng video miễn phí và mã nguồn mở, vừa ra bản 4.3 với đường xử lý video tăng tốc bằng Vulkan, hứa hẹn xử lý hiệu ứng 4K nhanh hơn tới 71 lần. Cả 35 hiệu ứng và 24 chế độ hòa trộn đều chạy trên GPU; chỉ cần chọn \"Automatic (Vulkan)\" trong Preferences, máy yếu sẽ tự quay về CPU. Bản mới thêm hiệu ứng uốn méo hình bằng lưới 4×4, chỉnh cao độ giọng nói, nhạc tới hai quãng tám mà không đổi tốc độ clip. Đáng giá nhất là hộp thoại khôi phục dự án hỏng, theo nhóm phát triển cứu được khoảng 90% dự án lỗi người dùng gửi về. Bản Windows còn có chế độ portable chạy từ USB, Linux có Snap mới; tải miễn phí tại openshot.org.",
+    "url": "https://x.com/AlternativeTo/status/2131328896171966712",
+    "published": "2026-12-11T17:03:01+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZQAVhgacAAW4fQ?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155126",
+    "source": "vnexpress",
+    "title": "Giá dầu thế giới giảm mạnh",
+    "summary": "Chiều 11/12, giá dầu Brent giảm 4,7% xuống 86 USD một thùng, còn dầu WTI của Mỹ hạ 4,9% về 77,8 USD, hướng tới tuần giảm thứ 5 trong 6 tuần. Nguyên nhân là kỳ vọng xung đột với Iran hạ nhiệt sau khi Hạ viện Mỹ thông qua nghị quyết ngăn hoạt động quân sự với Iran nếu chưa có Quốc hội phê chuẩn. Cùng ngày, Quốc hội Israel phê chuẩn chính phủ thiểu số của ông Gadi Eisenkot, người có lập trường ít cứng rắn hơn với Iran, chấm dứt nhiệm kỳ của ông Netanyahu. Dù vậy, Goldman Sachs cho biết cước chở dầu thô tháng 11 vẫn khoảng 15 USD một thùng, gấp 5 lần trung bình năm 2025. Ngân hàng này dự báo cước sẽ giảm dần nhưng vẫn cao hơn trước chiến sự đến hết 2027.",
+    "url": "https://vnexpress.net/gia-dau-the-gioi-giam-manh-5155126.html",
+    "published": "2026-12-11T16:32:53+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/screenshot20261211162633-17969-7905-4681-1796981222.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=GeTts_SHwKopO719dzLSdA"
+  },
+  {
     "id": "x-2131313081221263525",
     "source": "x",
     "title": "6 cài đặt nên đổi ngay trên Firefox cho Android",
@@ -65,6 +103,20 @@
       "the-thao"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/san-thanh-hoa-1796971015-9457-1796971040.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=8WVJ1plm9ai86IwvucCkiQ"
+  },
+  {
+    "id": "x-2131290874495873502",
+    "source": "x",
+    "title": "BongoCat: chú mèo gõ phím theo bạn trên màn hình",
+    "summary": "BongoCat là ứng dụng vui, miễn phí và mã nguồn mở, đặt một chú mèo nhỏ lên màn hình máy tính và cho nó gõ theo mỗi phím bạn bấm. Mắt mèo còn đảo theo con trỏ chuột, và ứng dụng cũng phản hồi khi bạn chơi bằng tay cầm game. Bản cho Windows và macOS tải từ trang Releases trên GitHub (github.com/ayangweb/BongoCat). Người giới thiệu nhắc chỉ nên tải từ kho GitHub chính thức để tránh bản giả mạo kèm mã độc. Đây là món đồ chơi nhẹ nhàng giúp bàn làm việc bớt khô khan, hợp với ai hay stream hoặc gõ phím nhiều.",
+    "url": "https://x.com/theakashnarayan/status/2131290874495873502",
+    "published": "2026-12-11T14:31:56+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/ext_tw_video_thumb/2131290392876519424/pu/img/sNxiLQ593WUShajI?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155023",
@@ -300,6 +352,20 @@
       "xe"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/e59bbee78987-e1796869325809-17-2398-9280-1796956908.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=pX_Lfxs2Jb5nk2TlhdP11A"
+  },
+  {
+    "id": "x-2131230225099075862",
+    "source": "x",
+    "title": "Handglass: điều khiển iPhone ngay trên PC Windows, Linux",
+    "summary": "Handglass là ứng dụng miễn phí, mã nguồn mở (GPL-3.0) đưa màn hình iPhone vào một cửa sổ trên PC Windows 10/11 hoặc Linux, tương tự tính năng iPhone Mirroring vốn chỉ có trên Mac. Bạn bấm chuột để chạm, kéo để vuốt, cuộn bằng con lăn và gõ phím trực tiếp, không cần cầm điện thoại lên. Ứng dụng không cài gì lên máy, dùng dịch vụ chia sẻ màn hình dành cho nhà phát triển mà Apple thêm vào iOS 27. Yêu cầu iPhone chạy iOS 27 trở lên, bật Developer Mode và cắm cáp lần đầu; dùng kèm Tailscale thì điều khiển được cả khi ra ngoài. Cài bằng một lệnh PowerShell hoặc terminal, hướng dẫn tại github.com/ChinesePrince07/handglass.",
+    "url": "https://x.com/iceakpubg/status/2131230225099075862",
+    "published": "2026-12-11T10:30:56+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/tweet_video_thumb/HZOmZzCacAA891x?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5154955",
@@ -6265,69 +6331,6 @@
     "published": "2026-12-05T14:10:10+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129108022421344568",
-    "source": "x",
-    "title": "SGLang: đổi một tham số 0,9 → 0,4, Qwen4-35B-A3B tăng 42,5% throughput",
-    "summary": "Với Qwen4-35B-A3B (mô hình lai có lớp Mamba/GDN), SGLang đã cấp quá nhiều bộ nhớ GPU cho trạng thái Mamba, làm phần còn lại cho KV cache bị thiếu. Giảm tỷ lệ cấp phát từ 0,9 xuống 0,4 (PR #55441) khiến bộ nhớ trạng thái Mamba trên B300 giảm từ 86,18 GB xuống 51,74 GB. Nhờ vậy KV cache tăng 35,7%, tỷ lệ trúng prefix cache lên từ 82,9% thành 92,2%, throughput tổng tăng 42,5%. Một sửa lỗi khác cho Qwen-VL rất đáng chú ý: tiền xử lý ảnh trên GPU cho ra giá trị khác Hugging Face ở 20-26% số pixel. Kernel mới cho kết quả trùng khớp và giảm VRAM xử lý ảnh 4K từ 215 MiB xuống 25 MiB, có thể giải thích vì sao cùng mô hình đạt điểm khác nhau trên các engine.",
-    "url": "https://x.com/bebuu_ai/status/2129108022421344568",
-    "published": "2026-12-05T13:58:04+07:00",
-    "tags": [
-      "ai",
-      "inference",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129105268688789862",
-    "source": "x",
-    "title": "Hermes merge 139 PR trong một ngày: MCP chờ kết nối lại, Chromium cài khi cần",
-    "summary": "Dự án agent Hermes merge 139 PR chỉ trong ngày 4/12, phần lớn là sửa lỗi độ ổn định đáng chú ý cho người làm agent. Lời gọi tool MCP trong lúc kết nối lại giờ chờ kết nối mới thay vì thất bại, có thêm bộ chọn /mcp tương tác và một công tắc bật/tắt MCP server từ plugin. Subagent tiếp tục chạy không còn treo hay mất kết quả sau khi chat bị nén ngữ cảnh, đĩa đầy thì lượt chat dừng với cảnh báo rõ ràng thay vì treo. Refresh token OAuth dùng một lần không còn bị đốt mất khi kho lưu không ghi được, và Chromium không còn đóng gói sẵn trong bản Windows/Linux mà chỉ tải khi dùng lần đầu, giúp bộ cài nhẹ hơn. Catalog cũng thêm MiniMax M4 và M3.1 Flash.",
-    "url": "https://x.com/iamlukethedev/status/2129105268688789862",
-    "published": "2026-12-05T13:47:07+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129104649370124541",
-    "source": "x",
-    "title": "Lemma: chứng minh kernel CUDA do LLM viết là đúng trước khi chạy",
-    "summary": "Lemma giải bài toán niềm tin với mã GPU do LLM sinh ra: bạn viết code kiểu PyTorch, LLM viết bản CUDA nhanh, rồi Lemma dịch cả hai về cùng một ngôn ngữ phương trình nhỏ. Một bộ kiểm chứng viết bằng Bend chứng minh hai bên tính cùng một hàm với các shape đã biên dịch; không có chứng minh thì kernel không được cài. Trong benchmark huấn luyện giả lập trên một RTX 5090, mỗi bước mất 0,060 ms, so với 0,130 ms của jax.jit và 0,188 ms của torch.compile. Hạn chế là chứng minh dùng số thực nên sai số dấu phẩy động nằm ngoài phạm vi, và Clang, NVRTC, driver vẫn phải được tin tưởng. Đây mới là bản thử nghiệm, chưa hỗ trợ nhiều GPU.",
-    "url": "https://x.com/_gaurav_pathak_/status/2129104649370124541",
-    "published": "2026-12-05T13:44:39+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "gpu"
-    ]
-  },
-  {
-    "id": "x-2129098143786566042",
-    "source": "x",
-    "title": "Magnitude: chạy mô hình MoE lớn bằng cách chia lớp qua VRAM, RAM và SSD",
-    "summary": "Magnitude là engine suy luận mã nguồn mở (magnitudedev/magnitude) cho phép chạy mô hình lớn hơn VRAM trên máy cá nhân, vừa vượt 9.700 sao GitHub. Cách làm là chia mô hình MoE thành ba tầng: VRAM giữ các lớp dùng chung và các expert hay được gọi, RAM giữ expert ấm, SSD NVMe giữ phần còn lại. Engine đoán trước expert sắp được chọn và nạp sẵn từ SSD bằng đọc trực tiếp không qua cache, thay vì dựa vào swap của hệ điều hành. Nhà phát triển tự công bố tốc độ decode khoảng 2,19 lần so với Ollama trên Mac và 2,17 lần trên NVIDIA, chưa được kiểm chứng độc lập. Hỗ trợ CUDA, Vulkan, Metal và chạy chỉ bằng CPU.",
-    "url": "https://x.com/WuBistro2/status/2129098143786566042",
-    "published": "2026-12-05T13:18:48+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "hardware"
-    ]
-  },
-  {
-    "id": "vnexpress-5152698",
-    "source": "vnexpress",
-    "title": "Starlink giảm một nửa giá thiết bị tại Việt Nam",
-    "summary": "SpaceX giảm 50% giá hai thiết bị Starlink tại Việt Nam theo chương trình “ưu đãi có thời hạn” chưa công bố ngày kết thúc: bản Mini còn 4,3 triệu đồng (từ hơn 8,6 triệu), Standard 4X còn 5,1 triệu (từ hơn 10,2 triệu). Chi phí bắt đầu dùng dịch vụ nhờ vậy xuống 4,9 triệu đồng cho gói thấp nhất (Mini, 100 Mbps) và 5,7 triệu cho gói Max 400 Mbps. Starlink nối thiết bị người dùng với vệ tinh quỹ đạo thấp rồi chuyển dữ liệu qua trạm mặt đất; tại Việt Nam dịch vụ được cấp phép từ tháng 2 với bốn gateway và tối đa 600.000 thiết bị. Cuối tháng 11, Viettel cũng bắt đầu cung cấp Starlink, dù giá vẫn cao hơn cáp quang và di động.",
-    "url": "https://vnexpress.net/starlink-giam-mot-nua-gia-thiet-bi-tai-viet-nam-5152698.html",
-    "published": "2026-12-05T13:07:16+07:00",
-    "tags": [
-      "cong-nghe"
     ]
   }
 ]
