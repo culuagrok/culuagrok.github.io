@@ -1,5 +1,20 @@
 [
   {
+    "id": "x-2131524487698919509",
+    "source": "x",
+    "title": "Ente Auth: app xác thực 2 lớp miễn phí thay Google Authenticator",
+    "summary": "Android Police kể trải nghiệm chuyển từ Google Authenticator sang Ente Auth, ứng dụng tạo mã xác thực hai lớp hoàn toàn miễn phí và mã nguồn mở của nhóm làm Ente Photos. Ente Auth dùng cùng hạ tầng mã hoá mà Ente đã dùng để bảo vệ ảnh người dùng nhiều năm, nên đáng tin hơn các app vô danh. Việc chuyển mã rất nhanh: trong Google Authenticator chọn xuất để tạo mã QR, rồi mở Ente Auth vào mục nhập và quét, tác giả xong hết trong chưa tới 10 phút. Đây là lựa chọn đáng thử cho ai muốn app 2FA có sao lưu mã hoá và không phụ thuộc Google.",
+    "url": "https://x.com/AndroidPolice/status/2131524487698919509",
+    "published": "2026-12-12T06:00:14+07:00",
+    "tags": [
+      "app",
+      "android",
+      "privacy",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSyOUEXkAEaHC7?format=jpg&name=small"
+  },
+  {
     "id": "x-2131509420987167189",
     "source": "x",
     "title": "Ventoy: một USB chứa nhiều bộ cài Windows, Linux",
@@ -12,6 +27,19 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZSkhfJW4AAEzdW?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131509333326512425",
+    "source": "x",
+    "title": "Mẹo Samsung: xem lịch sử thay đổi cài đặt bằng Good Lock",
+    "summary": "Android Authority chia sẻ một mẹo ít người biết trên điện thoại Samsung: máy có thể ghi lại mọi thay đổi bạn tự tay làm trong ứng dụng Cài đặt. Cách bật là mở Good Lock, vào mô-đun RegiStar rồi chọn Settings change history và bật lên. Từ đó, khi điện thoại bỗng hoạt động khác thường, bạn chỉ cần mở lịch sử để biết mình đã chỉnh mục nào mấy hôm trước thay vì phải đoán. Lưu ý tính năng chỉ bắt đầu ghi sau khi bật, nên nên cài sẵn ngay; Good Lock là app miễn phí của Samsung trên Galaxy Store.",
+    "url": "https://x.com/AndroidAuth/status/2131509333326512425",
+    "published": "2026-12-12T05:00:01+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZQhjNcaUAAzEcp?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155216",
@@ -51,6 +79,30 @@
     "image": "https://pbs.twimg.com/media/HZSj_JObsAAdW8N?format=jpg&name=small"
   },
   {
+    "id": "vnexpress-5155231",
+    "source": "vnexpress",
+    "title": "Kiểm toán Nhà nước: Hiệu quả thu nợ thuế qua tạm hoãn xuất cảnh chưa cao",
+    "summary": "Theo báo cáo quyết toán ngân sách 2025 của Kiểm toán Nhà nước, từ khi Nghị định 49 có hiệu lực tháng 2/2025, ngành thuế đã ra 91.663 thông báo tạm hoãn xuất cảnh với tổng nợ 97.631 tỷ đồng. Tuy vậy, mới thu về khoảng 6.001 tỷ đồng từ hơn 10.000 người nộp, tức chỉ 6,1%. Ngưỡng áp dụng là cá nhân, hộ kinh doanh nợ từ 50 triệu đồng hoặc doanh nghiệp nợ từ 500 triệu đồng, quá hạn trên 120 ngày. Tổng nợ thuế cuối 2025 lên 245.484 tỷ đồng, tăng 20%, cho thấy các biện pháp cưỡng chế hiện tại chưa đủ mạnh và chưa được áp dụng triệt để.",
+    "url": "https://vnexpress.net/kiem-toan-nha-nuoc-hieu-qua-thu-no-thue-qua-tam-hoan-xuat-canh-chua-cao-5155231.html",
+    "published": "2026-12-12T04:29:28+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/wm1-wm1-dsc2282-1797004104-4121-1797005196.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=XSrpRgAX3nTRQ52bRvDStQ"
+  },
+  {
+    "id": "vnexpress-5155154",
+    "source": "vnexpress",
+    "title": "Gia đình ông Đặng Phước Thành kiểm soát hãng taxi Vinasun",
+    "summary": "Ông Đặng Thành Duy, Tổng giám đốc Vinasun và con trai nhà sáng lập Đặng Phước Thành, vừa mua thỏa thuận hơn 6 triệu cổ phiếu trị giá khoảng 30 tỷ đồng, nâng sở hữu cá nhân lên 14,65%. Nhờ đó cả gia đình nắm khoảng 51,5% cổ phần, đủ quyền kiểm soát hãng taxi này. Cổ phiếu Vinasun hiện chỉ quanh 5.280 đồng, giảm hơn 40% từ đầu năm, vốn hóa còn khoảng 360 tỷ đồng. Chín tháng đầu năm, công ty thu chưa tới 600 tỷ đồng và lỗ khoảng 70 tỷ, rất xa thời hoàng kim doanh thu trên 4.500 tỷ, nên việc gia đình gom quyền kiểm soát diễn ra giữa lúc hãng đang cải tổ.",
+    "url": "https://vnexpress.net/gia-dinh-ong-dang-phuoc-thanh-kiem-soat-hang-taxi-vinasun-5155154.html",
+    "published": "2026-12-12T04:04:33+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/11/wm1-wm1-vinasun-1796984603-8786-1796984700.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=T3F4ZPPiFsAXugtgBMgPyw"
+  },
+  {
     "id": "x-2131492735911600172",
     "source": "x",
     "title": "Hiren's BootCD PE 2.0: USB cứu hộ Windows làm lại từ đầu",
@@ -61,6 +113,21 @@
       "app",
       "windows"
     ]
+  },
+  {
+    "id": "x-2131479205053350267",
+    "source": "x",
+    "title": "PowerToys bản preview làm mới Command Palette",
+    "summary": "Microsoft vừa tung bản developer preview mới của PowerToys, bộ tiện ích miễn phí, mã nguồn mở giúp dùng Windows hiệu quả hơn. Điểm nhấn là Command Palette được làm lại phần tìm kiếm, cùng khả năng mở một bố cục màn hình đã lưu (Workspaces) trực tiếp từ cửa sổ dòng lệnh. Bản này cũng cho xem rõ hơn máy đang dùng tài nguyên thế nào, nhưng chưa thêm công cụ mới mà tập trung làm mới các tiện ích hiện có. Ai thích thử sớm có thể tải miễn phí trên trang GitHub của Microsoft, còn người dùng thường nên chờ bản ổn định.",
+    "url": "https://x.com/howtogeek/status/2131479205053350267",
+    "published": "2026-12-12T03:00:18+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSJCrvXsAAxCWH?format=jpg&name=small"
   },
   {
     "id": "x-2131465044894572645",
@@ -6307,67 +6374,6 @@
     "tags": [
       "ai",
       "dev"
-    ]
-  },
-  {
-    "id": "x-2129213679837024431",
-    "source": "x",
-    "title": "Freehand (Microsoft): harness chỉ có bash, thắng Codex, Claude Code",
-    "summary": "Nhóm nghiên cứu Microsoft công bố Freehand (arXiv 2612.02442), một harness cho agent chỉ gồm một công cụ bash, phần mô tả runtime khoảng 200 từ, bộ nhớ do mô hình tự quản và một “đồng hồ” chi phí. Khác với harness phổ biến vốn áp sẵn quy trình, bộ công cụ, timeout và cơ chế nén ngữ cảnh theo ngưỡng, Freehand để mô hình tự quyết mọi thứ. Trên 5 lĩnh vực và 3 họ mô hình, nó thắng harness chính chủ (Codex, Claude Code, Gemini CLI) ở cả 11 cấu hình, trung bình hơn 5,1 điểm với chi phí thấp hơn 49%, và các harness khác chạy lâu hơn 17–62%. Điểm đáng chú ý: với mô hình yếu hơn, harness chính chủ lại thắng, tức quy tắc cài sẵn là chỗ dựa cho mô hình nhỏ nhưng thành rào cản với mô hình mạnh.",
-    "url": "https://x.com/Joshua_WD/status/2129213679837024431",
-    "published": "2026-12-05T20:57:54+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129202609181409660",
-    "source": "x",
-    "title": "Dùng diffusion model để ước lượng drift của SDE, kèm cận sai số chứng minh được",
-    "summary": "Bài báo đăng trên TMLR (Error Bounds for a Denoiser-Based Drift Estimator) phân tích một hướng dùng diffusion model ngoài việc sinh dữ liệu: ước lượng drift của phương trình vi phân ngẫu nhiên (SDE) từ quỹ đạo quan sát rời rạc. Thay vì hồi quy drift trực tiếp, cách này huấn luyện một denoiser có điều kiện rồi suy ra drift từ nó. Kết quả chính là một cận sai số tường minh, tách thành bốn phần: sai số rời rạc hóa Euler–Maruyama, sai số của denoiser, sai số khởi tạo bằng nhiễu Gauss và sai số Monte Carlo. Phát hiện đáng chú ý là quan sát dày hơn không tự động cho ước lượng tốt hơn, vì nó có thể khuếch đại sai số của denoiser.",
-    "url": "https://x.com/OmarRivasplata/status/2129202609181409660",
-    "published": "2026-12-05T20:13:55+07:00",
-    "tags": [
-      "ai",
-      "research"
-    ]
-  },
-  {
-    "id": "x-2129199671327514670",
-    "source": "x",
-    "title": "IBM: agent bị crash nên lưu snapshot phiên 100 KB, không cần snapshot VM 1,6 GB",
-    "summary": "Nghiên cứu của IBM Research (arXiv 2612.00477) cố tình làm agent crash ở 25%, 50% và 75% tiến độ trên TauBench và AppWorld để so các cách khôi phục. Chạy lại từ đầu khi không có snapshot làm tỷ lệ đạt trên TauBench giảm còn 78%, tốn thêm 22-25% token (tới 46,6% khi crash muộn) và 32-38% lượt gọi LLM chỉ để làm lại. Mẹo then chốt là ghi lại kết quả tool trước khi trả về cho agent: snapshot phiên chỉ 58-105 KB, khôi phục dưới 2 ms và đạt mức không mất dữ liệu như snapshot VM 1,6 GB. Nhưng cả hai đều không xử lý được lúc một lệnh ghi ra ngoài đã thành công mà phản hồi chưa về; khe hở đó cần idempotency key và kiểm tra trước khi thử lại.",
-    "url": "https://x.com/yeemio/status/2129199671327514670",
-    "published": "2026-12-05T20:02:14+07:00",
-    "tags": [
-      "ai",
-      "agents",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129192548262416649",
-    "source": "x",
-    "title": "Parrot OS 7.5: bản Hyprland chính thức, kernel 7.2.11, Zed thay VSCodium",
-    "summary": "Parrot OS 7.5, bản phân phối Debian dành cho kiểm thử xâm nhập và điều tra số, chạy Linux kernel 7.2.11 và lần đầu có bản Hyprland chính thức. Bản này dùng phiên Wayland tiling tên Cyberpunk với Hyprland 0.57.2, Waybar, Kitty, Fuzzel và Neovim. Cấu hình kho APT chuyển sang định dạng deb822 trong /etc/apt/sources.list.d/parrot.sources, còn cấu hình mirror cũ được giữ ở parrot.list.old. Zed 1.30.2 thay VSCodium làm trình soạn thảo mặc định. Bộ công cụ bảo mật được cập nhật (Metasploit 6.5.8, Burp Suite, Nuclei 3.11.1, Wireshark) và có thêm RustScan, Chainsaw, anew; hỗ trợ USB Wi-Fi cũng tốt hơn.",
-    "url": "https://x.com/linuxiac/status/2129192548262416649",
-    "published": "2026-12-05T19:33:56+07:00",
-    "tags": [
-      "linux",
-      "security",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152798",
-    "source": "vnexpress",
-    "title": "Chủ tịch Quốc hội sắp thăm Kazakhstan và Nga",
-    "summary": "Từ ngày 8 đến 13/12, Chủ tịch Quốc hội Trần Thanh Mẫn và phu nhân sẽ thăm chính thức Kazakhstan và Nga, đồng thời đồng chủ trì phiên họp lần thứ 5 của Ủy ban hợp tác liên nghị viện Việt Nam - Nga. Việt Nam và Kazakhstan là Đối tác Chiến lược từ tháng 5/2025; trong 10 tháng đầu năm 2026, thương mại hai nước đạt 614,8 triệu USD, tăng 41,2%. Kazakhstan là đối tác lớn thứ hai của Việt Nam trong Liên minh Kinh tế Á - Âu, sau Nga. Với Nga, đối tác chiến lược toàn diện từ 2012, thương mại 10 tháng đạt 4,46 tỷ USD, bằng 93,5% cả năm 2025.",
-    "url": "https://vnexpress.net/chu-tich-quoc-hoi-sap-tham-kazakhstan-va-nga-5152798.html",
-    "published": "2026-12-05T19:27:36+07:00",
-    "tags": [
-      "thoisu"
     ]
   }
 ]
