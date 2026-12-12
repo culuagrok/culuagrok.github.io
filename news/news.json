@@ -1,5 +1,18 @@
 [
   {
+    "id": "vnexpress-5154765",
+    "source": "vnexpress",
+    "title": "Sun PhuQuoc Airways dự kiến khai thác 62 đường bay quốc tế năm 2027",
+    "summary": "Sun PhuQuoc Airways công bố kế hoạch năm 2027 nâng đội bay từ 33 lên 58 tàu bay, khai thác 62 đường bay quốc tế và 22 đường bay nội địa. Trọng tâm là Phú Quốc, với dự kiến bay thẳng tới Melbourne, Sydney, Mumbai, New Delhi, Saint Petersburg, đồng thời tăng chuyến quốc tế ở Hà Nội, TP HCM và Đà Nẵng. Sau hơn một năm hoạt động, hãng ước chở 5,1 triệu lượt khách trong năm 2026 và có hơn 830 đối tác ở 65 thị trường. Kế hoạch gắn với việc Phú Quốc đăng cai Tuần lễ Cấp cao APEC 2027 và mục tiêu đón 28-29 triệu khách quốc tế, khi hơn 83% khách quốc tế đến Việt Nam bằng đường hàng không.",
+    "url": "https://vnexpress.net/sun-phuquoc-airways-du-kien-khai-thac-62-duong-bay-quoc-te-nam-2027-5154765.html",
+    "published": "2026-12-12T11:15:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "hang-khong"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/sun-phuquoc-airways-1797047567-3210-1797047684.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=10mrHmAO2WiTLcMH9ikr7Q"
+  },
+  {
     "id": "vnexpress-5155315",
     "source": "vnexpress",
     "title": "Di dời hơn 200 trụ điện chắn giữa đường ở cửa ngõ TP HCM",
@@ -23,6 +36,20 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZTpp2BboAAQ5YP?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131585387617472992",
+    "source": "x",
+    "title": "Mẹo sửa lỗi Office tự đăng xuất, báo \"Unlicensed\"",
+    "summary": "Nhiều người dùng Microsoft 365 phản ánh Word, Excel và các app Office tự đăng xuất rồi chuyển sang trạng thái \"Unlicensed\" (chưa cấp phép), dù vẫn còn thuê bao. Theo Neowin, một quản trị viên IT đã tìm ra cách khắc phục có thể dùng được: đóng hết các ứng dụng Office, đặt lại (xoá hoặc đổi tên) hai thư mục OneAuth và IdentityCache trong %localappdata%\\Microsoft, rồi mở Office và đăng nhập lại. Cách này làm mới bộ nhớ đệm xác thực bị hỏng nên không mất tài liệu. Đáng lưu lại nếu máy Windows của bạn bỗng không cho sửa file Office.",
+    "url": "https://x.com/NeowinFeed/status/2131585387617472992",
+    "published": "2026-12-12T10:02:14+07:00",
+    "tags": [
+      "windows",
+      "tips",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZTpkYhaYAASqW2?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155278",
@@ -52,6 +79,20 @@
     "image": "https://pbs.twimg.com/media/HZTba11WkAEGyvv?format=jpg&name=small"
   },
   {
+    "id": "x-2131569727054950769",
+    "source": "x",
+    "title": "Free Game Claimer: tiện ích tự nhận game miễn phí",
+    "summary": "Free Game Claimer là tiện ích trình duyệt miễn phí do một lập trình viên làm ra, tự động nhận các game đang tặng miễn phí trên Epic Games để bạn khỏi phải nhớ vào nhận mỗi tuần. Ngoài Epic, nó còn hỗ trợ Steam, GOG, IndieGala và Prime Gaming; bạn tự chọn kho game cần kiểm tra và tần suất dò quà tặng mới. Tiện ích dùng luôn phiên đăng nhập sẵn có trong trình duyệt nên không cần nhập mật khẩu, và theo tác giả thì không dùng máy chủ ngoài hay thu thập dữ liệu phân tích. Rất đáng thử với ai thích sưu tầm game miễn phí nhưng hay quên.",
+    "url": "https://x.com/Pirat_Nation/status/2131569727054950769",
+    "published": "2026-12-12T09:00:00+07:00",
+    "tags": [
+      "app",
+      "browser-extension",
+      "game"
+    ],
+    "image": "https://pbs.twimg.com/media/HZRync2XoAAwhKV?format=jpg&name=small"
+  },
+  {
     "id": "x-2131562188364243330",
     "source": "x",
     "title": "Detect It Easy: soi file .exe đáng ngờ trước khi chạy",
@@ -76,6 +117,19 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/downloadt073310-1797035721-7790-1797036659.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=LzyZbH4X30FCFCTMUe59vg"
+  },
+  {
+    "id": "x-2131540787095842970",
+    "source": "x",
+    "title": "Grisaille: app vẽ theo ảnh mẫu miễn phí cho Android",
+    "summary": "Grisaille là app Android miễn phí dành cho người vẽ và tô màu theo ảnh mẫu. Qua camera điện thoại, app đặt ảnh tham chiếu chồng lên bức vẽ thật với độ mờ chỉnh được, giúp phát hiện sớm lỗi tỷ lệ và vị trí. Nó còn chuyển ảnh mẫu thành bản nghiên cứu sáng tối (xám, notan hai mảng, ba hoặc năm mảng), thêm lưới 3×3 đến 5×5 và chế độ chỉ giữ đường viền. App chạy hoàn toàn offline, không cần tài khoản, không AI và không tải ảnh lên mạng; tải trên Google Play hoặc xem tại wildfoxent.com/grisaille. Hợp với người học vẽ muốn tự kiểm tra bài mà không cần giáo viên.",
+    "url": "https://x.com/mcwilsonky/status/2131540787095842970",
+    "published": "2026-12-12T07:05:00+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZOCG1gWAAA1tj3?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155250",
@@ -382,9 +436,9 @@
   {
     "id": "vnexpress-5155188",
     "source": "vnexpress",
-    "title": "Bộ Tài chính không đồng ý tăng giá vé số lên tới 50.000 đồng",
-    "summary": "Khi góp ý dự thảo sửa thông tư về kinh doanh xổ số, Hội đồng Xổ số kiến thiết miền Nam cùng các công ty Cà Mau, Đồng Tháp đề nghị thêm vé mệnh giá 20.000 đồng, còn Xổ số Lâm Đồng muốn có thêm các mức 30.000 đến 50.000 đồng, hai mức cao nhất chỉ phát hành dịp Tết. Bộ Tài chính không chấp nhận, giữ mức 10.000 đồng hiện tại. Lý do là xổ số là ngành kinh doanh có điều kiện, và vé đắt hơn có thể khiến người mua, nhất là người thu nhập thấp, chi nhiều tiền hơn cho việc dự thưởng. Đề xuất nâng vé lô tô thủ công lên 20.000 đồng của Xổ số Lai Châu cũng bị bác.",
-    "url": "https://vnexpress.net/bo-tai-chinh-khong-dong-y-tang-gia-ve-so-len-toi-50-000-dong-5155188.html",
+    "title": "Bộ Tài chính không đồng ý tăng giá vé số lên 50.000 đồng",
+    "summary": "Khi góp ý dự thảo sửa thông tư về kinh doanh xổ số, nhiều công ty xổ số miền Nam như Cà Mau, Đồng Tháp, Lâm Đồng đề nghị thêm mệnh giá vé 20.000 đến 50.000 đồng, bên cạnh mức 10.000 đồng hiện nay, nhất là cho các kỳ Tết. Bộ Tài chính không chấp nhận, vì lo tăng mệnh giá sẽ đẩy chi tiêu cho dự thưởng lên, đặc biệt ở người thu nhập thấp. Đề xuất nâng vé lô tô thủ công lên 20.000 đồng của Xổ số Lai Châu cũng bị từ chối. Bộ cho rằng việc nâng ngưỡng chịu thuế trúng thưởng lên 20 triệu đồng không phải căn cứ để tăng giá vé, và xổ số là ngành kinh doanh có điều kiện cần quản lý chặt.",
+    "url": "https://vnexpress.net/bo-tai-chinh-khong-dong-y-tang-gia-ve-so-len-50-000-dong-5155188.html",
     "published": "2026-12-12T00:05:00+07:00",
     "tags": [
       "kinh-doanh"
@@ -6350,52 +6404,6 @@
     "published": "2026-12-06T06:55:05+07:00",
     "tags": [
       "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129352392072192130",
-    "source": "x",
-    "title": "FantasticML: agent AI vượt SOTA của con người ở 45/48 bài toán nghiên cứu ML",
-    "summary": "FantasticML (arXiv 2/12, nhóm Berkeley, Princeton, Stanford, CMU, MIT) gồm 48 câu hỏi nghiên cứu ML đang nóng; mỗi bài cài lại trung vị 10 phương pháp đã công bố và được ít nhất hai chuyên gia dựng, duyệt. Bảy mô hình chạy như coding agent, mỗi mô hình một lần, tốn khoảng 3.000 giờ H100 cho cả 48 bài. Claude Fable 5.2 đạt trung bình 34,7 điểm, vượt mức tốt nhất của con người (28,9) ở 34 bài; tính chung các agent vượt ở 45/48, chỉ thua ba bài robotics/RL. Điểm cần đọc kỹ: phần lớn lời giải thắng là phối lại kỹ thuật cũ, agent hiếm khi chẩn đoán vì sao phương pháp cũ thất bại, và đa số bài vẫn dưới 50/100.",
-    "url": "https://x.com/chirayu/status/2129352392072192130",
-    "published": "2026-12-06T06:09:06+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152501",
-    "source": "vnexpress",
-    "title": "Thế khó khi thu BHXH bắt buộc với tài xế ôtô chạy dịch vụ",
-    "summary": "Hơn 324.000 tài xế ôtô chạy dịch vụ ở TP HCM thuộc diện đóng BHXH bắt buộc, nhưng sau hơn một năm triển khai, việc thu vẫn vướng nhiều rào cản. Theo Nghị định 158, xe kinh doanh phải thuộc một đơn vị có giấy phép vận tải, còn Luật BHXH 2024 coi mọi thỏa thuận có trả công và có quản lý là quan hệ lao động. Tuy vậy, các hợp tác xã như Xe Ngọc hay Gia An chỉ lo hồ sơ, phù hiệu, không trả lương nên khó đứng ra đóng; tài xế tự đóng thì mất gần 1,7 triệu đồng mỗi tháng (32% lương tối thiểu vùng I). Gia An có gần 300 tài xế nhưng mới vận động được khoảng 20 người, cho thấy chính sách cần cách làm phù hợp hơn với lao động tự do.",
-    "url": "https://vnexpress.net/the-kho-khi-thu-bhxh-bat-buoc-voi-tai-xe-oto-chay-dich-vu-5152501.html",
-    "published": "2026-12-06T06:00:00+07:00",
-    "tags": [
-      "xa-hoi"
-    ]
-  },
-  {
-    "id": "x-2129342611609854458",
-    "source": "x",
-    "title": "Lỗi Xen XSA-543 cho phép thoát VM, chiếm dom0 trên Qubes OS",
-    "summary": "Một lỗ hổng quản lý bộ nhớ trong hypervisor Xen (CVE-2026-142564, công bố trong advisory XSA-543) có thể cho phép mã trong máy ảo thoát khỏi cách ly và chiếm dom0, miền quản trị đặc quyền của Qubes OS. Vì Qubes dựa hoàn toàn vào Xen để tách các 'qube' với nhau, lỗi này đánh thẳng vào mô hình bảo mật của hệ điều hành, có thể dẫn tới leo thang đặc quyền, lộ dữ liệu và từ chối dịch vụ toàn máy. Mọi bản Qubes đang hỗ trợ đều bị ảnh hưởng; bản vá QSB-126 có trong gói Xen 4.19.6-7 cho Qubes 4.3. Không có cách giảm thiểu nào khác, người dùng cần cập nhật rồi khởi động lại.",
-    "url": "https://x.com/DarkWebInformer/status/2129342611609854458",
-    "published": "2026-12-06T05:30:14+07:00",
-    "tags": [
-      "security",
-      "linux"
-    ]
-  },
-  {
-    "id": "x-2129341845545324812",
-    "source": "x",
-    "title": "MAGE: agent tự cải thiện bằng đồ thị tri thức, không đổi trọng số",
-    "summary": "MAGE (Multi-Agent Graph-guided Evolution, NeurIPS 2026) cho phép một agent LLM giữ nguyên trọng số mà vẫn tiến bộ dần, bằng cách tiến hóa tri thức bên ngoài và chính sách ra quyết định thay vì fine-tune. Lõi là EvoKG, đồ thị tri thức nối bốn lớp: năng lực, tác vụ, kinh nghiệm và môi trường, thành bộ nhớ có cấu trúc dùng lại được. Sáu agent chuyên trách (Discovery, Navigator, Explorer, Learner, Critic, Curator) phối hợp cập nhật đồ thị, kèm bandit ở mức tác vụ và kỹ năng học thẳng từ reward. Khi thất bại, mô hình thầy mạnh hơn sửa lỗi, còn lời giải thành công được thu lại làm mẫu; mã nguồn mở có cấu hình cho 9 benchmark như GSM8K, HotpotQA, Crafter, WebShop.",
-    "url": "https://x.com/flosalim/status/2129341845545324812",
-    "published": "2026-12-06T05:27:11+07:00",
-    "tags": [
-      "ai",
-      "opensource"
     ]
   }
 ]
