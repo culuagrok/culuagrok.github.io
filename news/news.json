@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5155352",
+    "source": "vnexpress",
+    "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
+    "summary": "NASA cho biết ngày 10/12 tàu Voyager 1 đã gửi lại một phần dữ liệu quan trọng về tình trạng tàu và các hệ thống, chấm dứt gần một tháng mất kết nối dữ liệu. Liên lạc được khôi phục sau khi đội vận hành khởi động lại hệ thống dữ liệu bay (FDS), máy tính đóng gói dữ liệu trước khi truyền về. Nguyên nhân nghi do lỗi trong vectơ trạng thái của FDS, tức bộ tham số mô tả cấu hình mọi hệ thống trên tàu. Voyager 1 từng gặp sự cố tương tự năm 1981 và 2023, nhưng lần nào tàu cũng vẫn phát sóng mang, cho thấy còn nguồn điện và đúng hướng.",
+    "url": "https://vnexpress.net/tau-voyager-1-noi-lai-lien-lac-voi-trai-dat-sau-4-tuan-im-lang-5155352.html",
+    "published": "2026-12-12T13:42:19+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/voyager-1797052552-2738-1797052579.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ZFtxlB7CYw2LwYvfspageQ"
+  },
+  {
+    "id": "vnexpress-5155394",
+    "source": "vnexpress",
+    "title": "Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027",
+    "summary": "Công ty GSM thông báo tạm ngừng dịch vụ giao đồ ăn Green SM Food từ ngày 11/1/2027 để nâng cấp nền tảng, sau khoảng một năm rưỡi hoạt động. Đơn hàng chỉ được nhận đến 23h59 ngày 10/1/2027; sau đó các gian hàng biến mất khỏi app và hợp đồng với nhà hàng chấm dứt, doanh nghiệp cam kết hoàn tất nghĩa vụ tài chính với đối tác và khách. Green SM vào thị trường từ tháng 6 năm ngoái với 2.000 nhà hàng ở Hà Nội, khác biệt nhờ tính năng \"không ghép đơn\" giao thẳng tới khách. Một số quán tiếc vì lượng đơn tuy ít nhưng ổn định và ít khiếu nại.",
+    "url": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-5155394.html",
+    "published": "2026-12-12T13:30:20+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-5ec4b4866333e36dba22-17970-3888-8372-1797056034.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rEkiCMPNnGPyRJB2nGrPMw"
+  },
+  {
     "id": "vnexpress-5154765",
     "source": "vnexpress",
     "title": "Sun PhuQuoc Airways dự kiến khai thác 62 đường bay quốc tế năm 2027",
@@ -28,6 +52,20 @@
     "image": "https://pbs.twimg.com/media/HZT5381WwAERmyq?format=jpg&name=small"
   },
   {
+    "id": "x-2131602693634605436",
+    "source": "x",
+    "title": "Mailflare: email và workspace mã nguồn mở, cán mốc 9.000 sao",
+    "summary": "Mailflare là dự án email và không gian làm việc mã nguồn mở chạy trên Cloudflare Workers, được tác giả @hieuSSR làm cho nhu cầu cá nhân rồi chia sẻ công khai, nay vượt 9.000 sao trên GitHub. Bản mới chuyển sang dạng mô-đun: bạn có thể tạo thêm app hay plugin theo nhu cầu, và đã có thêm mục Calls để gọi điện, họp video. Tác giả định vị nó như một lựa chọn thay thế Google Workspace tự host; ngoài bản web còn có app email cho macOS. Mã nguồn ở github.com/hieunc229/mailflare, đáng thử nếu bạn có tên miền trên Cloudflare và muốn tự quản hộp thư.",
+    "url": "https://x.com/hieuSSR/status/2131602693634605436",
+    "published": "2026-12-12T11:11:00+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZT1Z7pbEAACnwO?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155336",
     "source": "vnexpress",
     "title": "Bán đấu giá bảo kiếm của Napoleon kèm điều kiện cấm rời Pháp",
@@ -38,6 +76,20 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/ba-o-kie-m-napoleon-1797045908-9325-1797046099.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=sJMpHnSJemO2uobP2ccdQA"
+  },
+  {
+    "id": "x-2131600429897126249",
+    "source": "x",
+    "title": "Mod đưa NVIDIA Reflex 2 vào Cyberpunk 2077",
+    "summary": "Chưa đầy một ngày sau khi NVIDIA ra Reflex 2, một modder đã đưa tính năng Frame Warp của nó vào Cyberpunk 2077 qua add-on ReShade miễn phí \"reflex2-framewarp-reshade\" trên GitHub. Mod xoay mỗi khung hình theo vị trí chuột ngay lúc hiển thị, nên ngắm bắn có cảm giác ít trễ hơn; nó còn thử nghiệm DLSS Frame Gen tới 6X, và theo tác giả có thể đạt 250–290 FPS trên RTX 5090. Bạn phải tự lấy file runtime của NVIDIA từ game THE FINALS trong tài khoản Steam của mình. Tác giả cảnh báo chỉ dùng cho chơi đơn, tuyệt đối không dùng trong game online có chống gian lận.",
+    "url": "https://x.com/Pirat_Nation/status/2131600429897126249",
+    "published": "2026-12-12T11:02:00+07:00",
+    "tags": [
+      "app",
+      "game",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZS8W6pXcAEXMMe?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5154946",
@@ -116,6 +168,20 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZTba11WkAEGyvv?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131569763411165397",
+    "source": "x",
+    "title": "Nối Claude với Blender bằng add-on miễn phí để dựng cảnh 3D",
+    "summary": "XDA hướng dẫn dùng add-on MCP Server miễn phí do chính đội Blender Lab làm để Claude điều khiển Blender, dựng cả cảnh 3D chỉ từ một câu mô tả. Bạn cần app Claude Desktop và Blender 5.1 trở lên trên cùng máy: vào Customize > Connectors tìm Blender, cài bản có huy hiệu xác minh, rồi cài add-on từ lab.blender.org hoặc tab Get Extensions (bật Allow Online Access). Claude viết Python chạy ngay trong Blender để tạo vật thể, vật liệu, ánh sáng và cả animation keyframe, đồng thời chụp màn hình để tự kiểm tra. Nó còn yếu ở rigging, điêu khắc và topology, nhưng rất hợp với người mới thấy Blender quá rối.",
+    "url": "https://x.com/xdadevelopers/status/2131569763411165397",
+    "published": "2026-12-12T09:00:08+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "3d"
+    ],
+    "image": "https://pbs.twimg.com/media/HZTbZ4rWMAAVSCS?format=jpg&name=small"
   },
   {
     "id": "x-2131569727054950769",
@@ -6354,66 +6420,6 @@
     "published": "2026-12-06T08:00:00+07:00",
     "tags": [
       "khoa-hoc"
-    ]
-  },
-  {
-    "id": "x-2129380303240114608",
-    "source": "x",
-    "title": "AssetForge 0.44: pipeline asset mã nguồn mở cho Unreal Engine 5",
-    "summary": "AssetForge là app Windows mã nguồn mở (AGPL-3.0) của Hasan Erkan Uzun, biến một mô tả ngắn như “chiếc bán tải sa mạc tơi tả” thành mesh, âm thanh, hiệu ứng và animation dùng được ngay trong Unreal Engine 5. Pipeline chia thành các node: Meshy tạo model, texture và rig, NVIDIA Kimodo chạy local sinh motion, ComfyUI cho workflow tùy biến, còn Blender headless dọn mesh, chỉnh tỉ lệ và tạo LOD. Phía import có thể dựng Blend Space, Pose Search database và nối âm thanh vào MetaSound, thông qua Python Editor Script Plugin và remote execution (đã thử trên Unreal 5.8). Bản 0.44.0 thêm việc gom asset vào Content Browser collection theo dự án và loại, xem trước UI trên khung điện thoại, và có giao diện MCP để coding agent điều khiển.",
-    "url": "https://x.com/cutetoxicguy/status/2129380303240114608",
-    "published": "2026-12-06T08:00:00+07:00",
-    "tags": [
-      "3d",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129373090329370760",
-    "source": "x",
-    "title": "llama.cpp b13007: MTP nhanh hơn 10–19% cho Qwen4-35B-A3B trên RTX 5090",
-    "summary": "Benchmark cho thấy bản llama.cpp b13007 giúp Qwen4-35B-A3B chạy nhanh hơn 10–19% trên RTX 5090 khi bật MTP (multi-token prediction, dự đoán nhiều token mỗi bước rồi kiểm chứng), mà không làm chậm khi tắt. So với b13006, với file GGUF NVFP4+FP8 và ba lần chạy nguội: prompt ngắn tăng từ 171 lên 188 tok/s, tác vụ code 5,9k token từ 172 lên 205, decode 1.200 token từ 234 lên 259; decode thường giữ khoảng 161 tok/s. Đây là nâng cấp miễn phí, nhưng tác giả lưu ý llama.cpp vẫn chậm hơn Basalt (expert NVFP4 kèm DFlash2) 2,5–3,6 lần trên cùng card, và số liệu là benchmark chứ không phải trải nghiệm hằng ngày.",
-    "url": "https://x.com/fuzz_loop/status/2129373090329370760",
-    "published": "2026-12-06T07:31:21+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129371740518158420",
-    "source": "x",
-    "title": "Nhiều AI chấm bài cùng lúc: ý kiến thứ hai hay chỉ là tiếng vọng?",
-    "summary": "Bài báo “Second Opinions or Echoes?” của Georgia Tech, Handshake AI, Đại học Washington và UTHealth Houston kiểm tra xem nhiều mô hình phản biện cùng một bài báo có bổ sung cho nhau không. Nhóm cho tám mô hình từ các nhà cung cấp khác nhau chạy cùng quy trình trên 1.404 bài nộp ở sáu hội nghị; dù gộp tất cả nhận xét, chúng vẫn bỏ sót 33–47% điểm yếu mà người phản biện đã nêu. Khi được đọc nhận xét của nhau rồi chấm lại, điểm số các mô hình xích lại gần nhau nhưng không khớp với đánh giá của con người hơn ở bất kỳ hội nghị nào. Bài học khi dựng hội đồng AI: đừng đo mức đồng thuận, mà đo xem mỗi reviewer có bắt được lỗi người khác bỏ sót không.",
-    "url": "https://x.com/theaiplace/status/2129371740518158420",
-    "published": "2026-12-06T07:25:59+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2129368000780472321",
-    "source": "x",
-    "title": "Proof of Context: biên nhận ký số cho những gì mỗi agent đã thấy",
-    "summary": "Khi nhiều agent dùng chung bộ nhớ, một mục sai hoặc bị đầu độc có thể lan ra: agent đọc nó, viết ghi chú, rồi agent khác đọc ghi chú đó. Proof of Context cấp cho mỗi agent một “biên nhận” ký số ghi đúng ngữ cảnh nó được xem; các biên nhận được nối chuỗi, có bên chứng thực độc lập kiểm tra và được thêm salt để không lộ nội dung riêng. Khi phát hiện mục xấu, chỉ cần lần theo biên nhận để biết ai đã thấy và kiểm lại đúng các hành động đó. Trong benchmark với agent Qwen2.5-7B, truy vết chỉ tốn khoảng 16 lần gọi mô hình dù có 2, 6 hay 12 agent, trong khi chạy lại toàn bộ cần 30 đến 180 lần; bộ kiểm tra bắt được cả 7.330 thay đổi thực sự làm sai lệch gói đã ký.",
-    "url": "https://x.com/AtMemAi/status/2129368000780472321",
-    "published": "2026-12-06T07:11:07+07:00",
-    "tags": [
-      "ai",
-      "security"
-    ]
-  },
-  {
-    "id": "x-2129367719149519309",
-    "source": "x",
-    "title": "Sửa setup AI local trong 1 giờ: tìm “bức tường” của máy",
-    "summary": "Bài viết kể việc chạy Qwen4-35B-A3B trên MacBook Pro M5 24 GB: hai công cụ phổ biến không khởi động được, llama.cpp build mới với flag mặc định chỉ 28,8 tok/s, bật MTP còn tụt xuống 10,1 tok/s. Nguyên nhân là “bức tường” bộ nhớ: macOS chỉ cho GPU dùng khoảng 18 GB, trong khi lõi bản 3-bit nặng 19,4 GB, nên llama.cpp lặng lẽ đẩy một phần sang CPU, còn đầu MTP 2 GB khiến máy swap. Cách sửa: nâng giới hạn GPU lên 20 GB, dùng quant lõi 17,2 GB, đầu MTP 4-bit 1,1 GB, KV cache 8-bit và để bảng Engram 11,5 GB nằm trên SSD; kết quả đạt trung bình 43,7 tok/s với ngữ cảnh 32K. Nguyên tắc chung: đo từng thay đổi một, coi swap là thất bại, vì tốc độ bị giới hạn bởi dung lượng và băng thông bộ nhớ.",
-    "url": "https://x.com/mfranz_on/status/2129367719149519309",
-    "published": "2026-12-06T07:10:00+07:00",
-    "tags": [
-      "ai",
-      "dev"
     ]
   }
 ]
