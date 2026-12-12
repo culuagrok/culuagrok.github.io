@@ -1,5 +1,57 @@
 [
   {
+    "id": "x-2131835194193973608",
+    "source": "x",
+    "title": "Nimvo 1.8: điều khiển Mac từ iPhone, iPad, dùng thử 3 ngày",
+    "summary": "Nimvo là app trên App Store giúp biến iPhone, iPad thành màn hình và bàn di chuột để điều khiển máy Mac từ xa. Bản 1.8 vừa ra cho dùng thử miễn phí 3 ngày, thêm khả năng kết nối tới Mac qua VPN riêng của bạn khi không ở cùng mạng. Có chế độ chạm để vuốt, kéo bằng một ngón, màn hình vẫn làm trackpad khi bàn phím đang mở, giữ phím Command, Option, Control, Shift ngay trên thanh công cụ và cuộn hai ngón không còn bị phóng to nhầm. Bản 1.7 trước đó đã có đọc chính tả hai ngôn ngữ, ký bằng Apple Pencil và xem màn hình Mac trên Apple Watch.",
+    "url": "https://x.com/betomoedano/status/2131835194193973608",
+    "published": "2026-12-13T02:34:52+07:00",
+    "tags": [
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZXMmJ0WcAAQNu7?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155472",
+    "source": "vnexpress",
+    "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
+    "summary": "Kiểm toán Nhà nước cảnh báo số trái phiếu Chính phủ đến hạn năm 2035 sẽ vọt lên gần 462.000 tỷ đồng, gấp khoảng 3,2 lần mức bình quân mỗi năm giai đoạn 2025–2033. Lý do là năm 2025 Nhà nước phát hành 371.500 tỷ đồng trái phiếu, đạt 74,3% kế hoạch, nhưng dồn chủ yếu vào kỳ hạn 10 năm. Cuối 2025, nợ công hơn 4,28 triệu tỷ đồng, bằng 33,35% GDP, bình quân gần 41,9 triệu đồng mỗi người, vẫn dưới các trần Quốc hội cho phép. Dù vậy, bội chi, quy mô nợ và nghĩa vụ trả nợ đều đang tăng, nên việc rải đều kỳ hạn vay là điều cần tính sớm.",
+    "url": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html",
+    "published": "2026-12-13T00:01:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-huy7274-1797075195-4489-1797076212.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KrIZ_hpX4_V_7cXrR2GXcw"
+  },
+  {
+    "id": "vnexpress-5155022",
+    "source": "vnexpress",
+    "title": "Năm 2027 có thể nóng nhất trong lịch sử",
+    "summary": "Cơ quan Khí tượng Anh (Met Office) ngày 9/12 dự báo năm 2027 gần như chắc chắn sẽ phá kỷ lục nhiệt độ, vượt mốc cũ với khoảng cách lớn. Nhiệt độ trung bình toàn cầu dự kiến cao hơn thời kỳ tiền công nghiệp khoảng 1,7 độ C, trong biên độ 1,58–1,82 độ C, đánh dấu năm thứ năm liên tiếp vượt ít nhất 1,4 độ. Nguyên nhân là khí thải từ nhiên liệu hóa thạch cộng với đợt El Nino được đánh giá mạnh nhất từng quan sát, mà tác động lên nhiệt độ thường đến trễ vài tháng. Ngay cả khi bỏ El Nino khỏi mô hình, 2027 vẫn nằm trong nhóm năm nóng nhất, cho thấy ngưỡng 1,5 độ C của Thỏa thuận Paris ngày càng khó giữ.",
+    "url": "https://vnexpress.net/nam-2027-co-the-nong-nhat-trong-lich-su-5155022.html",
+    "published": "2026-12-13T00:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/VNEHot-1796965317-2599-1796965389.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-iQFI63fk0bmN-TwHrMB_w"
+  },
+  {
+    "id": "x-2131750916999004579",
+    "source": "x",
+    "title": "VidBee: tải video từ 1.000+ trang, chép lời bằng AI cục bộ",
+    "summary": "VidBee là ứng dụng máy tính mã nguồn mở, miễn phí do nexmoe phát triển, chạy trên Windows, macOS và Linux. App tải được video, âm thanh và cả playlist từ YouTube, X, TikTok, Instagram cùng hơn 1.000 trang khác, không quảng cáo hay giới hạn. Điểm hay là nó chép lời video ngay trên máy, có gắn nhãn từng người nói và không tải dữ liệu lên mây. Sau đó bạn có thể nhờ AI tóm tắt, dịch hoặc hỏi đáp về nội dung video bằng nhà cung cấp AI mình chọn. Bản cài có trên GitHub tại nexmoe/VidBee, đáng thử nếu hay phải xem lại bài giảng hay podcast dài.",
+    "url": "https://x.com/0xdierich/status/2131750916999004579",
+    "published": "2026-12-12T20:59:59+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "ai",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZWAJwpXMAAy2c-?format=jpg&name=small"
+  },
+  {
     "id": "x-2131737469083070783",
     "source": "x",
     "title": "YouTube xuất hiện trên Android Auto, chỉ xem khi đỗ xe",
@@ -131,6 +183,20 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/amplify_video_thumb/2131698203518980096/img/IyXnqFKZ27Reoi2u?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131695733484978373",
+    "source": "x",
+    "title": "Chạy AI ngay trên laptop miễn phí trong 4 bước",
+    "summary": "Một bài hướng dẫn trên X chỉ cách tự dựng trợ lý AI chạy hoàn toàn trên máy để khỏi trả phí thuê bao hàng tháng. Bước đầu là cài app chạy mô hình: oMLX cho Mac hoặc Magnitude cho Windows, cả hai đều miễn phí và mã nguồn mở. Tiếp theo tải mô hình mở phù hợp RAM: máy 16 GB trở lên dùng Qwen4 35B, máy 8 GB dùng Gemma 4. Cuối cùng có thể gắn Hermes Agent để AI đọc file và làm việc giúp bạn. Lợi ích là không lo giới hạn lượt dùng, không tốn phí API và dữ liệu riêng tư không rời khỏi máy.",
+    "url": "https://x.com/albacnt/status/2131695733484978373",
+    "published": "2026-12-12T17:20:42+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131695710479257601/img/m8RGRnotuGisi426?format=jpg&name=small"
   },
   {
     "id": "x-2131695326750712200",
@@ -6405,64 +6471,6 @@
     "published": "2026-12-06T14:52:43+07:00",
     "tags": [
       "giao-duc"
-    ]
-  },
-  {
-    "id": "vnexpress-5152931",
-    "source": "vnexpress",
-    "title": "18 tấn thịt bò giả tuồn vào hàng quán ở TP HCM như thế nào",
-    "summary": "Theo cáo trạng của VKSND TP HCM, vợ chồng Hoàng Văn Tú và Nguyễn Thị Hương bị cáo buộc biến hơn 18,3 tấn thịt heo nái thành 'thịt bò tái' từ tháng 5 đến cuối tháng 8/2025, trung bình khoảng 200 kg mỗi ngày. Thịt thăn heo nái được thái mỏng, trộn huyết heo và hóa chất để có màu giống thịt bò, rồi chở từ Đồng Nai lên giao cho các đầu mối. Riêng một công ty do ông Võ Văn Hùng điều hành đã mua 13,6 tấn với giá 108.000 đồng/kg, bán lại cho nhiều quán bún, phở mà không báo đây là hàng giả. Vụ án cho thấy đường đi của thực phẩm gian lận vào bữa ăn hằng ngày và nhắc người tiêu dùng cảnh giác với thịt bò giá rẻ bất thường.",
-    "url": "https://vnexpress.net/18-tan-thit-bo-gia-tuon-vao-hang-quan-o-tp-hcm-nhu-the-nao-5152931.html",
-    "published": "2026-12-06T14:26:26+07:00",
-    "tags": [
-      "thoi-su",
-      "phap-luat"
-    ]
-  },
-  {
-    "id": "vnexpress-5152890",
-    "source": "vnexpress",
-    "title": "Người dân sẽ lần đầu trải nghiệm ‘lái’ MiG-21 tại triển lãm quốc phòng",
-    "summary": "Triển lãm Quốc phòng quốc tế 2026 khai mạc ngày 10/12 tại sân bay Gia Lâm (Hà Nội), rộng gần 124.000 m2, lớn hơn kỳ trước khoảng 24.000 m2, chia 7 khu trưng bày vũ khí, trang bị của Việt Nam và các nước. Lần đầu có khu trải nghiệm quốc phòng trong nhà rộng 11.000 m2, nơi khách được lái thực tế ảo chiếc MiG-21 số hiệu 5121 mà phi công Phạm Tuân từng dùng bắn hạ B-52 năm 1972, nay là bảo vật quốc gia. Người xem còn được bắn súng mô phỏng, xem đặc công, chó nghiệp vụ, kỹ thuật ngụy trang và quân y. Ban tổ chức muốn công chúng hiểu rõ hơn việc huấn luyện và làm chủ trang bị của bộ đội.",
-    "url": "https://vnexpress.net/nguoi-dan-se-lan-dau-trai-nghiem-lai-mig-21-tai-trien-lam-quoc-phong-5152890.html",
-    "published": "2026-12-06T14:25:16+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2129473383003783299",
-    "source": "x",
-    "title": "pnpm CVE-2026-145650: path traversal trong global virtual store",
-    "summary": "pnpm vừa vá lỗ hổng nghiêm trọng CVE-2026-145650 (GHSA-jg5c-8mvg-5wph) cho phép một dependency độc hại ghi đè file tùy ý và chạy mã khi cài gói. Nguyên nhân là khi bật enable-global-virtual-store, pnpm dựng đường dẫn thư mục trong store trực tiếp từ chuỗi version trong manifest mà không kiểm tra xem đường dẫn có nằm trong store hay không. Một version chứa ../ vì thế có thể thoát ra ngoài và ghi vào .git/hooks hoặc file thực thi, dẫn đến RCE trên máy dev hay CI runner. Lỗi ảnh hưởng pnpm 12.0.0 đến dưới 12.10.0 khi bật tùy chọn trên; cần nâng lên 12.10.0 hoặc tắt tùy chọn và kiểm tra version pnpm trong CI. Bài học: mọi chuỗi từ metadata gói phải được chuẩn hóa và kiểm tra containment trước khi dùng làm đường dẫn.",
-    "url": "https://x.com/UpwindMDR/status/2129473383003783299",
-    "published": "2026-12-06T14:09:52+07:00",
-    "tags": [
-      "security",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152808",
-    "source": "vnexpress",
-    "title": "Elon Musk tin AI đạt đến 'điểm kỳ dị' công nghệ",
-    "summary": "Tuần qua, Elon Musk nhiều lần đồng tình trên X với các bài cho rằng AI đã chạm “điểm kỳ dị” và có thể phá mã hóa hiện nay, kể cả một tin đồn về khám phá toán học của OpenAI mà Forbes sau đó xác định là không có cơ sở. Trọng tâm lo ngại là mật mã đường cong elliptic (ECC) và RSA: chúng an toàn vì phân tích thừa số hay logarit rời rạc rất khó trên máy cổ điển, còn thuật toán Shor (1994) chỉ phá được chúng trên máy lượng tử đủ mạnh. Musk từng chia sẻ rồi xóa giả thuyết AI chạy được biến thể Shor trên máy cổ điển. Ngày 2/12, NSA cảnh báo phát hiện từ các công ty AI có thể đe dọa mật mã hiện hành, kêu gọi chuyển sớm sang mật mã hậu lượng tử.",
-    "url": "https://vnexpress.net/elon-musk-tin-ai-dat-den-diem-ky-di-cong-nghe-5152808.html",
-    "published": "2026-12-06T14:00:00+07:00",
-    "tags": [
-      "cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2129468609282134266",
-    "source": "x",
-    "title": "KV cache NVFP4 ngang FP8 trên Qwen4-35B-A3B tới 480K token",
-    "summary": "Một thử nghiệm cộng đồng trên Qwen4-35B-A3B (checkpoint GPTQ-Int4, image vLLM day-0) chỉ đổi --kv-cache-dtype giữa FP8 và NVFP4 và thấy kết quả gần như y hệt tới ngữ cảnh 480K. Tra khóa JSON một bước cho kết quả trùng nhau, suy luận nối 3 bước giảm theo độ dài như nhau ở cả hai, tổng 112 so với 113 câu đúng trên 120 (McNemar p = 1,0). Lý do: chỉ 10/40 lớp giữ KV cache, và bộ chỉ mục QSA chọn tối đa khoảng 2K token từ key cache BF16 riêng, nên việc truy xuất đã được quyết định trước khi NVFP4 vào attention; mô hình cũng được huấn luyện QAT cho NVFP4 KV. Lợi ích là pool KV tăng 1,61 lần (563K lên 909K token) mà tốc độ decode gần như không đổi. Giới hạn: một checkpoint, một loại GPU sm_86, chỉ greedy.",
-    "url": "https://x.com/YuvrajInfer/status/2129468609282134266",
-    "published": "2026-12-06T13:50:54+07:00",
-    "tags": [
-      "ai",
-      "dev"
     ]
   }
 ]
