@@ -1,5 +1,30 @@
 [
   {
+    "id": "vnexpress-5155315",
+    "source": "vnexpress",
+    "title": "Di dời hơn 200 trụ điện chắn giữa đường ở cửa ngõ TP HCM",
+    "summary": "Sáng 12/12, hơn 40 công nhân cùng 4 xe cẩu bắt đầu tháo dỡ hàng trụ điện nằm giữa lòng đường Nguyễn Thị Định, phường Cát Lái, TP HCM, sau 8 tháng án ngữ. Tổng cộng phải dời 214 trụ, gồm 184 trụ trung thế và 30 trụ hạ thế, cùng 13 trạm biến áp để phục vụ dự án mở rộng tuyến đường vốn gần 2.000 tỷ đồng. Mặt đường đã làm xong từ tháng 4 nhưng việc di dời bị chậm vì vướng thủ tục bồi thường hạ tầng kỹ thuật. Trong thời gian đó, nhiều trụ nghiêng, dây võng thấp, người đi xe máy phải len giữa các trụ và từng có người va vào ban đêm; đây là tuyến nối nút giao An Phú với Mỹ Thủy, lưu lượng xe rất lớn.",
+    "url": "https://vnexpress.net/di-doi-hon-200-tru-dien-chan-giua-duong-o-cua-ngo-tp-hcm-5155315.html",
+    "published": "2026-12-12T10:10:34+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/2aOboRIuypRBS7VyE0UdOALYDHjaky-5347-4313-1797044385.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=8Dyz2MBzDWYNYYMp__o9fw"
+  },
+  {
+    "id": "x-2131585513828319676",
+    "source": "x",
+    "title": "Windows 11 có bản vá khẩn sửa lỗi gọi điện qua tai nghe Bluetooth",
+    "summary": "Microsoft vừa phát hành hai bản cập nhật ngoài lịch cho Windows 11 là KB5143899 và KB5143901, theo Neowin. Hai bản này sửa lỗi gọi điện rảnh tay qua tai nghe Bluetooth, vốn bị bản cập nhật Patch Tuesday tháng 12 làm hỏng. Nếu bạn dùng tai nghe Bluetooth để họp trực tuyến hay nghe gọi trên máy tính và thấy mic hoặc chế độ đàm thoại không chạy sau bản vá vừa rồi, chỉ cần vào Settings > Windows Update và bấm Check for updates để cài. Bản vá miễn phí, nên cài sớm để không bị gián đoạn cuộc gọi.",
+    "url": "https://x.com/NeowinFeed/status/2131585513828319676",
+    "published": "2026-12-12T10:02:44+07:00",
+    "tags": [
+      "windows",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZTpp2BboAAQ5YP?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155278",
     "source": "vnexpress",
     "title": "Tổng Bí thư, Chủ tịch nước lên đường dự hội nghị G20 ở Mỹ",
@@ -10,6 +35,35 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/wm30-wm30-vnapotaltongbithuchutichn-4683-7600-1797040244.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5YgxhvDRa33QGzn2XWV4qg"
+  },
+  {
+    "id": "x-2131569780062667114",
+    "source": "x",
+    "title": "4 phần mềm sửa PDF miễn phí trên Windows thay Adobe Acrobat",
+    "summary": "How-To Geek thử bốn trình sửa PDF miễn phí trên Windows để thay Adobe Acrobat trả phí. PDFgear gom đủ công cụ chuyển đổi, gộp, nén, sửa chữ và có trợ lý AI Copilot để tóm tắt hay hỏi đáp về tài liệu. PDF24 Tools ngoài sửa PDF còn tạo hóa đơn, chụp màn hình thành PDF và đặt mật khẩu, xóa metadata. KillerPDF có giao diện kiểu phim kinh dị nhưng vẫn đủ việc thường ngày như ký tên, nén, xóa trang. Người viết chọn Paperwing: mã nguồn mở, 119 công cụ gồm OCR, che thông tin vĩnh viễn, chữ ký số, xử lý ngay trên máy, không cần tài khoản và có bản portable.",
+    "url": "https://x.com/howtogeek/status/2131569780062667114",
+    "published": "2026-12-12T09:00:12+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZTba11WkAEGyvv?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131562188364243330",
+    "source": "x",
+    "title": "Detect It Easy: soi file .exe đáng ngờ trước khi chạy",
+    "summary": "Detect It Easy (DiE) là công cụ miễn phí, mã nguồn mở giúp xem một file chạy được làm bằng gì và có bị đóng gói, mã hóa hay không mà không cần mở nó. Ứng dụng đọc phần header và cấu trúc file, rồi dùng bộ quy tắc DiE-JS để chỉ ra điểm bất thường kèm bằng chứng. Ban đầu đây là công cụ của dân phân tích mã độc, nhưng người dùng thường cũng có thể kéo thả một file .exe tải trên mạng vào để kiểm tra trước khi chạy. DiE chạy trên Windows, Linux và macOS; chỉ nên tải từ trang Releases chính thức trên GitHub (horsicq/DIE-engine), vì tên miền detectiteasy.com không phải trang của dự án.",
+    "url": "https://x.com/GithubProjects/status/2131562188364243330",
+    "published": "2026-12-12T08:30:02+07:00",
+    "tags": [
+      "privacy",
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZTUg2laUAA2S2T?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155266",
@@ -102,6 +156,19 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZSyNixWcAAovT_?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155212",
+    "source": "vnexpress",
+    "title": "Thanh tra Chính phủ: 70 loại thuốc nhập khẩu đến tay người bệnh 'đội giá' 75%",
+    "summary": "Thanh tra Chính phủ xác minh 70 loại thuốc nhập khẩu của 32 doanh nghiệp và thấy giá bán tới người bệnh cao hơn giá nhập bình quân 74,5%, trong đó 13 loại đắt gấp đôi trở lên. Phần chênh lớn nhất nằm ở khâu nhập khẩu và bán buôn, bình quân 58,4%, còn giá doanh nghiệp kê khai cao hơn giá nhập tới 87%. Đoàn thanh tra làm việc với Cục Quản lý Dược và 7 doanh nghiệp như DKSH, Zuellig, Hoàng Đức, Delta và Traphaco, phát hiện kê khai chi phí sai, bán cao hơn giá công bố hoặc bán trước khi kê khai. Kết luận cho thấy cơ chế quản lý giá thuốc còn kẽ hở, khiến người bệnh chịu thiệt.",
+    "url": "https://vnexpress.net/thanh-tra-chinh-phu-70-loai-thuoc-nhap-khau-den-tay-nguoi-benh-doi-gia-75-5155212.html",
+    "published": "2026-12-12T06:00:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "suc-khoe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/1-1796999666-8198-1796999800.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=eXo3EgzeWPmcPPv9up_TFA"
   },
   {
     "id": "x-2131509420987167189",
@@ -6329,65 +6396,6 @@
     "tags": [
       "ai",
       "opensource"
-    ]
-  },
-  {
-    "id": "x-2129339221735522652",
-    "source": "x",
-    "title": "NVIDIA mở mã Kumo Engine: huấn luyện GNN trên bảng quan hệ từ NVMe",
-    "summary": "NVIDIA phát hành Kumo Engine theo giấy phép Apache 2.0, viết bằng Python và Rust, để huấn luyện mạng nơ-ron đồ thị (GNN) trực tiếp trên dữ liệu quan hệ. Engine chuyển các bảng thông thường thành đồ thị lưu trên đĩa, trong đó khóa ngoại trở thành cạnh, nên không phải di chuyển dữ liệu sang hệ thống khác. Để vượt giới hạn bộ nhớ, nó lấy mẫu các vùng lân cận “đúng thời gian” trực tiếp từ ổ NVMe trong lúc train, tránh rò rỉ dữ liệu tương lai và cho phép xử lý hàng tỷ dòng. Ý nghĩa thực tế: phần lớn dữ liệu doanh nghiệp nằm trong database quan hệ, và cách này giúp áp dụng GNN cho dự đoán, gợi ý mà không cần tự viết pipeline tạo đồ thị.",
-    "url": "https://x.com/GrafyAI/status/2129339221735522652",
-    "published": "2026-12-06T05:16:46+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152089",
-    "source": "vnexpress",
-    "title": "Mũ đội đầu giúp tăng 10% tốc độ học tập",
-    "summary": "Viện Hàn lâm Khoa học Trung Quốc phát triển một loại mũ kích thích não không xâm lấn, kết quả đăng trên Science Translational Medicine. Điểm mấu chốt là kỹ thuật kích thích giao thoa xuyên sọ: hai dòng điện tần số cao lệch nhau một chút, riêng từng dòng thì quá nhanh để kích hoạt nơ-ron, nhưng khi giao thoa sâu trong não lại tạo ra nhịp thấp khoảng 10 Hz đúng vùng đích. Nhóm nhắm vào vmPFC và thể vân bụng, hai vùng liên quan học tập dựa trên phần thưởng; chỉ 20 phút kích thích giúp tốc độ học tăng khoảng 10%. Thử nghiệm với 69 người trầm cảm nhẹ cũng cho thấy điểm Beck giảm nhiều hơn nhóm giả dược, chưa ghi nhận tác dụng phụ đáng kể.",
-    "url": "https://vnexpress.net/mu-doi-dau-giup-tang-10-toc-do-hoc-tap-5152089.html",
-    "published": "2026-12-06T05:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "x-2129328754795376965",
-    "source": "x",
-    "title": "FrankenTorch: API PyTorch viết lại bằng Rust, chạy cả trên WASM",
-    "summary": "FrankenTorch là bản tái hiện tensor, autograd, nn, optim và data loading của PyTorch bằng Rust thuần, giữ nguyên tên hàm và thứ tự tham số để port vòng lặp huấn luyện từng dòng. Điểm khác biệt là backward pass chạy theo thứ tự cố định và trả về báo cáo từng bước, nên cùng dữ liệu cho ra trọng số giống hệt đến từng bit, có “dấu vân tay” hash để kiểm chứng. Dự án có 3.158 phương thức, 122 module nn tới Transformer và MultiheadAttention, 7.009 test, 56 fuzz target và harness so sánh trực tiếp với PyTorch thật; 11/14 crate cấm unsafe. Toàn bộ biên dịch sang WebAssembly khoảng 4,7 MB, đủ để huấn luyện bộ đọc chữ số đạt 95,4% ngay trong tab trình duyệt.",
-    "url": "https://x.com/doodlestein/status/2129328754795376965",
-    "published": "2026-12-06T04:35:10+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129326167068926106",
-    "source": "x",
-    "title": "Underkeel: engine GGUF 2 MB vượt llama.cpp trên Gemma-4-12B",
-    "summary": "Underkeel là engine suy luận mã nguồn mở dạng một file nhị phân khoảng 2 MB, chạy cùng file GGUF gốc trên Mac (Metal), Windows (CUDA) và Linux. Kết quả mới nhất trên laptop RTX 3080 Ti: Gemma-4-12B đạt 57,4 tok/s, so với 52,2 của llama.cpp và 49,7 của Ollama ở ngữ cảnh ngắn và trung bình, nhưng ở ngữ cảnh sâu nhất llama.cpp vẫn dẫn (53,9 so với 51,1). Trên M4 Max, nó giữ kỷ lục decode Qwen3-MoE 124,83 tok/s, còn gpt-oss chậm hơn llama.cpp khoảng 1%. Điều đáng học là cách đo: cùng máy, cùng file mô hình, đối đầu trực tiếp, công bố cả trận thua, và bản merge chỉ coi là xong khi cho output giống hệt từng byte trên các nền tảng khác.",
-    "url": "https://x.com/Cloudtheboi/status/2129326167068926106",
-    "published": "2026-12-06T04:24:53+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129325931172876422",
-    "source": "x",
-    "title": "NVIDIA: coding agent dùng mô hình thị giác làm tool, thắng 15/16 bài 3D",
-    "summary": "Một bài báo của NVIDIA cho GPT 6 Astra chạy như agent Codex, dùng các mô hình thị giác có sẵn làm công cụ, và vượt phương pháp 3D vision mạnh nhất ở 15/16 cấu hình benchmark, có chỗ tốt hơn tới 5,8 lần. Ý tưởng chính: pipeline truyền thống chạy cùng một chuỗi bước cố định cho mọi ảnh, video nên dễ hỏng với kính hay mưa trên ống kính. Agent thì tự viết và chạy chương trình riêng cho từng input, rồi đổi cách tiếp cận khi bước kiểm tra phát hiện lỗi. Nhóm không huấn luyện thêm gì cho tác vụ, nhưng mô hình nền vẫn quan trọng: Kimi K3.1 mã nguồn mở chỉ thắng 5/16.",
-    "url": "https://x.com/shiparena/status/2129325931172876422",
-    "published": "2026-12-06T04:23:57+07:00",
-    "tags": [
-      "ai"
     ]
   }
 ]
