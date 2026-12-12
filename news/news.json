@@ -1,5 +1,44 @@
 [
   {
+    "id": "x-2131679721079677129",
+    "source": "x",
+    "title": "Concat: trình sửa video miễn phí, mã nguồn mở thay CapCut",
+    "summary": "Concat là trình chỉnh sửa video miễn phí, mã nguồn mở, chạy trên Windows, macOS, Linux và cả Android, được giới thiệu như một lựa chọn thay CapCut. Ứng dụng có phụ đề tự động, tách giọng nói, chuyển văn bản thành giọng đọc, xóa phông, cùng keyframe, hiệu ứng, chữ tiêu đề, cắt nhiều track và xuất 4K. Điểm đáng giá là các mô hình AI chạy hoàn toàn trên máy, dùng được khi offline, không đóng dấu, không cần tài khoản hay trả phí thuê bao. Dự án đã có khoảng 26.500 sao trên GitHub; người dùng tải bản cài từ trang GitHub được dẫn trong thread của bài đăng.",
+    "url": "https://x.com/DataChaz/status/2131679721079677129",
+    "published": "2026-12-12T16:17:04+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "android",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZU_aJpbQAA3Yvg?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155420",
+    "source": "vnexpress",
+    "title": "Khối Chính phủ dự kiến giảm 8% biên chế",
+    "summary": "Đảng ủy Chính phủ đã báo cáo Ban Tổ chức Trung ương phương án cắt 8,11% biên chế công chức, viên chức khối Chính phủ trong giai đoạn 2027-2031, gồm giảm 1,93% công chức và 14,55% viên chức, vượt mức tối thiểu 5% mà Bộ Chính trị đặt ra. Theo Bộ Nội vụ, 870 đơn vị thuộc 15 bộ, cơ quan đã kê khai gần 32.700 vị trí việc làm, nhưng dữ liệu chưa chuẩn hóa và một số nơi vẫn chạy theo tỷ lệ cắt thay vì nhu cầu thực. Đánh giá bước đầu cho thấy chuyển đổi số có thể tiết kiệm 1,3 triệu giờ làm mỗi năm, tương đương công việc của 680 người. Phó thủ tướng Phạm Thị Thanh Trà yêu cầu các bộ chuẩn hóa dữ liệu trước 15/12, làm căn cứ trả lương theo vị trí việc làm.",
+    "url": "https://vnexpress.net/khoi-chinh-phu-du-kien-giam-8-bien-che-5155420.html",
+    "published": "2026-12-12T15:44:51+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/base64-1797063396-3162-1797063764.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=3tkMQMGqm3HgHF15HQgj1Q"
+  },
+  {
+    "id": "vnexpress-5155401",
+    "source": "vnexpress",
+    "title": "'Nhiều vũ khí Việt Nam đã tiệm cận trình độ công nghệ thế giới'",
+    "summary": "Thiếu tướng Nguyễn Hồng Sơn, Cục trưởng Quản lý công nghệ thuộc Tổng cục Công nghiệp quốc phòng, cho biết Tổng cục mang hơn 500 sản phẩm nghiên cứu đến Triển lãm Quốc phòng quốc tế Việt Nam 2026, nhiều loại mới phát triển trong năm nay. Danh mục gồm tổ hợp tên lửa, tàu hộ vệ chống ngầm hơn 2.100 tấn, xe tăng hạng nhẹ T-1, pháo tự hành và xe thiết giáp có thể bơi, triển khai từ tàu đổ bộ. Ông nói mức tự chủ của vũ khí trưng bày khoảng 95%, Việt Nam đã làm chủ nhiều công nghệ lõi, kể cả hệ thống điều khiển hỏa lực tích hợp AI. Phương tiện không người lái được đẩy mạnh, gồm UAV trinh sát, cảm tử, chống tác chiến điện tử cùng UGV trên bộ và USV trên mặt nước.",
+    "url": "https://vnexpress.net/nhieu-vu-khi-viet-nam-da-tiem-can-trinh-do-cong-nghe-the-gioi-5155401.html",
+    "published": "2026-12-12T15:18:23+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/ttSon-1797059358-4461-1797059600.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9zMkPFJYSLs_vVSPewQHZA"
+  },
+  {
     "id": "vnexpress-5154808",
     "source": "vnexpress",
     "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
@@ -98,6 +137,18 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZUYl9BWIAAmHk3?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131609531264450673",
+    "source": "x",
+    "title": "letmd: ghi chú Markdown cộng tác ra mắt trên iPhone",
+    "summary": "letmd, ứng dụng ghi chú Markdown viết chung theo thời gian thực, vừa có mặt trên App Store cho iPhone, iPad và Apple Watch, tải miễn phí. Ứng dụng hiển thị trình soạn và bản xem trước song song (hỗ trợ công thức toán, sơ đồ, khối code), thấy con trỏ của người cùng sửa, có khung chat và gọi thoại ngay trong tài liệu, sau cuộc gọi AI tự viết biên bản. Mọi chỉnh sửa được lưu lịch sử để khôi phục, ghi chú vẫn là Markdown thuần, xuất ra bất cứ lúc nào. Gói trả phí Personal, Plus, Pro chỉ thêm dung lượng và lượt AI, hợp với ai muốn thay Notion bằng thứ nhẹ, không bị khóa dữ liệu.",
+    "url": "https://x.com/letmd_app/status/2131609531264450673",
+    "published": "2026-12-12T11:38:10+07:00",
+    "tags": [
+      "app",
+      "productivity"
+    ]
   },
   {
     "id": "vnexpress-5154765",
@@ -362,6 +413,18 @@
       "ai",
       "app",
       "productivity"
+    ]
+  },
+  {
+    "id": "x-2131528208101310537",
+    "source": "x",
+    "title": "SynthID Detector của Google đọc thêm dữ liệu C2PA",
+    "summary": "Công cụ SynthID Detector của Google, dùng để kiểm tra ảnh hay video có được tạo hoặc chỉnh bằng AI, nay đọc thêm thông tin C2PA (content credentials) đính kèm file, theo The Verge. Trước đây SynthID chỉ nhận ra watermark của số ít hãng như OpenAI, Nvidia, Kakao, Apple; C2PA được hỗ trợ rộng hơn, từ Photoshop đến máy ảnh Canon, Nikon, Sony. Nhờ đó công cụ có thể cho biết ai tạo file, dùng ứng dụng gì để làm và sửa, cùng lịch sử chỉnh sửa. Với người dùng thường, đây là cách tiện để kiểm tra một bức ảnh nghi là AI trước khi tin hay chia sẻ; nền tảng HeyGen cũng sẽ gắn SynthID.",
+    "url": "https://x.com/verge/status/2131528208101310537",
+    "published": "2026-12-12T06:15:01+07:00",
+    "tags": [
+      "ai",
+      "app"
     ]
   },
   {
@@ -6374,66 +6437,6 @@
     "tags": [
       "dev",
       "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152892",
-    "source": "vnexpress",
-    "title": "Jensen Huang: Chính quyền ông Trump từng muốn 50% tiền bán chip cho Trung Quốc",
-    "summary": "Hạ viện Mỹ công bố 253 trang biên bản buổi điều trần kín hơn 11 giờ với CEO Nvidia Jensen Huang ngày 1/12. Huang kể Tổng thống Trump ban đầu muốn Nvidia nộp 50% doanh thu bán chip sang Trung Quốc; ông đề xuất 15% và chấp nhận khi mức được chốt ở 25%, vì 50% thì gần như không còn lãi. Bối cảnh: tháng 8/2025 Mỹ cho Nvidia và AMD bán lại chip H20, MI308 với mức chia 15%, rồi cho bán H200, chip mạnh thứ hai của Nvidia, với mức 25%. Chi tiết này cho thấy chính sách xuất khẩu chip AI đang được định giá trực tiếp, ảnh hưởng tới lợi nhuận và chiến lược thị trường của các hãng.",
-    "url": "https://vnexpress.net/jensen-huang-chinh-quyen-ong-trump-tung-muon-50-tien-ban-chip-cho-trung-quoc-5152892.html",
-    "published": "2026-12-06T10:33:56+07:00",
-    "tags": [
-      "kinh-doanh",
-      "cong-nghe"
-    ]
-  },
-  {
-    "id": "x-2129418567842140631",
-    "source": "x",
-    "title": "DreamCan: video model “mơ” vài keyframe, policy nhỏ thực thi",
-    "summary": "Chongkai Gao (Stanford SVL, NUS) trình bày hai bài báo thách thức hướng mở rộng một mô hình VLA end-to-end cho robot, vốn chưa đạt thao tác tổng quát: dữ liệu hành động robot chưa tới 0,1% kho dữ liệu của một LLM, và OpenVLA rơi từ 98% về 0% trên LIBERO-Goal khi tủ bị dời chỗ. DreamCan học khả năng với tới và giá trị nhiệm vụ từ video không có nhãn hành động, chọn keyframe bằng quy hoạch động và sinh cả kế hoạch thưa trong một lần gọi khoảng 3,4 giây. Với cùng policy cấp thấp chỉ 0,1B tham số, cách này đạt 91,2% trên LIBERO-Long, 86% trên Push-T và 40–65% ở ba tác vụ hai tay thật. Bài thứ hai, ManiLadder, là benchmark 112 tác vụ chia bốn mức độ khó đã hiệu chỉnh.",
-    "url": "https://x.com/junfanzhu98/status/2129418567842140631",
-    "published": "2026-12-06T10:32:03+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2129416831094132763",
-    "source": "x",
-    "title": "BiLoCo: hiệu chỉnh low-rank bằng dấu ±1 cho lượng tử hóa FP4",
-    "summary": "BiLoCo (NeurIPS 2026) xử lý việc lượng tử hóa trọng số LLM xuống FP4 trên GPU Blackwell làm giảm độ chính xác. Thay vì thêm một hiệu chỉnh low-rank BF16 kiểu SVDQuant, nhóm dùng các thừa số chỉ gồm dấu ±1: một dấu rẻ hơn 16 lần so với số BF16, nên cùng dung lượng của hạng 32 có thể mua được hạng 512. Vì phổ trọng số LLM khá phẳng, nhiều hướng quan trọng hơn độ chính xác từng hướng: hạng nhị phân 512 giữ 47–53% chuẩn của W so với 26–29% của BF16 hạng 32. Việc fit tách từng thành phần ±1, refit thang đo bằng bình phương tối thiểu và lưu phần dư ở NVFP4; mất khoảng 5 phút cho Qwen3-32B. Kernel B300 hợp nhất chạy GEMM FP4 trên tensor core, còn phần cộng trừ hiệu chỉnh chạy trên CUDA core, chỉ tốn thêm 6–11% ở batch 1.",
-    "url": "https://x.com/DaviJin/status/2129416831094132763",
-    "published": "2026-12-06T10:25:09+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129415605648318866",
-    "source": "x",
-    "title": "Rapid-MLX 1.1.5: kernel gộp, đẩy embedding ra SSD cho Qwen4 trên Mac",
-    "summary": "Rapid-MLX 1.1.5 gộp nhiều thao tác nhỏ thành ít kernel GPU lớn hơn để giảm chi phí khởi chạy kernel ở mỗi bước sinh token, đưa tốc độ Qwen4-35B-A3B tăng khoảng 35%: M3 Ultra từ 67 lên 90 tok/s, M4 Pro từ 58 lên 78 tok/s. Tùy chọn --ssd-offload tận dụng việc khoảng 10 GB bảng embedding theo lớp chỉ cần vài dòng cho mỗi token, nên đọc từ SSD khi cần, hạ bộ nhớ từ khoảng 31 GB xuống 20 GB để chạy được trên Mac 32–36 GB. Chế độ thử nghiệm --loop 3 cho các lớp lõi chạy lặp nhờ adapter đã huấn luyện, nâng điểm trung bình tám benchmark từ 75,4% lên 81,1% và LiveCodeBench từ 48% lên 67%, nhưng chậm gần gấp đôi, nên chỉ hợp cho bài code, toán khó.",
-    "url": "https://x.com/Oluwaphilemon1/status/2129415605648318866",
-    "published": "2026-12-06T10:20:17+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129414048618061929",
-    "source": "x",
-    "title": "decodrs: engine suy luận Rust tự viết PTX, nhanh hơn llama.cpp",
-    "summary": "decodrs là engine suy luận LLM mã nguồn mở viết từ đầu bằng Rust, dùng kernel PTX viết tay và không phụ thuộc thư viện CUDA runtime. Theo số liệu dự án công bố (còn tạm thời) trên RTX 3090, Qwen4-35B-A3B tăng từ 110 lên 245 tok/s khi bật giải mã suy đoán DFlash2, Inkling-2-Mini giải mã nhanh hơn tới 50%, còn Qwen3-0.6B đạt throughput cao hơn vLLM tới 18%. Engine hỗ trợ speculative decoding, cache tiền tố dùng chung và chạy nhiều GPU. Điểm đáng học là phần lớn tốc độ đến từ kỹ thuật suy luận như kernel tự tối ưu và giải mã suy đoán chứ không phải phần cứng mới, nên GPU tiêu dùng vẫn còn dư địa đáng kể.",
-    "url": "https://x.com/crazyMLguy/status/2129414048618061929",
-    "published": "2026-12-06T10:14:06+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "dev"
     ]
   }
 ]
