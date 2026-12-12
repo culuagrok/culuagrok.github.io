@@ -1,5 +1,33 @@
 [
   {
+    "id": "x-2131721584310378577",
+    "source": "x",
+    "title": "Vorssaint: app Mac miễn phí thay cả chục tiện ích",
+    "summary": "Vorssaint là app thanh menu miễn phí, mã nguồn mở cho Mac, gom nhiều tiện ích vào một chỗ và chỉ cài phần bạn cần. Người giới thiệu cho biết nó thay được khoảng 15 công cụ: biến tai thỏ thành kiểu Dynamic Island hiện điều khiển nhạc, chuyển app có xem trước cửa sổ, xếp cửa sổ bằng phím tắt, bộ nhớ clipboard nhiều mục, chụp và chú thích màn hình, chỉnh âm lượng từng app, chỉnh độ sáng màn hình ngoài. App cần macOS 14 trên chip Apple, tải ở vorssaint.com hoặc cài bằng brew install --cask vorssaint. Hợp với ai muốn bớt cài lẻ tẻ nhiều tiện ích.",
+    "url": "https://x.com/KilianMuster/status/2131721584310378577",
+    "published": "2026-12-12T19:03:25+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity",
+      "macos"
+    ]
+  },
+  {
+    "id": "x-2131720767603659067",
+    "source": "x",
+    "title": "Home Assistant: cập nhật ngay để giữ truy cập từ xa",
+    "summary": "Ai dùng Home Assistant để điều khiển nhà thông minh nên cập nhật lên bản 2026.12.2 ngay. Một lỗi nghiêm trọng trong thư viện orjson có thể cho kẻ xấu chạy mã lạ, nên Nabu Casa tạm tắt truy cập từ xa qua Home Assistant Link với mọi máy còn ở bản 2026.12.1 trở về trước; trong mạng nhà vẫn dùng bình thường. Với Home Assistant OS, vào Settings, menu ba chấm, chọn Check for updates; bản Container thì kéo image 2026.12.2 rồi tạo lại container. Cập nhật xong, truy cập từ xa tự bật lại; ESPHome và Music Assistant cũng đã có bản vá tương tự.",
+    "url": "https://x.com/howtogeek/status/2131720767603659067",
+    "published": "2026-12-12T19:00:11+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "smarthome"
+    ],
+    "image": "https://pbs.twimg.com/media/HZVkveVX0AAb5Mu?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155441",
     "source": "vnexpress",
     "title": "Ngành dừa tìm dư địa tỷ USD từ những phần từng bị bỏ đi",
@@ -26,6 +54,19 @@
     "image": "https://pbs.twimg.com/media/HZVZGwZWwAAceh3?format=jpg&name=small"
   },
   {
+    "id": "vnexpress-5155462",
+    "source": "vnexpress",
+    "title": "'Đồng Nai cần chuẩn bị nhân sự điều hành khu kinh tế Long Thành'",
+    "summary": "Ngày 12/12, Phó thủ tướng thường trực Phạm Gia Túc đề nghị Đồng Nai sớm chuẩn bị đội ngũ cán bộ đủ năng lực để vận hành Khu kinh tế đặc biệt Long Thành. Trước đó, Bộ Chính trị đã đồng ý chủ trương lập khu này gắn với sân bay Long Thành, hưởng mức ưu đãi cao nhất. Phường Long Thành mới dự kiến rộng hơn 918 km2 với khoảng 367.200 dân; hồ sơ phải trình Ủy ban Thường vụ Quốc hội trước 25/12 và đề án khu kinh tế trình Chính phủ trước 31/12. Khu được định hướng phát triển công nghệ cao, logistics hàng không, mua sắm miễn thuế và tài chính, nên sẽ là cực tăng trưởng mới phía nam.",
+    "url": "https://vnexpress.net/dong-nai-can-chuan-bi-nhan-su-dieu-hanh-khu-kinh-te-long-thanh-5155462.html",
+    "published": "2026-12-12T18:05:53+07:00",
+    "tags": [
+      "thoi-su",
+      "kinh-te"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/wm31-wm31-2aoborizdfrb4hfqzpcnxyvg3-3169-1281-1797073553.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=qeVY3Tcle1IFFFtnyT3sIA"
+  },
+  {
     "id": "x-2131705666230264058",
     "source": "x",
     "title": "Plugin Mobile Home cho Obsidian trên điện thoại",
@@ -38,6 +79,20 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZVXAdeW8AAPfiy?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155306",
+    "source": "vnexpress",
+    "title": "Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI",
+    "summary": "Trả lời CNBC ngày 11/12, Bill Gates cho rằng năm tới tấn công mạng có thể xảy ra hàng tuần ở mức chưa từng thấy, khi tin tặc dùng được các mô hình AI ngày càng mạnh, khiến doanh nghiệp phải đóng cửa hoặc mất dữ liệu. Ông đã gửi thư lên quốc hội Mỹ, đề xuất lập cơ quan chuyên giám sát các mô hình AI mạnh với cơ chế bảo vệ không thể gỡ bỏ. Chủ tịch Microsoft Brad Smith cũng kêu gọi quản lý tác nhân AI. Số lỗ hổng bảo mật công bố trong quý III/2026 đã tăng gấp ba so với cùng kỳ, cho thấy rủi ro đang lớn dần với cả người dùng lẫn doanh nghiệp.",
+    "url": "https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html",
+    "published": "2026-12-12T18:00:00+07:00",
+    "tags": [
+      "cong-nghe",
+      "ai",
+      "bao-mat"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/afp-b6ll8e6-v3-highres-billgat-5635-3415-1797045633.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UElGKcA3qdLtZTlyv_srwA"
   },
   {
     "id": "vnexpress-5155453",
@@ -356,6 +411,21 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/2aOboRIuypRBS7VyE0UdOALYDHjaky-5347-4313-1797044385.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=8Dyz2MBzDWYNYYMp__o9fw"
+  },
+  {
+    "id": "x-2131587394789130265",
+    "source": "x",
+    "title": "VoiceStudio: nhân bản giọng, lồng tiếng video ngay trên máy",
+    "summary": "VoiceStudio là ứng dụng mã nguồn mở, miễn phí, làm mọi việc về giọng nói ngay trên máy của bạn: nhân bản giọng, tạo giọng mới từ mô tả chữ, dịch và lồng tiếng video, chép lời âm thanh và đọc sách nói. Không cần tài khoản, không phải tải file âm thanh lên mạng nên riêng tư hơn dịch vụ đám mây. App có bản cài cho Windows 10/11 (chạy GPU NVIDIA, AMD hoặc CPU), macOS Apple Silicon và Linux, tải tại github.com/debpalash/VoiceStudio. Đáng thử nếu bạn hay làm video hay podcast mà không muốn trả phí công cụ AI giọng nói.",
+    "url": "https://x.com/RyanMitchell007/status/2131587394789130265",
+    "published": "2026-12-12T10:10:12+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZTraugXUAAJ-lb?format=jpg&name=small"
   },
   {
     "id": "x-2131585513828319676",
@@ -6389,62 +6459,6 @@
     "published": "2026-12-06T13:18:05+07:00",
     "tags": [
       "security"
-    ]
-  },
-  {
-    "id": "x-2129457457650880966",
-    "source": "x",
-    "title": "Khoảng 40 lỗ hổng CODESYS đe dọa hàng triệu PLC công nghiệp",
-    "summary": "Limes Security tìm ra khoảng 40 lỗ hổng trong CODESYS, runtime lập trình PLC được hơn 500 nhà sản xuất nhúng vào thiết bị, dùng trên hơn 10 triệu máy, gồm cả bản đổi tên của Schneider Electric và ABB. Nặng nhất là CVE-2026-127148 (CVSS 9.8), lỗi hỏng bộ nhớ khai thác được khi chưa xác thực; nhóm đã viết exploit ổn định vượt qua cả ASLR. Ba lỗi khác (CVSS 8.8) nằm ở module Visualization do không giới hạn đủ dữ liệu và lệnh từ runtime, cho phép chạy mã trên PLC; ngay add-on an toàn Safety SIL2 cũng bị ảnh hưởng. Bài học: bản vá phải đi qua từng OEM nên chậm, trong khi hơn 1.000 thiết bị đang lộ ra Internet.",
-    "url": "https://x.com/pbssubhash/status/2129457457650880966",
-    "published": "2026-12-06T13:06:35+07:00",
-    "tags": [
-      "security"
-    ]
-  },
-  {
-    "id": "x-2129452520414068970",
-    "source": "x",
-    "title": "FreeBSD 15.2-RC2: 9 bản vá bảo mật, 4 lỗi do OpenAI tìm ra",
-    "summary": "FreeBSD phát hành 15.2-RC2, gom các advisory SA-26:95 và SA-26:97 đến SA-26:104 công bố ngày 2/12. Các lỗi gồm leo thang đặc quyền do mapping large page cũ trên arm64 và race listen(2) trên socket TCP, DoS từ xa không cần xác thực trong bsnmpd, xóa file tùy ý qua race symlink của pam_xdg và vài lỗi use-after-free trong kernel. Bốn advisory (pam_xdg, setrlimit, race listen(2), tràn bộ đếm thế hệ tiến trình) ghi công nhóm nghiên cứu bảo mật của OpenAI. RC2 còn sửa lỗi hỏng dữ liệu ở virtio_net khi dùng nhiều queue và lỗi OpenZFS làm hỏng pool có bật dedup, đồng thời nâng zstd lên 1.6.0. Bản RELEASE dự kiến ngày 15/12; vì đa số lỗi ảnh hưởng mọi phiên bản đang hỗ trợ, admin nên vá ngay hệ thống hiện có.",
-    "url": "https://x.com/2logics/status/2129452520414068970",
-    "published": "2026-12-06T12:46:58+07:00",
-    "tags": [
-      "security",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5152938",
-    "source": "vnexpress",
-    "title": "Áp thấp nhiệt đới hình thành trên Biển Đông",
-    "summary": "Trưa 6/12, một áp thấp nhiệt đới hình thành cách đặc khu Hoàng Sa khoảng 300 km về phía nam, gió mạnh nhất cấp 8 (49 km/h), giật cấp 10. Trong 24 giờ tới, nó đi theo hướng bắc tây bắc rồi suy yếu thành vùng áp thấp, chưa có dấu hiệu vào đất liền. Vùng biển từ Huế đến Gia Lai có gió cấp 6, giật cấp 8, sóng cao 2-4 m. Đáng chú ý, mùa mưa bão năm nay Biển Đông gần như vắng bão từ giữa tháng 9 đến hết tháng 11, trong khi trung bình tháng 10-11 có khoảng 3,4 cơn; cơ quan khí tượng cho rằng El Nino rất mạnh và áp cao cận nhiệt đới là nguyên nhân.",
-    "url": "https://vnexpress.net/ap-thap-nhiet-doi-hinh-thanh-tren-bien-dong-5152938.html",
-    "published": "2026-12-06T12:21:39+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152937",
-    "source": "vnexpress",
-    "title": "F-16 Mỹ có thể bị đồng đội bắn hạ vì tưởng là tên lửa Iran",
-    "summary": "CNN dẫn lời ba quan chức Mỹ cho biết quân đội đang điều tra vụ một tiêm kích F-16 rơi trên eo biển Hormuz ngày 4/12 theo hướng bị đồng đội bắn nhầm. Phi công phóng dù ngoài khơi Oman và được xuồng không người lái cứu sau khoảng một giờ. Giả thuyết là một F-16 khác khi nhắm tên lửa hành trình Iran đã khóa nhầm máy bay đồng đội; cảm biến cảnh báo bị khóa mục tiêu không kích hoạt, và tình báo không thấy dấu hiệu Iran phóng tên lửa phòng không. Vụ việc cho thấy nguy cơ nhận diện nhầm trong môi trường dày đặc tên lửa và UAV ở Hormuz.",
-    "url": "https://vnexpress.net/f-16-my-co-the-bi-dong-doi-ban-ha-vi-tuong-la-ten-lua-iran-5152937.html",
-    "published": "2026-12-06T12:16:26+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152934",
-    "source": "vnexpress",
-    "title": "Loạt công trình giao thông TP HCM sắp thông xe trong tháng 12",
-    "summary": "Đoạn Vành đai 3 trên cao dài 17 km, từ cao tốc TP HCM - Long Thành - Dầu Giây đến nút giao Tân Vạn, dự kiến thông xe giữa tháng 12, là đoạn đầu tiên của dự án hơn 76 km (vốn gần 75.400 tỷ đồng) được khai thác. Tuyến 4 làn, tốc độ thiết kế 100 km/h, giúp giảm tải quốc lộ 1, 51 và xa lộ Hà Nội, tăng kết nối tới sân bay Long Thành. Cùng tháng, hai nhánh cầu N1.1 và N1.3 nút giao An Phú cho xe từ Mai Chí Thọ rẽ trái lên cao tốc không chờ đèn đỏ. Cầu Kỳ Hà ở nút Mỹ Thủy và dự án mở rộng 7 km quốc lộ 50 (gần 1.500 tỷ) cũng nhắm về đích cuối tháng.",
-    "url": "https://vnexpress.net/loat-cong-trinh-giao-thong-tp-hcm-sap-thong-xe-trong-thang-12-5152934.html",
-    "published": "2026-12-06T12:02:00+07:00",
-    "tags": [
-      "thoi-su"
     ]
   }
 ]
