@@ -1,5 +1,31 @@
 [
   {
+    "id": "vnexpress-5155546",
+    "source": "vnexpress",
+    "title": "Tổng Bí thư, Chủ tịch nước bắt đầu chuyến công tác ở Mỹ",
+    "summary": "Tổng Bí thư, Chủ tịch nước Tô Lâm đã đến Miami, bang Florida, mở đầu chuyến công tác tại Mỹ kéo dài từ 12 đến 15/12 theo lời mời của Tổng thống Donald Trump. Đây là lần đầu ông dự Hội nghị Thượng đỉnh G20, bên cạnh các hoạt động song phương. Đoàn tháp tùng có Phó thủ tướng, Bộ trưởng Quốc phòng Phan Văn Giang và Bộ trưởng Khoa học và Công nghệ Vũ Hải Quân. G20 năm nay xoay quanh bốn trụ cột: tăng trưởng và gỡ rào cản quy định, công nghệ và AI, năng lượng, thương mại công bằng. Chuyến đi cho thấy Việt Nam muốn có tiếng nói lớn hơn ở diễn đàn kinh tế hàng đầu thế giới.",
+    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-bat-dau-chuyen-cong-tac-o-my-5155546.html",
+    "published": "2026-12-13T06:44:53+07:00",
+    "tags": [
+      "thoi-su",
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm30-wm30-vna-potal-tong-bi-thu-chu-6211-2072-1797118336.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=PDid9DBuu8ngGe-P7r37OA"
+  },
+  {
+    "id": "vnexpress-5155143",
+    "source": "vnexpress",
+    "title": "Biến 500 ha đất phèn thành cánh đồng thu lãi 28 tỷ đồng",
+    "summary": "Ở xã Hòa Điền, An Giang, ông Nguyễn Thanh Tuấn (51 tuổi) đã cải tạo vùng đất trũng nhiễm phèn Lung Lớn thành cánh đồng lúa hiện đại, lãi khoảng 28 tỷ đồng mỗi năm. Gia đình ông nhận khoán 700 ha trồng mía từ năm 1999 nhưng thua lỗ, sau đó trả bớt 200 ha và chuyển 500 ha sang lúa. Họ đầu tư đê bao, thủy lợi nội đồng, chia ô ruộng để thau chua, xổ phèn, bón vôi, nâng năng suất từ 3–4 tấn lên hơn 5 tấn mỗi ha. Ông còn thử lúa nếp, ST24, ST25 để tìm đầu ra tốt hơn. Câu chuyện cho thấy kiên trì và kỹ thuật có thể biến đất bị chê thành vùng sản xuất giá trị cao.",
+    "url": "https://vnexpress.net/bien-500-ha-dat-phen-thanh-canh-dong-thu-lai-28-ty-dong-5155143.html",
+    "published": "2026-12-13T06:00:00+07:00",
+    "tags": [
+      "thoi-su",
+      "nong-nghiep"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/nd-1796985785-1737-1796985838.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6cEGCC4VOF5PDWR1rttLaQ"
+  },
+  {
     "id": "vnexpress-5155537",
     "source": "vnexpress",
     "title": "Đại gia bán lẻ Thái Lan thu 1 tỷ USD ở Việt Nam",
@@ -10,6 +36,34 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/go-nha-trang-store-1797102265-3641-1797102316.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=31a8JkAj_E1kruya6f7v1Q"
+  },
+  {
+    "id": "x-2131871724698534105",
+    "source": "x",
+    "title": "Mẹo Samsung: biết app nào làm điện thoại rung bất chợt",
+    "summary": "Nếu điện thoại Samsung Galaxy cứ rung lên mà không rõ vì sao, Android Authority gợi ý dùng Nice Catch, một module miễn phí trong Good Lock của Samsung. Cách làm: cài Good Lock từ Galaxy Store, vào mục Life up để cài Nice Catch, rồi bật Vibration history. Từ đó, mỗi lần máy rung, nhật ký sẽ ghi thời điểm và ứng dụng hoặc thành phần hệ thống gây ra; module còn có thể ghi lịch sử bật màn hình, âm thanh. Lưu ý phải bật trước khi sự cố xảy ra, vì Nice Catch không truy lại được sự kiện cũ. Mẹo hữu ích để tìm app làm phiền hoặc hao pin.",
+    "url": "https://x.com/AndroidAuth/status/2131871724698534105",
+    "published": "2026-12-13T05:00:02+07:00",
+    "tags": [
+      "android",
+      "tips",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZWkpC9a4AAUBDX?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131841552196542883",
+    "source": "x",
+    "title": "Biến tablet Android cũ thành máy chơi game cầm tay",
+    "summary": "XDA chia sẻ cách dùng một chiếc tablet Android cũ thay cho máy chơi game cầm tay như Steam Deck, hoàn toàn miễn phí. Bí quyết là stream game: PC chạy game, nén hình gửi sang tablet, còn tablet chỉ hiển thị và gửi lại thao tác điều khiển, nên máy yếu vẫn chơi được game nặng. Cách dễ nhất là bật Remote Play trên Steam ở PC rồi cài Steam Link từ Play Store; nếu muốn tùy biến hơn có thể dùng Moonlight và Sunshine. Nên gắn thêm tay cầm Bluetooth và dùng mạng LAN ổn định để giảm trễ. Đây là cách tận dụng thiết bị cũ thay vì mua máy mới.",
+    "url": "https://x.com/xdadevelopers/status/2131841552196542883",
+    "published": "2026-12-13T03:00:08+07:00",
+    "tags": [
+      "android",
+      "tips",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZXSmD-WEAAfaBV?format=jpg&name=small"
   },
   {
     "id": "x-2131835194193973608",
@@ -86,6 +140,21 @@
       "khoa-hoc"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/VNEHot-1796965317-2599-1796965389.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-iQFI63fk0bmN-TwHrMB_w"
+  },
+  {
+    "id": "x-2131781120530219400",
+    "source": "x",
+    "title": "ApkStart: chạy app Android như phần mềm Windows",
+    "summary": "ApkStart là công cụ miễn phí, mã nguồn mở (MIT) giúp cài và chạy ứng dụng Android trên Windows 10/11 64-bit mà không phải mở cả trình giả lập. Chỉ cần nhấp đúp file APK là app được cài, có biểu tượng riêng trên desktop và menu Start, mở trong cửa sổ riêng như phần mềm thường. Lần đầu, ứng dụng tự tải khoảng 1,5 GB runtime Android 14 có Google Play; có thư mục chia sẻ file hai chiều giữa PC và Android. Bản 0.6.6 nặng 67 MB, tải tại apkst.art, không cần tài khoản, không quảng cáo; chỉ nên tải từ trang chính thức vì đã có bản giả mạo.",
+    "url": "https://x.com/TaMITData/status/2131781120530219400",
+    "published": "2026-12-12T23:00:00+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZVjZz0XcAAfZ3x?format=jpg&name=small"
   },
   {
     "id": "x-2131750916999004579",
@@ -6414,64 +6483,6 @@
     "tags": [
       "ai",
       "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152980",
-    "source": "vnexpress",
-    "title": "Bán tải điện đi 1.000 km của VinFast được vinh danh tại Mobility Awards 2026",
-    "summary": "VinFast VF Wild nhận danh hiệu 'Xe tiên phong công nghệ EREV của năm' tại Mobility Awards 2026, giải thưởng của VnExpress trao tối 5/12 tại Hà Nội, vốn là Car Awards nay mở rộng sang xe hai bánh và giải pháp di chuyển. Đây là mẫu bán tải đầu tiên ở Việt Nam dùng hệ EREV: mô-tơ điện kéo bánh xe, còn động cơ xăng chỉ làm máy phát sạc pin khi cần. Theo hãng, xe chạy thuần điện hơn 250 km mỗi lần sạc và tới 1.000 km khi kết hợp xăng, thân dài 5.376 mm với trục cơ sở 3.258 mm. Xe ra mắt tháng 9, đã bàn giao cho khách đặt cọc sớm, cho thấy một hướng điện hóa giảm nỗi lo hết pin trên đường dài.",
-    "url": "https://vnexpress.net/ban-tai-dien-di-1-000-km-cua-vinfast-duoc-vinh-danh-tai-mobility-awards-2026-5152980.html",
-    "published": "2026-12-06T16:00:00+07:00",
-    "tags": [
-      "xe",
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5152906",
-    "source": "vnexpress",
-    "title": "Cựu CEO GitHub tuyển một học sinh 14 tuổi",
-    "summary": "Thomas Dohmke, cựu CEO GitHub, cho biết công ty mới Entire của ông đã tuyển Suhan, một học sinh trung học, khi cậu mới 14 tuổi vào năm 2025. Suhan không đi xin việc mà chỉ muốn làm cùng đội kỹ sư; sau khi được giao vài bài toán, tốc độ và chất lượng công việc khiến Dohmke quyết định tuyển ngay, dù cậu chỉ làm được 18 giờ mỗi tuần vì còn đi học. Theo ông, công cụ AI giúp một thiếu niên đạt năng suất gần kỹ sư lâu năm, và những người quen đa nhiệm giữa nhiều ứng dụng đặc biệt hợp với việc điều phối nhiều trợ lý AI. Tuy vậy, ông nhấn mạnh sản lượng không đồng nghĩa năng lực: kỹ sư vẫn phải học thiết kế kiến trúc, ra quyết định kỹ thuật và xử lý vấn đề phức tạp.",
-    "url": "https://vnexpress.net/cuu-ceo-github-tuyen-mot-hoc-sinh-14-tuoi-5152906.html",
-    "published": "2026-12-06T16:00:00+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe",
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152985",
-    "source": "vnexpress",
-    "title": "Chứng khoán Mỹ sắp có phiên đầu tiên giao dịch 23 giờ một ngày",
-    "summary": "Từ ngày 6/12, Nasdaq cùng Cboe EDGX, MEMX, 24X National Exchange và NYSE Arca chuyển sang mô hình 23/5: vẫn 5 ngày mỗi tuần nhưng mỗi ngày giao dịch tới 23 giờ. Nasdaq thêm phiên qua đêm từ 21h đến 3h55 sáng hôm sau (giờ Mỹ), tức khoảng 9h–15h55 giờ Việt Nam vào mùa đông, và chỉ nghỉ một giờ để bảo trì hệ thống. SEC đã duyệt thay đổi này từ tháng 4, phá vỡ phiên chính 6,5 tiếng tồn tại hàng chục năm. Mục tiêu là để nhà đầu tư phản ứng nhanh với tin tức ngoài giờ, nhưng Nasdaq dự báo thanh khoản vẫn dồn vào khung giờ truyền thống. Giới Phố Wall lo ngại áp lực về vận hành, công nghệ, nhân sự và quản trị rủi ro qua đêm.",
-    "url": "https://vnexpress.net/chung-khoan-my-sap-co-phien-dau-tien-giao-dich-23-gio-mot-ngay-5152985.html",
-    "published": "2026-12-06T15:58:30+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "vnexpress-5152990",
-    "source": "vnexpress",
-    "title": "Trùm tình báo Anh cảnh báo nguy cơ AI gây thảm họa",
-    "summary": "Bà Blaise Metreweli, Cục trưởng MI6 của Anh, phát biểu tại Diễn đàn Doha ngày 5/12 rằng AI đang bị lợi dụng để đẩy nhanh xung đột và có thể gây gián đoạn lớn trên không gian mạng. Các rủi ro được nêu cụ thể gồm AI hỗ trợ phát triển vũ khí hóa học, sinh học hay vũ khí tự hành, tấn công hạ tầng trọng yếu và đe dọa các hệ thống mã hóa. Bà đề nghị các nhà phát triển phải kiểm thử sản phẩm trước khi phát hành, giống quy trình của ngành hàng không và y tế. Đáng chú ý, lãnh đạo MI6 kêu gọi phương Tây hợp tác với Trung Quốc về đường dây xử lý khủng hoảng, cơ chế báo sự cố và nguyên tắc con người nắm quyền kiểm soát. Đây là lần xuất hiện công khai hiếm hoi của bà kể từ khi nhậm chức tháng 10/2025.",
-    "url": "https://vnexpress.net/trum-tinh-bao-anh-canh-bao-nguy-co-ai-gay-tham-hoa-5152990.html",
-    "published": "2026-12-06T15:53:34+07:00",
-    "tags": [
-      "the-gioi",
-      "ai"
-    ]
-  },
-  {
-    "id": "vnexpress-5152970",
-    "source": "vnexpress",
-    "title": "MBS: 'Lãi suất tiết kiệm khó giảm sâu'",
-    "summary": "Theo Chứng khoán MB (MBS), đến 30/11, tổng huy động vốn toàn hệ thống đạt 20,16 triệu tỷ đồng, tăng hơn 14% so với cuối năm trước, trong khi tín dụng tăng gần 14,7%. Riêng huy động tiền đồng đã tăng nhanh hơn tín dụng từ tháng 8 nhờ lãi suất hấp dẫn, giúp tỷ lệ cho vay trên tiền gửi (LDR) bình quân giảm còn 83,6% cuối quý III. Lãi suất liên ngân hàng qua đêm chủ yếu quanh 4-5% một năm nhờ Ngân hàng Nhà nước điều tiết qua thị trường mở và hoán đổi ngoại tệ. MBS dự báo áp lực thanh khoản hạ nhiệt trong 2027, nhưng nhu cầu tín dụng lớn khiến cạnh tranh huy động vẫn gắt, nên lãi suất tiết kiệm khó giảm sâu; hiện lãi ưu đãi ở nhiều ngân hàng quanh 9% một năm.",
-    "url": "https://vnexpress.net/mbs-lai-suat-tiet-kiem-kho-giam-sau-5152970.html",
-    "published": "2026-12-06T15:42:07+07:00",
-    "tags": [
-      "kinh-doanh"
     ]
   }
 ]
