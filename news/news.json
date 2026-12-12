@@ -1,5 +1,17 @@
 [
   {
+    "id": "vnexpress-5155250",
+    "source": "vnexpress",
+    "title": "Chủ tịch Quốc hội Trần Thanh Mẫn hội kiến Tổng thống Putin",
+    "summary": "Chiều 11/12 tại Điện Kremlin, Chủ tịch Quốc hội Trần Thanh Mẫn gặp Tổng thống Nga Vladimir Putin để bàn cách đẩy mạnh quan hệ hai nước. Phía Việt Nam mời ông Putin sang thăm và dự Hội nghị Cấp cao APEC dự kiến tổ chức tại Phú Quốc vào tháng 11/2027. Hai bên đánh giá cao cơ chế Ủy ban Hợp tác Liên nghị viện giữa Quốc hội Việt Nam và Duma Quốc gia Nga, coi đây là kênh trao đổi kinh nghiệm lập pháp và giám sát thực hiện các thỏa thuận cấp cao. Ông Putin khẳng định Nga sẵn sàng hỗ trợ Việt Nam chuẩn bị cho năm làm chủ nhà APEC, cũng là dịp hai nước kỷ niệm 77 năm thiết lập quan hệ ngoại giao.",
+    "url": "https://vnexpress.net/chu-tich-quoc-hoi-tran-thanh-man-hoi-kien-tong-thong-putin-5155250.html",
+    "published": "2026-12-12T06:51:27+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/anh1-1797031963-7619-1797032205.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=9Z71fNqrbDvqunDm_ZCv9A"
+  },
+  {
     "id": "x-2131524487698919509",
     "source": "x",
     "title": "Ente Auth: app xác thực 2 lớp miễn phí thay Google Authenticator",
@@ -115,6 +127,21 @@
     ]
   },
   {
+    "id": "x-2131486432523100330",
+    "source": "x",
+    "title": "Tiện ích Chrome miễn phí đưa lại kiểu trò chuyện giọng nói cũ của ChatGPT",
+    "summary": "Lập trình viên Shaun Ralston làm Standard Voice Companion, một tiện ích Chrome mã nguồn mở, miễn phí giúp nói chuyện rảnh tay với ChatGPT theo lượt như chế độ Standard Voice vừa bị khai tử. Bạn nói một câu rồi ngừng, ChatGPT trả lời bằng giọng Read Aloud, xong lại tự nghe lượt tiếp theo; model, mức suy luận và bộ nhớ vẫn lấy từ tài khoản ChatGPT của bạn. Cách cài: tải file ZIP trên GitHub (shaunralston/standard-voice-companion), giải nén, bật Developer mode ở chrome://extensions rồi chọn Load unpacked thư mục extension. Cần Chrome bản 120 trở lên trên máy tính và giao diện ChatGPT tiếng Anh. Phù hợp với ai quen hỏi đáp bằng giọng nói khi đang làm việc khác.",
+    "url": "https://x.com/shaunralston/status/2131486432523100330",
+    "published": "2026-12-12T03:29:01+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "opensource",
+      "browser-extension"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSO3p-bwAAXFzG?format=jpg&name=small"
+  },
+  {
     "id": "x-2131479205053350267",
     "source": "x",
     "title": "PowerToys bản preview làm mới Command Palette",
@@ -130,6 +157,19 @@
     "image": "https://pbs.twimg.com/media/HZSJCrvXsAAxCWH?format=jpg&name=small"
   },
   {
+    "id": "x-2131467622713565284",
+    "source": "x",
+    "title": "GPT-6.3 Astra có mặt trong ChatGPT, thêm chế độ làm việc bền bỉ tới 24 giờ",
+    "summary": "Theo TestingCatalog, OpenAI bắt đầu đưa model GPT-6.3 Astra vào ChatGPT và Codex cho người dùng gói Plus, Pro, Business, Edu và Enterprise từ ngày 11/12; bản API có tên gpt-6.3-astra, giá giữ nguyên như GPT-6.2 Astra (8 USD mỗi triệu token đầu vào, 40 USD đầu ra). Điểm mới đáng chú ý là chế độ suy luận “persistent”: bạn giao một mục tiêu, model được dành nhiều thời gian hơn cả mức suy luận tối đa, tự xem lại giả định và rút kinh nghiệm qua từng lần thử. Astra có thể bám một việc tới 24 giờ, như chuyển đổi mã nguồn, làm game hay theo dõi tác vụ chạy lâu. Người dùng gói trả phí chỉ cần chọn model mới trong ChatGPT để thử.",
+    "url": "https://x.com/testingcatalog/status/2131467622713565284",
+    "published": "2026-12-12T02:14:16+07:00",
+    "tags": [
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZR-gUaXcAAn-US?format=jpg&name=small"
+  },
+  {
     "id": "x-2131465044894572645",
     "source": "x",
     "title": "iMazing 3.7 hỗ trợ điện thoại Android",
@@ -142,6 +182,18 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/media/HZR8KbFagAEHZAw?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131454793579417894",
+    "source": "x",
+    "title": "Microsoft phát hành miễn phí 3 bộ hình nền mới cho Windows 11",
+    "summary": "Microsoft vừa giới thiệu ba bộ hình nền mới cho Windows 11, đều phát triển từ hình Bloom mặc định quen thuộc và tải miễn phí trên Microsoft Store. Bộ Dreamscape dành cho máy cá nhân gồm năm tấm, vẽ những mảnh Bloom nhô lên khỏi biển mây ở các thời điểm khác nhau trong ngày, có lấy cảm hứng từ hình Bliss của Windows XP. Bộ Horizons hướng tới máy doanh nghiệp, có bản cho Windows Pro và Windows 365 sáng, tối; bộ còn lại thiết kế riêng theo dáng máy Surface. Theo Tom Warren của The Verge, đây là lần đầu Microsoft đổi hình nền mặc định sau năm năm, nên ai muốn làm mới desktop có thể tải về dùng ngay.",
+    "url": "https://x.com/tomwarren/status/2131454793579417894",
+    "published": "2026-12-12T01:23:17+07:00",
+    "tags": [
+      "windows",
+      "app"
+    ]
   },
   {
     "id": "x-2131450373189566499",
@@ -192,6 +244,19 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/anh2-1796996224-1254-1796996715.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=7ZcBeyjq2exMiKNeTdNnTA"
+  },
+  {
+    "id": "vnexpress-5155199",
+    "source": "vnexpress",
+    "title": "Thanh tra Chính phủ: Traphaco và 3 công ty dược bán thuốc giá cao hơn kê khai",
+    "summary": "Kết luận thanh tra giai đoạn 2023–2025 của Thanh tra Chính phủ cho thấy Traphaco, DKSH, Zuellig và Hoàng Đức đã bán 16 loại thuốc với giá cao hơn mức kê khai, tổng chênh lệch khoảng 8,8 tỷ đồng. Riêng Traphaco còn dùng bột Talc nhập khẩu theo diện phụ gia thực phẩm làm tá dược cho 1.347 lô thuộc 21 loại thuốc, bị Cục Quản lý Dược phạt 60 triệu đồng và buộc biệt trữ nguyên liệu còn lại. Công ty này cũng đưa 17 nguyên liệu khai báo làm thuốc vào sản xuất 30 sản phẩm không phải thuốc, chủ yếu là thực phẩm bảo vệ sức khỏe. Với thuốc Cebraton, gần 99% số viên cung ứng cho các gói thầu dùng dược liệu đinh lăng chưa đạt chuẩn GACP. Đây là vụ việc đáng chú ý vì liên quan trực tiếp tới giá và chất lượng thuốc người bệnh sử dụng.",
+    "url": "https://vnexpress.net/thanh-tra-chinh-phu-traphaco-va-3-cong-ty-duoc-ban-thuoc-gia-cao-hon-ke-khai-5155199.html",
+    "published": "2026-12-11T20:56:35+07:00",
+    "tags": [
+      "kinh-doanh",
+      "suc-khoe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/1-1796996452-4184-1796996525.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aQ6UdGXZKNH6J3UMAkVYew"
   },
   {
     "id": "vnexpress-5155190",
@@ -6316,64 +6381,6 @@
     "tags": [
       "ai",
       "energy"
-    ]
-  },
-  {
-    "id": "vnexpress-5152307",
-    "source": "vnexpress",
-    "title": "'Liệt sĩ' trở về sau 34 năm báo tử",
-    "summary": "Ông Phan Hữu Thao, sinh năm 1958 ở xã Hương Bình, Hà Tĩnh, nhập ngũ năm 1976 và sang Campuchia làm nhiệm vụ quốc tế, được hồ sơ xác định hy sinh ngày 20/1/1986; giấy báo tử lập năm 1992 và gia đình nhận Bằng Tổ quốc ghi công. Suốt nhiều năm người thân lập bàn thờ và tìm hài cốt, cho tới năm 2023 bài đăng tìm kiếm của người cháu được đồng đội cũ chú ý, cung cấp manh mối ông còn sống ở Battambang. Gia đình gọi video rồi sang Campuchia tháng 3/2024 để nhận lại ông, người bị thương ở đầu và nay trí nhớ suy giảm. Câu chuyện cho thấy giá trị của mạng lưới cựu chiến binh trong việc tìm kiếm người mất tích sau chiến tranh.",
-    "url": "https://vnexpress.net/liet-si-tro-ve-sau-34-nam-bao-tu-5152307.html",
-    "published": "2026-12-06T00:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5152838",
-    "source": "vnexpress",
-    "title": "Iran bắt xuồng không người lái 'Mỹ triển khai để cứu phi công F-16'",
-    "summary": "Hải quân IRGC ngày 5/12 tuyên bố đã cắt liên lạc vệ tinh và vô tuyến của xuồng không người lái Corsair mà Mỹ dùng để cứu phi công F-16 rơi gần Oman, rồi kéo nó vào vùng biển Iran và tịch thu. Phía Iran nói chiếc xuồng có giá hơn 1,5 triệu USD; CENTCOM chưa bình luận, trước đó chỉ xác nhận phi công đã được cứu an toàn hôm 4/12. Corsair do Saronic sản xuất, dài hơn 7 m, tầm hoạt động trên 1.800 km, tốc độ khoảng 65 km/h, tải 450 kg và có thể hoạt động theo bầy với rất ít can thiệp của con người. Vụ việc, nếu đúng, cho thấy phương tiện tự hành vẫn dễ tổn thương khi đường truyền dữ liệu bị gây nhiễu.",
-    "url": "https://vnexpress.net/iran-bat-xuong-khong-nguoi-lai-my-trien-khai-de-cuu-phi-cong-f-16-5152838.html",
-    "published": "2026-12-05T23:29:13+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5151154",
-    "source": "vnexpress",
-    "title": "Nữ giáo sư Cambridge đặt nền móng công nghệ pin sạc siêu tốc",
-    "summary": "Giáo sư Clare Grey của Đại học Cambridge vừa nhận giải đặc biệt VinFuture 2026 trị giá 500.000 USD cho các nghiên cứu nền tảng về pin. Đóng góp lớn của bà là dùng quang phổ cộng hưởng từ hạt nhân (NMR) đo trực tiếp ngay khi pin đang sạc và xả, nhờ loại pin lithium-ion vỏ nhựa cho sóng vô tuyến xuyên qua. Cách này cho phép nhìn thấy các phản ứng hóa học phức tạp bên trong pin theo thời gian thực, thay vì phải mổ pin sau khi dùng. Hiện nhóm của bà phát triển vật liệu niobi-vonfram, hướng tới sạc từ 10% lên 80% chỉ trong vài phút.",
-    "url": "https://vnexpress.net/nu-giao-su-cambridge-dat-nen-mong-cong-nghe-pin-sac-sieu-toc-5151154.html",
-    "published": "2026-12-05T22:29:00+07:00",
-    "tags": [
-      "khoa-hoc",
-      "energy"
-    ]
-  },
-  {
-    "id": "x-2129229313622839667",
-    "source": "x",
-    "title": "Chrome bỏ tin CA khóa P-256 từ 15/3/2027, GTS chuyển mặc định sang RSA",
-    "summary": "Chrome sẽ ngừng tin chuỗi chứng chỉ TLS có bất kỳ khóa CA nào dùng ECDSA P-256 từ ngày 15/3/2027, và Google Trust Services (GTS) phản ứng ngay ngày 3/12. GTS chuyển chuỗi ACME mặc định sang RSA (GTS Root R1), tạm dừng cấp ECDSA cho đến khi có intermediate P-384 trở lên, và sẽ thu hồi mọi intermediate P-256 trong 90 ngày. Điểm dễ nhầm là tiêu chí xét cả khóa của CA trong chuỗi, không phải khóa máy chủ của bạn, nên site dùng khóa riêng P-256 vẫn có thể bị ảnh hưởng qua intermediate. Bài học cho dev: kiểm tra toàn bộ chuỗi, đừng pin intermediate, và đảm bảo client, ACME hỗ trợ cả RSA lẫn P-384/P-521; GTS cũng đẩy nhanh Merkle Tree Certificates, có endpoint thử từ tháng 1/2027.",
-    "url": "https://x.com/wifeydoteth/status/2129229313622839667",
-    "published": "2026-12-05T22:00:02+07:00",
-    "tags": [
-      "security",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129224263412625512",
-    "source": "x",
-    "title": "DC-Bench: bộ nhớ agent nhớ được nhưng chưa chắc hành động đúng",
-    "summary": "Bài báo DC-Bench (Cal Poly, UC Berkeley, Xero) kiểm tra bộ nhớ agent bằng 800 cặp lịch sử giống hệt nhau trừ một chi tiết trước đó làm đổi hành động kế tiếp; chỉ tính điểm khi agent đúng cả hai. Cách chấm này lộ ra lỗi ẩn: bộ nhớ chỉ giữ màn hình hiện tại cộng hành động cũ đúng 46,4% từng lịch sử nhưng chỉ 4,1% theo cặp, vì thường chọn cùng một hành động. Nhớ được cũng chưa đủ: dù reader model khôi phục được chi tiết, agent vẫn sai ít nhất một hành động trong hơn nửa số cặp. Giải pháp DC-Ledger giữ một bảng các trường quyết định, log ngắn và 8 bước gần nhất, đạt 37,5% với khoảng 5,7k token, gần mức 41,7% của full history 17,6k token, còn BM25 và Mem0 chỉ khoảng 7–8%.",
-    "url": "https://x.com/arkyyang/status/2129224263412625512",
-    "published": "2026-12-05T21:39:58+07:00",
-    "tags": [
-      "ai",
-      "dev"
     ]
   }
 ]
