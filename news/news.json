@@ -1,5 +1,43 @@
 [
   {
+    "id": "vnexpress-5155404",
+    "source": "vnexpress",
+    "title": "Đường dẫn về triển lãm Quốc phòng quốc tế tắc nhiều km",
+    "summary": "Ngày 12/12, hôm đầu tiên triển lãm Quốc phòng quốc tế Việt Nam mở cửa cho người dân tại sân bay Gia Lâm (Long Biên, Hà Nội), lượng xe đổ về tăng đột biến từ khoảng 9h30. Đến 14h, đường Nguyễn Văn Linh hướng về sân bay ùn tắc hơn 3 km, ôtô và xe máy nhích từng mét; các tuyến Đàm Quang Trung, Cổ Linh, Nguyễn Văn Cừ, Nguyễn Sơn, Hồng Tiến cũng ùn ứ cục bộ. Bãi đỗ quá tải nên nhiều người phải gửi xe ở khu dân cư hay trung tâm thương mại cách đó 1-2 km rồi đi bộ, có người băng qua đường tàu. Ai định đến xem nên đi sớm hoặc dùng phương tiện công cộng.",
+    "url": "https://vnexpress.net/duong-dan-ve-trien-lam-quoc-phong-quoc-te-tac-nhieu-km-5155404.html",
+    "published": "2026-12-12T14:35:09+07:00",
+    "tags": [
+      "thoi-su",
+      "giao-thong"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/78b6deb71702975cce13-179705959-9909-8271-1797059817.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=bFKaNSqYs9yEqJoqgL4g-g"
+  },
+  {
+    "id": "vnexpress-5155280",
+    "source": "vnexpress",
+    "title": "Tổng thống Trump: Đã đến lúc ông Netanyahu rời đi",
+    "summary": "Trả lời Axios ngày 11/12, Tổng thống Mỹ Donald Trump nói \"đã đến lúc rồi\" khi được hỏi về việc ông Benjamin Netanyahu mất ghế Thủ tướng Israel vào tay Gadi Eisenkot sau cuộc bỏ phiếu ở quốc hội. Đây là bình luận đầu tiên của ông Trump về thất bại của chính trị gia từng chi phối chính trường Israel gần ba thập kỷ. Ông đã điện đàm chúc mừng ông Eisenkot tối 10/12, mời ông thăm Washington có thể vào tháng tới, và cho rằng quan hệ của Israel với thế giới sẽ \"tốt hơn nhiều\". Phát biểu đáng chú ý vì ông Trump từng công khai ủng hộ ông Netanyahu và gọi ông Eisenkot là \"người còn lại\".",
+    "url": "https://vnexpress.net/tong-thong-trump-da-den-luc-ong-netanyahu-roi-di-5155280.html",
+    "published": "2026-12-12T14:11:00+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/xuixu4bqifieteqqdgr6bwk6jq-179-1478-1808-1797042010.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=jR3fBcQgG2mNewk_FOI4eg"
+  },
+  {
+    "id": "x-2131644980557156799",
+    "source": "x",
+    "title": "Inoreader làm mới mục Đọc sau: lọc, sắp xếp, theo dõi tiến độ",
+    "summary": "Inoreader, ứng dụng đọc tin RSS và lưu bài đọc sau, vừa thiết kế lại mục Read later. Bạn có thể lọc kết hợp theo tiến độ đọc và loại nội dung, sắp xếp theo kiểu mới và chọn nhiều bài để lưu trữ một lần. Mỗi bài có thanh tiến độ, ước tính thời gian đọc, vòng hoàn thành và dấu đoạn để đọc tiếp đúng chỗ, đồng bộ giữa các trình duyệt đã đăng nhập. Mục Archive thêm bộ lọc Đã đọc xong/Chưa xong, khôi phục về Đọc sau và xoá bài; cả hai mục đều có ở mọi gói, kể cả miễn phí. Hợp với ai hay lưu bài mà quên đọc.",
+    "url": "https://x.com/AlternativeTo/status/2131644980557156799",
+    "published": "2026-12-12T13:59:02+07:00",
+    "tags": [
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZUf0BVa4AAAToJ?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155352",
     "source": "vnexpress",
     "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
@@ -468,6 +506,20 @@
       "app",
       "windows"
     ]
+  },
+  {
+    "id": "x-2131486695958904950",
+    "source": "x",
+    "title": "Opera AI dùng được công cụ của website qua WebMCP",
+    "summary": "Trợ lý Opera AI và Neon Chat nay hỗ trợ WebMCP, nên có thể dùng trực tiếp các công cụ mà website khai báo ngay trong khung chat của trình duyệt. Trên Opera One, Opera GX, Opera Air và Opera Neon, bạn có thể nhờ AI tìm và lọc sản phẩm, đặt bàn, thêm hàng vào giỏ hay chơi các game hỗ trợ WebMCP. WebMCP là bản nháp chuẩn W3C cho phép trang web mở công cụ cho AI mà không phải trao cho AI thông tin đăng nhập hay cookie. Opera One và GX tải miễn phí; tính năng chỉ chạy trên các trang đã hỗ trợ chuẩn này.",
+    "url": "https://x.com/AlternativeTo/status/2131486695958904950",
+    "published": "2026-12-12T03:30:04+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "browser"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSP2o7acAAvQ5S?format=jpg&name=small"
   },
   {
     "id": "x-2131486432523100330",
@@ -6374,52 +6426,6 @@
     "published": "2026-12-06T09:00:00+07:00",
     "tags": [
       "xa-hoi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152869",
-    "source": "vnexpress",
-    "title": "Trung Quốc lần đầu trưng bày chiến hạm ba thân bí ẩn",
-    "summary": "Tàu chiến ba thân không người lái của Trung Quốc, từng lộ diện trong ảnh vệ tinh chụp nhà máy Giang Nam ngày 29/11, đã xuất hiện tại cầu cảng Chu Hải để tham gia triển lãm hàng không và quốc phòng diễn ra từ 7 đến 13/12. Thân tàu có các mặt cắt góc cạnh để giảm diện tích phản xạ radar, đuôi có bộ phận giống động cơ phản lực nước, cho thấy tàu thiết kế cho hoạt động ven bờ và tốc độ cao. Theo biên tập viên Tyler Rogoway của War Zone, mô hình trưng bày có pháo tầm ngắn, khoang container chứa tên lửa, ống phóng thẳng đứng và drone, che bằng cửa cuốn. Cách thiết kế theo mô-đun này giúp một con tàu cỡ nhỏ đổi nhiệm vụ linh hoạt.",
-    "url": "https://vnexpress.net/trung-quoc-lan-dau-trung-bay-chien-ham-ba-than-bi-an-5152869.html",
-    "published": "2026-12-06T08:27:53+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129382290409361453",
-    "source": "x",
-    "title": "LLM tối ưu assembly Arm64 kèm chứng minh Lean, nhanh hơn compiler 33%",
-    "summary": "CompCert là compiler C có chứng minh máy rằng nó không bao giờ dịch sai, nhưng mã sinh ra chỉ nhanh cỡ gcc -O1, vì kiểm chứng một compiler tối ưu đầy đủ là bài toán chưa ai làm được. Nhóm nghiên cứu đề xuất hướng khác: để LLM viết lại các hàm nóng Arm64 riêng cho từng chương trình và từng con chip, điều mà heuristic tất định của compiler không làm được. Vì LLM là “compiler ngẫu nhiên”, họ mô hình hóa ngữ nghĩa mã máy trong Lean và buộc LLM chứng minh mỗi bản viết lại tương đương với binary gốc. Kết quả tăng tốc trung bình 33% so với bản build nhanh nhất; ghép với CompCert có thể cho ra một compiler C vừa được kiểm chứng toàn phần vừa nhanh hơn các bản tối ưu hiện nay.",
-    "url": "https://x.com/asherdfeldman/status/2129382290409361453",
-    "published": "2026-12-06T08:07:54+07:00",
-    "tags": [
-      "dev",
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2129380377995133418",
-    "source": "x",
-    "title": "Nucleo: mô hình dự đoán cấu trúc RNA mở, vượt AlphaFold 3",
-    "summary": "Lab Das (Stanford), HHMI Janelia và NVIDIA phát hành Nucleo, mô hình dự đoán cấu trúc RNA, mã và trọng số theo Apache-2.0. Nó dựng trên bản Protenix của kiến trúc AlphaFold 3, thêm alignment, template, ràng buộc tiếp xúc và dữ liệu phản ứng hóa học riêng cho RNA, huấn luyện với hơn 815.000 cấu trúc dự đoán đã lọc. Trên 60 cấu trúc mới, TM-score trung bình đạt 0,59 so với 0,49 của Protenix và 0,40 của AlphaFold 3, dù đây là kết quả best-of-five. Bản kết hợp chuyên gia đứng đầu 103 nhóm ở CASP17 phần RNA. Ứng dụng thực tế là xếp hạng thiết kế: trong 100 ribozyme được Nucleo chọn có 80 mẫu hoạt động, so với 64 của baseline tốt nhất.",
-    "url": "https://x.com/BioAIFrontier/status/2129380377995133418",
-    "published": "2026-12-06T08:00:18+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5151086",
-    "source": "vnexpress",
-    "title": "Nhà khoa học đi thuyền khắp thế giới thu 40 triệu gene vi sinh vật biển",
-    "summary": "TS Éric Karsenti, chủ nhân giải chính VinFuture 2026, kể tại Hà Nội về hành trình từ nghiên cứu thoi phân bào ở EMBL đến dự án thám hiểm Tara Oceans. Từ 2009 đến 2013, con tàu buồm dài 36 m thu hơn 35.000 mẫu tại 210 địa điểm, từ mặt biển xuống độ sâu 1.000 m, mỗi mẫu gắn mã vạch ghi vị trí, độ sâu và nhiệt độ. Năm 2015, nhóm công bố trên Science danh mục hơn 40 triệu gene vi sinh vật và virus biển, phần lớn chưa từng được biết, và cho thấy nhiệt độ là yếu tố gắn chặt nhất với khác biệt thành phần vi sinh vật ở tầng nước trên. Kho dữ liệu công khai này trở thành mốc tham chiếu để theo dõi đại dương biến đổi.",
-    "url": "https://vnexpress.net/nha-khoa-hoc-di-thuyen-khap-the-gioi-thu-40-trieu-gene-vi-sinh-vat-bien-5151086.html",
-    "published": "2026-12-06T08:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
     ]
   }
 ]
