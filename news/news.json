@@ -1,5 +1,17 @@
 [
   {
+    "id": "vnexpress-5155537",
+    "source": "vnexpress",
+    "title": "Đại gia bán lẻ Thái Lan thu 1 tỷ USD ở Việt Nam",
+    "summary": "Central Retail, chủ chuỗi GO! và Tops Market, thu khoảng 34,1 tỷ baht, gần 1 tỷ USD, tại Việt Nam trong 9 tháng đầu năm, giảm 4% so với cùng kỳ. Mảng điện máy lao dốc 55% sau khi tập đoàn bán Nguyễn Kim cho Pico Holdings với giá 950 tỷ đồng hồi tháng 4. Thực phẩm vẫn là trụ cột với 879 triệu USD, còn thời trang tăng hơn 31%. Việt Nam là thị trường lớn thứ hai, đóng góp gần 20% doanh thu, với 330 cửa hàng ở 26 tỉnh thành. Tập đoàn đang tái cơ cấu để cắt chi phí và dự kiến rót thêm 1,5 tỷ USD trong thập niên tới.",
+    "url": "https://vnexpress.net/dai-gia-ban-le-thai-lan-thu-1-ty-usd-o-viet-nam-5155537.html",
+    "published": "2026-12-13T05:07:01+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/go-nha-trang-store-1797102265-3641-1797102316.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=31a8JkAj_E1kruya6f7v1Q"
+  },
+  {
     "id": "x-2131835194193973608",
     "source": "x",
     "title": "Nimvo 1.8: điều khiển Mac từ iPhone, iPad, dùng thử 3 ngày",
@@ -13,6 +25,33 @@
     "image": "https://pbs.twimg.com/media/HZXMmJ0WcAAQNu7?format=jpg&name=small"
   },
   {
+    "id": "x-2131829969223287036",
+    "source": "x",
+    "title": "Gemini Live mới: vừa nói vừa gõ cùng lúc",
+    "summary": "Google đang tung bản thiết kế lại của Gemini Live trong ứng dụng Gemini, theo 9to5Google đã xuất hiện rộng rãi trên cả Android và iOS từ thứ Bảy. Khi mở Live từ trang chủ app, giao diện giờ là một khung hình viên thuốc giống ô nhập lệnh, có nút chia sẻ camera, tắt micro và đóng. Điểm mới là bạn có thể bấm “Ask Gemini” để gõ câu hỏi trong lúc Live vẫn đang nghe, rồi ngắt lời bằng giọng nói khi Gemini còn đang đọc câu trả lời. Trước đây muốn chuyển giữa gõ và nói phải bật tắt chế độ thủ công, nên bản mới tiện hơn nhiều khi trò chuyện với AI.",
+    "url": "https://x.com/9to5Google/status/2131829969223287036",
+    "published": "2026-12-13T02:14:06+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "android"
+    ]
+  },
+  {
+    "id": "x-2131803801514287154",
+    "source": "x",
+    "title": "Tailscale subnet router: vào NAS, router nhà từ xa không cần cài gì thêm",
+    "summary": "XDA hướng dẫn dùng tính năng subnet router của Tailscale, ứng dụng mạng riêng có bản miễn phí cho cá nhân, để truy cập mọi thiết bị trong nhà khi đi xa. Thay vì cài Tailscale lên từng máy, bạn chỉ cần cài trên một máy làm cầu nối, rồi vào được cả trang cấu hình router, NAS Synology hay các container. Cách làm: bật chuyển tiếp IP (Windows sửa registry IPEnableRouter, macOS tự bật), chạy lệnh tailscale set --advertise-routes với dải mạng nhà như 192.168.1.0/24, rồi duyệt route trong bảng điều khiển. Rất hợp với ai có máy chủ nhà nhỏ muốn quản lý từ điện thoại.",
+    "url": "https://x.com/xdadevelopers/status/2131803801514287154",
+    "published": "2026-12-13T00:30:07+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZWwQs7XIAAZJ6M?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155472",
     "source": "vnexpress",
     "title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
@@ -23,6 +62,18 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-huy7274-1797075195-4489-1797076212.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KrIZ_hpX4_V_7cXrR2GXcw"
+  },
+  {
+    "id": "vnexpress-5154344",
+    "source": "vnexpress",
+    "title": "Tiến sĩ Việt dùng bã trái cây tạo sữa chua 'synbiotic'",
+    "summary": "TS Nguyễn Thị Quỳnh Ngọc và cộng sự ở Đại học Bách khoa TP HCM biến vỏ dưa lưới bỏ đi thành bột bổ sung cho sữa chua. Vỏ được chần, sấy, nghiền, xử lý vi sóng hai phút rồi dùng enzyme cắt ngắn chuỗi chất xơ để tăng phần xơ hòa tan. Sau 15 ngày bảo quản ở 4 độ C, mẫu có 1,5% bột chỉ tách nước 5,6%, khoảng một phần ba so với sữa chua thường, lại giữ độ sệt và mật độ lợi khuẩn cao hơn. Chất xơ này còn nuôi lợi khuẩn, giúp tạo sữa chua cộng sinh, đồng thời tận dụng phụ phẩm mà các cơ sở chế biến nông sản thường vứt bỏ.",
+    "url": "https://vnexpress.net/tien-si-viet-dung-ba-trai-cay-tao-sua-chua-synbiotic-5154344.html",
+    "published": "2026-12-13T00:00:00+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/09/179673505870270400138918082157-2088-4446-1796810839.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=E9V-_pIm6alQGhBQIFhPmg"
   },
   {
     "id": "vnexpress-5155022",
@@ -6421,56 +6472,6 @@
     "published": "2026-12-06T15:42:07+07:00",
     "tags": [
       "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2129489763203957063",
-    "source": "x",
-    "title": "llama.cpp trên Mac M1: tham số Metal chỉnh cho M3 Ultra lại làm chậm",
-    "summary": "Một dev chạy MiniCPM5-2B và Qwen3-1.7B 8-bit bằng llama.cpp trên MacBook M1 và phát hiện hai tham số GPU mặc định được tinh chỉnh trên M3 Ultra (60 lõi GPU). Khi có từ 2 request đồng thời, llama.cpp chuyển sang kernel batch riêng; trên M3 Ultra nó nhanh hơn khoảng 14%, nhưng trên M1 lại chậm hơn khoảng 20%. Đổi ngưỡng lên 3 request giúp trường hợp 2 request tăng từ 39 lên 43 token/s. Tham số thứ hai là kích thước nhóm chia việc: nhóm nhỏ hơn hợp M1 8 lõi, nhanh hơn 3-5% với model 8-bit, nhưng làm chậm model 4-bit. Bài học: tham số kernel phụ thuộc chip và định dạng lượng tử, không có một con số đúng cho mọi máy.",
-    "url": "https://x.com/say_lee_x/status/2129489763203957063",
-    "published": "2026-12-06T15:14:58+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "hardware"
-    ]
-  },
-  {
-    "id": "x-2129489520370622759",
-    "source": "x",
-    "title": "Qwen4-35B-A3B 917K ngữ cảnh trên 2 RTX 3090 nhờ patch KV q8_0",
-    "summary": "Một người dùng chạy Qwen4-35B-A3B (GGUF UD-Q6_K của Unsloth) với ngữ cảnh 917K token trên hai RTX 3090 cũ, tổng 48 GB VRAM, vẫn đạt 52 token/s khi cửa sổ ngữ cảnh đã đầy. Chìa khóa là một patch llama.cpp chưa được merge của Miles Coviello cho KV cache q8_0: ở 688K token, q8_0 gốc chỉ 20 tok/s, bản vá đạt 61 tok/s, ngang baseline f16. Nghĩa là KV cache 8-bit trước đây tiết kiệm bộ nhớ nhưng chậm vì đường xử lý kém tối ưu, chứ không phải giới hạn vốn có của định dạng. Kết quả đo thêm: xử lý prompt 2.570 tok/s, truy xuất trên 913K token và gọi tool đều qua, chất lượng code nằm trong sai số so với f16.",
-    "url": "https://x.com/bokiko/status/2129489520370622759",
-    "published": "2026-12-06T15:14:00+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129485105454534739",
-    "source": "x",
-    "title": "basso: driver GPU Jetson viết bằng Rust, nhanh hơn driver NVIDIA 11%",
-    "summary": "Một kỹ sư XPENG Robotics giới thiệu basso, driver GPU tự viết bằng Rust cho NVIDIA Jetson. Khi chạy không cần driver kernel của NVIDIA hay thư viện CUDA driver: basso nạp nguyên bản firmware GPU đã ký của NVIDIA và nộp công việc trực tiếp từ user space. Chip Orin được chia thành hai nhân Linux chạy song song qua multikernel; nhân thứ hai giữ GPU và chạy Qwen3.5-0.8B 4-bit. So sánh cùng runtime, cùng GPU kernel, chỉ khác driver: 9,48 so với 10,55 ms/token (khoảng 105,5 so với 94,8 token/s), và cả 1.536 token, logit top-8 lẫn tensor prefill đều khớp từng bit. Điều này cho thấy lớp driver và đường nộp lệnh vẫn có overhead đáng kể có thể cắt bỏ trên thiết bị biên.",
-    "url": "https://x.com/cooloney/status/2129485105454534739",
-    "published": "2026-12-06T14:56:27+07:00",
-    "tags": [
-      "hardware",
-      "linux",
-      "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152935",
-    "source": "vnexpress",
-    "title": "Hà Nội, TP HCM công bố cấu trúc đề thi chung Toán, Văn",
-    "summary": "Sở Giáo dục Hà Nội và TP HCM đã công bố phạm vi, cấu trúc đề Toán, Văn, Tiếng Việt cho kỳ kiểm tra chung cuối kỳ của học sinh lớp 5, 9 và 12, lần đầu được tổ chức theo Thông tư 89 của Bộ. Bài làm trên giấy, đề phải được bảo mật, và sau khi chấm học sinh được xem lại bài cùng lời giải thích kết quả. TP HCM yêu cầu xếp phòng theo số báo danh, mỗi phòng không quá 24 em; học sinh thành phố thi ngày 21–22/12, còn Hà Nội thi ngày 18/12. Kết quả không dùng để xếp hạng hay thi đua, nên phụ huynh và học sinh nên nắm cấu trúc đề để ôn tập đúng trọng tâm.",
-    "url": "https://vnexpress.net/ha-noi-tp-hcm-cong-bo-cau-truc-de-thi-chung-toan-van-5152935.html",
-    "published": "2026-12-06T14:52:43+07:00",
-    "tags": [
-      "giao-duc"
     ]
   }
 ]
