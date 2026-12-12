@@ -1,5 +1,57 @@
 [
   {
+    "id": "vnexpress-5155441",
+    "source": "vnexpress",
+    "title": "Ngành dừa tìm dư địa tỷ USD từ những phần từng bị bỏ đi",
+    "summary": "Tại hội thảo quốc tế CocoNext 2026 ngày 12/12, nhiều đơn vị kể cách ngành dừa Việt Nam kiếm thêm giá trị từ những phần trước đây bị bỏ đi, như mật hoa dừa làm đường hay gáo dừa làm than hoạt tính. HTX dừa hữu cơ Hương Mỹ (Vĩnh Long), từng bị khuyên giải thể, đã góp một tỷ đồng xây xưởng sơ chế 800 m2 và nay xử lý khoảng 20.000 trái mỗi ngày nhờ Betrimex ứng vốn và hỗ trợ quản lý bằng phần mềm. Sokfarm lại chọn khai thác mật hoa dừa để làm đường, giấm và thực phẩm. Câu chuyện cho thấy chế biến sâu là hướng để nông dân thoát cảnh chỉ bán trái thô cho thương lái.",
+    "url": "https://vnexpress.net/nganh-dua-tim-du-dia-ty-usd-tu-nhung-phan-tung-bi-bo-di-5155441.html",
+    "published": "2026-12-12T18:11:36+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/hoa-dua-1797067549-9470-1797068208.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=XkhsPr0yfTY7f-uWo24I0g"
+  },
+  {
+    "id": "x-2131707980273819673",
+    "source": "x",
+    "title": "OpenWhispr: gõ bằng giọng nói miễn phí trên iPhone",
+    "summary": "Một người dùng chia sẻ cách đọc tin nhắn và câu lệnh AI bằng giọng nói trên iPhone mà không tốn tiền, dùng OpenWhispr thay cho Wispr Flow trả phí. Cách làm: cài OpenWhispr từ App Store, thêm nó làm bàn phím iOS và bật Full Access, rồi tạo khóa API miễn phí ở Groq. Trong phần AI Models, chọn Groq với Whisper Large v3 Turbo để nhận giọng và GPT-OSS 120B để làm sạch câu chữ, ngôn ngữ để tự nhận diện. Hạn mức miễn phí của Groq khoảng 8 giờ âm thanh và 2.000 lượt mỗi ngày, đủ cho nhu cầu thường; ứng dụng cũng có chế độ nhận giọng ngay trên máy bằng mô hình cục bộ.",
+    "url": "https://x.com/andr3barroso/status/2131707980273819673",
+    "published": "2026-12-12T18:09:22+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZVZGwZWwAAceh3?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131705666230264058",
+    "source": "x",
+    "title": "Plugin Mobile Home cho Obsidian trên điện thoại",
+    "summary": "Android Police giới thiệu Mobile Home, plugin cộng đồng miễn phí thay trình duyệt file khá rối của Obsidian trên điện thoại bằng một màn hình chính gọn gàng. Plugin có mục Tất cả file, Yêu thích, bộ lọc theo loại Markdown, PDF, Canvas, cho ghim thư mục hay dùng và chọn ba kiểu hiển thị Icon, List hoặc Card. Cài đặt: vào Settings, Community plugins, tắt Restricted Mode, bấm Browse, tìm Mobile Home, Install rồi Enable; sau đó mở bảng lệnh và chạy Open Mobile Home. Điểm hay là không phải sắp xếp lại vault, rất hợp với ai ghi chú Obsidian trên Android lẫn iPhone.",
+    "url": "https://x.com/AndroidPolice/status/2131705666230264058",
+    "published": "2026-12-12T18:00:10+07:00",
+    "tags": [
+      "app",
+      "android",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZVXAdeW8AAPfiy?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155453",
+    "source": "vnexpress",
+    "title": "Khách đi sân bay Đà Nẵng sẽ biết số phút chờ thủ tục",
+    "summary": "Chiều 12/12, đơn vị khai thác nhà ga quốc tế Đà Nẵng (AHT) cùng 13 cơ quan, doanh nghiệp tại sân bay ký thỏa thuận xây dựng \"văn hóa hiếu khách\", có hiệu lực đến hết năm 2030. Camera AI ở khu xuất nhập cảnh và hải quan sẽ đo mật độ khách, tốc độ hàng chờ rồi hiển thị số phút chờ dự kiến ngay tại chỗ xếp hàng ở nhà ga T2. Mục tiêu năm 2026 là thời gian chờ dưới 30 phút khi nhập cảnh và dưới 35 phút khi xuất cảnh, các bên chia sẻ dữ liệu theo thời gian thực để điều người khi khách tăng đột biến. Hành khách cũng có thể chấm điểm chất lượng phục vụ của 14 đơn vị; nhà ga hiện đón hơn 20.000 lượt khách mỗi ngày.",
+    "url": "https://vnexpress.net/khach-di-san-bay-da-nang-se-biet-so-phut-cho-thu-tuc-5155453.html",
+    "published": "2026-12-12T17:39:52+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/hanhkhach-1797068848-8994-1797069292.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=1oxl4vYS3xKLtIGRK8oYSw"
+  },
+  {
     "id": "x-2131698311518175641",
     "source": "x",
     "title": "Open Video Enhancer: phục hồi video gia đình cũ miễn phí",
@@ -12,6 +64,19 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/amplify_video_thumb/2131698203518980096/img/IyXnqFKZ27Reoi2u?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131695326750712200",
+    "source": "x",
+    "title": "Trich: app Mac miễn phí giúp bỏ thói quen giật tóc",
+    "summary": "Một lập trình viên từng mắc chứng trichotillomania (vô thức giật, nhổ tóc) đã làm Trich, ứng dụng miễn phí và mã nguồn mở cho máy Mac để tự kiểm soát thói quen này. Ứng dụng dùng camera của Mac để nhận ra khi tay bạn đưa lên râu, lông mày hoặc da đầu, rồi phủ kín màn hình bằng một lời nhắc màu xanh. Muốn tắt, bạn phải đặt cả hai tay lên hai phím Shift trái và phải trong 3 giây, nhờ đó kịp dừng cơn thôi thúc và dần luyện bỏ thói quen. Không cần tài khoản, mọi hình ảnh xử lý ngay trên máy nên không lo lộ dữ liệu.",
+    "url": "https://x.com/ahmedddd/status/2131695326750712200",
+    "published": "2026-12-12T17:19:05+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "privacy"
+    ]
   },
   {
     "id": "vnexpress-5155442",
@@ -6380,68 +6445,6 @@
     "published": "2026-12-06T12:02:00+07:00",
     "tags": [
       "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2129438376289837244",
-    "source": "x",
-    "title": "IRIS Engine: dịch ngược Jade Engine, đưa Beyond Good & Evil lên Linux 64-bit",
-    "summary": "Lập trình viên ka87 phát hành bản beta IRIS Engine, bản tái hiện bằng dịch ngược của Jade Engine mà Ubisoft dùng cho Beyond Good & Evil (2003), sau dự án kéo dài từ 2015. Engine chạy native 64-bit trên Windows và Linux, dùng SDL3 cho hiển thị, âm thanh và nhập liệu, có backend OpenGL bên cạnh Direct3D 9 gốc, hỗ trợ ultrawide tới 5120×1440 và camera tự do. Các script gameplay gốc đã được khôi phục thành mã nguồn sửa được, mở đường cho mod; tác giả cho biết dùng công cụ AI hỗ trợ ở giai đoạn cuối dịch ngược script. Mã theo GPL-3.0, cần bản GOG gốc, chưa có tay cầm và còn lỗi.",
-    "url": "https://x.com/TheEmporium83/status/2129438376289837244",
-    "published": "2026-12-06T11:50:46+07:00",
-    "tags": [
-      "opensource",
-      "linux",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129437679376855408",
-    "source": "x",
-    "title": "ToolSpace: tổng hợp môi trường huấn luyện agent từ cách tool thật nối với nhau",
-    "summary": "ToolSpace (Renmin, Fudan, Giao thông Thượng Hải) đảo ngược cách tổng hợp môi trường cho agent: thay vì dựng database trước, nó khai thác phụ thuộc dữ liệu, trạng thái và retry giữa các lời gọi tool liền nhau, rồi gom tool liên quan thành môi trường, chỉ sinh database khi thao tác thật sự cần trạng thái thay đổi. Chuỗi tool dài được ghép bằng các bước đi có ý thức trạng thái, rollback khi lỗi, và chỉ giữ task cùng script kiểm tra nếu chuỗi phát lại thành công từ snapshot ban đầu, nhờ đó task kiểm chứng được. Fine-tune trên dữ liệu này nâng điểm trung bình bảy benchmark của GLM-5.2 từ 44,6 lên 56,6, Qwen3.6-35B-A3B từ 23,0 lên 43,2 khi thêm RL.",
-    "url": "https://x.com/jiqizhixin/status/2129437679376855408",
-    "published": "2026-12-06T11:48:00+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129436758488027281",
-    "source": "x",
-    "title": "GT3 Revisited Web: Gran Turismo 3 chạy trong trình duyệt bằng WebAssembly",
-    "summary": "Lập trình viên sxdot cập nhật GT3 Revisited Web, bản port trình duyệt của GT3 Revisited, engine mã nguồn mở do matt-pulsipher dựng lại cho Gran Turismo 3: A-Spec (PS2). Điểm kỹ thuật là nó không giả lập phần cứng PS2: engine đã tái tạo được biên dịch sang WebAssembly và vẽ bằng WebGL2 tăng tốc phần cứng, nên chạy ngay trong trình duyệt Chromium mà không cần cài đặt hay biên dịch. Người chơi chọn file ISO của chính mình, dữ liệu được đọc cục bộ và không tải lên server. Bản mới dựa trên GT3 Revisited v0.9.4, đi kèm trang cộng đồng với mod và công cụ GT Mod Manager để nhập, chuyển đổi xe.",
-    "url": "https://x.com/TheEmporium83/status/2129436758488027281",
-    "published": "2026-12-06T11:44:20+07:00",
-    "tags": [
-      "opensource",
-      "dev",
-      "3d"
-    ]
-  },
-  {
-    "id": "vnexpress-5152928",
-    "source": "vnexpress",
-    "title": "Miền Bắc đón không khí lạnh từ giữa tuần tới",
-    "summary": "Ngày 5/12, trạm Hà Đông (Hà Nội) đo được 30,7 độ C, ngang mức cao kỷ lục ghi nhận năm 1998 trong chuỗi số liệu từ 1973. Nguyên nhân là miền Bắc nằm ở rìa nam rãnh áp thấp trục 24-26 độ vĩ Bắc nên ít mưa, nắng nóng; ngày 6-7/12 vẫn nắng 29-32 độ. Từ 10/12, không khí lạnh tràn về gây mưa và rét về đêm, sáng; Hà Nội có thể chỉ còn 18-22 độ C. Miền Trung có mưa giông 10-12/12, còn Nam Bộ vẫn nắng 32-34 độ. Cơ quan khí tượng dự báo tháng 12 ở Bắc Bộ ấm hơn trung bình nhiều năm 2-3 độ, các đợt lạnh yếu hơn thường lệ.",
-    "url": "https://vnexpress.net/mien-bac-don-khong-khi-lanh-tu-giua-tuan-toi-5152928.html",
-    "published": "2026-12-06T11:27:08+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2129431225995771907",
-    "source": "x",
-    "title": "vphone-windows 0.1.1: chạy iOS 27 trong cửa sổ trên PC Windows",
-    "summary": "Dự án mã nguồn mở vphone-windows 0.1.1 cho chạy iOS 27 thật trong một cửa sổ trên PC Windows, không cần Mac hay Hyper-V. Nền tảng là “virtual research iPhone” Apple cung cấp cho giới nghiên cứu bảo mật, được giả lập bằng một bản fork QEMU; vì host x86 còn guest ARM nên mọi lệnh ARM được dịch sang x86 lúc chạy, không có ảo hóa phần cứng. iOS gửi lệnh Metal tới một GPU ảo, phía host phát lại và dịch sang Vulkan để card thật vẽ, còn RAM khách là vùng nhớ dùng chung nên đồ họa đọc texture không cần sao chép. Hiện còn chậm: mở app lần đầu 10-15 giây, khoảng 16 fps, và tạo image vẫn cần WSL2 vài giờ.",
-    "url": "https://x.com/everettjf/status/2129431225995771907",
-    "published": "2026-12-06T11:22:21+07:00",
-    "tags": [
-      "opensource",
-      "dev",
-      "security"
     ]
   }
 ]
