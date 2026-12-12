@@ -1,5 +1,17 @@
 [
   {
+    "id": "x-2131737469083070783",
+    "source": "x",
+    "title": "YouTube xuất hiện trên Android Auto, chỉ xem khi đỗ xe",
+    "summary": "YouTube đang dần có mặt trên màn hình Android Auto của một số xe, cho phép xem video khi xe đang đỗ, ví dụ lúc sạc điện hay chờ đón người. Khi chuyển sang số chạy, cả hình và tiếng đều dừng; tính năng nghe tiếp chỉ bằng âm thanh cho YouTube Premium vẫn chưa có. Theo Softonic, cần điện thoại Android 17 trở lên, người dùng báo cần Android Auto 18.3 beta, video tối đa 1080p 60fps. Hãng đầu tiên gồm BMW, Ford, Hyundai, Kia, Mercedes-Benz, Volvo, nhưng việc mở là từ phía máy chủ nên cứ kiểm tra màn hình xe của bạn.",
+    "url": "https://x.com/softonic/status/2131737469083070783",
+    "published": "2026-12-12T20:06:33+07:00",
+    "tags": [
+      "android",
+      "app"
+    ]
+  },
+  {
     "id": "x-2131721584310378577",
     "source": "x",
     "title": "Vorssaint: app Mac miễn phí thay cả chục tiện ích",
@@ -211,9 +223,9 @@
   {
     "id": "vnexpress-5155411",
     "source": "vnexpress",
-    "title": "Nổ dây chuyền tại nhà máy thuốc súng Serbia, 300 người bị thương",
-    "summary": "Khoảng 3h30 sáng 12/12, một nhà kho của nhà máy thuốc súng Prva Iskra Baric ở thị trấn Baric, cách thủ đô Belgrade (Serbia) chừng 30 km, phát nổ lớn rồi kéo theo nhiều vụ nổ nhỏ liên tiếp. Người đứng đầu cơ quan ứng phó khẩn cấp Serbia cho biết một lính cứu hỏa đã thiệt mạng và khoảng 700 người bị thương, một số ca nguy kịch. Toàn bộ thị trấn khoảng 6.000 dân được lệnh sơ tán vì lo lửa lan sang khu vực còn chứa vật liệu nổ, và gần như nhà nào cũng bị hư hại. Nhà máy thành lập năm 1938, là một trong số ít cơ sở trên thế giới tự có công nghệ sản xuất thuốc nổ mạnh; nguyên nhân vụ nổ hiện chưa rõ.",
-    "url": "https://vnexpress.net/nha-may-thuoc-sung-no-du-doi-ca-thi-tran-so-tan-5155411.html",
+    "title": "Nhà máy thuốc súng nổ dữ dội, gây địa chấn 3,1 độ",
+    "summary": "Rạng sáng 12/12, kho của nhà máy thuốc súng Prva Iskra ở thị trấn Baric, cách thủ đô Belgrade của Serbia khoảng 30 km, phát nổ và kéo theo hàng loạt vụ nổ dây chuyền. Sức nổ mạnh tới mức cơ quan địa chấn ghi nhận rung chấn tương đương động đất 3,1 độ. Cơ quan ứng phó khẩn cấp cho biết ít nhất 7 người chết và khoảng 1.600 người bị thương, gần như mọi ngôi nhà trong thị trấn 6.000 dân đều hư hại. Giới chức đã sơ tán toàn bộ thị trấn vì lo cháy lan sang khu còn chứa thuốc nổ, và chưa loại trừ khả năng phá hoại.",
+    "url": "https://vnexpress.net/nha-may-thuoc-sung-no-du-doi-gay-dia-chan-3-1-do-5155411.html",
     "published": "2026-12-12T14:54:26+07:00",
     "tags": [
       "the-gioi"
@@ -259,6 +271,20 @@
     "image": "https://pbs.twimg.com/media/HZUf0BVa4AAAToJ?format=jpg&name=small"
   },
   {
+    "id": "x-2131641595430674673",
+    "source": "x",
+    "title": "Free Game Claimer: tự nhận game miễn phí cho bạn",
+    "summary": "Free Game Claimer là tiện ích trình duyệt miễn phí, mã nguồn mở, tự kiểm tra và nhận game tặng trên Epic Games, Steam, GOG, IndieGala và Prime Gaming để bạn không bỏ lỡ đợt nào. Bạn chỉ cần đăng nhập các cửa hàng trong cùng trình duyệt, chọn cửa hàng và lịch kiểm tra như mỗi 1, 6, 12 giờ hoặc mỗi ngày. Tiện ích dùng phiên đăng nhập sẵn có, không đòi mật khẩu và không theo dõi người dùng. Có bản cho Chrome và Firefox trên cửa hàng tiện ích chính thức, mã nguồn ở github.com/spin311/epic-free-games-claim.",
+    "url": "https://x.com/itsawful911/status/2131641595430674673",
+    "published": "2026-12-12T13:45:34+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "game"
+    ],
+    "image": "https://pbs.twimg.com/media/HZUcuZWaUAAolag?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155352",
     "source": "vnexpress",
     "title": "Tàu Voyager 1 nối lại liên lạc với Trái Đất sau 4 tuần im lặng",
@@ -273,14 +299,14 @@
   {
     "id": "vnexpress-5155394",
     "source": "vnexpress",
-    "title": "Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027",
-    "summary": "Công ty GSM thông báo tạm ngừng dịch vụ giao đồ ăn Green SM Food từ ngày 11/1/2027 để nâng cấp nền tảng, sau khoảng một năm rưỡi hoạt động. Đơn hàng chỉ được nhận đến 23h59 ngày 10/1/2027; sau đó các gian hàng biến mất khỏi app và hợp đồng với nhà hàng chấm dứt, doanh nghiệp cam kết hoàn tất nghĩa vụ tài chính với đối tác và khách. Green SM vào thị trường từ tháng 6 năm ngoái với 2.000 nhà hàng ở Hà Nội, khác biệt nhờ tính năng \"không ghép đơn\" giao thẳng tới khách. Một số quán tiếc vì lượng đơn tuy ít nhưng ổn định và ít khiếu nại.",
-    "url": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-5155394.html",
+    "title": "Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027 để nâng cấp nền tảng",
+    "summary": "Green SM thông báo tạm dừng dịch vụ giao đồ ăn từ 11/1/2027 để nâng cấp nền tảng, sau khoảng một năm rưỡi hoạt động. Đơn hàng chỉ được nhận đến 23h59 ngày 10/1/2027, sau đó các gian hàng biến mất khỏi app Green SM Food và hợp đồng với nhà hàng cũng chấm dứt. Mảng này ra mắt tháng 6 năm ngoái với 2.000 quán ở Hà Nội, nổi bật nhờ tính năng không ghép đơn, giao thẳng từ quán tới khách. Công ty cam kết hoàn tất nghĩa vụ tài chính với đối tác; các dịch vụ chở khách và giao hàng vẫn chạy bình thường.",
+    "url": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html",
     "published": "2026-12-12T13:30:20+07:00",
     "tags": [
       "kinh-doanh"
     ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-5ec4b4866333e36dba22-17970-3888-8372-1797056034.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rEkiCMPNnGPyRJB2nGrPMw"
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/nen-tang-gsm-1797063641-3239-1797063657.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ojSW3rFLhGzA5xWbfN64LQ"
   },
   {
     "id": "x-2131637072217636910",
@@ -295,6 +321,19 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZUYl9BWIAAmHk3?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131632899602391047",
+    "source": "x",
+    "title": "Zotero: sắp xếp tài liệu, ghi chú đọc miễn phí",
+    "summary": "Một bài đăng được nhiều người lưu lại gợi ý Zotero cho ai hay đọc tài liệu: app miễn phí, mã nguồn mở, gom bài báo nghiên cứu, sách, trích dẫn, đoạn đánh dấu và ghi chú về một chỗ. Zotero tự nhận ra tài liệu khi bạn duyệt web và lưu chỉ bằng một cú nhấp, sau đó cho phân loại theo bộ sưu tập, gắn thẻ và tạo danh mục tham khảo ngay trong Word, LibreOffice hay Google Docs. App có bản cho Windows, Mac, Linux, Android và iOS, tải tại zotero.org. Rất hợp với sinh viên hoặc người hay viết báo cáo cần trích nguồn.",
+    "url": "https://x.com/kartikktwt/status/2131632899602391047",
+    "published": "2026-12-12T13:11:01+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity"
+    ]
   },
   {
     "id": "x-2131609531264450673",
@@ -6424,41 +6463,6 @@
     "tags": [
       "ai",
       "dev"
-    ]
-  },
-  {
-    "id": "x-2129466362720354553",
-    "source": "x",
-    "title": "boxfork: sandbox tự host cho agent, gVisor, snapshot và fork",
-    "summary": "boxfork là dự án mã nguồn mở Apache-2.0 vừa công khai, biến một máy Linux thành dịch vụ sandbox cho agent chạy code mà không phải thuê dịch vụ hosted. Nó là một binary Go; mỗi sandbox chạy dưới gVisor với kernel riêng, có thể snapshot rồi fork để agent thử mười cách sửa từ cùng một trạng thái, và gpu=1 gán nguyên một GPU NVIDIA. Có SDK Python, TypeScript, CLI và MCP server, không cần tài khoản hay telemetry. Tạo sandbox từ warm pool mất 1,5 ms trung vị (139,2 ms nếu không có pool), lệnh tiếp theo 4 ms. Tác giả nói rõ giới hạn: số liệu đo trên VM arm64 lồng nhau, chưa chạy GPU thật hay x86_64, snapshot chỉ giữ file chứ không giữ tiến trình, và Pod Runpod thường chặn namespace mà gVisor cần.",
-    "url": "https://x.com/deeponailabs/status/2129466362720354553",
-    "published": "2026-12-06T13:41:59+07:00",
-    "tags": [
-      "opensource",
-      "dev",
-      "security"
-    ]
-  },
-  {
-    "id": "vnexpress-5152955",
-    "source": "vnexpress",
-    "title": "Vietjet mở đường bay TP HCM - Maldives qua Colombo",
-    "summary": "Vietjet khai trương đường bay TP HCM - Maldives từ ngày 5/12, ba chuyến khứ hồi mỗi tuần vào thứ 3, 5, 7, quá cảnh ở Colombo (Sri Lanka) khoảng 1-1,5 giờ. Chuyến đầu VJ1815 hạ cánh sân bay Velana và chuyến VJ1816 đưa khách về TP HCM cùng ngày; khách có thể mua trọn hành trình hoặc riêng chặng Colombo - Maldives. Đây là lựa chọn bay thẳng hiếm hoi cho du khách Việt muốn tới quần đảo nghỉ dưỡng này. Hãng dự kiến mở tiếp đường Hà Nội - Colombo - Maldives vào tháng 2/2027, cùng các tuyến Nha Trang - Singapore, Đà Nẵng - Jakarta, Đà Nẵng - Osaka và TP HCM - Western Sydney.",
-    "url": "https://vnexpress.net/vietjet-mo-duong-bay-tp-hcm-maldives-qua-colombo-5152955.html",
-    "published": "2026-12-06T13:30:00+07:00",
-    "tags": [
-      "kinh-doanh"
-    ]
-  },
-  {
-    "id": "x-2129460348243906912",
-    "source": "x",
-    "title": "Mổ xẻ khai thác lỗ hổng WP Rocket CVE-2026-125812 ngoài thực tế",
-    "summary": "Daniel Cid (NOC.org) phân tích các vụ khai thác thật lỗ hổng CVE-2026-125812 của plugin WordPress WP Rocket, ảnh hưởng bản 3.15 đến 3.24.1 khi bật LazyLoad nền CSS hoặc tự host Google Fonts. Script đo trang của plugin gửi báo cáo qua admin-ajax với action rocket_beacon, rồi server tải các URL trong báo cáo về lưu; do kiểm tra lỏng, kẻ tấn công khai URL tới file .php trên máy mình, giả dạng stylesheet, và WP Rocket lưu nguyên file PHP vào thư mục cache. Sau đó chúng liên tục tải trang với tham số tìm kiếm mới để ép dựng lại cache rồi gọi file để thực thi dropper cài backdoor. Nonce in sẵn trong trang nên không bảo vệ được gì; cần nâng lên 3.24.2.",
-    "url": "https://x.com/danielcid/status/2129460348243906912",
-    "published": "2026-12-06T13:18:05+07:00",
-    "tags": [
-      "security"
     ]
   }
 ]
