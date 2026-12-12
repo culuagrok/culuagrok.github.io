@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5154808",
+    "source": "vnexpress",
+    "title": "Apple có thể ra bốn phiên bản iPhone Pro 2027",
+    "summary": "Theo ETNews (Hàn Quốc) dẫn nguồn chuỗi cung ứng, Apple đang phát triển bốn mẫu iPhone cao cấp cho đợt ra mắt tháng 9/2027. Hai mẫu sẽ dùng màn hình OLED cong cả bốn cạnh gần như không viền, do Samsung Display và LG Display cung cấp tấm nền, hai mẫu còn lại giữ mặt kính phẳng; bản Pro có màn 6,27 inch, bản Pro Max 6,86 inch. Cấu hình bên trong được cho là tương đương, khác biệt chủ yếu ở màn hình và thiết kế, và tên gọi có thể tách thành iPhone 19 Pro cho bản phẳng và iPhone 20 Pro cho bản không viền nhân dịp 20 năm iPhone. Một bằng sáng chế mới còn mô tả thân máy như khối kính liền mạch, có thể giấu cụm camera sau chìm dưới lớp kính.",
+    "url": "https://vnexpress.net/apple-co-the-ra-bon-phien-ban-iphone-pro-2027-5154808.html",
+    "published": "2026-12-12T15:00:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/iphone-1796951111-8524-1796951117.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tby_RuYu2Yhs9JnFIDEeUA"
+  },
+  {
+    "id": "vnexpress-5155411",
+    "source": "vnexpress",
+    "title": "Nổ dây chuyền tại nhà máy thuốc súng Serbia, 300 người bị thương",
+    "summary": "Khoảng 3h30 sáng 12/12, một nhà kho của nhà máy thuốc súng Prva Iskra Baric ở thị trấn Baric, cách thủ đô Belgrade (Serbia) chừng 30 km, phát nổ lớn rồi kéo theo nhiều vụ nổ nhỏ liên tiếp. Người đứng đầu cơ quan ứng phó khẩn cấp Serbia cho biết một lính cứu hỏa đã thiệt mạng và khoảng 700 người bị thương, một số ca nguy kịch. Toàn bộ thị trấn khoảng 6.000 dân được lệnh sơ tán vì lo lửa lan sang khu vực còn chứa vật liệu nổ, và gần như nhà nào cũng bị hư hại. Nhà máy thành lập năm 1938, là một trong số ít cơ sở trên thế giới tự có công nghệ sản xuất thuốc nổ mạnh; nguyên nhân vụ nổ hiện chưa rõ.",
+    "url": "https://vnexpress.net/nha-may-thuoc-sung-no-du-doi-ca-thi-tran-so-tan-5155411.html",
+    "published": "2026-12-12T14:54:26+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/Serbiaezgifcomvideotogifconver-1216-5192-1797064789.gif?w=1200&h=675&q=100&dpr=1&fit=crop&s=D1GGDT2O1SXs4_nNfx92cw&t=image"
+  },
+  {
     "id": "vnexpress-5155404",
     "source": "vnexpress",
     "title": "Đường dẫn về triển lãm Quốc phòng quốc tế tắc nhiều km",
@@ -60,6 +84,20 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/wm1-wm1-5ec4b4866333e36dba22-17970-3888-8372-1797056034.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rEkiCMPNnGPyRJB2nGrPMw"
+  },
+  {
+    "id": "x-2131637072217636910",
+    "source": "x",
+    "title": "Claude Duet ra khỏi bản thử, tự lo việc từ email và lịch",
+    "summary": "Anthropic vừa đưa Claude Duet ra khỏi giai đoạn thử nghiệm và mở cho người dùng ở hơn 150 quốc gia, theo changelog của Claude. Duet đọc email và lịch của bạn, gửi bản tóm tắt buổi sáng về việc gấp và việc có thể để sau, rồi chủ động làm trước như hẹn giờ gọi khách hay soạn bộ slide còn dang dở. Nó có trình duyệt riêng trên đám mây nên vẫn chạy khi điện thoại nằm trong túi, và vẫn hỏi lại trước khi thanh toán hay xóa dữ liệu. Tính năng chỉ có trên gói trả phí (Pro, Max, Ultra, Team), chưa có ở Anh và EU; nên thử với một tài khoản email trước vì đây là bước trao khá nhiều quyền.",
+    "url": "https://x.com/nwabishop/status/2131637072217636910",
+    "published": "2026-12-12T13:27:36+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZUYl9BWIAAmHk3?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5154765",
@@ -370,6 +408,20 @@
     "image": "https://pbs.twimg.com/media/HZSyOUEXkAEaHC7?format=jpg&name=small"
   },
   {
+    "id": "x-2131524482493788413",
+    "source": "x",
+    "title": "Hades: biến PC cũ thành đầu phát Dolby Vision miễn phí",
+    "summary": "Hades là bản LibreELEC độc lập, miễn phí, mã nguồn mở trên GitHub, biến một PC x86 64-bit thành máy chiếu phim chạy thẳng vào Kodi, theo How-To Geek. Điểm đáng chú ý là phát Dolby Vision gốc, kể cả lớp nâng cao (FEL) của đĩa 4K Blu-ray Profile 7, dùng card đồ họa Nvidia, AMD hoặc Intel, cả đồ họa tích hợp. Nó còn hỗ trợ HDR10+, Blu-ray 3D và xuất nguyên bản âm thanh TrueHD Atmos, DTS:X sang ampli. Có thể khởi động từ USB hoặc dùng trình cài trên Windows để cài song song; nên dùng SSD và cổng HDMI 2.1. Đây không phải bản chính thức của Kodi hay LibreELEC và chưa được Dolby chứng nhận.",
+    "url": "https://x.com/howtogeek/status/2131524482493788413",
+    "published": "2026-12-12T06:00:13+07:00",
+    "tags": [
+      "opensource",
+      "app",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSyOJ7XMAA1Ins?format=jpg&name=small"
+  },
+  {
     "id": "x-2131524475774501208",
     "source": "x",
     "title": "Mẹo: bật “chế độ khách sạn” để TV thông minh của bố mẹ dễ dùng hơn",
@@ -550,6 +602,19 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZSJCrvXsAAxCWH?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131479186933969134",
+    "source": "x",
+    "title": "Android Auto lộ giao diện Cielo mới trên bản beta",
+    "summary": "Giao diện Cielo mà Google chuẩn bị cho Android Auto đã bắt đầu xuất hiện với một số tài xế tham gia chương trình beta, theo các bài đăng trên Reddit được Android Police tổng hợp. Thay vì mỗi ứng dụng nằm gọn trong một ô riêng, Cielo cho một ứng dụng chính (thường là Google Maps) chiếm toàn màn hình, còn các ứng dụng khác hiện thành cửa sổ nổi phía trên, giống cách Windows xếp cửa sổ. Bên cạnh có thêm thanh sidebar để mở nhanh ứng dụng hay dùng mà không phải lục ngăn kéo ứng dụng. Bản chính thức dự kiến ra năm 2027; ai muốn xem sớm có thể đăng ký beta Android Auto miễn phí, dù giao diện thay đổi tùy mẫu xe.",
+    "url": "https://x.com/AndroidPolice/status/2131479186933969134",
+    "published": "2026-12-12T03:00:13+07:00",
+    "tags": [
+      "android",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSJBlrWcAAS4Oz?format=jpg&name=small"
   },
   {
     "id": "x-2131467622713565284",
@@ -6369,63 +6434,6 @@
       "ai",
       "opensource",
       "dev"
-    ]
-  },
-  {
-    "id": "vnexpress-5152887",
-    "source": "vnexpress",
-    "title": "Nỗi phẫn nộ sau khi đầu bếp gốc Hoa bị đánh đến chết ở Mỹ",
-    "summary": "Đầu bếp gốc Hoa Liang Jiecai, 42 tuổi, qua đời ngày 4/12, chín ngày sau khi bị nhóm ba thiếu niên hành hung trên tàu điện ngầm ở Brooklyn, New York. Theo cảnh sát, anh bỏ chạy khi tàu dừng nhưng bị hai nghi phạm đuổi theo ra sân ga tiếp tục tấn công, video cho thấy một người vẫn giẫm vào đầu khi anh đã bất tỉnh. Ba nghi phạm gồm các em 12, 15 và 17 tuổi đã bị bắt với cáo buộc hành hung và cố ý giết người, động cơ chưa được công bố. Vụ việc khiến cộng đồng người Hoa ở Bắc Mỹ phẫn nộ, lo ngại cho những lao động nhập cư gốc Á thường làm dịch vụ ca đêm.",
-    "url": "https://vnexpress.net/noi-phan-no-sau-khi-dau-bep-goc-hoa-bi-danh-den-chet-o-my-5152887.html",
-    "published": "2026-12-06T09:37:47+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "x-2129403900935459267",
-    "source": "x",
-    "title": "llama-voice.cpp: stack giọng nói local gói trong một binary 711 KB",
-    "summary": "ArifiLabs mở mã llama-voice.cpp v0.1.0, gom cả stack giọng nói local vốn chạy rải rác trên bốn tiến trình Python, PyTorch, ONNX, Node.js và ffmpeg (tốn khoảng 3,6 GB RAM) vào một binary C++20 chỉ 711 KB, dùng ggml-vulkan cho iGPU AMD và AVX-512. Trên mini PC Beelink SER7 (Ryzen 7 7840HS, Radeon 780M), RAM khi sẵn sàng giảm từ 3.267 MiB xuống 471 MB, không chiếm VRAM khi rảnh. Nhân bản giọng nhanh hơn 2,49 lần (1.525 xuống 612 ms), TTS trên CPU nhanh hơn 5,39 lần (239 xuống 44 ms), STT Moonshine nhanh hơn 1,12–1,48 lần. Ý chính: với máy yếu, chi phí “audio tax” của runtime và daemon thường lớn hơn bản thân mô hình.",
-    "url": "https://x.com/ArifiLabs/status/2129403900935459267",
-    "published": "2026-12-06T09:33:47+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129402446858359071",
-    "source": "x",
-    "title": "CADAgentBench: agent thiết kế chi tiết cơ khí qua kiểm tra hiện, trượt khi tải lệch",
-    "summary": "CADAgentBench thử 11 agent trên 200 bài công khai lấy từ chi tiết công nghiệp thật: dựng lại chi tiết đúng milimét từ bản vẽ (trung vị 35 kích thước), và thiết kế chi tiết nhẹ nhất chịu được tải theo tiêu chuẩn của 55 lĩnh vực. Agent được chạy solver FEM tùy ý; GPT-6.1 Sol qua 98% kiểm tra nhìn thấy, nhưng khi giám khảo thêm quá tải 10% và tải lệch chỉ còn 70% sống sót. Bài học chính: khoảng hai phần ba lỗi của các agent mạnh là chi tiết “tối ưu khít” bài kiểm tra, chỉ giữ dự trữ tải trung vị 6% so với 23% ở chi tiết đạt. Với bản vẽ dày đặc, 46-64% lỗi là gán kích thước nhầm feature; Gemini 4 Argon dẫn chung với 75 điểm.",
-    "url": "https://x.com/omeganyanya/status/2129402446858359071",
-    "published": "2026-12-06T09:28:00+07:00",
-    "tags": [
-      "ai",
-      "3d"
-    ]
-  },
-  {
-    "id": "vnexpress-5152852",
-    "source": "vnexpress",
-    "title": "Trung Quốc hoàn thành thử nghiệm tàu viên đạn nhanh nhất thế giới",
-    "summary": "Tàu cao tốc CR450 của Trung Quốc đã hoàn tất thử nghiệm với tốc độ vận hành thương mại mục tiêu 400 km/h, có lúc chạm 453 km/h, sau 70 bài kiểm tra và hơn 600.000 km chạy đánh giá. Tàu tăng tốc từ 0 lên 350 km/h trong 4 phút 40 giây, nhanh hơn 100 giây so với dòng Fuxing hiện tại. Bí quyết nằm ở khí động học: mũi tàu dài thêm từ 12,5 lên 15 m, bánh xe được bọc kín, tàu thấp hơn 20 cm và nhẹ hơn 50 tấn, giúp tổng lực cản giảm 22%. Khi đưa vào khai thác, CR450 sẽ là tàu chở khách trên ray thông thường nhanh nhất thế giới, tiêu thụ khoảng 22 kWh mỗi km.",
-    "url": "https://vnexpress.net/trung-quoc-hoan-thanh-thu-nghiem-tau-vien-dan-nhanh-nhat-the-gioi-5152852.html",
-    "published": "2026-12-06T09:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "vnexpress-5152813",
-    "source": "vnexpress",
-    "title": "Ai được nghỉ hưu trước tuổi?",
-    "summary": "Tuổi nghỉ hưu đang tăng dần: năm 2027, lao động điều kiện bình thường nghỉ hưu khi nam đủ 61 tuổi 9 tháng, nữ đủ 57 tuổi 4 tháng, với ít nhất 15 năm đóng BHXH. Theo Luật BHXH 2024, người làm nghề nặng nhọc, độc hại hoặc ở vùng đặc biệt khó khăn được nghỉ sớm tối đa 5 năm mà không bị giảm tỷ lệ lương hưu; thợ mỏ hầm lò có đủ 15 năm làm nghề được nghỉ sớm tới 10 năm. Từ 2026, giáo viên mầm non cũng được nghỉ sớm tối đa 5 năm nếu có nguyện vọng. Riêng người suy giảm khả năng lao động từ 61% trở lên, cần ít nhất 20 năm đóng BHXH và bị trừ 2% tỷ lệ hưởng cho mỗi năm nghỉ trước tuổi.",
-    "url": "https://vnexpress.net/ai-duoc-nghi-huu-truoc-tuoi-5152813.html",
-    "published": "2026-12-06T09:00:00+07:00",
-    "tags": [
-      "xa-hoi"
     ]
   }
 ]
