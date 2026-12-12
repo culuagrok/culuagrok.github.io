@@ -1,5 +1,17 @@
 [
   {
+    "id": "vnexpress-5155278",
+    "source": "vnexpress",
+    "title": "Tổng Bí thư, Chủ tịch nước lên đường dự hội nghị G20 ở Mỹ",
+    "summary": "Sáng 12/12, Tổng Bí thư, Chủ tịch nước Tô Lâm rời Hà Nội sang Mỹ dự Hội nghị Thượng đỉnh G20 và làm việc song phương từ ngày 12 đến 15/12, theo lời mời của Tổng thống Donald Trump. Đây là lần đầu ông tham dự thượng đỉnh G20. Đi cùng đoàn có nhiều lãnh đạo cấp cao như Phó thủ tướng, Bộ trưởng Quốc phòng Phan Văn Giang và Bộ trưởng Khoa học và Công nghệ Vũ Hải Quân. Tại hội nghị, các nhà lãnh đạo sẽ bàn về tình hình kinh tế thế giới và hợp tác trong năng lượng, khoa học công nghệ, đổi mới sáng tạo. Phía Việt Nam coi lời mời này là dấu hiệu Mỹ coi trọng quan hệ Đối tác Chiến lược Toàn diện giữa hai nước.",
+    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-len-duong-du-hoi-nghi-g20-o-my-5155278.html",
+    "published": "2026-12-12T09:20:08+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/wm30-wm30-vnapotaltongbithuchutichn-4683-7600-1797040244.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=5YgxhvDRa33QGzn2XWV4qg"
+  },
+  {
     "id": "vnexpress-5155266",
     "source": "vnexpress",
     "title": "Người cao tuổi nhất thế giới qua đời",
@@ -52,6 +64,19 @@
     "image": "https://pbs.twimg.com/media/HZS0Vu4XQAEApgl?format=jpg&name=small"
   },
   {
+    "id": "x-2131525452095230302",
+    "source": "x",
+    "title": "Suno có mặt trong ChatGPT: soạn nhạc, remix nhạc Giáng sinh ngay trong khung chat",
+    "summary": "Ứng dụng tạo nhạc bằng AI Suno giờ đã dùng được ngay bên trong ChatGPT, theo thử nghiệm của Min Choi với model GPT-6.3 Astra. Cách dùng: tìm Suno trong thư mục ứng dụng (app directory) của ChatGPT, kết nối tài khoản rồi gõ yêu cầu như “làm một bài lo-fi về sáng Chủ nhật mưa”. Suno còn thêm hơn 40 bài nhạc Giáng sinh thuộc phạm vi công cộng như Jingle Bells, Silent Night để bạn remix bằng nhiều thứ tiếng, và tính năng Suno Visuals tạo video minh họa cho bài hát. Việc tạo nhạc dùng gói Suno hiện có của bạn, nên tiện cho ai muốn làm nhạc tặng dịp lễ mà không phải chuyển qua lại giữa các app.",
+    "url": "https://x.com/minchoi/status/2131525452095230302",
+    "published": "2026-12-12T06:04:04+07:00",
+    "tags": [
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2131524483324256256/img/pN8Sdx4ZAaLJ02gK?format=jpg&name=small"
+  },
+  {
     "id": "x-2131524487698919509",
     "source": "x",
     "title": "Ente Auth: app xác thực 2 lớp miễn phí thay Google Authenticator",
@@ -65,6 +90,18 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZSyOUEXkAEaHC7?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131524475774501208",
+    "source": "x",
+    "title": "Mẹo: bật “chế độ khách sạn” để TV thông minh của bố mẹ dễ dùng hơn",
+    "summary": "Một bài của XDA Developers chỉ ra rằng nhiều TV thông minh gia đình có ẩn chế độ Hotel Mode, vốn dùng cho TV khách sạn để khách không làm rối cài đặt. Một số TV Samsung và Panasonic có tính năng này; với vài mẫu Panasonic, giữ nút giảm âm lượng trên TV rồi bấm nút Input trên remote ba lần, còn Sony gọi là Pro mode và bật bằng tổ hợp Display, Mute, Vol+, Home. Tác giả dùng nó để TV luôn mở đúng cổng HDMI của đầu cáp, đặt âm lượng khởi động và mức tối đa, khóa phần chỉnh hình và dò kênh. Nên tra đúng model trước khi thử, vì có hãng giấu chế độ này trong menu dịch vụ, chỉnh nhầm có thể gây lỗi.",
+    "url": "https://x.com/xdadevelopers/status/2131524475774501208",
+    "published": "2026-12-12T06:00:11+07:00",
+    "tags": [
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZSyNixWcAAovT_?format=jpg&name=small"
   },
   {
     "id": "x-2131509420987167189",
@@ -261,6 +298,21 @@
     ]
   },
   {
+    "id": "x-2131441394778825174",
+    "source": "x",
+    "title": "LTX Desktop: ứng dụng mã nguồn mở tạo và sửa video AI ngay trên máy",
+    "summary": "LTX Desktop của Lightricks là ứng dụng mã nguồn mở để tạo video AI ngay trên máy tính, chạy trên Windows và Linux có card NVIDIA hoặc máy Mac chip Apple Silicon. Ứng dụng tạo video từ chữ, từ ảnh (chọn khung đầu, khung cuối) hoặc từ âm thanh, sửa lại một đoạn clip với Retake, kéo dài clip với Extend, và có sẵn các hiệu ứng như ngày thành đêm, khử nhòe, tô màu hay phong cách đất sét. Vì xử lý trên phần cứng của bạn, prompt và ảnh không rời máy trừ khi bạn bật tính năng đám mây tùy chọn. App đang ở bản beta, tải từ GitHub (Lightricks/LTX-Desktop) và còn điều khiển được từ điện thoại trong cùng mạng.",
+    "url": "https://x.com/GithubProjects/status/2131441394778825174",
+    "published": "2026-12-12T00:30:03+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "opensource",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZRmpzcbwAAcebr?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155188",
     "source": "vnexpress",
     "title": "Bộ Tài chính không đồng ý tăng giá vé số lên tới 50.000 đồng",
@@ -322,6 +374,18 @@
       "suc-khoe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/1-1796996452-4184-1796996525.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aQ6UdGXZKNH6J3UMAkVYew"
+  },
+  {
+    "id": "vnexpress-5155184",
+    "source": "vnexpress",
+    "title": "Việt Nam muốn tự sản xuất ray đường sắt tốc độ cao",
+    "summary": "Bộ Xây dựng đang xem xét đặt hàng ba nhiệm vụ nghiên cứu cho đường sắt tốc độ cao và đường sắt đô thị: sản xuất ray, phát triển kết cấu đường ray và xử lý nền đất yếu, với yêu cầu nội địa hóa tối thiểu 40%. Các nhiệm vụ dự kiến kéo dài 48 tháng, từ tháng 1/2027 đến tháng 12/2030. Viện Công nghệ thuộc Tổng cục Công nghiệp quốc phòng đăng ký chủ trì làm chủ công nghệ sản xuất ray, phụ kiện và bộ ghi, phối hợp với Hòa Phát Dung Quất và Đại học Giao thông vận tải, nhắm tới tiêu chuẩn châu Âu. Nếu thành công, Việt Nam sẽ giảm phụ thuộc nhập khẩu cho các dự án đường sắt lớn sắp triển khai.",
+    "url": "https://vnexpress.net/viet-nam-muon-tu-san-xuat-ray-duong-sat-toc-do-cao-5155184.html",
+    "published": "2026-12-11T20:48:18+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/dsc-ktx-seoul-koreax6-jpg-1796-2512-3438-1796991135.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=RCJgEnk8DEqwuwmxK1xdug"
   },
   {
     "id": "vnexpress-5155190",
@@ -6324,69 +6388,6 @@
     "published": "2026-12-06T04:23:57+07:00",
     "tags": [
       "ai"
-    ]
-  },
-  {
-    "id": "x-2129325459053944902",
-    "source": "x",
-    "title": "NoteBank: cho mô hình linear attention “ghi chú” để đọc lại ở 1 triệu token",
-    "summary": "Ali Hatamizadeh, đồng tác giả Gated DeltaNet, phân tích bài NoteBank (arXiv 2610.15715). Mô hình linear attention nén cả ngữ cảnh vào một trạng thái cố định nên rẻ nhưng quên nhiều. NoteBank chép vài token nổi bật nhất của mỗi đoạn khoảng 512 token ra kho phụ, đánh địa chỉ bằng chính query vector của mô hình; khi có câu hỏi, mỗi kênh layer-head bỏ phiếu chọn ghi chú, vài ghi chú thắng được “replay” lại như token thường cho mô hình đóng băng, không cần huấn luyện hay retriever. Trên RULER 1M token, mô hình 1,3B gần như 0% nay tăng 70% với GDN, 38% với Mamba-2; Qwen3.5-9B lai tăng LongBench-v2 từ 46,1% lên 49,3%. Kho chỉ tốn khoảng 24-37 MiB trên GPU, định tuyến mất 26 ms trên H100.",
-    "url": "https://x.com/ahatamiz1/status/2129325459053944902",
-    "published": "2026-12-06T04:22:05+07:00",
-    "tags": [
-      "ai"
-    ]
-  },
-  {
-    "id": "x-2129325009298473395",
-    "source": "x",
-    "title": "Cloudflare thử chiến lược chia chunk JS cho Workers thay vì một file khổng lồ",
-    "summary": "Steve Faulkner (@southpolesteve) cho biết Cloudflare Workers hiện gom toàn bộ code thành một file bundle lớn: đơn giản, nhưng sửa một dòng là toàn bộ bundle đổi hash, không cache được giữa các lần deploy và không tận dụng được module registry mới. Ngược lại, không bundle thì build nhanh nhưng tốn CPU lúc khởi động vì phải nạp nhiều module. Anh viết một plugin Vite 8 để agent tự benchmark vài chiến lược chia chunk trên Worker thật và gửi kết quả thành GitHub issue, trước khi đổi mặc định của @cloudflare/vite-plugin và cf CLI. Bài học là cân bằng giữa cache theo module (hash nội dung) và chi phí cold start do nhiều lần fetch module.",
-    "url": "https://x.com/southpolesteve/status/2129325009298473395",
-    "published": "2026-12-06T04:20:17+07:00",
-    "tags": [
-      "dev",
-      "web",
-      "cloudflare"
-    ]
-  },
-  {
-    "id": "x-2129319910450905162",
-    "source": "x",
-    "title": "PocketRL: huấn luyện RL cho model 7B trên một RTX 5090 với 4,71 USD",
-    "summary": "PocketRL là dự án mã nguồn mở (dualverse-ai/pocketrl) đưa việc học tăng cường cho model 7B, vốn cần khoảng 113 GiB bộ nhớ, xuống vừa một card RTX 5090. Hai mẹo do một agent nghiên cứu tự động tìm ra: ActGRA cho Adam chạy trong một cơ sở nhỏ khớp với activation đầu vào từng lớp nên trạng thái optimizer co lại mạnh, và dùng chung một bản trọng số 16-bit cho cả sinh và huấn luyện, kèm phần dư 4-bit để các cập nhật nhỏ không bị làm tròn mất. Kết quả: bộ nhớ huấn luyện còn 18 GiB, Qwen2.5-Math-7B đạt 79,9% MATH-500 sau 7,3 giờ. Hạn chế là mới kiểm chứng với toán, nơi đáp án chấm tự động được.",
-    "url": "https://x.com/OwnYourCompute/status/2129319910450905162",
-    "published": "2026-12-06T04:00:02+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129315773172593077",
-    "source": "x",
-    "title": "Ép xung Tesla P40 lần đầu nhờ driver Rust mã nguồn mở nvdriver",
-    "summary": "@Cavemtech ép xung được cả nhân và bộ nhớ của Tesla P40 (card datacenter 2016 bị NVIDIA khoá xung trong firmware) bằng cách thay driver đóng bằng nvdriver, driver kernel Rust clean-room vẫn chạy CUDA, llama.cpp và nvidia-smi gốc. Cách làm: vá bảng xung nhân ngay trong RAM khi driver nạp (không flash, khởi động lại là về stock), thêm override xung VRAM và sửa lỗi card tụt về xung idle giữa các job. Lưới an toàn gồm timer tự revert, ngắt ở 75°C, quét lỗi VRAM và so kết quả tính toán liên tục. Kết quả: nhân 1695 MHz (stock 1531), VRAM +815 MHz cho 366 GB/s, Qwen4-35B-A3B tăng từ 38,9 lên 42,7 token/giây (+9,6%); một người trả lời nhận xét decode MoE chủ yếu bị giới hạn bởi băng thông bộ nhớ.",
-    "url": "https://x.com/Cavemtech/status/2129315773172593077",
-    "published": "2026-12-06T03:43:35+07:00",
-    "tags": [
-      "hardware",
-      "ai",
-      "opensource",
-      "linux"
-    ]
-  },
-  {
-    "id": "x-2129310087428833610",
-    "source": "x",
-    "title": "LookAtMyQuant: Qwen4-35B-A3B chạy với 3,5 GB RAM nhờ stream expert từ flash",
-    "summary": "ShinMegamiBoson phát hành họ lượng tử hóa LookAtMyQuant cho Qwen4-35B-A3B, cho phép chạy với đỉnh RAM chỉ 3,5 GB. Bí quyết nằm ở kiến trúc MoE: các expert hay dùng được giữ trong RAM, expert ít dùng được đọc dần từ bộ nhớ flash qua một cache 256 MB, n-gram embedding cũng để trên ổ, kết hợp lượng tử hóa hỗn hợp độ chính xác và chưng cất thêm. Trên 263 câu hỏi suy luận, bản 3,5 GB đạt 85,17% so với 87,07% của BF16 69 GB; chế độ router Fast giảm lượng đọc flash từ 141 MB xuống 59,3 MB mỗi token nhưng độ chính xác tụt còn 74,9%. Runtime hỗ trợ MLX trên Apple Silicon và CUDA.",
-    "url": "https://x.com/TeksEdge/status/2129310087428833610",
-    "published": "2026-12-06T03:21:00+07:00",
-    "tags": [
-      "ai",
-      "inference",
-      "opensource"
     ]
   }
 ]
