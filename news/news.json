@@ -1,5 +1,57 @@
 [
   {
+    "id": "vnexpress-5155615",
+    "source": "vnexpress",
+    "title": "Nhà tình báo Mười Hương được đề nghị truy tặng Anh hùng",
+    "summary": "Bộ Nội vụ đang lấy ý kiến nhân dân về đề nghị truy tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho nhà tình báo Trần Quốc Hương (bí danh Mười Hương), nguyên Bí thư Trung ương Đảng, nguyên Trưởng Ban Nội chính Trung ương. Ý kiến được nhận từ 10/12/2026 đến 8/2/2027, sau khi Bộ Công an trình đề nghị hôm 22/11. Ông sinh năm 1924, tham gia cách mạng từ năm 1937, từng chỉ huy mạng lưới tình báo chiến lược ở miền Nam và là người thầy của nhiều điệp viên nổi tiếng như Phạm Xuân Ẩn, Vũ Ngọc Nhạ. Ông từng bị giam gần 6 năm ở Huế và sau năm 1975 giữ nhiều chức vụ cấp cao ở TP HCM, Hà Nội và Trung ương.",
+    "url": "https://vnexpress.net/nha-tinh-bao-muoi-huong-duoc-de-nghi-truy-tang-anh-hung-5155615.html",
+    "published": "2026-12-13T14:10:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/9b-bbpd-jpg-1797141938-2717-1797142103.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=GPAwxIlNLNohqCKWVGVn8w"
+  },
+  {
+    "id": "x-2132008739893080183",
+    "source": "x",
+    "title": "LocalFlow: chuyển ảnh, file giữa iPhone và PC qua Wi-Fi",
+    "summary": "LocalFlow là app miễn phí, mã nguồn mở (MIT) cho Windows 10 và 11, giúp gửi ảnh, video và cả thư mục giữa iPhone và PC qua Wi-Fi nhà, không cần cáp, cloud hay tài khoản. iPhone không phải cài gì: chỉ cần quét mã QR trong LocalFlow bằng camera, bấm Connect trên trang mở ra trong trình duyệt rồi duyệt yêu cầu trên PC. App gửi được hai chiều, tự tiếp tục khi rớt mạng, tạo link chia sẻ có PIN, chat giữa máy tính và điện thoại, và nhận cả thiết bị chạy LocalSend. Tìm 'LocalFlow Share' trên Microsoft Store; lưu ý kết nối qua trình duyệt không mã hóa nên chỉ nên dùng ở mạng tin cậy.",
+    "url": "https://x.com/zigzagplatform/status/2132008739893080183",
+    "published": "2026-12-13T14:04:29+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZZqnfSXsAA1lhu?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132007647155016043",
+    "source": "x",
+    "title": "Island/Insular: tạo hồ sơ công việc riêng trên Android",
+    "summary": "How-To Geek giới thiệu Island, app mã nguồn mở giúp bật Work Profile (hồ sơ công việc) trên Android mà không cần mã từ bộ phận IT của công ty. Bạn có một không gian tách biệt để cài app công việc hoặc bản sao thứ hai của một app, khác Private Space hay Secure Folder vốn khóa chặt hơn. App trong hồ sơ này có biểu tượng cặp táp, đặt được lên màn hình chính, và có thể tạm dừng theo lịch để chặn mọi thông báo ngoài giờ. Bản gốc Island không cập nhật từ tháng 4/2025, nên tác giả khuyên dùng bản fork Insular miễn phí trên F-Droid, đã bỏ Google services, Crashlytics và quyền truy cập internet.",
+    "url": "https://x.com/howtogeek/status/2132007647155016043",
+    "published": "2026-12-13T14:00:08+07:00",
+    "tags": [
+      "android",
+      "opensource",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZZpqEmXUAAYoyV?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155601",
+    "source": "vnexpress",
+    "title": "Nghìn người dân trải nghiệm công nghệ tại triển lãm Techfest",
+    "summary": "Techfest Việt Nam 2026, ngày hội khởi nghiệp sáng tạo quốc gia, diễn ra từ 11 đến 13/12 với hơn 400 gian hàng mở ngay trên phố đi bộ quanh hồ Hoàn Kiếm, Hà Nội. Hàng nghìn người dân và du khách đến xem, thử chó robot, robot giáo dục và các mô hình STEM cho trẻ em. Phần lớn robot được nhập khẩu rồi các đơn vị trong nước chỉnh sửa, tối ưu phần mềm cho từng việc cụ thể. Cách trưng bày ngoài trời giúp công chúng tiếp cận công nghệ dễ hơn và tạo không khí sôi động, kéo cả gia đình cùng khám phá vào dịp cuối tuần.",
+    "url": "https://vnexpress.net/nghin-nguoi-dan-trai-nghiem-cong-nghe-tai-trien-lam-techfest-5155601.html",
+    "published": "2026-12-13T13:28:00+07:00",
+    "tags": [
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm1-lq-07166-1797134912-1797135296.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=soeOCycx5IEA_hr-q_tz4Q"
+  },
+  {
     "id": "x-2131985692633014327",
     "source": "x",
     "title": "OutDo: app Android miễn phí ghi buổi tập gym",
@@ -6444,57 +6496,5 @@
       "privacy"
     ],
     "image": "https://pbs.twimg.com/media/HY39nk9XEAIsKC7?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153048",
-    "source": "vnexpress",
-    "title": "Hà Nội có thể hạn chế đăng ký mới ôtô, xe máy cá nhân",
-    "summary": "Hà Nội đang lấy ý kiến đồ án quy hoạch giao thông vận tải Thủ đô tầm nhìn 100 năm, trong đó có đề xuất nghiên cứu giới hạn số xe cá nhân được đăng ký mới mỗi năm. Thành phố cũng tính tăng lệ phí đăng ký, phí đỗ xe, thuế xăng dầu, thu phí xe vào vùng dễ ùn tắc, rồi trích tiền thu được đầu tư cho xe buýt, metro, người đi bộ và xe đạp. Song song là làn riêng cho xe buýt, xe từ 12 chỗ giờ cao điểm và trợ giá vé. Lý do: giao thông công cộng mới đáp ứng 19,5% nhu cầu, trong khi thành phố có hơn 8 triệu phương tiện. Đồ án nhấn mạnh phải có lộ trình và phương án đi lại thay thế, vì lệnh dừng đăng ký xe máy ở 7 quận đầu những năm 2000 từng phải bãi bỏ.",
-    "url": "https://vnexpress.net/ha-noi-co-the-han-che-dang-ky-moi-oto-xe-may-ca-nhan-5153048.html",
-    "published": "2026-12-07T00:49:39+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/06/untacuongNCT-1796572089-7345-1796572543.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=CeDUvnKnrcV5DhR8TTmygA"
-  },
-  {
-    "id": "x-2129632421414895654",
-    "source": "x",
-    "title": "Apprise 2.4.0: gửi cảnh báo ra máy in IPP/CUPS, vượt 200 dịch vụ",
-    "summary": "Apprise, thư viện và CLI Python mã nguồn mở gửi thông báo tới Slack, Discord, Telegram, email… qua một cú pháp URL thống nhất, vừa ra bản 2.4.0 và giờ in được cảnh báo thẳng ra máy in qua IPP hoặc CUPS. Bản này thêm khoảng 16 dịch vụ mới như WAHA (WhatsApp HTTP API), TextBee, CallMeBot, Vikunja, SMS qua router Teltonika, đưa tổng số dịch vụ hỗ trợ lên hơn 200. Phần lõi cải thiện xử lý trường URL (tiếp nối url_fields() từ 2.3.0), tệp đính kèm, xác thực HTTP, giới hạn tần suất và theo dõi giao nhận. Thời gian chờ mặc định giữa các yêu cầu giảm còn một giây, giúp script giám sát server gửi cảnh báo nhanh hơn.",
-    "url": "https://x.com/sysxplore/status/2129632421414895654",
-    "published": "2026-12-07T00:41:50+07:00",
-    "tags": [
-      "opensource",
-      "linux",
-      "dev"
-    ],
-    "image": "https://pbs.twimg.com/media/HY35ZTOWwAAL_Vn?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129630713553277198",
-    "source": "x",
-    "title": "Mini-Frontier-Lab: agent AI mới đạt 5/464 bài nghiên cứu ML",
-    "summary": "Theo bài đăng, Meta mở nguồn benchmark Mini-Frontier-Lab gồm 29 bài nghiên cứu và kỹ thuật ML thật, như huấn luyện mô hình từ đầu trong 12 giờ, RL cho MoE 35B, chưng cất agent 30B xuống 9B hay tối ưu suy luận mô hình 763B, nhằm đo khả năng tự cải tiến đệ quy. Mỗi agent có 8 GPU H100/H200 và 3–14 giờ; sau 3.390 giờ agent, chỉ 5/464 lượt đạt mục tiêu chuyên gia, cao nhất 3,4%. Thí nghiệm \"vòng kín\" cho 7 agent 54 giờ tự huấn luyện mô hình qua năm giai đoạn, kế thừa checkpoint và ghi chú: 5 agent ra được chat model 0,97B–2,14B, nhưng không mô hình nào giải nổi bài terminal nào trong 2.055 lần. Kết luận: còn khoảng cách lớn tới tự cải tiến hoàn toàn.",
-    "url": "https://x.com/choblin29/status/2129630713553277198",
-    "published": "2026-12-07T00:35:03+07:00",
-    "tags": [
-      "ai",
-      "benchmark"
-    ],
-    "image": "https://pbs.twimg.com/media/HY32R40aEAAb-F_?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129628241916997773",
-    "source": "x",
-    "title": "Qwengine-Ampere: viết lại kernel cho 2× RTX A6000, nhanh hơn 40%",
-    "summary": "Joel DeTeves cho một agent chạy vòng tối ưu qua đêm trên fork Qwengine-Ampere, viết lại các kernel nóng và đường giao tiếp đa GPU cho cấu hình 2 card RTX A6000 mà không đổi chất lượng mô hình. Tốc độ sinh code lượt đầu tăng từ 440 lên 617 tok/s (+40%), bước verify 8 token của speculative decoding giảm từ 9,95 xuống 7,55 ms nhờ chạy phép chiếu FP8/BF16 thẳng trên Tensor Core. Mẹo lớn là giảm tải PCIe: mỗi GPU tự chọn top token cục bộ và chỉ gửi vài trăm byte thay vì 4 MB, 80 lần đồng bộ lớp dùng một cờ barrier nhẹ. Expert MoE 4-bit giải nén thẳng vào phép tính FP16, chạy 8 luồng đạt 1.216 tok/s, và đầu ra CUDA graph khớp eager 160/160 token.",
-    "url": "https://x.com/JoelDeTeves/status/2129628241916997773",
-    "published": "2026-12-07T00:25:14+07:00",
-    "tags": [
-      "ai",
-      "dev"
-    ],
-    "image": "https://pbs.twimg.com/media/HY0veg4bUAAMCc5?format=jpg&name=small"
   }
 ]
