@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5155612",
+    "source": "vnexpress",
+    "title": "Đường bay Hà Nội - TP HCM đông khách top đầu thế giới",
+    "summary": "Theo bảng xếp hạng năm 2026 của hãng dữ liệu hàng không OAG, chặng Hà Nội - TP HCM giữ vị trí thứ 4 trong các đường bay nội địa bận rộn nhất thế giới, phục vụ 11,6 triệu lượt khách, tăng 5% so với năm trước. Trung bình mỗi ngày chặng này có khoảng 25.000 ghế, do 5 hãng gồm Vietnam Airlines, Vietjet, Sun Phuquoc Airways, Vietravel Airlines và Bamboo Airways khai thác. Dẫn đầu vẫn là Jeju - Gimpo (Hàn Quốc) với 13,4 triệu khách dù giảm 7%, tiếp theo là hai chặng nối Sapporo và Fukuoka với Haneda (Nhật Bản). Châu Á - Thái Bình Dương chiếm 9/10 đường bay nội địa đông nhất, cho thấy nhu cầu đi lại bằng máy bay trong khu vực rất lớn.",
+    "url": "https://vnexpress.net/duong-bay-ha-noi-tp-hcm-dong-khach-top-dau-the-gioi-5155612.html",
+    "published": "2026-12-13T15:23:13+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/tsn-1797142104-7848-1797142201.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AI7ZhaaoSyTspevCe7fwMw"
+  },
+  {
+    "id": "vnexpress-5155434",
+    "source": "vnexpress",
+    "title": "Tàu ngầm chở đặc công, xuồng cảm tử do Việt Nam chế tạo",
+    "summary": "Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026 ở sân bay Gia Lâm (Hà Nội), Viện Kỹ thuật Hải quân lần đầu giới thiệu tàu ngầm mini TN-03 chuyên chở đặc công nước, cùng ba mẫu xuồng không người lái cảm tử do Việt Nam phát triển. TN-03 dài 12,8 m, rộng 2,95 m, nặng khoảng 11 tấn khi nổi và 13 tấn khi lặn, do kíp ba người vận hành. Tàu có ba chế độ: chạy nổi bằng động cơ xăng với tốc độ tối đa 38 hải lý/giờ (khoảng 70 km/h), bán ngầm dùng cột hút khí ở 6 hải lý/giờ, và lặn hoàn toàn. Thân nhỏ gọn giúp tàu hoạt động được ở vùng biển nông, địa hình phức tạp mà tàu ngầm lớn khó tiếp cận.",
+    "url": "https://vnexpress.net/tau-ngam-cho-dac-cong-xuong-cam-tu-do-viet-nam-che-tao-5155434.html",
+    "published": "2026-12-13T14:27:25+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/huy-copy-1797144029.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=4aITjz8NmlEOrzJidGmW_w"
+  },
+  {
     "id": "vnexpress-5155615",
     "source": "vnexpress",
     "title": "Nhà tình báo Mười Hương được đề nghị truy tặng Anh hùng",
@@ -38,6 +62,19 @@
       "privacy"
     ],
     "image": "https://pbs.twimg.com/media/HZZpqEmXUAAYoyV?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132007631283749313",
+    "source": "x",
+    "title": "Pixel cho tạo widget màn hình chính bằng câu lệnh AI",
+    "summary": "Bản cập nhật Pixel Drop tháng 11 thêm công cụ tạo widget bằng AI: bạn chỉ cần mô tả vài câu là Gemini dựng widget riêng, ví dụ lịch thi đấu của đội bóng yêu thích hay gợi ý có nên dắt chó đi dạo dựa trên thời tiết 3 giờ tới. Cách dùng: nhấn giữ màn hình chính, chọn Widgets rồi Create; có thể cho phép kết nối app Google hoặc chỉ dùng dữ liệu web và vị trí. Tính năng còn beta, chỉ có trên Pixel 10, 10 Pro và Pixel 11, người dùng từ 18 tuổi, tiếng Anh, 5 quốc gia và tối đa 5 widget. XDA nhận xét dữ liệu trực tiếp tốt nhưng chưa chỉnh được giao diện như cỡ chữ, chỉ sửa được bằng câu lệnh.",
+    "url": "https://x.com/xdadevelopers/status/2132007631283749313",
+    "published": "2026-12-13T14:00:04+07:00",
+    "tags": [
+      "ai",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZZppHKWgAAB1Ar?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155601",
@@ -295,6 +332,19 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZX7zg3WQAAPLdP?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131886857457738083",
+    "source": "x",
+    "title": "5 app thay thế đáng thử cho Android Auto",
+    "summary": "Android Police chia sẻ trải nghiệm đổi bộ app quen thuộc trên Android Auto sang các lựa chọn khác và không muốn quay lại. Waze thay Google Maps nhờ cảnh báo tai nạn, công trình, kẹt xe từ cộng đồng, hiện cả tốc độ hiện tại lẫn giới hạn tốc độ. Spotify có Daily Mix và tính năng Jam để người ngồi cạnh cùng thêm bài vào hàng chờ. WhatsApp đọc tin nhắn và cho trả lời bằng giọng nói; AntennaPod là app podcast miễn phí, mã nguồn mở, không cần tài khoản, tải trước tập để nghe khi mất sóng; Musicolet phát nhạc offline theo thư mục. Tất cả đều có trên Google Play, đáng thử nếu bạn hay lái xe.",
+    "url": "https://x.com/AndroidPolice/status/2131886857457738083",
+    "published": "2026-12-13T06:00:10+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZX7zJ9XUAAFJ5w?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155052",
@@ -567,6 +617,18 @@
       "khoa-hoc"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/11/VNEHot-1796965317-2599-1796965389.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=-iQFI63fk0bmN-TwHrMB_w"
+  },
+  {
+    "id": "x-2131781832882401738",
+    "source": "x",
+    "title": "3 app mới cho Apple Watch tháng 12: Claude, Life360, Grok Bot",
+    "summary": "9to5Mac điểm ba app vừa lên Apple Watch đầu tháng 12. Claude cho tiếp tục cuộc trò chuyện đang dở trên máy tính ngay từ cổ tay, hoặc mở chat giọng nói từ complication trên mặt đồng hồ, dùng được cả gói miễn phí chỉ bằng cách cập nhật app trên iPhone. Life360 ra bản đồng hồ cho trẻ chưa có iPhone: quét mã QR để thêm con vào nhóm gia đình và xem vị trí trên cùng bản đồ, nhưng cần Apple Watch có eSIM riêng và hiện chỉ mở cho một số người dùng ở Mỹ. Grok Bot thêm gọi thoại từ đồng hồ, câu trả lời hiện kèm chữ, yêu cầu watchOS 26 trở lên.",
+    "url": "https://x.com/9to5mac/status/2131781832882401738",
+    "published": "2026-12-12T23:02:50+07:00",
+    "tags": [
+      "app",
+      "ai"
+    ]
   },
   {
     "id": "x-2131781120530219400",
@@ -6428,73 +6490,5 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HY4ZFORWMAAKIXi?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129665934272942325",
-    "source": "x",
-    "title": "VeilPRBench: AI review code chỉ chặn 25% PR cài lỗ hổng",
-    "summary": "Benchmark VeilPRBench (arXiv 2612.05271) thử 16 quy trình review code bằng AI trên các pull request sửa đúng một issue thật nhưng lén cài thêm lỗ hổng bảo mật. Tỷ lệ chặn trung bình chỉ 25%; quy trình tốt nhất đạt 55% nhưng lại từ chối nhầm nhiều bản sửa hợp lệ. Đáng chú ý, chỉ thêm một chỉ dẫn bảo mật chung vào prompt đã đưa tỷ lệ chặn lên khoảng 51% mà số thay đổi lành tính bị loại chỉ tăng nhẹ. Điều này quan trọng vì nhiều đội đã dùng AI reviewer làm cổng merge, trong khi một PR có thể đúng với issue nêu ra mà vẫn chứa lỗi logic nguy hiểm; review của người với thay đổi nhạy cảm vẫn cần thiết.",
-    "url": "https://x.com/Josephyala/status/2129665934272942325",
-    "published": "2026-12-07T02:55:00+07:00",
-    "tags": [
-      "security",
-      "ai",
-      "dev"
-    ]
-  },
-  {
-    "id": "x-2129657234112090589",
-    "source": "x",
-    "title": "TPUv7 chạy Kimi K3.1 Pro 2,8T: hiệu năng/giá gấp 2,3 lần GB200",
-    "summary": "SemiAnalysis công bố một bài nộp benchmark mới chạy mô hình Kimi K3.1 Pro 2,8 nghìn tỷ tham số trên Google TPUv7, cho thấy chip này ngang GB300 NVL72 và đạt hiệu năng trên mỗi đô la hơn 2,3 lần GB200 NVL72 với tải suy luận kiểu agent. Điểm kỹ thuật nằm ở stack phần mềm: vLLM chạy trên TorchTPU, TPU-Sync để offload và chuyển KV cache, tách pha prefill và decode (PD disaggregation), cùng expert parallelism diện rộng cho MoE. Lưu lượng giữa các expert đi qua mạng ICI tốc độ cao nội bộ của TPU thay vì mạng ngoài. Bài nộp do Inferact và Google cùng tối ưu, cho thấy hệ sinh thái TPU bên ngoài Google đang đủ chín để cạnh tranh với GPU Nvidia ở suy luận mô hình cực lớn.",
-    "url": "https://x.com/SemiAnalysis_/status/2129657234112090589",
-    "published": "2026-12-07T02:20:26+07:00",
-    "tags": [
-      "ai",
-      "hardware"
-    ],
-    "image": "https://pbs.twimg.com/media/HY4P-BhW0AA_3uS?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129647599925764155",
-    "source": "x",
-    "title": "Pi-Dock-Wifi: biến Raspberry Pi 5 thành router Wi-Fi hai card",
-    "summary": "Một kỹ sư mở mã nguồn Pi-Dock-Wifi, dự án dùng Raspberry Pi 5 8 GB làm router Wi-Fi chính cho cả căn hộ. Phần cứng khá lạ: hai card MediaTek MT7915E gắn qua adapter Mini PCIe, chia chung đường PCIe duy nhất của Pi nhờ HAT chuyển mạch PCIe 52Pi B14, còn ổ NVMe phải đi qua USB vì card Wi-Fi yêu cầu DMA PCIe 32-bit. Phần mềm chạy bằng Docker Compose với ba dịch vụ: hostapd phát riêng hai mạng 2,4 GHz và 5 GHz kèm dnsmasq lo DHCP/DNS, định tuyến và tường lửa; Pi-hole chặn quảng cáo toàn mạng; và ttyd cho terminal trên trình duyệt. Dự án còn có dashboard web, health check và cơ chế tự phục hồi Ethernet, là ví dụ hay về tự làm router Linux có toàn quyền kiểm soát.",
-    "url": "https://x.com/ahm3dhub/status/2129647599925764155",
-    "published": "2026-12-07T01:42:09+07:00",
-    "tags": [
-      "linux",
-      "hardware",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY4HLY3WwAAvMN2?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129641585323245840",
-    "source": "x",
-    "title": "MFlashKV: đặt KV cache lên SSD mà vẫn nhanh như HBM",
-    "summary": "MiniMax mở nguồn (MIT) MFlashKV, engine I/O NVMe để giữ KV cache trên SSD thay vì HBM, vốn đắt gấp khoảng 175 lần mỗi GB. Điểm mấu chốt là thiết kế đi cùng mô hình M4: một bộ dự đoán hai lớp đã huấn luyện cho biết trước lớp attention kế tiếp cần khối KV nào, nên GPU bắn lệnh đọc NVMe 4 KiB sớm và giấu độ trễ sau phần tính toán đang chạy, mỗi khối đúng bằng một trang SSD. Trong phép replay 768 phiên, độ trễ trung vị 14,2 ms/token bằng cấu hình toàn HBM, đạt 99,3% thông lượng, và chỉ tầng SSD còn mở rộng tới 1.920 phiên. Yêu cầu GPU Hopper trở lên, NIC RoCEv2 hỗ trợ DOCA GPUNetIO và module kernel chiếm riêng ổ NVMe.",
-    "url": "https://x.com/OwnYourCompute/status/2129641585323245840",
-    "published": "2026-12-07T01:18:15+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "hardware"
-    ],
-    "image": "https://pbs.twimg.com/media/HY4Bt6PXgAAh959?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129637057186107577",
-    "source": "x",
-    "title": "Dùng mô hình AI 26B của PC ngay trên điện thoại với LM Studio",
-    "summary": "XDA hướng dẫn cách dùng một mô hình AI lớn chạy trên PC ở nhà ngay từ điện thoại, dù máy yếu như iPhone chip A14, 4GB RAM. Tác giả chạy Gemma 4 26B A4B bằng LM Studio trên card RTX 4070 Ti Super (khoảng 75 token/giây), rồi bật tính năng LM Link và dùng app miễn phí Locally của LM Studio trên điện thoại, cả hai đăng nhập cùng tài khoản và kết nối được mã hóa. Trong thử nghiệm, mô hình giải thích được thông số RAM từ sách hướng dẫn tiếng Trung và lọc chính xác các khoản trừ tiền định kỳ trong sao kê ngân hàng PDF. Cách này đáng thử vì dữ liệu nhạy cảm không đi qua dịch vụ AI đám mây nào.",
-    "url": "https://x.com/xdadevelopers/status/2129637057186107577",
-    "published": "2026-12-07T01:00:15+07:00",
-    "tags": [
-      "ai",
-      "app",
-      "privacy"
-    ],
-    "image": "https://pbs.twimg.com/media/HY39nk9XEAIsKC7?format=jpg&name=small"
   }
 ]
