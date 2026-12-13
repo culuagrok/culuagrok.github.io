@@ -1,5 +1,30 @@
 [
   {
+    "id": "vnexpress-5155543",
+    "source": "vnexpress",
+    "title": "Bờ kè tại điểm nóng sạt lở sông Tiền trước ngày hoàn thành",
+    "summary": "Tuyến bờ kè kết hợp đê bao dài 6 km dọc sông Tiền ở phường Cao Lãnh, Đồng Tháp sắp hoàn thành sau hơn một năm thi công. Dự án được làm khẩn cấp với tổng vốn hơn 650 tỷ đồng sau khi sạt lở cuối tháng 9/2025 cuốn trôi 6 căn nhà và đe dọa gần 300 hộ, khoảng 1.000 người. Bờ kè hiện đạt 96% tiến độ, dự kiến xong cuối năm, đỉnh cao 3 m, mặt rộng khoảng 6 m có vỉa hè, đèn và thoát nước; tuyến đê bao rộng 7 m phía trong đã xong. Công trình vừa che chắn nhà dân, vừa bảo vệ vùng xoài Cao Lãnh khỏi triều cường, và người dân ven sông bắt đầu yên tâm sửa nhà, tính sinh kế mới.",
+    "url": "https://vnexpress.net/bo-ke-tai-diem-nong-sat-lo-song-tien-truoc-ngay-hoan-thanh-5155543.html",
+    "published": "2026-12-14T06:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/collage-maker-1797130422.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=a75aaaT75kFtki0SiLhXKA"
+  },
+  {
+    "id": "vnexpress-5155673",
+    "source": "vnexpress",
+    "title": "Những tâm điểm kinh tế tại G20 tuần này",
+    "summary": "Hội nghị thượng đỉnh G20 khai mạc thứ Hai 14/12 tại khu nghỉ dưỡng golf Doral của Tổng thống Donald Trump ở Florida, với nhiều vấn đề kinh tế được theo dõi sát. Tâm điểm là cuộc gặp lần thứ 4 trong năm giữa ông Trump và ông Tập Cận Bình, gồm bữa tối riêng ngày 15/12, khi hai bên muốn gia hạn thỏa thuận đình chiến thương mại sẽ hết hạn ngày 10/1. Giới chuyên gia dự đoán lần gia hạn này ngắn, khoảng hai tháng, để Mỹ tiếp tục gây sức ép về nguồn cung đất hiếm. Hai nước cũng bàn cắt thuế với lượng hàng trị giá 30 tỷ USD mỗi bên, chủ yếu hàng tiêu dùng Trung Quốc và nông sản Mỹ; diễn biến này có thể tác động tới thương mại toàn cầu.",
+    "url": "https://vnexpress.net/nhung-tam-diem-kinh-te-tai-g20-tuan-nay-5155673.html",
+    "published": "2026-12-14T05:00:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "the-gioi"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/afp-d7uj6me-v1-highres-chinaap-1884-9487-1797166588.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AXGykRJww9INSb7y13w4DA"
+  },
+  {
     "id": "vnexpress-5155630",
     "source": "vnexpress",
     "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
@@ -11,6 +36,21 @@
       "vang"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/https-archive-images-prod-glob-1386-4478-1797148033.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=5eIiQruNG1e-LAZIqLoaEQ"
+  },
+  {
+    "id": "x-2132219054920200583",
+    "source": "x",
+    "title": "3 công cụ miễn phí giúp PC Windows chạy nhanh lại",
+    "summary": "How-To Geek gợi ý ba công cụ miễn phí, nhẹ để làm mới một PC Windows ì ạch. WinDirStat quét ổ đĩa và vẽ bản đồ màu theo kích thước, giúp tìm ngay thư mục tạm, file ISO cũ hay dữ liệu bị quên đang chiếm nhiều gigabyte. BleachBit là app mã nguồn mở dọn file tạm, cache trình duyệt, log và rác cài đặt, không quảng cáo, không chạy ngầm, có giải thích rõ từng mục để bạn tự chọn. Everything tạo chỉ mục file gần như tức thì, gõ vài chữ là ra kết quả, nhanh hơn hẳn ô tìm kiếm của Windows. Cả ba không thay được việc sửa lỗi sâu nhưng dễ dùng và đáng cài cho máy cũ.",
+    "url": "https://x.com/howtogeek/status/2132219054920200583",
+    "published": "2026-12-14T04:00:12+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcp7neWgAA4ZTU?format=jpg&name=small"
   },
   {
     "id": "x-2132203975441088523",
@@ -72,6 +112,20 @@
     "image": "https://pbs.twimg.com/media/HZcAu_XWUAAq4PT?format=jpg&name=small"
   },
   {
+    "id": "x-2132173750833475796",
+    "source": "x",
+    "title": "Windows File Recovery: công cụ cứu file đã xóa miễn phí của Microsoft",
+    "summary": "MakeUseOf nhắc tới Windows File Recovery (WinFR), công cụ miễn phí của Microsoft giúp khôi phục file đã xóa khỏi cả Thùng rác, trên ổ trong, ổ ngoài và USB. Đây là app dòng lệnh, tải từ Microsoft Store, chạy trên Windows 11 và Windows 10 bản 19041 trở lên, cần mở bằng quyền quản trị. Chế độ Regular nhanh, dành cho ổ NTFS vừa xóa; Extensive quét sâu hơn, dùng khi file xóa lâu, ổ bị format hoặc định dạng FAT/exFAT. Mẹo quan trọng: ngừng ghi dữ liệu lên ổ bị mất file và chuẩn bị ổ khác để lưu file cứu được. Công cụ không cứu được file chỉ nằm trên cloud hay NAS, nhưng đáng biết trước khi bỏ tiền mua phần mềm.",
+    "url": "https://x.com/MUO_official/status/2132173750833475796",
+    "published": "2026-12-14T01:00:10+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcAuiNWwAABgFH?format=jpg&name=small"
+  },
+  {
     "id": "x-2132166175031275693",
     "source": "x",
     "title": "Windows 11 không phát được DVD: VLC miễn phí giải quyết",
@@ -84,6 +138,20 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZb51nBWkAAffrP?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132158683047956956",
+    "source": "x",
+    "title": "LockStar: đặt widget bất kỳ lên màn hình khóa Galaxy",
+    "summary": "Màn hình khóa Samsung Galaxy mặc định chỉ cho dùng các widget thiết kế riêng cho nó, nhưng module LockStar trong bộ Good Lock miễn phí của Samsung gỡ bỏ giới hạn này. Sau khi cài Good Lock, bạn nhấn giữ vùng trống trên màn hình khóa, chọn nút LockStar rồi vào mục App Widgets để chọn ứng dụng và widget muốn thêm, đặt vị trí và bấm Done. Muốn xóa, kéo widget vào nút LockStar (đổi thành thùng rác). LockStar còn cho tùy chỉnh riêng màn hình khóa và Always-On Display. Widget chỉ hiện thông tin, không cần thao tác như thời tiết, lịch thường chạy ổn nhất, nên cứ thử từng cái trước khi dùng lâu dài.",
+    "url": "https://x.com/howtogeek/status/2132158683047956956",
+    "published": "2026-12-14T00:00:18+07:00",
+    "tags": [
+      "app",
+      "android",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZbzBfcXQAE_pov?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155665",
@@ -6430,68 +6498,5 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HY6wJFKWMAAtmPS?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153006",
-    "source": "vnexpress",
-    "title": "Visit Vietnam trở thành ứng dụng đồng hành APEC 2027",
-    "summary": "Ứng dụng Visit Vietnam sẽ là trợ lý du lịch số phục vụ đại biểu, phóng viên và du khách từ 21 nền kinh tế dự APEC 2027 tại Phú Quốc, theo thông báo tại hội nghị ngành văn hóa, du lịch ngày 7/12. Nền tảng do Sun Group phát triển, phối hợp với Bộ Công an, Bộ Văn hóa, Thể thao và Du lịch, Hiệp hội Dữ liệu Quốc gia cùng Visa và NCB. Hiện app đã tích hợp thông tin khoảng 100.000 điểm đến với hàng nghìn đối tác, tỷ lệ hài lòng ở nhóm dùng thử sớm đạt 90%. Đây là một phần trong hệ sinh thái dữ liệu du lịch quốc gia mà Bộ đang xây dựng.",
-    "url": "https://vnexpress.net/visit-vietnam-tro-thanh-ung-dung-dong-hanh-apec-2027-5153006.html",
-    "published": "2026-12-07T14:00:00+07:00",
-    "tags": [
-      "kinh-doanh",
-      "du-lich"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/trung-ta-m-ho-i-nghi-apec-1796-8233-6221-1796624145.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=0KiZj1I2hTc9rJ3v5rSFfw"
-  },
-  {
-    "id": "vnexpress-5153274",
-    "source": "vnexpress",
-    "title": "Một phần Vạn lý Trường thành đang sụt lún",
-    "summary": "Các nhà khoa học Trung Quốc dùng dữ liệu vệ tinh từ 7/2020 đến 12/2023 và phát hiện một số đoạn Vạn lý Trường thành thời Minh ở Thần Mộc, tỉnh Thiểm Tây đang lún, có tháp canh lún sâu tới 57,36 mm. Nghiên cứu đăng ngày 1/12 trên npj Heritage Science cho thấy khoảng 801 m tường thành nằm trên vùng đất lún ít nhất 10 mm mỗi năm, nơi nhanh nhất gần 38 mm/năm. Vùng lún lớn trùng khớp với các mỏ than ngầm, nên khai thác than được xác định là nguyên nhân chính. Nhóm nghiên cứu chỉ ra 10 công trình cần theo dõi sát, dù hơn 85% khu vực khảo sát vẫn ổn định.",
-    "url": "https://vnexpress.net/mot-phan-van-ly-truong-thanh-dang-sut-lun-5153274.html",
-    "published": "2026-12-07T13:46:09+07:00",
-    "tags": [
-      "khoa-hoc"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/VNEWall-1796621477-5221-1796621568.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=LWePb07hAM6qNzuxlpbwFQ"
-  },
-  {
-    "id": "x-2129821574567960820",
-    "source": "x",
-    "title": "Upscayl: phóng to ảnh mờ bằng AI, miễn phí, chạy trên máy",
-    "summary": "Upscayl là ứng dụng miễn phí, mã nguồn mở giúp làm nét và phóng to ảnh độ phân giải thấp bằng AI, ví dụ biến ảnh mờ thành ảnh sắc nét gấp 4 lần. Điểm đáng giá là mọi thứ xử lý ngay trên máy tính của bạn, ảnh không bị tải lên dịch vụ đám mây nào. App có bản cho Windows 10 trở lên, macOS 12 trở lên (cài được qua Homebrew) và Linux (AppImage, Flatpak, DEB, RPM), tải tại upscayl.org hoặc GitHub, bản mới là v2.15. Lưu ý cần card đồ họa hỗ trợ Vulkan; nhiều GPU tích hợp có thể không chạy được. Đây là lựa chọn tốt thay cho các web upscale thu phí.",
-    "url": "https://x.com/GetAIPulse/status/2129821574567960820",
-    "published": "2026-12-07T13:13:28+07:00",
-    "tags": [
-      "app",
-      "ai",
-      "opensource",
-      "windows"
-    ]
-  },
-  {
-    "id": "x-2129809487490134164",
-    "source": "x",
-    "title": "Android Auto sắp có widget trên màn hình xe",
-    "summary": "Android Authority đã kích hoạt sớm tính năng widget cho Android Auto trong phiên bản 18.3.164954 và đăng ảnh cho thấy nó hoạt động. Người dùng có thể thêm tối đa sáu widget lên màn hình xe, và thiết lập ngay trên bảng điều khiển của ô tô hoặc từ điện thoại. Google đã công bố tính năng này từ hội nghị I/O 2026 nhưng phần lớn tài xế vẫn chưa nhận được. Khi phát hành rộng, đây là cách tiện để xem nhanh thông tin hay dùng mà không phải mở từng app khi lái xe; hãy giữ Android Auto ở bản mới nhất trên Google Play để nhận khi Google bật.",
-    "url": "https://x.com/AndroidAuth/status/2129809487490134164",
-    "published": "2026-12-07T12:25:26+07:00",
-    "tags": [
-      "android",
-      "app"
-    ]
-  },
-  {
-    "id": "vnexpress-5153199",
-    "source": "vnexpress",
-    "title": "Giá USD giảm mạnh",
-    "summary": "Giá USD tại ngân hàng giảm mạnh phiên thứ hai liên tiếp, lùi về quanh 26.150 đồng sau khi vượt 26.500 đồng hồi tuần trước. Vietcombank bán ra 26.150 đồng, thấp hơn 140 đồng so với cuối tuần, Techcombank niêm yết 25.746–26.156 đồng; tỷ giá trung tâm ở mức 25.695 đồng. Giá ở các điểm thu đổi tự do tại Hà Nội chỉ chênh vài chục đến 300 đồng so với ngân hàng. Biến động diễn ra sau khi Ngân hàng Nhà nước hai lần hoán đổi ngoại tệ tổng cộng 4 tỷ USD để bơm thanh khoản tiền đồng dịp cuối năm, và cơ quan này cam kết điều hành tỷ giá linh hoạt.",
-    "url": "https://vnexpress.net/gia-usd-giam-manh-5153199.html",
-    "published": "2026-12-07T12:04:31+07:00",
-    "tags": [
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796615738-8237-1796616163.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=7Wen_Ui_a6mJA3_ask14iQ"
   }
 ]
