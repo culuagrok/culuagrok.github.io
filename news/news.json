@@ -1,5 +1,18 @@
 [
   {
+    "id": "vnexpress-5155630",
+    "source": "vnexpress",
+    "title": "Chuyên gia dự báo giá vàng có thể tăng tuần này",
+    "summary": "Sau đợt bán tháo cuối tuần trước do Fed tiếp tục tăng lãi suất và phát tín hiệu thắt chặt thêm trong năm sau, giá vàng thế giới được kỳ vọng hồi phục trong tuần này. Khảo sát của Kitco News cho thấy 6 trên 14 chuyên gia Phố Wall (43%) dự báo vàng tăng, 3 người cho rằng giảm; với nhà đầu tư cá nhân, 55% trong 112 người tham gia nghiêng về tăng. Ông Adrian Day nhận định thị trường đã phản ứng thái quá, còn Marc Chandler dự báo vàng sẽ thử lại vùng 3.870–3.872 USD, nếu vượt qua có thể hướng tới 4.000 USD. Lợi suất trái phiếu và giá dầu đi xuống là các yếu tố hỗ trợ, nhưng USD mạnh và lạm phát Mỹ dai dẳng vẫn là rủi ro.",
+    "url": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-co-the-tang-tuan-nay-5155630.html",
+    "published": "2026-12-14T04:02:21+07:00",
+    "tags": [
+      "kinh-doanh",
+      "vang"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/https-archive-images-prod-glob-1386-4478-1797148033.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=5eIiQruNG1e-LAZIqLoaEQ"
+  },
+  {
     "id": "x-2132203975441088523",
     "source": "x",
     "title": "Vela Maps: app dẫn đường giống Google Maps, không cần tài khoản",
@@ -13,6 +26,21 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZccN4gXQAAI-tH?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132188855017099649",
+    "source": "x",
+    "title": "RustyFiles: trình quản lý file miễn phí thay File Explorer",
+    "summary": "How-To Geek giới thiệu RustyFiles, trình quản lý file miễn phí, mã nguồn mở cho Windows mà tác giả đã đặt làm mặc định thay File Explorer. Điểm khác biệt là thanh Dock kiểu macOS chia ba khối nổi, chỉnh được kích thước, vị trí và tự ẩn. Thư mục ảnh lớn hiện thumbnail gần như tức thì, khung xem trước phát được video và hiện thông tin như máy ảnh, ngày chụp, vị trí. App có hai khung song song, tab, lưu phiên làm việc, biểu đồ dung lượng ổ đĩa dạng treemap, sáu kiểu hiển thị, thẻ màu, bảng lệnh và mở được ZIP, 7z, RAR. Đáng thử nếu Explorer của bạn chậm khi mở thư mục nặng.",
+    "url": "https://x.com/howtogeek/status/2132188855017099649",
+    "published": "2026-12-14T02:00:11+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcOdufXQAA2TTb?format=jpg&name=small"
   },
   {
     "id": "x-2132186255551250549",
@@ -44,6 +72,33 @@
     "image": "https://pbs.twimg.com/media/HZcAu_XWUAAq4PT?format=jpg&name=small"
   },
   {
+    "id": "x-2132166175031275693",
+    "source": "x",
+    "title": "Windows 11 không phát được DVD: VLC miễn phí giải quyết",
+    "summary": "XDA nhắc lại một điều nhiều người không để ý: từ Windows 8 đến Windows 11, hệ điều hành không còn tự phát DVD vì Microsoft không muốn trả phí bản quyền bộ giải mã, và muốn bạn mua thêm app. Cách miễn phí là cài VLC, trình phát của tổ chức VideoLAN ở Pháp, nơi được kèm sẵn thư viện libdvdcss để đọc đĩa. VLC còn phát gần như mọi định dạng, kể cả video HEVC vốn phải trả tiền trên Microsoft Store, nạp phụ đề nhiều kiểu và mở được video từ link mạng. App miễn phí trên Windows, macOS, Linux và điện thoại; ai còn ổ DVD hoặc hay gặp file không mở được nên cài sẵn.",
+    "url": "https://x.com/xdadevelopers/status/2132166175031275693",
+    "published": "2026-12-14T00:30:04+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZb51nBWkAAffrP?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155665",
+    "source": "vnexpress",
+    "title": "Những công đoạn Việt Nam có thể tham gia sản xuất UAV",
+    "summary": "Tại Techfest Việt Nam 2026 chiều 13/12, CEO Saolatek Trần Anh Tuấn cho rằng doanh nghiệp Việt có thể chen chân vào nhiều khâu của chuỗi sản xuất thiết bị bay không người lái. Chuỗi giá trị UAV gồm 5 tầng: vật liệu–chip–cell pin, linh kiện–module, thiết kế tích hợp hệ thống, phần mềm–dịch vụ, và đào tạo–bảo trì; doanh nghiệp nhỏ và vừa phù hợp với khâu linh kiện, module. Ông dẫn ví dụ Gremsy làm gimbal chống rung có 300 khách hàng ở 60 nước, và bộ điều khiển bay giá 2,7 triệu đồng do Saolatek tự phát triển. Việt Nam còn có cơ hội sản xuất động cơ UAV thay hàng Trung Quốc khi chuỗi cung ứng gián đoạn, hoặc làm ODM, OEM và phần mềm.",
+    "url": "https://vnexpress.net/nhung-cong-doan-viet-nam-co-the-tham-gia-san-xuat-uav-5155665.html",
+    "published": "2026-12-14T00:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "kinh-doanh"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/uav-vn-1797162990-2057-1797163123.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tfiGv6O0xY7LcEmyv7YyHg"
+  },
+  {
     "id": "vnexpress-5155230",
     "source": "vnexpress",
     "title": "Bảy tuyến phố Hà Nội được xén vỉa hè để giảm ùn tắc",
@@ -55,6 +110,22 @@
       "giao-thong"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/hoang-dao-thuy_1797002119-1797041902.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tZ8TqelSQ8oGDfvXjFBY5g"
+  },
+  {
+    "id": "x-2132143576393855069",
+    "source": "x",
+    "title": "Chuyển ghi chú từ OneNote sang Joplin, đồng bộ không cần cloud",
+    "summary": "How-To Geek hướng dẫn rời OneNote sang Joplin, app ghi chú miễn phí, mã nguồn mở lưu note dạng Markdown ngay trên máy. Trên Windows, bạn nhập sổ OneNote qua File → Import → ONE - OneNote Notebook (sổ trên OneDrive tải về dạng ZIP, tối đa khoảng 2–4 GB). Thay vì cloud, tác giả chọn đồng bộ kiểu \"File System\" vào một thư mục, rồi dùng Syncthing trên PC và Syncthing-Fork trên Android để chia sẻ thư mục đó; Joplin cũng hỗ trợ Nextcloud, WebDAV hoặc server riêng. Nên bật mã hóa đầu cuối từ đầu trên PC trước và giữ kỹ mật khẩu vì không khôi phục được. Hợp với ai muốn ghi chú nằm trên thiết bị của mình mà vẫn xem được trên điện thoại.",
+    "url": "https://x.com/howtogeek/status/2132143576393855069",
+    "published": "2026-12-13T23:00:16+07:00",
+    "tags": [
+      "app",
+      "productivity",
+      "android",
+      "privacy",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZblSMqXwAAFBDa?format=jpg&name=small"
   },
   {
     "id": "x-2132098250240852182",
@@ -6422,71 +6493,5 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796615738-8237-1796616163.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=7Wen_Ui_a6mJA3_ask14iQ"
-  },
-  {
-    "id": "x-2129803964950757618",
-    "source": "x",
-    "title": "Stream Tube: app YouTube không quảng cáo cho Windows, Linux, Android",
-    "summary": "Stream Tube là ứng dụng xem YouTube miễn phí, mã nguồn mở (giấy phép MIT) chạy trực tiếp trên Windows, Linux và Android, không cần mở trình duyệt. App phát luồng video trực tiếp nên không tải quảng cáo, không có video quảng bá, không theo dõi người dùng, và tích hợp sẵn SponsorBlock để tự bỏ qua đoạn quảng cáo tài trợ trong video, cùng DeArrow và Return YouTube Dislike. Bạn có thể đăng nhập để đồng bộ trang chủ, kênh đăng ký và lịch sử, đồng thời tải video xem offline. Bản Android 1.2.0 có file APK trên GitHub (Avaneesh-Inamdar/Stream-Tube-Desktop), dự án đã có khoảng 2.400 sao.",
-    "url": "https://x.com/zskysharma/status/2129803964950757618",
-    "published": "2026-12-07T12:03:29+07:00",
-    "tags": [
-      "app",
-      "opensource",
-      "android",
-      "windows",
-      "privacy"
-    ],
-    "image": "https://pbs.twimg.com/media/HY6VZxRawAABSkx?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153246",
-    "source": "vnexpress",
-    "title": "Giữa đông, miền Bắc nóng kỷ lục",
-    "summary": "Trung tâm Dự báo Khí tượng Thủy văn quốc gia cho biết ngày 6/12 có 42 trạm ghi nhiệt độ cao nhất bằng hoặc vượt kỷ lục tháng 12, trong đó 39 trạm phá kỷ lục cũ, tập trung ở Bắc Bộ, Bắc và Trung Trung Bộ, Tây Nguyên. Trạm Hòa Bình (Phú Thọ) lên 34,6 độ C, vượt mức 33,2 độ lập năm 1998; tại Hà Nội, trạm Láng đạt 33,5 độ, cao hơn kỷ lục cũ 2 độ, Hà Đông vượt tới 2,5 độ. Đáng chú ý, 12 trạm có chuỗi số liệu từ năm 1961 cũng bị phá kỷ lục, và nhiệt độ ban đêm ở nhiều nơi vẫn quanh 24–25 độ. Đợt nóng bất thường giữa mùa đông này cho thấy thời tiết ngày càng cực đoan, người dân cần chú ý sức khỏe khi nhiệt độ thay đổi.",
-    "url": "https://vnexpress.net/giua-dong-mien-bac-nong-ky-luc-5153246.html",
-    "published": "2026-12-07T11:53:19+07:00",
-    "tags": [
-      "thoi-su",
-      "thoi-tiet"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/thu-hn-of-1796617742-5944-1796617753.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=FqnlhO4B0XW8t0N_pDvXrg"
-  },
-  {
-    "id": "vnexpress-5153180",
-    "source": "vnexpress",
-    "title": "Hà Nội thay gần 2.300 biển tên đường phố theo mẫu mới",
-    "summary": "Sở Xây dựng Hà Nội đang triển khai hai dự án thay 2.284 bộ cột và biển tên đường phố tại các phường thuộc 12 quận cũ theo mẫu thiết kế đồng bộ. Mẫu mới có tông xanh, cột thép mạ kẽm nhúng nóng, chân đế gang đúc chống gỉ, mặt biển dán màng phản quang hai mặt với kiểu chữ theo quy chuẩn, giúp đọc rõ cả ban đêm. Trước đó, năm 2025 thành phố đã lắp 83 bộ trên các phố như Hùng Vương, Điện Biên Phủ, Phan Đình Phùng. Do người dân phản ánh một số biển đặt chỗ bị che khuất, chưa căn chỉnh và biển cũ chậm thu hồi, Sở đã yêu cầu nhà thầu tạm dừng lắp mới để rà soát, khắc phục.",
-    "url": "https://vnexpress.net/ha-noi-thay-gan-2-300-bien-ten-duong-pho-theo-mau-moi-5153180.html",
-    "published": "2026-12-07T11:51:46+07:00",
-    "tags": [
-      "thoi-su",
-      "do-thi"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/bienten-1796617187-9313-1796617287.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=UbAPXHmoizHU1qziA-uTTA"
-  },
-  {
-    "id": "vnexpress-5153212",
-    "source": "vnexpress",
-    "title": "Tổ chức lại giao thông ở nút giao lớn nhất TP HCM",
-    "summary": "Từ ngày 7/12, nút giao An Phú (TP HCM) đổi luồng xe để thi công nhịp giữa trụ T5–T6 của hai nhánh cầu N1.1 và N1.2. Ôtô từ cao tốc muốn vào Lương Định Của không đi thẳng được nữa mà phải rẽ phải vào Mai Chí Thọ, quay đầu ở chân cầu vượt ngã ba Cát Lái rồi quay lại. Một số hướng trên Mai Chí Thọ phải vòng bên phải rào chắn, còn hướng rẽ trái từ Mai Chí Thọ vào Lương Định Của tiếp tục cấm ôtô. Dự án ba tầng hơn 3.400 tỷ đồng này dự kiến xong nhánh N1.1 cuối tháng 12 và hoàn thành toàn bộ trong quý II/2027, nên tài xế đi cửa ngõ phía đông cần chú ý lộ trình mới.",
-    "url": "https://vnexpress.net/to-chuc-lai-giao-thong-o-nut-giao-lon-nhat-tp-hcm-5153212.html",
-    "published": "2026-12-07T11:45:48+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1dji061117936022411793602271-1388-1940-1796615855.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=Q0j6SHaftjCwaBUG6pP-Rw"
-  },
-  {
-    "id": "vnexpress-5153164",
-    "source": "vnexpress",
-    "title": "VCCI: Doanh nghiệp làm đúng hướng dẫn vẫn bị truy thu thuế, chịu phạt",
-    "summary": "Tại Diễn đàn xây dựng pháp luật sáng 7/12, ông Đậu Anh Tuấn của VCCI cho biết nhiều doanh nghiệp làm theo hướng dẫn của cơ quan thuế nhưng sau đó vẫn bị truy thu và phạt, với tiền phạt chậm nộp khoảng 11% mỗi năm, cao hơn lãi vay ngân hàng. Nguyên nhân là cùng một quy định nhưng mỗi địa phương hiểu khác nhau, ví dụ tôm cá đông lạnh nơi không chịu thuế, nơi áp 8–10%. Khảo sát hơn 1.500 doanh nghiệp cho thấy gần 90% thấy thủ tục trực tuyến dễ làm, tăng từ 57% năm 2021, nhưng khoảng một phần ba vẫn tốn chi phí, thời gian cao hơn quy định. VCCI dẫn ví dụ hồ sơ nộp từ 2020 sau 6 năm vẫn chưa có kết quả.",
-    "url": "https://vnexpress.net/vcci-doanh-nghiep-lam-dung-huong-dan-van-bi-truy-thu-thue-chiu-phat-5153164.html",
-    "published": "2026-12-07T11:40:41+07:00",
-    "tags": [
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm28-wm28-202508061028128325-gen-h-1242-5659-1796618441.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=OWeJIMCnfzYmioMZKJmoiA"
   }
 ]
