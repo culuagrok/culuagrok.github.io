@@ -1,5 +1,56 @@
 [
   {
+    "id": "x-2132068055911895208",
+    "source": "x",
+    "title": "Mẹo: dọn sạch icon trên màn hình chính Android",
+    "summary": "How-To Geek gợi ý để màn hình chính Android chỉ còn hình nền và thanh dock, vì 20–30 icon làm rối mắt và mất thời gian tìm. Phần lớn app dùng thường xuyên vừa đủ đặt trong dock, kèm một thư mục 3–5 app quan trọng như Slack hay WhatsApp. Với app khác, vuốt lên mở ngăn kéo ứng dụng rồi gõ vài chữ cái đầu tên app là tìm ra ngay. App dùng hằng ngày nhưng ít hơn (ngân hàng, xem phim, Gmail) có thể dồn sang trang thứ hai; nếu thấy trống thì thay icon bằng widget lịch, thời tiết hay thanh tìm kiếm Google. Đây là cách miễn phí, làm được ngay trên mọi điện thoại.",
+    "url": "https://x.com/howtogeek/status/2132068055911895208",
+    "published": "2026-12-13T18:00:11+07:00",
+    "tags": [
+      "android",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZagmR-XwAEwBvJ?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155652",
+    "source": "vnexpress",
+    "title": "Kỳ lân Việt hiến kế phát triển thế hệ startup kỳ lân mới",
+    "summary": "Tại Techfest 2026, ông Nguyễn Thành Trung, CEO Sky Mavis (một trong ba kỳ lân công nghệ của Việt Nam), nhận định Việt Nam chỉ còn khoảng 2–3 năm để tận dụng làn sóng AI, thu hút vốn và nhân lực quốc tế. Ông kể Sky Mavis phải trải qua nhiều thủ tục: lập doanh nghiệp vốn ngoại, đưa vốn vào, xin nhiều giấy phép, và mất nhiều thời gian xin thị thực cho nhân sự cấp cao nước ngoài. Theo ông, giới đầu tư quốc tế đang chú ý tới Việt Nam nhưng vẫn chưa có câu trả lời rõ ràng về cách mở công ty, dùng kỹ sư Việt và đưa vốn vào. Giải quyết được các rào cản này sẽ giúp startup trong nước sớm vươn lên tầm tỷ USD.",
+    "url": "https://vnexpress.net/ky-lan-viet-hien-ke-phat-trien-the-he-startup-ky-lan-moi-5155652.html",
+    "published": "2026-12-13T17:59:44+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-lq-1797156072-4461-1797156557.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=FIC9BWdvmnJe10K9sG0vVw"
+  },
+  {
+    "id": "x-2132059333290606918",
+    "source": "x",
+    "title": "scrcpy 5.1: điều khiển điện thoại Android từ máy tính",
+    "summary": "scrcpy là công cụ miễn phí, mã nguồn mở giúp hiện màn hình điện thoại Android lên máy tính (Windows, macOS, Linux) và điều khiển bằng chuột, bàn phím, không cần cài app lên điện thoại, chỉ cần bật gỡ lỗi USB. Bản 5.1 phát hành ngày 12/12 sửa lỗi không mở được app trên màn hình ảo mới (--new-display) ở Android 17, thêm tùy chọn đặt tên màn hình ảo, hiện chi tiết màn hình trong --list-displays. Bản này cũng sửa lỗi ghi hình, xoay màn hình thủ công, tay cầm chơi game bị nhận đôi và cập nhật adb 37.0.4, FFmpeg 9.1. Chỉ nên tải bản chính thức từ github.com/Genymobile/scrcpy vì có nhiều trang giả mạo.",
+    "url": "https://x.com/sysxplore/status/2132059333290606918",
+    "published": "2026-12-13T17:25:31+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZaYqGPWgAAbT7s?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155645",
+    "source": "vnexpress",
+    "title": "Triển lãm quốc phòng đón gần 700.000 lượt khách",
+    "summary": "Trong 4 ngày (10–13/12), Triển lãm Quốc phòng quốc tế Việt Nam 2026 ở sân bay Gia Lâm đón gần 700.000 lượt khách, gấp đôi kỳ năm 2024. Hai ngày đầu dành cho đại biểu, doanh nghiệp và khách chuyên ngành, hai ngày cuối mở cửa miễn phí cho người dân; riêng ngày 12/12 có hơn 328.700 lượt, phần lớn qua cổng tự động. Do khách quá đông, ban tổ chức mở cửa sớm từ 7h30 và kéo dài khu trưng bày vũ khí ngoài trời thêm hai tiếng, đến 17h. Thượng tướng Lê Quang Đạo cho biết triển lãm còn ghi nhận nhiều hợp đồng hợp tác giữa doanh nghiệp và an ninh được bảo đảm suốt sự kiện.",
+    "url": "https://vnexpress.net/trien-lam-quoc-phong-don-gan-700-000-luot-khach-5155645.html",
+    "published": "2026-12-13T17:07:04+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-btt-1797156930-2241-1797157085.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=KDBPtu8oK68yVMr00YnG7g"
+  },
+  {
     "id": "vnexpress-5155643",
     "source": "vnexpress",
     "title": "Đảng Cộng hòa thắng thêm hai ghế Hạ viện, khép lại bầu cử giữa kỳ ở Mỹ",
@@ -6431,60 +6482,5 @@
       "ai"
     ],
     "image": "https://pbs.twimg.com/media/HY4u74eaQAAuz0v?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153069",
-    "source": "vnexpress",
-    "title": "Houthi đánh trúng nhà chọc trời ở trung tâm thủ đô Arab Saudi",
-    "summary": "Ngày 6/12, lực lượng Houthi ở Yemen tuyên bố tập kích tháp Al Faisaliah cao 267 m ở trung tâm Riyadh, gọi đây là đòn trả đũa việc Arab Saudi không kích thủ đô Sanaa một ngày trước. Người dân nghe tiếng nổ lớn khắp khu trung tâm, phòng vệ dân sự cho biết đang đánh chặn UAV nhắm vào một tòa văn phòng, còn phía liên quân khẳng định không có thương vong. Đây là lần đầu tòa tháp biểu tượng xây năm 1997–2000 bị đánh trực tiếp, sau nhiều vụ nhắm vào trụ sở quỹ PIF hồi tháng 11 khiến 11 người bị thương. Xung đột Yemen bùng phát lại từ tháng 7 sau thời gian ngừng bắn từ 2022, và Houthi giờ gần như tấn công Arab Saudi mỗi ngày.",
-    "url": "https://vnexpress.net/houthi-danh-trung-nha-choc-troi-o-trung-tam-thu-do-arab-saudi-5153069.html",
-    "published": "2026-12-07T06:24:33+07:00",
-    "tags": [
-      "the-gioi"
-    ],
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/al-faisaliah-1796605873-7290-1796605928.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=3FfE2jSlZSXehySZScz9Sg"
-  },
-  {
-    "id": "x-2129712545380364455",
-    "source": "x",
-    "title": "5 app chỉ có trên Android đáng cài: Stremio, Komikku, Morphe, Hermit, ColorNote",
-    "summary": "How-To Geek điểm năm ứng dụng Android không có bản iOS mà người dùng Android nên thử. Stremio là app xem video mã nguồn mở, miễn phí, gom nội dung từ nhiều nguồn qua add-on, đồng bộ nhiều thiết bị và cast lên TV. Komikku là app đọc truyện tranh mã nguồn mở kế thừa Tachiyomi, tải từ trang chính thức vì không có trên Play Store. Morphe cho cài bản vá để tùy biến app như YouTube, Gboard hay Google Photos; Hermit biến web thành 'lite app' nhẹ, ít tốn pin và bộ nhớ (một số tính năng trả phí). Cuối cùng là ColorNote, app ghi chú nhẹ, miễn phí, có widget, lịch và sao lưu đồng bộ.",
-    "url": "https://x.com/howtogeek/status/2129712545380364455",
-    "published": "2026-12-07T06:00:13+07:00",
-    "tags": [
-      "app",
-      "android",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY5CRj0XcAAkTEX?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129712542855364844",
-    "source": "x",
-    "title": "Files: trình quản lý file miễn phí, mã nguồn mở thay File Explorer",
-    "summary": "XDA Developers giới thiệu Files, một ứng dụng quản lý tệp miễn phí và mã nguồn mở cho Windows, được tác giả bài viết đánh giá là khiến File Explorer gốc trông lỗi thời. Giao diện của Files hợp với Windows 11: nền trong mờ, góc bo tròn, biểu tượng hiện đại, phần cài đặt gọn gàng và gần như không cần học lại. Người dùng có thể đổi giao diện, chỉnh độ trong suốt, tô màu thư mục, gắn ảnh nền riêng và tùy biến thanh công cụ với các nút như sao chép đường dẫn, nén ZIP. Điểm đáng giá nhất là chia một tab thành hai khung độc lập để kéo thả file giữa hai thư mục mà không phải mở hai cửa sổ, rất tiện cho ai hay sắp xếp tài liệu.",
-    "url": "https://x.com/xdadevelopers/status/2129712542855364844",
-    "published": "2026-12-07T06:00:13+07:00",
-    "tags": [
-      "app",
-      "windows",
-      "opensource",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY5CRZIXUAAmY25?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129712537507692815",
-    "source": "x",
-    "title": "Tự làm nhắc sạc pin thông minh trên điện thoại Samsung bằng Routines",
-    "summary": "Samsung đang chuẩn bị trong One UI 9.5 tính năng nhắc sạc thông minh: học thói quen sạc của bạn trong bốn tuần rồi báo khi pin còn 20–30% đúng giờ hay sạc, và cảnh báo nếu pin không đủ cho sự kiện sắp tới trong lịch. Tính năng này dự kiến chỉ có bản chính thức cùng Galaxy S27 đầu 2027, nên Android Police hướng dẫn tự làm bằng Modes and Routines có sẵn trên máy Galaxy. Vào Settings > Modes and Routines > Routines, đặt điều kiện như khung giờ đi ngủ, pin dưới 30%, không đang sạc và tiết kiệm pin tắt, rồi cho máy hiện và đọc to thông báo 'Time to charge'. Có thể thêm điều kiện khi nhận thông báo từ ứng dụng lịch để nhắc trước cuộc hẹn; miễn phí và làm được ngay hôm nay.",
-    "url": "https://x.com/AndroidPolice/status/2129712537507692815",
-    "published": "2026-12-07T06:00:11+07:00",
-    "tags": [
-      "android",
-      "tips",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY5CREKW0AA8MlU?format=jpg&name=small"
   }
 ]
