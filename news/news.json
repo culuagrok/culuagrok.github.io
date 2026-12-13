@@ -1,5 +1,62 @@
 [
   {
+    "id": "x-2132203975441088523",
+    "source": "x",
+    "title": "Vela Maps: app dẫn đường giống Google Maps, không cần tài khoản",
+    "summary": "Android Police giới thiệu Vela Maps, ứng dụng dẫn đường cho Android có giao diện gần như y hệt Google Maps nhưng không bắt đăng nhập tài khoản Google. Bản đồ lấy từ OpenStreetMap, còn tìm kiếm, kẹt xe trực tiếp và đánh giá địa điểm vẫn tận dụng dữ liệu Google; bản mới 0.5.3222 đọc chỉ đường và hiển thị thẻ rẽ giống Google Maps. App cho tải offline cả một quốc gia, bản đồ không hết hạn, có chế độ hoàn toàn không dùng Google (nhưng có thể thiếu địa điểm nhỏ), giao diện đen AMOLED, Material You và chỉnh cỡ chữ 90–130%. Vela miễn phí, không có trên Play Store, tải APK từ trang chủ hoặc GitHub. Đáng thử nếu bạn muốn bớt phụ thuộc Google mà vẫn quen tay.",
+    "url": "https://x.com/AndroidPolice/status/2132203975441088523",
+    "published": "2026-12-14T03:00:16+07:00",
+    "tags": [
+      "app",
+      "android",
+      "privacy",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZccN4gXQAAI-tH?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132186255551250549",
+    "source": "x",
+    "title": "Rusty Teams: client Microsoft Teams nhẹ, mở nhanh, viết bằng Rust",
+    "summary": "Rusty Teams là ứng dụng chat Microsoft Teams không chính thức, mã nguồn mở (MIT), viết bằng Rust và vẽ giao diện bằng GPU nên mở gần như tức thì nhờ bộ nhớ đệm cục bộ. Nó đăng nhập qua trang Teams web thật, không lưu token xuống đĩa và không cần quản trị viên công ty phê duyệt, nên dùng được với tài khoản công việc sẵn có. App hỗ trợ chat, kênh, chia sẻ file, thả cảm xúc, trả lời trích dẫn, tìm kiếm offline với Ctrl+K và tùy chọn nối lịch Google. Có bản tải sẵn cho Windows (.exe), Linux và macOS ở mục Releases trên GitHub danieldaeschle/rusty-teams. Đáng thử nếu Teams gốc chạy chậm, nặng máy; lưu ý app dựa vào API web nên có thể hỏng khi Microsoft thay đổi.",
+    "url": "https://x.com/rammcodes/status/2132186255551250549",
+    "published": "2026-12-14T01:49:52+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "opensource",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcMGHzbgAASTVT?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132173757921816900",
+    "source": "x",
+    "title": "MetroList: nghe YouTube Music không quảng cáo, mã nguồn mở",
+    "summary": "XDA Developers chuyển từ app YouTube Music chính chủ sang MetroList, một ứng dụng miễn phí, mã nguồn mở dùng chung kho nhạc khổng lồ của YouTube Music. Điểm cộng lớn là không quảng cáo, nghe được cả khi không đăng nhập Google, và cho tùy biến bố cục trình phát, nền, phông chữ, icon theo phong cách Material 3 Expressive. App còn có lời bài hát kèm bản dịch, scrobble lên Last.fm/ListenBrainz, nhận diện bài hát bằng Shazam, nhập playlist từ Spotify, Apple Music, Deezer, Tidal và xem MV trên Android. Cài bằng file APK trên Android (có bản iOS cần sideload, không xem được video). Hợp với ai muốn nghe nhạc YouTube thoải mái, ít bị Google áp đặt.",
+    "url": "https://x.com/xdadevelopers/status/2132173757921816900",
+    "published": "2026-12-14T01:00:12+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcAu_XWUAAq4PT?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155230",
+    "source": "vnexpress",
+    "title": "Bảy tuyến phố Hà Nội được xén vỉa hè để giảm ùn tắc",
+    "summary": "Hà Nội đang thu hẹp vỉa hè để mở rộng lòng đường trên 7 tuyến phố, gồm Giảng Võ, Láng Hạ, Lê Văn Lương, Tố Hữu, Hoàng Đạo Thúy, Hoàng Minh Giám và Khuất Duy Tiến, nhằm tăng khả năng lưu thông dịp cuối năm. Riêng phố Hoàng Đạo Thúy, lòng đường sẽ rộng thêm trung bình 3,5 m trên đoạn dài hơn một km, dự kiến xong trước ngày 15/1/2027. Tuyến này hiện chưa tắc nặng, nhưng lưu lượng được dự báo tăng khi đoạn vành đai 2,5 từ Vũ Phạm Hàm đến Trần Duy Hưng đưa vào khai thác. Thành phố cũng tính tận dụng đất trống dưới gầm cầu cạn vành đai 3, vốn bị bỏ hoang hoặc thành bãi rác tự phát, để thêm làn xe. Người đi qua các tuyến này nên chuẩn bị cho rào chắn thi công trong vài tuần tới.",
+    "url": "https://vnexpress.net/bay-tuyen-pho-ha-noi-duoc-xen-via-he-de-giam-un-tac-5155230.html",
+    "published": "2026-12-14T00:00:00+07:00",
+    "tags": [
+      "thoi-su",
+      "giao-thong"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/hoang-dao-thuy_1797002119-1797041902.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=tZ8TqelSQ8oGDfvXjFBY5g"
+  },
+  {
     "id": "x-2132098250240852182",
     "source": "x",
     "title": "Espanso: gõ vài ký tự, ra cả email soạn sẵn",
@@ -546,6 +603,19 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm30-wm30-vna-potal-tong-bi-thu-chu-6211-2072-1797118336.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=PDid9DBuu8ngGe-P7r37OA"
+  },
+  {
+    "id": "vnexpress-5155402",
+    "source": "vnexpress",
+    "title": "Cuộc đua xây tháp trăm tầng tại Hà Nội",
+    "summary": "Hơn 15 năm sau khi Landmark 72 cao 350 m đi vào hoạt động, Hà Nội đang chứng kiến loạt đề xuất siêu tháp trên trăm tầng. Liên doanh BRG và Sumitomo đã khởi công tháp tài chính 108 tầng tại Thành phố thông minh Bắc Hà Nội từ tháng 8/2025, với chiều cao thiết kế ban đầu tới 639 m. Chỉ trong chưa đầy 5 tháng năm nay, có thêm 4 dự án được đề xuất, như cặp tháp Hanoi Twin Towers 99 tầng cao khoảng 568 m ở phố Đào Duy Anh, tháp dịch vụ 108 tầng ở Đông Anh của liên danh Vingroup – Thái Sơn – Long Hải và tháp Kỷ nguyên 109 tầng bên sông Hồng. Nếu thành hiện thực, các công trình này sẽ thay đổi hẳn đường chân trời của Thủ đô và vượt cả Landmark 81 tại TP HCM.",
+    "url": "https://vnexpress.net/cuoc-dua-xay-thap-tram-tang-tai-ha-noi-5155402.html",
+    "published": "2026-12-13T06:05:00+07:00",
+    "tags": [
+      "kinh-doanh",
+      "bat-dong-san"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/wm1-wm1-thaphn2-1797081954-7265-1797082003.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=g8JjzhVdX5Qd1mi4_TAPcQ"
   },
   {
     "id": "x-2131886863262589117",
@@ -6418,74 +6488,5 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm28-wm28-202508061028128325-gen-h-1242-5659-1796618441.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=OWeJIMCnfzYmioMZKJmoiA"
-  },
-  {
-    "id": "vnexpress-5153150",
-    "source": "vnexpress",
-    "title": "TP HCM lần đầu thu ngân sách vượt một triệu tỷ đồng",
-    "summary": "Tổng thu ngân sách trên địa bàn TP HCM năm 2026 ước đạt 1.000.109 tỷ đồng, lần đầu vượt mốc một triệu tỷ, tăng gần 25% so với năm trước và vượt dự toán Trung ương giao gần 196.600 tỷ. Bình quân mỗi ngày thành phố thu khoảng 2.700 tỷ đồng; riêng thu từ đất đạt 188.000 tỷ, chiếm khoảng 41% phần vượt dự toán. Phần ngân sách thành phố được hưởng hơn 451.100 tỷ, trong đó chi đầu tư phát triển khoảng 152.775 tỷ. Năm 2027 TP HCM dự kiến thu hơn 1,046 triệu tỷ, tăng 4,7%, cho thấy vai trò đầu tàu kinh tế sau khi hợp nhất với Bình Dương và Bà Rịa - Vũng Tàu.",
-    "url": "https://vnexpress.net/tp-hcm-lan-dau-thu-ngan-sach-vuot-mot-trieu-ty-dong-5153150.html",
-    "published": "2026-12-07T10:47:20+07:00",
-    "tags": [
-      "kinh-doanh",
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/tphcm-1796611543-3265-1796611612.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=rh2Yw8n-odpLSHI3JDGhRw"
-  },
-  {
-    "id": "x-2129776662472802726",
-    "source": "x",
-    "title": "Strata: chạy mô hình AI lớn trên máy tính của bạn, miễn phí",
-    "summary": "Strata là ứng dụng miễn phí, mã nguồn mở giúp chạy các mô hình AI lớn ngay trên máy tính cá nhân để chat, viết code hay xử lý ảnh mà không cần tài khoản hay dịch vụ đám mây. App có bộ cài một lần bấm cho Windows, Linux và Mac, hỗ trợ phần cứng Intel, AMD, Nvidia và Apple. Theo trang GitHub, các gói mô hình như Qwen4-35B-A3B có ba cỡ cho card 12, 24 và 32 GB, nhưng đều khởi động được trên card đồ họa 6 GB hoặc Mac 16 GB RAM, chỉ chậm hơn. Người hay dùng công cụ lập trình còn có thể nối Strata với Claude Code, Codex CLI hoặc OpenCode. Đáng thử nếu bạn muốn AI riêng tư, không trả phí thuê bao.",
-    "url": "https://x.com/RoundtableSpace/status/2129776662472802726",
-    "published": "2026-12-07T10:15:00+07:00",
-    "tags": [
-      "ai",
-      "app",
-      "opensource",
-      "windows"
-    ]
-  },
-  {
-    "id": "x-2129772965906510007",
-    "source": "x",
-    "title": "Webmini: dùng Gemini như app trên Android không có Google Play",
-    "summary": "How-To Geek giới thiệu Webmini, ứng dụng mã nguồn mở (giấy phép MIT) trên kho F-Droid giúp điện thoại không có dịch vụ Google, như máy chạy ROM thuần hoặc máy bán không kèm Google, dùng Gemini gần như ứng dụng gốc. Webmini thực chất là lớp vỏ WebView cho trang gemini.google.com, không cần khóa API hay tải mô hình về máy. Điểm hơn so với mở bằng trình duyệt là giữ phiên đăng nhập, bắt được file tài liệu Gemini tạo ra để tải về, giao diện Material 3 theo chế độ sáng tối của hệ thống, và cho phép chia sẻ nội dung từ app khác thẳng vào Gemini. Ứng dụng miễn phí, nhưng phần AI vẫn do Google vận hành, nên phù hợp với ai muốn bỏ Google Play mà vẫn dùng được chatbot này.",
-    "url": "https://x.com/howtogeek/status/2129772965906510007",
-    "published": "2026-12-07T10:00:18+07:00",
-    "tags": [
-      "app",
-      "android",
-      "opensource",
-      "ai"
-    ],
-    "image": "https://pbs.twimg.com/media/HY55OfoWgAA9FmI?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153107",
-    "source": "vnexpress",
-    "title": "Hà Nội sẽ có tháp Trump Tower 86 tầng ở tây Hồ Tây",
-    "summary": "Sở Tài chính Hà Nội công bố dự án Trump Tower tại Khu Đoàn ngoại giao, phường Xuân Đỉnh, phía tây Hồ Tây, trên khu đất khoảng 3,4 ha với tổng vốn 23.866 tỷ đồng. Tòa tháp hỗn hợp cao 360 m, gồm 86 tầng nổi và 6 tầng hầm, tổng sàn khoảng 650.000 m2, kèm 30 biệt thự thấp tầng cho quy mô 3.590 dân. Nếu xây xong, nó sẽ vượt Landmark 72 (350 m) để thành một trong những tòa nhà cao nhất Thủ đô. Nhà đầu tư được chọn theo cơ chế đặc biệt của Nghị quyết 258/2025, tiến độ dự kiến từ quý III/2027 đến quý III/2033, góp phần định hình khu đô thị mới tây Hồ Tây.",
-    "url": "https://vnexpress.net/ha-noi-se-co-thap-trump-tower-86-tang-o-tay-ho-tay-5153107.html",
-    "published": "2026-12-07T09:55:21+07:00",
-    "tags": [
-      "bat-dong-san",
-      "kinh-doanh"
-    ],
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/trump-1796609646-2426-1796610411.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rFeh5j-NIocoBrdzllhFkA"
-  },
-  {
-    "id": "x-2129767585654755390",
-    "source": "x",
-    "title": "OpenD2K: chơi lại Dune 2000 với đồ họa 3D, có cả trên Android",
-    "summary": "Sau 28 năm, game chiến thuật Dune 2000 của Westwood có engine mã nguồn mở mới tên OpenD2K, viết bằng C++20 và SDL3, chạy trực tiếp trên Windows, Linux, macOS, Android, iPhone và iPad. Người chơi chọn được ba chế độ: giữ nguyên đồ họa gốc 1998, bản 2D nâng cấp, hoặc 3D có địa hình nổi, bóng đổ động, HDR và camera xoay được. Dự án còn thêm chiến dịch mới chín màn và chơi co-op nhiều người giữa các nền tảng. OpenD2K không kèm dữ liệu game gốc; bạn cần nhập từ bản cài sẵn, đĩa CD hoặc bộ cài Gruntmods Edition, nên đây là cách hợp lệ để hồi sinh một tựa game cũ.",
-    "url": "https://x.com/PCMR_LATAM/status/2129767585654755390",
-    "published": "2026-12-07T09:38:56+07:00",
-    "tags": [
-      "game",
-      "opensource",
-      "android",
-      "windows"
-    ]
   }
 ]
