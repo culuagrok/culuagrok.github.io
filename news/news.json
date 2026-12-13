@@ -1,5 +1,44 @@
 [
   {
+    "id": "vnexpress-5155561",
+    "source": "vnexpress",
+    "title": "Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam tuần tới",
+    "summary": "Theo Reuters dẫn lời Nhà Trắng, Tổng thống Donald Trump dự kiến ký thỏa thuận thương mại với Việt Nam bên lề Hội nghị Thượng đỉnh G20 tuần tới; CNBC cho biết lễ ký có thể diễn ra thứ Hai 14/12. Nội dung chi tiết chưa được công bố. Hai nước đàm phán thương mại đối ứng từ cuối tháng 4/2025 và tới tháng 10/2025 đã ra tuyên bố chung về khuôn khổ hiệp định. Khi đó, Mỹ giữ thuế đối ứng 20% với hàng Việt Nam và sẽ áp mức 0% cho một số sản phẩm, còn Việt Nam mở cửa ưu đãi cho gần như toàn bộ hàng công nghiệp, nông nghiệp Mỹ. Thỏa thuận ảnh hưởng trực tiếp tới xuất khẩu và đầu tư.",
+    "url": "https://vnexpress.net/my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-tuan-toi-5155561.html",
+    "published": "2026-12-13T09:16:26+07:00",
+    "tags": [
+      "kinh-doanh",
+      "the-gioi"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/wm1-wm1-z731519392119911534b8528fe-1367-5997-1797127254.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=U7_--VVd0Oh-_UKxRiw4nw"
+  },
+  {
+    "id": "x-2131932115767865500",
+    "source": "x",
+    "title": "Mẹo Android: tự thu hồi quyền của app lâu không dùng",
+    "summary": "Android Authority nhắc một tính năng có sẵn trên Android mà nhiều người bỏ qua: tự động quản lý các ứng dụng lâu không dùng. Khi bật, hệ thống sẽ thu hồi quyền của app, xóa file tạm để giải phóng bộ nhớ, chặn chạy nền và ngừng gửi thông báo. Cách làm: vào Cài đặt → Ứng dụng → chọn app và bật tùy chọn tạm dừng hoạt động khi không dùng; mục Unused apps cho xem danh sách app đã bị tối ưu. Tính năng miễn phí này giúp những app cài cho một chuyến du lịch hay một lần dùng không còn âm thầm truy cập vị trí, camera hay dữ liệu của bạn.",
+    "url": "https://x.com/AndroidAuth/status/2131932115767865500",
+    "published": "2026-12-13T09:00:00+07:00",
+    "tags": [
+      "android",
+      "privacy",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZWkCskaoAE7FWk?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155549",
+    "source": "vnexpress",
+    "title": "Chính phủ Bỉ sụp đổ sau thất bại đàm phán ngân sách",
+    "summary": "Thủ tướng Bỉ Bart De Wever đã từ chức ngày 12/12 sau khi liên minh năm đảng cầm quyền (N-VA, MR, Les Engages, CD&V, Vooruit) không thống nhất được ngân sách năm 2027; Nhà vua chấp thuận và giao chính phủ lo việc thường nhật. Ông De Wever nhiều tháng tìm cách thuyết phục cắt giảm 10 tỷ euro, con số sau đó tăng lên 13 tỷ euro do lãi suất và lạm phát, nhưng đảng Vooruit phản đối, muốn tăng thuế người giàu thay vì cắt phúc lợi. Chưa rõ Bỉ có bầu cử sớm hay không. Nước này từng mất kỷ lục 541 ngày để lập chính phủ giai đoạn 2010–2011, nên bế tắc có thể kéo dài.",
+    "url": "https://vnexpress.net/chinh-phu-bi-sup-do-sau-that-bai-dam-phan-ngan-sach-5155549.html",
+    "published": "2026-12-13T08:44:57+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/afp-v1-highres-politicschamber-3661-7619-1797122935.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aAGcdkDw6qL2oHPeYyXzFQ"
+  },
+  {
     "id": "vnexpress-5155461",
     "source": "vnexpress",
     "title": "'Startup giải quyết vấn đề cấp thiết sẽ tăng khả năng gọi vốn'",
@@ -156,6 +195,20 @@
       "app",
       "android"
     ]
+  },
+  {
+    "id": "x-2131828554962698539",
+    "source": "x",
+    "title": "Grids 1.1: app làm beat miễn phí giờ có trên iPad",
+    "summary": "Grids là ứng dụng trống điện tử và làm beat cho iPhone, nay bản 1.1 đã có thêm trên iPad. Bản mới cho chia nhịp thành rolls, thêm 46 âm thanh nhạy lực đánh, hiệu ứng Bitcrush và một mẫu beat mới. Người dùng chạm lên lưới để đặt âm, chọn 9 beat mẫu như Boom Bap, Trap, thu hoặc nhập mẫu âm riêng, chỉnh reverb, delay, swing và xuất ra file âm thanh. App tải miễn phí trên App Store, không cần tài khoản, không thu thập dữ liệu; bản Pro trả phí (tháng, năm hoặc mua một lần) bỏ giới hạn 3 dự án và mở thêm tính năng. Hợp với ai muốn thử làm nhạc nhanh trên máy tính bảng.",
+    "url": "https://x.com/designbypepo/status/2131828554962698539",
+    "published": "2026-12-13T02:08:00+07:00",
+    "tags": [
+      "app",
+      "iphone",
+      "music"
+    ],
+    "image": "https://pbs.twimg.com/media/HZXGGJGX0AAbXv1?format=jpg&name=small"
   },
   {
     "id": "x-2131826472922873974",
@@ -6445,57 +6498,6 @@
     "tags": [
       "dev",
       "opensource"
-    ]
-  },
-  {
-    "id": "vnexpress-5153026",
-    "source": "vnexpress",
-    "title": "Cầu vượt nút giao vào cao tốc Dầu Giây - Phan Thiết thông xe",
-    "summary": "Ngày 6/12, cầu vượt tại nút giao Ba Bàu, xã Hàm Kiệm (Lâm Đồng, Bình Thuận cũ), nơi đường dẫn cao tốc Dầu Giây - Phan Thiết cắt quốc lộ 1, đã thông xe kỹ thuật cho ôtô chạy hai chiều. Cầu rộng 17,5 m, 4 làn xe, bên dưới có vòng xuyến; tạm thời ôtô chỉ được chạy 20 km/h, cấm xe máy vì đường dẫn hai đầu chưa thảm nhựa. Từ khi cao tốc khai thác tháng 4/2023, nút giao này thường ùn ứ vào cuối tuần, dịp lễ do nhiều dòng xe giao cắt cùng mức. Các hạng mục bổ sung có vốn hơn 105 tỷ đồng, khởi công giữa 6/2025, gồm cả nhánh rẽ phải dài khoảng 1,2 km đã đắp xong khoảng 70% khối lượng đất.",
-    "url": "https://vnexpress.net/cau-vuot-nut-giao-vao-cao-toc-dau-giay-phan-thiet-thong-xe-5153026.html",
-    "published": "2026-12-06T19:09:15+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "x-2129547548931355066",
-    "source": "x",
-    "title": "mlx-serve: Inkling 2 Mini prefill hơn 4.000 tok/s, đọc thẳng KV cache lượng tử",
-    "summary": "Hai PR vừa được merge vào mlx-serve giúp Inkling-2-Mini (bản MLX 8-bit) trên M5 Max 128 GB xử lý prompt nhanh hơn 7–10%. Cụ thể, ngữ cảnh 512 token tăng từ 1.866 lên 2.000 tok/s, 8K từ 3.647 lên 3.969 tok/s và 16K từ 3.670 lên 4.037 tok/s; thời gian ra token đầu giảm 6,7–9,1% mà tốc độ decode không đổi. Thay đổi đáng chú ý ở PR thứ hai: mô hình đọc trực tiếp KV cache đã lượng tử 4-bit hoặc 8-bit thay vì giải lượng tử toàn bộ cache ở mỗi bước decode. Bỏ bước chuyển đổi lặp lại này giảm tính toán thừa, nên lợi ích lớn dần khi ngữ cảnh dài hoặc khi phục vụ nhiều request cục bộ.",
-    "url": "https://x.com/bebuu_ai/status/2129547548931355066",
-    "published": "2026-12-06T19:04:35+07:00",
-    "tags": [
-      "ai",
-      "dev",
-      "opensource"
-    ]
-  },
-  {
-    "id": "x-2129546407417614572",
-    "source": "x",
-    "title": "scrcpy: điều khiển điện thoại Android ngay trên máy tính",
-    "summary": "Nếu điện thoại cứ rung trên bàn khi đang làm việc, scrcpy cho phép hiển thị và điều khiển máy Android ngay trên màn hình máy tính qua cáp USB hoặc Wi-Fi. Bạn trả lời tin nhắn bằng bàn phím, chuột thật, sao chép dán qua lại hai chiều và ghi màn hình điện thoại ra file. Công cụ miễn phí, mã nguồn mở, chạy trên Windows, Mac và Linux, không cần root, không cần tài khoản và không cài app nào lên điện thoại. Đây là mẹo đơn giản giúp gom mọi thứ về một màn hình và đỡ phải cầm máy liên tục.",
-    "url": "https://x.com/TheMrTechKing/status/2129546407417614572",
-    "published": "2026-12-06T19:00:03+07:00",
-    "tags": [
-      "android",
-      "app",
-      "opensource",
-      "productivity"
-    ]
-  },
-  {
-    "id": "x-2129541921479524743",
-    "source": "x",
-    "title": "SQLite 3.54.1: bản phát hành cuối cùng do con người viết 100%",
-    "summary": "D. Richard Hipp, tác giả SQLite, nói với HackerNoon rằng SQLite 3.54.1 là bản phát hành cuối cùng được viết hoàn toàn bởi con người. Từ giữa tháng 10, nhóm nhận dồn dập báo cáo lỗi phần lớn do máy tạo ra, có ngày hơn 40, so với 3–4 lỗi mỗi ngày trước đây; nhiều cái là lỗi vặt con người không bao giờ gặp hoặc do máy đọc sai tài liệu, nhưng vẫn phải phân loại từng cái. Để theo kịp, Hipp giao báo cáo cho AI agent đề xuất bản vá và test, rồi tranh luận qua lại nhiều vòng; một bản vá điển hình chỉ 1–2 dòng code kèm 30–40 dòng test mới, phần agent làm rất tốt. Tiêu chuẩn của ông: không thể phân biệt đoạn nào do người hay agent viết, và nhóm coi code do agent viết là public domain dù đây là vùng pháp lý chưa được kiểm chứng.",
-    "url": "https://x.com/slashdot/status/2129541921479524743",
-    "published": "2026-12-06T18:42:13+07:00",
-    "tags": [
-      "dev",
-      "opensource",
-      "ai"
     ]
   }
 ]
