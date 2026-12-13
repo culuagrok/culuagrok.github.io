@@ -1,5 +1,31 @@
 [
   {
+    "id": "vnexpress-5155577",
+    "source": "vnexpress",
+    "title": "Ông Trump: Ông Putin sẽ họp trực tuyến tại hội nghị thượng đỉnh G20",
+    "summary": "Tổng thống Donald Trump nói với báo chí tại Florida hôm 12/12 rằng Tổng thống Nga Vladimir Putin sẽ dự hội nghị thượng đỉnh G20 qua Zoom thay vì có mặt trực tiếp. Hội nghị diễn ra ngày 14-15/12 tại khu nghỉ dưỡng Trump National Doral ở Miami, còn Điện Kremlin đã xác nhận Ngoại trưởng Sergei Lavrov dẫn đầu phái đoàn Nga. Ông Putin chưa dự G20 nào kể từ năm 2019, và việc ông được mời từng khiến các đồng minh châu Âu của Mỹ hoài nghi. Bên lề hội nghị, ông Trump sẽ chiêu đãi các lãnh đạo tại Mar-a-Lago tối 14/12 và ăn tối riêng với Chủ tịch Tập Cận Bình ngày 15/12, lần gặp trực tiếp thứ tư của hai người trong năm.",
+    "url": "https://vnexpress.net/ong-trump-ong-putin-se-hop-truc-tuyen-tai-hoi-nghi-thuong-dinh-g20-5155577.html",
+    "published": "2026-12-13T11:09:03+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/afpvc6d8-v1-highres-russiaukra-6331-2817-1797134326.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AEDFDVegiMzE7M7sNzaP_Q"
+  },
+  {
+    "id": "x-2131947254978064463",
+    "source": "x",
+    "title": "Mẹo Android Auto: một chạm vừa chỉ đường, mở nhạc, nhắn tin",
+    "summary": "How-To Geek chỉ cách tạo một nút tắt trên màn hình Android Auto để làm nhiều việc cùng lúc nhờ Gemini, thay vì phải ra lệnh giọng nói từng bước. Chỉ một chạm, điện thoại có thể mở Google Maps dẫn đường đến chỗ làm, phát playlist YouTube Music và nhắn tin báo giờ đến cho người thân. Cách làm: vào Cài đặt điện thoại > Android Auto > Customize Launcher, bấm Add a shortcut to the Launcher, chọn A Gemini action rồi gõ các lệnh như khi nói với Gemini, đặt tên và chạy thử. Tính năng miễn phí, giúp bạn rảnh tay, bớt nhìn điện thoại khi lái xe; nếu lệnh không chạy, hãy viết lại ngắn gọn hơn.",
+    "url": "https://x.com/howtogeek/status/2131947254978064463",
+    "published": "2026-12-13T10:00:09+07:00",
+    "tags": [
+      "android",
+      "ai",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZYyurfXwAAS93E?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155559",
     "source": "vnexpress",
     "title": "Ông Netanyahu dọa 'khiến đường phố bùng cháy'",
@@ -76,6 +102,20 @@
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/hn-1797120863-5545-1797121095.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=k54oS7fK0mL97KZJwd5SpQ"
   },
   {
+    "id": "x-2131901971120390221",
+    "source": "x",
+    "title": "Bật đèn, chạy kịch bản Home Assistant bằng phím tắt máy tính",
+    "summary": "Nếu nhà bạn dùng Home Assistant, có thể điều khiển đèn, điều hòa hay cảnh nhà chỉ bằng một tổ hợp phím trên máy tính thay vì mở trình duyệt. Mẹo của How-To Geek: tạo một automation có trigger là Webhook trong Settings > Automations & scenes, bật phương thức POST và sao chép URL. Trên Mac, dùng app Shortcuts với hành động Get Contents of URL rồi gán phím tắt (kèm app miễn phí Hyperkey để biến Caps Lock thành phím bổ trợ). Trên Windows, dùng AutoHotKey miễn phí gọi curl tới webhook đó, còn Linux có AHK_X11. Cách này nhanh, không cần mua thêm thiết bị điều khiển nào.",
+    "url": "https://x.com/howtogeek/status/2131901971120390221",
+    "published": "2026-12-13T07:00:13+07:00",
+    "tags": [
+      "productivity",
+      "windows",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZYJi5EXAAErocu?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155546",
     "source": "vnexpress",
     "title": "Tổng Bí thư, Chủ tịch nước bắt đầu chuyến công tác ở Mỹ",
@@ -101,6 +141,18 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZX7zg3WQAAPLdP?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155052",
+    "source": "vnexpress",
+    "title": "Nhà thờ hồng Tân Định 'khoác áo mới' đón tuổi 150",
+    "summary": "Nhà thờ Tân Định trên đường Hai Bà Trưng, TP HCM đang được trang hoàng để đón Giáng sinh và kỷ niệm 150 năm hoàn thành vào ngày 16/12. Công trình xây xong năm 1876 sau 6 năm, theo phong cách Gothic pha Roman và Baroque, nổi tiếng với sắc hồng và tháp chuông chính cao 52,6 m treo bộ chuông nặng khoảng 5,5 tấn. Dịp này giáo xứ cải tạo nhà mục vụ cũ và xây thêm dãy nhà mục vụ giáo lý, khởi công từ tháng 10/2025 và nay cơ bản hoàn thiện. Công nhân đang dựng hang đá, giăng đèn và gắn biểu trưng 150 năm ở mặt tiền, hứa hẹn thêm một điểm check-in mùa lễ cho người dân và du khách.",
+    "url": "https://vnexpress.net/nha-tho-hong-tan-dinh-khoac-ao-moi-don-tuoi-150-5155052.html",
+    "published": "2026-12-13T06:00:00+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/12/wm1-0594a27b21d1a18ff8c0-1797041363.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=bREMPQ9R6SGyEjZzDzDKvA"
   },
   {
     "id": "vnexpress-5155143",
@@ -192,6 +244,18 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZXUlw_bQAAHnY5?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131843309907898426",
+    "source": "x",
+    "title": "Galaxios: app miễn phí dùng Galaxy Watch với iPhone",
+    "summary": "Galaxios là bộ hai app mã nguồn mở (giấy phép MIT) cho phép ghép đồng hồ Samsung Galaxy Watch chạy Wear OS với iPhone, điều Samsung đã chặn từ năm 2021. Riêng app trên đồng hồ đã nhận thông báo, nghe gọi và điều khiển nhạc; cài thêm app iPhone thì có đồng bộ bước chân, nhịp tim, giấc ngủ vào Apple Health, tập luyện có GPS, thời tiết và tìm điện thoại. App miễn phí, không tài khoản, không quảng cáo, nhưng không trả lời tin nhắn được và không có ECG hay SpO2. Cài khá rườm rà: cần thiết lập đồng hồ bằng một máy Android trước, dùng máy tính để cài, iOS 17 trở lên và gia hạn app 7 ngày một lần nếu dùng Apple ID miễn phí; mới xác nhận chạy trên Galaxy Watch 7.",
+    "url": "https://x.com/WatchesReviewed/status/2131843309907898426",
+    "published": "2026-12-13T03:07:07+07:00",
+    "tags": [
+      "app",
+      "opensource"
+    ]
   },
   {
     "id": "x-2131841568738820212",
@@ -6432,74 +6496,5 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HY3VfvuaAAAewN2?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129591707159482558",
-    "source": "x",
-    "title": "Kotatsu-Redo 9.8.7: app đọc manga Android tự cập nhật nguồn",
-    "summary": "Kotatsu-Redo, ứng dụng đọc manga miễn phí, mã nguồn mở cho Android, đã có bản 9.8.7 với thay đổi đáng chú ý: các nguồn truyện bị lỗi hoặc nguồn mới giờ tự cập nhật ngay sau khi được phát hành, không phải chờ cả bản cập nhật ứng dụng. Tính năng này bật sẵn và có công tắc trong Settings > Manga sources. Bản mới cũng phát được trang động GIF và WebP trong trình đọc (cần Android 9 trở lên), thêm nút 'Không quan tâm' để lọc gợi ý và tùy chọn kích thước lưới ở mục Explore. Người dùng có thể tải file APK từ trang Releases chính thức của dự án trên GitHub; đây là cập nhật đáng thử với ai hay gặp nguồn truyện hỏng.",
-    "url": "https://x.com/iiTachiyomi/status/2129591707159482558",
-    "published": "2026-12-06T22:00:03+07:00",
-    "tags": [
-      "app",
-      "android",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HYz_Vy9XUAAm0Yi?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129578859360084319",
-    "source": "x",
-    "title": "Chronos-3: mô hình dự báo chuỗi thời gian 25M tham số của Amazon",
-    "summary": "Amazon Science phát hành Chronos-3 ngày 4/12, mô hình nền cho dự báo chuỗi thời gian với trọng số mở Apache 2.0, gồm 5 kích cỡ từ 25M đến 1,5B tham số và ngữ cảnh 32.768 bước, gấp 4 lần Chronos-2. Bản Tiny chỉ 49,5MB, chạy được trên CPU nhưng theo Amazon vẫn vượt bản 120M cũ trên mọi benchmark; bản Large đạt 53,5 trên fev-bench so với 47,3 của Chronos-2. Điểm lạ là có thể điều khiển dự báo bằng một câu tiếng Anh mô tả sự kiện sắp tới, giúp giảm sai số khoảng 30% trên bộ fev-text. Lưu ý mọi số liệu đều do Amazon tự công bố, GIFT-Eval có lẫn dữ liệu huấn luyện, và chưa hỗ trợ fine-tune; cài bằng pip install chronos-forecasting>=3.0.",
-    "url": "https://x.com/lis1091fu/status/2129578859360084319",
-    "published": "2026-12-06T21:09:00+07:00",
-    "tags": [
-      "ai",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY2uLy9bgAA7U2d?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129576684575654300",
-    "source": "x",
-    "title": "Thay WinRAR, 7-Zip: NanaZip và PeaZip đáng thử nhất",
-    "summary": "XDA thử bốn trình nén file miễn phí thay cho WinRAR và 7-Zip trên Windows. NanaZip được chọn đầu tiên: vẫn dùng lõi 7-Zip nhưng có giao diện hiện đại, chế độ tối, hiển thị đúng trên màn hình độ phân giải cao và nằm sẵn trong menu chuột phải mới của Windows 11. PeaZip là lựa chọn cho ai dùng nhiều hệ điều hành hoặc cần bảo mật mạnh: mã nguồn mở, đọc hơn 200 định dạng, mã hóa bằng mật khẩu kèm keyfile. 7-Zip ZS thêm codec nhanh như Zstandard nhưng file tạo ra có thể không mở được bằng 7-Zip gốc, còn Bandizip bản miễn phí có quảng cáo. Nếu chỉ thỉnh thoảng giải nén RAR, 7Z thì File Explorer của Windows 11 đã làm được sẵn.",
-    "url": "https://x.com/xdadevelopers/status/2129576684575654300",
-    "published": "2026-12-06T21:00:21+07:00",
-    "tags": [
-      "app",
-      "windows",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY3GtZnWMAAzLy4?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129574112247111793",
-    "source": "x",
-    "title": "Hopdrop: gửi file thẳng giữa các máy, không cần tài khoản",
-    "summary": "Hopdrop là app miễn phí, mã nguồn mở cho Windows và macOS (bản iOS, Android đang làm) để gửi file, thư mục, ảnh trong clipboard hoặc đoạn văn bản cho người khác mà không cần tài khoản hay máy chủ trung gian. Máy cùng mạng tự hiện ra để bấm gửi; người ở xa thì nhận bằng mã ba từ, link hoặc QR, dùng một lần và hết hạn sau 10 phút. File đi thẳng giữa hai máy, mã hóa đầu cuối, và có thể tắt chế độ đi qua relay nếu muốn. App còn tương thích LocalSend nên trao đổi được với điện thoại đang dùng LocalSend; tải tại hopdropapp.github.io.",
-    "url": "https://x.com/0xnoahzhu/status/2129574112247111793",
-    "published": "2026-12-06T20:50:08+07:00",
-    "tags": [
-      "app",
-      "opensource",
-      "windows",
-      "privacy"
-    ]
-  },
-  {
-    "id": "x-2129572981705715767",
-    "source": "x",
-    "title": "VoiceStudio: nhân bản giọng, lồng tiếng video chạy ngay trên máy",
-    "summary": "VoiceStudio là ứng dụng mã nguồn mở (giấy phép AGPL-3.0) đang nổi trên GitHub, được giới thiệu như một lựa chọn thay ElevenLabs chạy hoàn toàn trên máy của bạn. Ứng dụng có thể nhân bản giọng từ một đoạn ghi âm sạch, tạo giọng mới bằng mô tả chữ, dịch và lồng tiếng video khớp thời gian, chép lời, đọc chính tả và làm sách nói, hỗ trợ 646 ngôn ngữ. Bản cài có cho Windows, macOS, Linux và Docker, chạy được bằng CPU và nhanh hơn nếu có GPU; trang chủ là voicestudio.sh. Ứng dụng miễn phí, nhưng mô hình giọng mặc định dùng giấy phép phi thương mại, nên cần kiểm tra trước khi dùng cho việc kiếm tiền.",
-    "url": "https://x.com/devtoolboxnews/status/2129572981705715767",
-    "published": "2026-12-06T20:45:39+07:00",
-    "tags": [
-      "app",
-      "ai",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2129572937711681536/img/r-147k-HtzYS4gZr?format=jpg&name=small"
   }
 ]
