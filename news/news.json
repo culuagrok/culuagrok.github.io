@@ -1,5 +1,18 @@
 [
   {
+    "id": "vnexpress-5155461",
+    "source": "vnexpress",
+    "title": "'Startup giải quyết vấn đề cấp thiết sẽ tăng khả năng gọi vốn'",
+    "summary": "Tại Hội nghị Kết nối nhà đầu tư trong nước và quốc tế ở Hà Nội chiều 12/12, các chuyên gia khuyên startup Việt nên bắt đầu từ những bài toán cấp thiết trong nước trước khi vươn ra thế giới. Tổng thư ký VCCI Trần Thị Lan Anh dự báo năm 2027 dòng vốn sẽ chảy vào công nghệ giải quyết vấn đề thực tiễn, như chuyển đổi số, chuyển đổi xanh cho doanh nghiệp nhỏ và vừa. Quỹ Đầu tư mạo hiểm Hà Nội, quy mô 230 tỷ đồng, ưu tiên giải pháp giảm ùn tắc và ô nhiễm, đã đưa khoảng 20 doanh nghiệp vào diện xem xét. Thông điệp chính: có khách hàng thật và giải đúng nhu cầu sẽ dễ gọi vốn hơn.",
+    "url": "https://vnexpress.net/startup-giai-quyet-van-de-cap-thiet-se-tang-kha-nang-goi-von-5155461.html",
+    "published": "2026-12-13T07:19:14+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe",
+      "kinh-doanh"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/hn-1797120863-5545-1797121095.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=k54oS7fK0mL97KZJwd5SpQ"
+  },
+  {
     "id": "vnexpress-5155546",
     "source": "vnexpress",
     "title": "Tổng Bí thư, Chủ tịch nước bắt đầu chuyến công tác ở Mỹ",
@@ -11,6 +24,20 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm30-wm30-vna-potal-tong-bi-thu-chu-6211-2072-1797118336.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=PDid9DBuu8ngGe-P7r37OA"
+  },
+  {
+    "id": "x-2131886863262589117",
+    "source": "x",
+    "title": "Hark: trợ lý AI biết im lặng, chỉ báo khi thật cần",
+    "summary": "How-To Geek so sánh ba trợ lý AI dạng agent là ChatGPT Dots, Meta Muse và Hark, và tác giả chọn Hark để dùng hằng ngày. Điểm khác biệt là Hark biết lúc nào nên im: quét email hay săn hàng eBay mà không có gì mới thì không làm phiền, nhưng gặp email quan trọng như đổi giờ họp thì báo ngay. Ứng dụng chia ba mục Home (bảng tóm tắt email, lịch, việc cần làm), Chat (nhớ ngữ cảnh khi đổi chủ đề) và Projects. Hark còn chủ động đề xuất dọn hộp thư, cắt bớt gói đăng ký. Gói miễn phí đủ cho người dùng nhẹ, trong khi ChatGPT Dots cần ít nhất 20 USD mỗi tháng.",
+    "url": "https://x.com/howtogeek/status/2131886863262589117",
+    "published": "2026-12-13T06:00:11+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZX7zg3WQAAPLdP?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155143",
@@ -92,6 +119,21 @@
     ]
   },
   {
+    "id": "x-2131826472922873974",
+    "source": "x",
+    "title": "Syncthing: đồng bộ file giữa máy tính, không cần cloud",
+    "summary": "How-To Geek giới thiệu Syncthing, phần mềm miễn phí, mã nguồn mở đồng bộ thư mục trực tiếp giữa các máy tính theo kiểu ngang hàng, không đi qua máy chủ đám mây. Tác giả dùng nó giữ thư mục làm việc giống nhau giữa MacBook và PC Windows, thay cho iCloud Drive hay Google Drive vốn chậm và thất thường vì phải tải lên rồi tải về. Trong mạng nội bộ, tốc độ đồng bộ bằng tốc độ mạng LAN, với tác giả là 2,5 Gb/s, nhanh hơn cả đường Internet; ngoài nhà vẫn đồng bộ được mà không cần Tailscale. Đây là lựa chọn đáng thử cho ai muốn file riêng tư và nhanh.",
+    "url": "https://x.com/howtogeek/status/2131826472922873974",
+    "published": "2026-12-13T02:00:13+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "privacy",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZXE4WDXEAAkG9P?format=jpg&name=small"
+  },
+  {
     "id": "x-2131803801514287154",
     "source": "x",
     "title": "Tailscale subnet router: vào NAS, router nhà từ xa không cần cài gì thêm",
@@ -104,6 +146,18 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/media/HZWwQs7XIAAZJ6M?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155387",
+    "source": "vnexpress",
+    "title": "SGI Capital: Nhà đầu tư bán cổ phiếu để trả nợ vay mua nhà",
+    "summary": "Theo báo cáo mới của SGI Capital, công ty quản lý quỹ The Ballad Fund, giá nhà giảm và thanh khoản địa ốc yếu kéo dài đang khiến nhiều hộ gia đình khó cân đối dòng tiền trả nợ. Khi hết thời gian ân hạn gốc và lãi, không ít người vay mua nhà hạ giá bán nhưng vẫn khó thoát hàng, nên phải bán cổ phiếu lấy tiền mặt. Doanh nghiệp bất động sản cũng phải phát hành thêm, cầm cố cổ phiếu hoặc bán bớt cổ phần để huy động vốn. Bất động sản chiếm khoảng 60–80% tài sản hộ gia đình Việt, còn nợ hộ gia đình đã vượt 60% GDP. Đây là tín hiệu cho thấy áp lực địa ốc đang lan sang thị trường chứng khoán.",
+    "url": "https://vnexpress.net/sgi-capital-nha-dau-tu-ban-co-phieu-de-tra-no-vay-mua-nha-5155387.html",
+    "published": "2026-12-13T00:03:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/12/td5-1797053624-8990-1797053698.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=lKbehtmZWU4zyBYJiUhjhg"
   },
   {
     "id": "vnexpress-5155472",
@@ -6438,51 +6492,6 @@
     "tags": [
       "ai",
       "3d"
-    ]
-  },
-  {
-    "id": "vnexpress-5152995",
-    "source": "vnexpress",
-    "title": "Nhân chứng kể khoảnh khắc suýt chết trong đám cháy đường hầm Trung Quốc",
-    "summary": "Đêm 4/12, một sơmi rơmoóc bị cháy lốp trong đường hầm Cát Khanh dài khoảng 2,3 km trên cao tốc Thẩm Dương - Hải Khẩu, đoạn qua Ninh Đức, Phúc Kiến; lửa lan lên hàng hóa nhựa và bao tải. Tài xế đầu kéo tách rơmoóc bỏ lại giữa hầm rồi chạy, khiến dòng xe phía sau mắc kẹt trong khói và ít nhất 26 người thiệt mạng, phần lớn là hành khách xe khách. Tài xế xe tải họ Jiang kể anh đã bỏ xe, chạy ngược ra và hô hào người khác làm theo, giúp 7 người thoát nạn; anh cho rằng cửa thông giữa hai ống hầm có thể đã mở khiến khói tràn sang. Tài xế đầu kéo đã bị bắt, và vụ việc được coi là một trong những tai nạn giao thông thảm khốc nhất ở Trung Quốc nhiều năm qua.",
-    "url": "https://vnexpress.net/nhan-chung-ke-khoanh-khac-suyt-chet-trong-dam-chay-duong-ham-trung-quoc-5152995.html",
-    "published": "2026-12-06T16:48:45+07:00",
-    "tags": [
-      "the-gioi"
-    ]
-  },
-  {
-    "id": "vnexpress-5152997",
-    "source": "vnexpress",
-    "title": "Đề xuất lập quy hoạch sân bay quốc tế Ninh Bình, công suất 5 triệu khách",
-    "summary": "Cục Hàng không Việt Nam đã trình Bộ Xây dựng thẩm định đề cương lập quy hoạch chi tiết cảng hàng không quốc tế Ninh Bình thời kỳ 2021-2030, tầm nhìn 2050, với công suất dự kiến 5 triệu khách. Quy hoạch sẽ khảo sát địa hình, địa chất, khí hậu, thủy văn, chướng ngại vật hàng không và hiện trạng đất, rồi bố trí đồng bộ khu bay, nhà ga, giao thông kết nối cùng tổng mức đầu tư và lộ trình phân kỳ. Việc lập quy hoạch dự kiến bắt đầu từ quý II/2027 và xong vào quý I/2028, sau đó mới cắm mốc và công bố. Theo Cục Hàng không, Ninh Bình sau sáp nhập có đường bộ, đường sắt, đường biển khá đồng bộ nhưng chưa có sân bay, khiến kết nối du lịch và logistics còn hạn chế.",
-    "url": "https://vnexpress.net/de-xuat-lap-quy-hoach-san-bay-quoc-te-ninh-binh-cong-suat-5-trieu-khach-5152997.html",
-    "published": "2026-12-06T16:40:55+07:00",
-    "tags": [
-      "thoi-su"
-    ]
-  },
-  {
-    "id": "vnexpress-5151168",
-    "source": "vnexpress",
-    "title": "Chủ nhân giải chính VinFuture 2026: 'Nhiều loài hải sản quý đã tuyệt chủng'",
-    "summary": "GS William W. L. Cheung của Đại học British Columbia (Canada), một trong sáu nhà khoa học nhận giải chính VinFuture 2026 trị giá 3 triệu USD, kể về con đường đến với nghiên cứu biển. Công trình của ông dự báo nguồn cá biến động ra sao khi đại dương ấm lên: nếu giữ mức nóng lên toàn cầu ở 1,5 độ C, sản lượng thủy sản tiềm năng mỗi năm cao hơn khoảng 6 triệu tấn so với kịch bản 3,5 độ. Lớn lên ở làng chài Hong Kong, ông chứng kiến cá ngày càng hiếm và đắt, có loài như cá sủ vàng gần như biến mất tại chỗ do khai thác quá mức. Câu chuyện nhắc rằng biến đổi khí hậu và đánh bắt tận diệt đang đe dọa trực tiếp nguồn thực phẩm của nhiều thế hệ.",
-    "url": "https://vnexpress.net/chu-nhan-giai-chinh-vinfuture-2026-nhieu-loai-hai-san-quy-da-tuyet-chung-5151168.html",
-    "published": "2026-12-06T16:16:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ]
-  },
-  {
-    "id": "x-2129501962500456907",
-    "source": "x",
-    "title": "RSInfer: agent sửa engine suy luận, nạp lại 1–2 giây thay vì restart",
-    "summary": "Nhóm HKUST và Alibaba ghi nhận một coding agent tự tinh chỉnh engine suy luận trên server MoE 4 GPU sửa 95 lần trong 4 giờ, trong khi mỗi lần restart SGLang ấm mất 262 giây. Hot-patch tiến trình đang chạy lại hỏng âm thầm vì CUDA graph đóng băng con trỏ thiết bị và mã kernel, nên giải phóng buffer có thể khiến graph đọc bộ nhớ đã free mà không báo lỗi. RSInfer tách trạng thái (trọng số, KV cache, communicator) giữ nguyên trên GPU khỏi phần logic (code mô hình, kernel, scheduler) được nạp lại; một planner chọn hành động an toàn rẻ nhất trên thang 7 bậc, các rank cùng commit hai vòng đã kiểm chứng bằng TLA+, và một verifier khởi động lạnh bắt được bản sửa chỉ chạy được khi ấm. Kết quả: sửa trên 1 GPU commit trong 1,0–2,2 giây, nhanh hơn 32–99 lần so với restart SGLang/vLLM.",
-    "url": "https://x.com/guifav/status/2129501962500456907",
-    "published": "2026-12-06T16:03:26+07:00",
-    "tags": [
-      "ai",
-      "dev"
     ]
   }
 ]
