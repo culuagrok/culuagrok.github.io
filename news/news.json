@@ -1,5 +1,32 @@
 [
   {
+    "id": "x-2132098250240852182",
+    "source": "x",
+    "title": "Espanso: gõ vài ký tự, ra cả email soạn sẵn",
+    "summary": "How-To Geek giới thiệu Espanso, phần mềm mở rộng văn bản miễn phí, mã nguồn mở cho Windows, macOS và Linux, chạy ngầm và tự thay một từ khóa ngắn bằng đoạn văn dài. Ví dụ gõ ;thanks sẽ ra cả thư cảm ơn, ;invoice ra email nhắc thanh toán kèm ngày hôm nay tự điền. Các mẫu được viết trong một file văn bản đơn giản, hoạt động ở mọi chỗ nhập chữ như Gmail, Slack hay form trên web. Tính năng biểu mẫu bật cửa sổ nhỏ hỏi tên người nhận, nội dung trước khi gõ, nên tránh được lỗi gửi nhầm tên. Rất đáng thử với ai hay trả lời email lặp đi lặp lại.",
+    "url": "https://x.com/howtogeek/status/2132098250240852182",
+    "published": "2026-12-13T20:00:09+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "productivity",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZa8D3mXoAAiQ1n?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155676",
+    "source": "vnexpress",
+    "title": "Startup có thể kết nối với nhà đầu tư qua nền tảng dữ liệu chung",
+    "summary": "Tại Techfest 2026 ngày 13/12, Trung tâm Hỗ trợ khởi nghiệp sáng tạo quốc gia (NSSC) cho biết nền tảng cơ sở dữ liệu hệ sinh thái khởi nghiệp đã xong giai đoạn đầu. Hệ thống có bản đồ số, bảng điều khiển theo dõi doanh nghiệp, cho địa phương đăng bài toán công nghệ để startup đề xuất giải pháp, và sẽ nối với cơ chế một cửa của Bộ Khoa học và Công nghệ. Theo số liệu đến đầu tháng 12, cả nước có 993 doanh nghiệp KH&CN và ước khoảng 4.000 startup sáng tạo, dù dữ liệu còn chưa đầy đủ. Từ năm 2027, nền tảng dự kiến mở rộng sang nhà đầu tư, quỹ và tổ chức hỗ trợ, giúp startup dễ tìm vốn và chính sách hơn.",
+    "url": "https://vnexpress.net/startup-co-the-ket-noi-voi-nha-dau-tu-qua-nen-tang-du-lieu-chung-5155676.html",
+    "published": "2026-12-13T19:21:21+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/lq-1797162922-1153-1797162958.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=UjLeEwET_1yzreHc87V8Xg"
+  },
+  {
     "id": "x-2132083162608013374",
     "source": "x",
     "title": "Lossless Scaling giúp card đồ họa cũ chơi game mượt gấp đôi",
@@ -376,6 +403,18 @@
       "khoa-hoc-cong-nghe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/wm1-wm1-lq-1797127257-5282-1797127318.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=kSXj8BMf4vUukr-Y_WI8pw"
+  },
+  {
+    "id": "vnexpress-5155553",
+    "source": "vnexpress",
+    "title": "'Chủ động hoán đổi ngày nghỉ lễ để có các kỳ nghỉ dài'",
+    "summary": "Một bài ý kiến trên VnExpress đề xuất tách ngày kỷ niệm khỏi ngày nghỉ, khi từ năm 2027 người lao động có tổng cộng 13 ngày nghỉ lễ, Tết hưởng nguyên lương. Tác giả lấy ví dụ năm 2027 ngày 27/7 rơi vào thứ ba và 24/11 rơi vào thứ tư; nếu dời ngày nghỉ sang thứ hai hoặc thứ sáu gần nhất, người nghỉ cuối tuần sẽ có ba ngày liên tục mà không tốn thêm ngày phép hay làm bù. Cách này giúp người xa quê kịp về thăm nhà, doanh nghiệp sản xuất đỡ gián đoạn và kích cầu du lịch, ăn uống, vận tải. Nhật Bản đã áp dụng cách dời một số ngày lễ sang thứ hai nhưng vẫn giữ cố định các dịp đặc thù.",
+    "url": "https://vnexpress.net/chu-dong-hoan-doi-ngay-nghi-le-de-co-cac-ky-nghi-dai-5155553.html",
+    "published": "2026-12-13T09:39:50+07:00",
+    "tags": [
+      "goc-nhin"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/2aobor1mdxk6a9a0z7iavuxxbabtwu-6781-5748-1797124947.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=LoLZGQlnVhh2FD7341fZDw"
   },
   {
     "id": "vnexpress-5155561",
@@ -772,6 +811,20 @@
       "windows"
     ],
     "image": "https://pbs.twimg.com/media/HZWwQs7XIAAZJ6M?format=jpg&name=small"
+  },
+  {
+    "id": "x-2131798503731114104",
+    "source": "x",
+    "title": "BookOrbit: thư viện sách và sách nói tự host",
+    "summary": "BookOrbit là ứng dụng tự host (chạy trên máy chủ hoặc PC của bạn) để gom ebook, PDF, truyện tranh và sách nói vào một thư viện riêng, mở được trên nhiều thiết bị như một kiểu Netflix cho sách. Ứng dụng đồng bộ tiến độ đọc, lưu ghi chú và đoạn đánh dấu, theo dõi mục tiêu đọc, đồng bộ với máy Kobo và KOReader, thậm chí phát sách nói trên Apple Watch. Có cả tính năng tóm tắt sách bằng AI không tiết lộ nội dung phía sau. Mã nguồn để miễn phí trên GitHub tại bookorbit/bookorbit, có feed OPDS để các app đọc truyện khác kết nối, hợp với ai có nhiều sách số và muốn đọc liền mạch giữa điện thoại và máy đọc sách.",
+    "url": "https://x.com/rammcodes/status/2131798503731114104",
+    "published": "2026-12-13T00:09:04+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "selfhosted"
+    ],
+    "image": "https://pbs.twimg.com/media/HZWrb4_bUAAfw-B?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155387",
@@ -6434,56 +6487,5 @@
       "android",
       "windows"
     ]
-  },
-  {
-    "id": "vnexpress-5153066",
-    "source": "vnexpress",
-    "title": "Trung Quốc lần đầu lấy mẫu tiểu hành tinh",
-    "summary": "Cơ quan Vũ trụ Trung Quốc cho biết tàu Thiên Vấn 2 đã lấy mẫu thành công trên tiểu hành tinh 2016 HO3 (Kamoʻoalewa), đưa nước này thành quốc gia thứ ba làm được việc này sau Nhật Bản và Mỹ. Tàu hạ thẳng xuống bề mặt, dùng chổi quét kết hợp luồng khí tốc độ cao để gom vật chất; khối lượng mẫu chưa được công bố. Thiên Vấn 2 phóng ngày 29/5/2025, bay khoảng 400 ngày và một tỷ km để tới đích. Kamoʻoalewa chỉ rộng khoảng 16–20 m, là thiên thể nhỏ nhất từng được lấy mẫu, và có thể là mảnh văng ra từ Mặt Trăng, nên mẫu vật sẽ giúp giải đáp tranh luận về nguồn gốc của nó.",
-    "url": "https://vnexpress.net/trung-quoc-lan-dau-lay-mau-tieu-hanh-tinh-5153066.html",
-    "published": "2026-12-07T09:22:39+07:00",
-    "tags": [
-      "khoa-hoc"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/bfd432b5eb8a4550849fb012f8af2d-6864-5391-1796589040.webp?w=300&h=180&q=100&dpr=2&fit=crop&s=2u3GcR-zDHfINxX0XuRS2A"
-  },
-  {
-    "id": "x-2129757843490296282",
-    "source": "x",
-    "title": "Chơi game N64, GameCube, Wii bằng bản port PC thay cho giả lập",
-    "summary": "Một cây bút của XDA Developers cho biết anh ngày càng ít mở giả lập vì các dự án port game cổ chạy thẳng trên PC đã quá tốt. Những dự án này dựng lại logic game qua decompile hoặc recompile, nên game chạy như ứng dụng Windows bình thường, không phải chỉnh cấu hình giả lập, chọn backend đồ họa hay chờ shader cache. Ví dụ là Ship of Harkinian cho Ocarina of Time và Ghostship cho Super Mario 64, có khung hình không giới hạn, độ phân giải cao, màn hình rộng, hỗ trợ tay cầm hiện đại và gói mod. Với người mới chơi hoặc ai ngại cài đặt rườm rà, đây là cách đơn giản để chơi lại game tuổi thơ trên PC.",
-    "url": "https://x.com/xdadevelopers/status/2129757843490296282",
-    "published": "2026-12-07T09:00:13+07:00",
-    "tags": [
-      "windows",
-      "gaming",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY5reQkW8AA-4Fm?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153074",
-    "source": "vnexpress",
-    "title": "Tư lệnh Ukraine: Tiền tuyến đã ổn định, không cần nhượng bộ Nga",
-    "summary": "Tại họp báo ngày 6/12, tổng tư lệnh quân đội Ukraine Mykhailo Drapaty nói mặt trận đã ổn định nên Kiev không buộc phải đàm phán hay nhượng bộ Nga. Theo ông, năm nay Ukraine giành lại hơn 1.200 km2, còn Nga chiếm thêm khoảng 1.700 km2; dữ liệu ISW cho thấy tháng 11 Nga chỉ tiến chưa đến 20 km2, thấp xa mức 300–400 km2 mỗi tháng của 2024–2025. Ông cho biết tổn thất giảm 25% so với bốn tháng trước, Nga đã rút khỏi Dobropillia, nhưng Konstantinovka vẫn rất căng ở hai bên sườn và hậu cần. Drapaty cũng cảnh báo mùa đông này Nga có thể tăng tập kích hạ tầng dân sự, kể cả bằng UAV động cơ phản lực khó đánh chặn hơn.",
-    "url": "https://vnexpress.net/tu-lenh-ukraine-tien-tuyen-da-on-dinh-khong-can-nhuong-bo-nga-5153074.html",
-    "published": "2026-12-07T08:37:34+07:00",
-    "tags": [
-      "the-gioi"
-    ],
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/07/5563187178137269615a-179660219-9990-1723-1796602301.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=6muQGexfhODA_OKdQlSUCA"
-  },
-  {
-    "id": "vnexpress-5152425",
-    "source": "vnexpress",
-    "title": "Công nghệ dựng hình ảnh lòng mạch hỗ trợ đặt stent",
-    "summary": "Bệnh viện Tâm Anh Hà Nội dùng AI phân tích ảnh siêu âm trong lòng mạch (IVUS) khi đặt stent cho một bệnh nhân 74 tuổi, hẹp động mạch liên thất trước khoảng 90% và động mạch vành phải 60–80%. Đầu dò IVUS gắn ở ống thông nhỏ, chạy dọc mạch vành và ghi hàng trăm đến hàng nghìn lát cắt siêu âm. Thay vì bác sĩ tự khoanh từng lát, thuật toán tự vẽ viền lòng mạch và màng đàn hồi ngoài, rồi tính diện tích, đường kính và chiều dài đoạn tổn thương. Bác sĩ vẫn kiểm tra, chỉnh đường viền, dùng số đo đó để chọn cỡ stent và sau khi đặt thì kiểm tra stent đã nở, áp sát thành mạch đủ chưa để quyết định nong thêm.",
-    "url": "https://vnexpress.net/cong-nghe-dung-hinh-anh-long-mach-ho-tro-dat-stent-5152425.html",
-    "published": "2026-12-07T08:00:00+07:00",
-    "tags": [
-      "suc-khoe",
-      "cong-nghe"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/04/dsc00027-anh-jpg-1796372751-3836-1796372815.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=4SKY8jwimbiljZYi9tCcjg"
   }
 ]
