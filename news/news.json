@@ -1,5 +1,72 @@
 [
   {
+    "id": "x-2132581483139224038",
+    "source": "x",
+    "title": "Amical: app đọc chính tả AI mã nguồn mở, chạy offline trên Windows",
+    "summary": "MakeUseOf giới thiệu Amical, ứng dụng gõ bằng giọng nói dùng AI, miễn phí và mã nguồn mở, có cho Windows, macOS, Android và iOS. Bạn nói, Amical chép lời thẳng vào ô nhập liệu đang chọn trong bất kỳ ứng dụng nào. Trên Windows và macOS, mô hình nhận dạng giọng nói được tải về ổ máy, nên sau lần cài đầu có thể chạy hoàn toàn không cần mạng và không cần tài khoản. Đây là lựa chọn đáng thử thay cho Wispr Flow hay các app đọc chính tả trả phí, nhất là khi bạn không muốn giọng nói bị gửi lên máy chủ bên thứ ba.",
+    "url": "https://x.com/MUO_official/status/2132581483139224038",
+    "published": "2026-12-15T04:00:21+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "ai",
+      "opensource",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZhzjtNXIAEjjgj?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5156158",
+    "source": "vnexpress",
+    "title": "Việt - Mỹ tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng",
+    "summary": "Rạng sáng 15/12, lãnh đạo Việt Nam và Tổng thống Mỹ Donald Trump ký Tuyên bố chung kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng (ART), sau hơn 20 tháng với 7 phiên đàm phán trực tiếp. Hiệp định bao trùm thuế quan, rào cản phi thuế quan, thương mại số, an ninh kinh tế và cơ chế thực thi cam kết. Bộ Công Thương chưa công bố mức thuế cụ thể cũng như thời điểm ký và có hiệu lực, nhưng trước đó Chính phủ cho biết thuế Mỹ áp lên hàng Việt sẽ thấp hơn nhiều mức 35% từng đề xuất. Đây là tin quan trọng vì Mỹ là thị trường xuất khẩu lớn nhất của Việt Nam, kim ngạch hai chiều khoảng 200 tỷ USD, tăng gần 29%.",
+    "url": "https://vnexpress.net/viet-my-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-5156158.html",
+    "published": "2026-12-15T03:57:33+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/wm1-wm1-z7967024979367f08b13c1b379-1935-8571-1797280888.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=qYznu3hFJomhCG7I7_jAdw"
+  },
+  {
+    "id": "x-2132577961027178943",
+    "source": "x",
+    "title": "Just the Links: tiện ích miễn phí của EFF ẩn AI Overviews trên Google, Bing",
+    "summary": "Tổ chức EFF vừa phát hành Just the Links, tiện ích trình duyệt miễn phí, mã nguồn mở giúp tắt phần tóm tắt AI Overviews khi tìm kiếm trên Google và Bing. Tiện ích chỉ chỉnh URL tìm kiếm nên kết quả, ảnh xem trước và bản đồ vẫn giữ nguyên, khác với mẹo thêm \"-ai\" vào truy vấn vốn làm thay đổi kết quả. Bạn bật tắt nhanh bằng nút trên thanh công cụ. Nó chạy trên Chrome, Firefox và Safari cả macOS lẫn iOS. Đáng thử nếu bạn muốn xem thẳng nguồn gốc thay vì đọc bản tóm tắt AI có thể sai.",
+    "url": "https://x.com/techhelpkb/status/2132577961027178943",
+    "published": "2026-12-15T03:46:21+07:00",
+    "tags": [
+      "app",
+      "privacy",
+      "opensource"
+    ]
+  },
+  {
+    "id": "x-2132557293476823050",
+    "source": "x",
+    "title": "ChatGPT Skydive: ra lệnh bằng giọng nói để AI tự điều khiển máy tính",
+    "summary": "OpenAI ra mắt Skydive, tính năng mới trong app ChatGPT cho máy tính: bạn chỉ cần nói hoặc gõ việc muốn làm, AI sẽ tự thao tác trên máy và có thể bắt đầu ngay khi bạn còn đang nói. Người dùng luôn thấy nó đang làm gì, có thể chỉnh hướng hoặc dừng bất cứ lúc nào. Hiện Skydive chỉ có trong app ChatGPT trên macOS cho gói Pro (trừ EU, Anh, Thụy Sĩ) và Business Premium; bản Windows sẽ đến sau. Để dùng, cập nhật app rồi bấm biểu tượng mới ở góc dưới bên trái. Đáng chú ý vì đây là bước đưa AI từ khung chat sang làm việc thay bạn trên máy tính thật.",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "published": "2026-12-15T02:24:14+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5156154",
+    "source": "vnexpress",
+    "title": "iOS 27.3 bổ sung Siri AI tiếng Việt, ứng dụng Sức khỏe mới",
+    "summary": "Apple phát hành bản RC của iOS 27.3, bản thử cuối gần như giống hệt bản chính thức, trong đó Siri AI chính thức hiểu tiếng Việt, thành ngôn ngữ thứ 7 sau tiếng Anh và năm thứ tiếng được thêm ở iOS 27.2. Siri mới dùng Apple Intelligence kết hợp mô hình Gemini của Google, trò chuyện tự nhiên theo ngữ cảnh, tra cứu Internet và giúp lên kế hoạch, lịch trình; Apple còn có ứng dụng Siri riêng lưu lịch sử hội thoại trên nhiều thiết bị. Ứng dụng Sức khỏe cũng được làm mới với phân tích AI. Muốn thử, vào Cài đặt > Cài đặt chung > Cập nhật phần mềm và bật bản beta; tính năng AI chỉ chạy từ iPhone 15 Pro trở lên.",
+    "url": "https://vnexpress.net/ios-27-3-bo-sung-siri-ai-tieng-viet-ung-dung-suc-khoe-moi-5156154.html",
+    "published": "2026-12-15T01:20:46+07:00",
+    "tags": [
+      "cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/15/a1-1797271697-9917-1797271727.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=E53ph3Fzm-fhBduafHVeiw"
+  },
+  {
     "id": "vnexpress-5156118",
     "source": "vnexpress",
     "title": "Xác minh vụ ôtô vượt chắn đường sắt ở Đà Nẵng",
@@ -6434,70 +6501,5 @@
       "app"
     ],
     "image": "https://pbs.twimg.com/media/HY_cx7ybgAAQjGf?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130165545978716182",
-    "source": "x",
-    "title": "5 cài đặt nên tắt ngay trên điện thoại Samsung Galaxy",
-    "summary": "How-To Geek gợi ý các cài đặt nên chỉnh ngay khi mở hộp máy Samsung để bớt quảng cáo và thu thập dữ liệu. Vào Cài đặt > Bảo mật và quyền riêng tư > Cài đặt quyền riêng tư khác để tắt Gửi dữ liệu chẩn đoán. Trong mục bảo mật tài khoản Samsung > Thỏa thuận người dùng, tắt nhận tin khuyến mãi qua email, số điện thoại và quảng cáo cá nhân hóa. Với Galaxy Store, vào Ứng dụng > Galaxy Store > Thông báo > Danh mục thông báo để tắt ưu đãi, điểm thưởng, nhắc mở app. Cuối cùng đổi kiểu thông báo pop-up từ Brief sang Chi tiết để đọc đủ nội dung. Tất cả miễn phí, làm trong vài phút.",
-    "url": "https://x.com/howtogeek/status/2130165545978716182",
-    "published": "2026-12-08T12:00:17+07:00",
-    "tags": [
-      "android",
-      "privacy",
-      "tips"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_eRrSW0AE01Oi?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153599",
-    "source": "vnexpress",
-    "title": "TP HCM dự kiến miễn vé xe buýt cho toàn dân năm 2027",
-    "summary": "UBND TP HCM trình HĐND tại kỳ họp ngày 8-9/12 đề xuất tiếp tục miễn 100% vé trên toàn bộ tuyến xe buýt nội tỉnh trong năm 2027, kinh phí hơn 935 tỷ đồng. Đợt miễn vé đầu tiên từ 1/7 trên 134 tuyến đã phục vụ gần 57 triệu lượt khách sau gần 6 tháng, tăng 44% so với cùng kỳ 2025. Từ sau 2027, miễn vé sẽ áp dụng theo nhóm: người có công, người khuyết tật, người cao tuổi, trẻ dưới 6 tuổi, hộ nghèo, học sinh, cùng toàn dân vào dịp lễ Tết; Côn Đảo tiếp tục miễn hoàn toàn. Tuyến buýt mới được miễn vé 3 tháng đầu, metro 30 ngày đầu khai thác.",
-    "url": "https://vnexpress.net/tp-hcm-du-kien-mien-ve-xe-buyt-cho-toan-dan-nam-2027-5153599.html",
-    "published": "2026-12-08T11:30:43+07:00",
-    "tags": [
-      "thoi-su",
-      "giao-thong"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-d4b4322d48d2-1796703867-3594-1796704070.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=E8s8qa0Xr2p-u_yGzDNPxg"
-  },
-  {
-    "id": "vnexpress-5153564",
-    "source": "vnexpress",
-    "title": "Hà Nội bỏ hạn chế bán lại căn hộ trong 3 năm đầu tại khu đô thị đa mục tiêu",
-    "summary": "Sáng 8/12, HĐND Hà Nội thông qua nghị quyết về khu đô thị đa mục tiêu với hơn 99% đại biểu tán thành, trong đó bỏ quy định cấm bán lại căn hộ thương mại trong 3 năm đầu. Chủ căn hộ nay được chuyển nhượng theo luật nhà ở và kinh doanh bất động sản thông thường. Mỗi khu cần tối thiểu 150 ha, với 40-50% nhà tái định cư và công vụ, 20% nhà ở xã hội, 30-40% nhà thương mại; một số trường hợp đặc biệt như khu TOD có thể nhỏ hơn. Nhà xã hội và tái định cư chưa dùng hết sau 5 năm có thể chuyển thành nhà thương mại hoặc cho thuê, giúp tránh lãng phí quỹ nhà.",
-    "url": "https://vnexpress.net/ha-noi-bo-han-che-ban-lai-can-ho-trong-3-nam-dau-tai-khu-do-thi-da-muc-tieu-5153564.html",
-    "published": "2026-12-08T11:16:12+07:00",
-    "tags": [
-      "bat-dong-san"
-    ],
-    "image": "https://i2-vnexpress.vnecdn.net/2026/12/08/amuctieu-1796701633-5309-1796701893.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=JFgnhbWoMumyhhlhR1_j8A"
-  },
-  {
-    "id": "vnexpress-5153651",
-    "source": "vnexpress",
-    "title": "Đề xuất tăng vốn, kéo dài tiến độ đường vượt biển Cần Giờ - Vũng Tàu",
-    "summary": "UBND TP HCM trình HĐND tại kỳ họp khai mạc ngày 8/12 đề xuất nâng tổng vốn dự án đường vượt biển Cần Giờ - Vũng Tàu lên khoảng 110.217 tỷ đồng, tăng hơn 17.058 tỷ (18,3%) so với mức duyệt hồi tháng 6. Thời gian thi công kéo dài từ 3 lên 3,5 năm, hoàn thành trước 30/6/2030. Lý do là kết quả khảo sát địa chất, thủy hải văn mới và việc điều chỉnh thiết kế, đặc biệt hầm dìm đi dưới luồng hàng hải Vũng Tàu - Thị Vải đông tàu thuyền. Giá trị quỹ đất dùng thanh toán cho nhà đầu tư giảm từ hơn 65.000 xuống 34.333 tỷ đồng, phần còn lại chuyển sang ngân sách. Đây là tuyến kết nối chiến lược giữa TP HCM và Vũng Tàu.",
-    "url": "https://vnexpress.net/de-xuat-tang-von-keo-dai-tien-do-duong-vuot-bien-can-gio-vung-tau-5153651.html",
-    "published": "2026-12-08T11:10:02+07:00",
-    "tags": [
-      "thoi-su",
-      "ha-tang"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/1796028356640fbe165f690dce5412-6188-2985-1796702916.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ROpiGsRMU5WxMeuoT-XJxQ"
-  },
-  {
-    "id": "x-2130150456735220203",
-    "source": "x",
-    "title": "4 app hình nền động làm màn hình Android sinh động hơn",
-    "summary": "How-To Geek giới thiệu bốn ứng dụng hình nền động cho Android. Muzei miễn phí, mã nguồn mở, mỗi ngày tự thay một bức tranh nổi tiếng hoặc xoay vòng ảnh trong thư viện; nhấn đúp để xem rõ tranh. Wallpaper Engine biến video của chính bạn thành hình nền chạy, kèm kho cảnh 2D, 3D có sẵn. KLWP (Kustom Live Wallpaper Maker) cho tự thiết kế hình nền với đồng hồ, thời tiết, nút nhạc và hiệu ứng, có preset để bắt đầu nhanh. Người dùng Samsung có thêm module Wonderland trong Good Lock để tạo hình nền chuyển động từ ảnh riêng. Đều tải từ Google Play hoặc Galaxy Store.",
-    "url": "https://x.com/howtogeek/status/2130150456735220203",
-    "published": "2026-12-08T11:00:19+07:00",
-    "tags": [
-      "android",
-      "app"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_QjXUWQAAuJBU?format=jpg&name=small"
   }
 ]
