@@ -1,5 +1,27 @@
 [
   {
+    "id": "vnexpress-5155732",
+    "source": "vnexpress",
+    "title": "Phiên tòa của ông Netanyahu bị trì hoãn hai tuần liên tiếp",
+    "summary": "Lịch xét xử tuần này trong vụ cựu thủ tướng Israel Benjamin Netanyahu bị cáo buộc tham nhũng đã bị hủy với sự đồng ý của cả công tố lẫn luật sư bào chữa, sau khi phiên tòa đã ngừng từ ngày 6/12. Việc trì hoãn diễn ra khi thẩm phán và công tố viên bàn hướng khép lại ba vụ án mang mã số 1000, 2000 và 4000. Vụ 4000, nghiêm trọng nhất và là vụ duy nhất có tội hối lộ, liên quan việc trang Walla đưa tin có lợi đổi lấy quyết định có lợi cho doanh nhân Shaul Elovitch, nhưng các thẩm phán vẫn hoài nghi độ chắc chắn của chứng cứ. Diễn biến này cho thấy vụ án kéo dài nhiều năm có thể sắp được giải quyết theo hướng thỏa thuận.",
+    "url": "https://vnexpress.net/phien-toa-cua-ong-netanyahu-bi-tri-hoan-hai-tuan-lien-tiep-5155732.html",
+    "published": "2026-12-14T07:56:29+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
+    "id": "vnexpress-5155725",
+    "source": "vnexpress",
+    "title": "Mỹ điều tiêm kích, drone đảm bảo an ninh cho hội nghị G20",
+    "summary": "Mỹ đang siết an ninh ở mức chưa từng có tại hạt Miami-Dade, Florida, trước hội nghị thượng đỉnh G20 tổ chức ở khu nghỉ dưỡng Trump National Doral. Khoảng 13 km hàng rào được dựng quanh địa điểm, xe ra vào bị kiểm tra bằng chó nghiệp vụ, còn Sở Mật vụ chịu trách nhiệm bảo vệ hơn 30 phái đoàn. Tiêm kích sẽ tuần tra vùng cấm bay, Tuần duyên phong tỏa vùng biển quanh Mar-a-Lago trong tiệc tối 14/12, và drone dân sự bị cấm bay ở phần lớn Miami đến hết 16/12. Khoảng 113 km cao tốc Florida's Turnpike cũng sẽ bị đóng một phần, nên người dân và du khách trong vùng cần tính trước lộ trình.",
+    "url": "https://vnexpress.net/my-dieu-tiem-kich-drone-dam-bao-an-ninh-cho-hoi-nghi-g20-5155725.html",
+    "published": "2026-12-14T07:37:47+07:00",
+    "tags": [
+      "the-gioi"
+    ]
+  },
+  {
     "id": "vnexpress-5155718",
     "source": "vnexpress",
     "title": "Tân Ngoại trưởng Israel thừa nhận 'thảm họa nhân đạo' ở Gaza",
@@ -10,6 +32,20 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/afp-e2dc3ep-v1-highres-israelp-8036-8698-1797203461.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=GVIxCLTrHa_Rj969t9Rn-w"
+  },
+  {
+    "id": "x-2132249254282318278",
+    "source": "x",
+    "title": "Wi-Fi chậm dù đủ vạch: đổi kênh router với WiFiAnalyzer",
+    "summary": "XDA kể chuyện Wi-Fi đủ vạch mà web vẫn chậm, nguyên nhân là router tự chọn kênh trùng với nhiều nhà hàng xóm. Cách sửa mất khoảng 5 phút: cài app miễn phí mã nguồn mở WiFiAnalyzer (VREM, giấy phép GPLv3, không quảng cáo, không xin quyền internet) trên Android để xem biểu đồ kênh 2.4, 5 và 6 GHz. Nên tắt \"Wi-Fi scan throttling\" trong Developer Options để app quét liên tục, và đo ở phòng hay ngồi thay vì đứng sát router. Với băng 2.4 GHz chỉ nên chọn kênh 1, 6 hoặc 11 ít đông nhất, rồi vào trang quản trị router đặt kênh cố định thay vì để tự động.",
+    "url": "https://x.com/xdadevelopers/status/2132249254282318278",
+    "published": "2026-12-14T06:00:12+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZdFZcwW0AArHUV?format=jpg&name=small"
   },
   {
     "id": "x-2132249254731096108",
@@ -78,6 +114,20 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HZcp7neWgAA4ZTU?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132219044321194275",
+    "source": "x",
+    "title": "TeraCopy, FastCopy hay File Explorer: chép file nào nhanh hơn?",
+    "summary": "MakeUseOf thử chép cùng một thư mục 4.432 file (346 MB) sang USB bằng File Explorer, TeraCopy và FastCopy trên Windows. FastCopy về nhất với 2 phút 59 giây, nhưng chỉ nhanh hơn File Explorer khoảng 8 giây; với 11 GB gồm hơn 122.000 file nhỏ, chênh lệch cũng chỉ 3–4 phút trên hơn một giờ. Điểm đáng giá nằm ở tính năng: TeraCopy miễn phí, gắn vào menu chuột phải, bỏ qua file lỗi rồi cho thử lại riêng file đó, chờ thiết bị kết nối lại, chép được file đang bị khóa và hỗ trợ 17 kiểu checksum để kiểm tra. Nếu bạn hay chép nhiều dữ liệu, cài TeraCopy giúp chép ổn định và dễ kiểm soát hơn hẳn.",
+    "url": "https://x.com/MUO_official/status/2132219044321194275",
+    "published": "2026-12-14T04:00:09+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcp6-wWMAAeb6m?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155712",
@@ -191,6 +241,19 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HZbzBfcXQAE_pov?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132158670062387540",
+    "source": "x",
+    "title": "App Google trên Android sắp có tab, thành trình duyệt",
+    "summary": "Android Police dẫn phân tích của Android Authority trên bản Google Search 17.82.12 cho thấy Google đang chuẩn bị nút \"Enable App Browser\", biến app Google trên Android thành trình duyệt có tab. Số tab đang mở hiện ở một nút nổi, bấm vào ra trình chuyển tab với hàng tab ghim vuốt ngang phía trên. App cũng thêm chỗ tìm trong Drive và Tabs cạnh Gallery, Camera, Files, còn AI Mode được nâng cấp để làm việc với các tab. Tính năng chưa phát hành chính thức, nhưng khi có, người chỉ dùng app Google để tra cứu có thể không cần mở Chrome nữa, giống bản iOS vốn đã có tab.",
+    "url": "https://x.com/AndroidPolice/status/2132158670062387540",
+    "published": "2026-12-14T00:00:15+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZbzAxIWkAAj4OG?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155665",
@@ -6433,72 +6496,5 @@
       "thoi-su"
     ],
     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/1-1796637133-9978-1796637207.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=jNzkht6zhf95FR3ytYhLbQ"
-  },
-  {
-    "id": "x-2129878655236985200",
-    "source": "x",
-    "title": "Dùng Claude Code tự sửa lỗi app mã nguồn mở mình hay dùng",
-    "summary": "Một tác giả XDA kể cách tự sửa lỗi cho Kap, app quay màn hình macOS miễn phí, mã nguồn mở nhưng đã chậm phát triển và tồn hàng trăm lỗi trên GitHub. Anh tải mã nguồn về, nhờ Claude Code đọc toàn bộ dự án rồi đưa các báo lỗi có sẵn để AI tìm nguyên nhân và sửa. Kết quả: hết lỗi báo xuất xong dù đã hủy, thêm sao chép vào clipboard cho WebM, AV1, HEVC bằng cách gộp một pull request chưa được duyệt, và giữ đúng micro đã chọn. Mẹo đáng học là giữ bản fork riêng, mỗi bản sửa một commit để vẫn nhận cập nhật chính thức; người không chuyên lập trình cũng có thể thử với app nguồn mở mình dùng.",
-    "url": "https://x.com/xdadevelopers/status/2129878655236985200",
-    "published": "2026-12-07T17:00:17+07:00",
-    "tags": [
-      "ai",
-      "opensource",
-      "tips"
-    ],
-    "image": "https://pbs.twimg.com/media/HY7ZWbuXAAAcfPz?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153230",
-    "source": "vnexpress",
-    "title": "Người dùng bất an trước nguy cơ AI phá vỡ 'lá chắn' thế giới số",
-    "summary": "Đầu tháng 12, NSA, CISA và văn phòng an ninh mạng của Nhà Trắng cảnh báo các công ty AI Mỹ đã tìm ra lỗ hổng có thể làm suy yếu một số hệ thống mã hóa bảo vệ ngân hàng, tin nhắn và phần mềm điện thoại. Trước đó, ngày 30/11 Anthropic cho biết mô hình AI của họ đã giải được một bài toán liên quan đến mã hóa tiên tiến; CEO Cloudflare Matthew Prince cũng kêu gọi không được xem nhẹ. Amazon, Apple, Google, Meta, Microsoft, OpenAI và nhiều hãng khác ra tuyên bố chung, thúc đẩy chuyển sang chuẩn mã hóa mới. Tin này gây hoang mang rộng, nhiều người lo dữ liệu và tài sản số của mình kém an toàn dù chưa có vụ tấn công thực tế nào.",
-    "url": "https://vnexpress.net/nguoi-dung-bat-an-truoc-nguy-co-ai-pha-vo-la-chan-the-gioi-so-5153230.html",
-    "published": "2026-12-07T16:57:13+07:00",
-    "tags": [
-      "cong-nghe",
-      "bao-mat"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-dsc00480-jpg-1796637747-17-4984-8110-1796637772.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=W5iLRJxBBPsFDwF1x-y8lw"
-  },
-  {
-    "id": "x-2129863737477939247",
-    "source": "x",
-    "title": "AdGuard VPN 2.18: tự bật tắt VPN bằng Tasker, MacroDroid",
-    "summary": "AdGuard VPN vừa ra bản 2.18 cho Android và iOS, giúp việc bật VPN trên điện thoại bớt thao tác. Trên Android, các app tự động hóa như Tasker hay MacroDroid giờ có thể ra lệnh kết nối, ngắt hoặc chọn thành phố khi điều kiện bạn đặt xảy ra; bật ở Settings > General > Advanced > Automation, mỗi lệnh được bảo vệ bằng mật khẩu do VPN tạo. Khi chỉ cho một số app đi qua VPN, ứng dụng tự thêm các trình duyệt đã cài để lướt web không lọt ra ngoài. Trên iPhone, ai mua gói qua App Store có thể dùng ngay mà không cần tạo tài khoản AdGuard.",
-    "url": "https://x.com/techradar/status/2129863737477939247",
-    "published": "2026-12-07T16:01:00+07:00",
-    "tags": [
-      "app",
-      "android",
-      "privacy"
-    ]
-  },
-  {
-    "id": "x-2129863536163660204",
-    "source": "x",
-    "title": "Supernova Launcher: thay Nova Launcher, miễn phí, không quảng cáo",
-    "summary": "Từ khi Nova Launcher bị bán cho Instabridge và chèn quảng cáo vào bản miễn phí, nhiều người dùng Android tìm chỗ thay. MakeUseOf giới thiệu Supernova Launcher, launcher mã nguồn mở của tác giả OLauncher, cam kết miễn phí mãi mãi, không quảng cáo, không theo dõi, không cần tài khoản và thậm chí không xin quyền truy cập Internet. App cho chỉnh lưới màn hình, cỡ icon, widget chồng lên nhau, dock tới 5 trang, nhiều cử chỉ vuốt, chạm đúp, chụm và màu chủ đề. Tải từ GitHub, có thể nhập cài đặt từ Nova hoặc Lawnchair nên chuyển sang khá nhanh.",
-    "url": "https://x.com/MUO_official/status/2129863536163660204",
-    "published": "2026-12-07T16:00:00+07:00",
-    "tags": [
-      "app",
-      "android",
-      "opensource",
-      "privacy"
-    ],
-    "image": "https://pbs.twimg.com/media/HY7LmZTWYAA2S5c?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153295",
-    "source": "vnexpress",
-    "title": "Nguyên nhân gây tay cán vá ở trẻ em",
-    "summary": "Tay cán vá là tình trạng khuỷu tay cong vẹo, khiến cánh tay lệch ra ngoài khi duỗi thẳng. Theo bác sĩ Nguyễn Xuân Trường (Bệnh viện Đa khoa Tâm Anh TP HCM), nguyên nhân có thể là bẩm sinh, hội chứng di truyền như Turner, Noonan, nhưng phổ biến nhất là chấn thương khi trẻ ngã chống tay mà gãy, nứt hay trật khớp khuỷu không được nắn chỉnh đúng. Bệnh không nguy hiểm ngay nhưng làm giảm vận động, lâu ngày có thể chèn ép dây thần kinh trụ gây tê ngón út, ngón áp út, teo cơ bàn tay và thoái hóa khớp sớm. Phụ huynh nên đưa trẻ đi khám khi thấy khuỷu lệch rõ hoặc khó duỗi, xoay tay; ca nặng có thể phẫu thuật đục xương chỉnh trục.",
-    "url": "https://vnexpress.net/nguyen-nhan-gay-tay-can-va-o-tre-em-5153295.html",
-    "published": "2026-12-07T15:30:00+07:00",
-    "tags": [
-      "suc-khoe"
-    ],
-    "image": "https://vcdn1-suckhoe.vnecdn.net/2026/12/07/bao-1796626918-6085-1796626966.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=Oi3diDTesSJ_4HkJPPNeSA"
   }
 ]
