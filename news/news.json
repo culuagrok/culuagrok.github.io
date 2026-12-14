@@ -1,5 +1,56 @@
 [
   {
+    "id": "vnexpress-5155840",
+    "source": "vnexpress",
+    "title": "Động đất rung chuyển Cam Túc, 39 người chết",
+    "summary": "Một trận động đất mạnh 5,8 độ theo đo đạc của Trung Quốc (USGS ghi 5,4 độ) xảy ra lúc 5h13 sáng 14/12 tại huyện Hội Ninh, thành phố Bạch Ngân, tỉnh Cam Túc, với tâm chấn sâu khoảng 10 km. Ít nhất 39 người chết, 88 người bị thương và CCTV cho biết 41 người còn mắc kẹt dưới đống đổ nát, trong khi tuyết phủ khiến việc cứu hộ thêm khó. Chủ tịch Tập Cận Bình, đang dự G20 ở Mỹ, ra chỉ thị khẩn yêu cầu dồn toàn lực cứu người và giữ ấm cho dân. Trung Quốc đã điều 921 nhân viên cứu hộ, 202 phương tiện, 26 chó nghiệp vụ cùng 14.000 thiết bị, vật tư như lều và bếp sưởi.",
+    "url": "https://vnexpress.net/dong-dat-rung-chuyen-cam-tuc-39-nguoi-chet-5155840.html",
+    "published": "2026-12-14T10:22:39+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/20261214t023953z491258478rc2e7-2895-9542-1797218527.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=Bdduqou6uzwMLAo3jukO2A"
+  },
+  {
+    "id": "vnexpress-5155748",
+    "source": "vnexpress",
+    "title": "Loạt vận tải cơ chiến lược Nga đến Kaliningrad giữa căng thẳng với NATO",
+    "summary": "Dữ liệu theo dõi hàng không do nhà phân tích nguồn mở Rundradion công bố cho thấy ít nhất 14 vận tải cơ Il-76 của Nga đã bay tới Kaliningrad trong khoảng hai ngày. Riêng ngày 9/12 có 6 chiếc Il-76MD, gấp đôi kỷ lục trong 24 giờ kể từ khi bắt đầu theo dõi vào tháng 2/2025, sau đó thêm 5 chiếc Il-76MD và một An-124. Kaliningrad nằm kẹp giữa các nước NATO bên bờ Baltic, còn hành lang Suwalki được xem là điểm yếu có thể chia cắt ba nước Baltic khỏi liên minh. Động thái diễn ra sau khi ông Putin ngày 10/12 tuyên bố sẽ triển khai khí tài tới vùng này, trong khi Bộ Quốc phòng Nga chưa bình luận.",
+    "url": "https://vnexpress.net/loat-van-tai-co-chien-luoc-nga-den-kaliningrad-giua-cang-thang-voi-nato-5155748.html",
+    "published": "2026-12-14T10:21:44+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/Nga-1797215231-5148-1797216083.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=9bPiwF4engNhW7f7bjsTiA"
+  },
+  {
+    "id": "x-2132309656500367797",
+    "source": "x",
+    "title": "4 mẹo tìm ảnh siêu nhanh trong Google Photos",
+    "summary": "How-To Geek chia sẻ các cách tìm nhanh một tấm ảnh giữa hàng nghìn ảnh chụp màn hình, ảnh WhatsApp và ảnh tải về trong Google Photos. Mẹo dễ nhất là mở tab Search và mô tả nội dung ảnh, như \"beach\", \"birthday cake\" hay \"dog playing in the garden\", app sẽ chia kết quả thành Best Match và Most Recent. Mẹo thứ hai là bật Group similar faces trong Photos settings > Preferences rồi đặt tên cho các nhóm khuôn mặt, kể cả thú cưng, để tìm theo tên người. Các mẹo này dùng miễn phí trên app Google Photos của Android và iPhone, rất tiện khi cần lôi ngay một tấm ảnh ra giữa cuộc trò chuyện.",
+    "url": "https://x.com/howtogeek/status/2132309656500367797",
+    "published": "2026-12-14T10:00:13+07:00",
+    "tags": [
+      "app",
+      "android",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZd8VSIXwAEMrP4?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132309633964384330",
+    "source": "x",
+    "title": "3 giao diện Linux nhẹ cho máy cũ, hợp người mới",
+    "summary": "ZDNET gợi ý các môi trường desktop Linux nhẹ giúp hồi sinh máy tính cũ mà người mới vẫn dùng được, thay vì những lựa chọn quá linh hoạt và khó làm quen. Lựa chọn số một là Cinnamon, có sẵn trên Linux Mint, vì cách dùng gần giống hệt Windows nên người chuyển sang gần như không phải học lại. Cinnamon không nhẹ bằng Xfce nhưng cân bằng tốt giữa hiệu năng, dễ dùng và giao diện hiện đại, chạy mượt trên phần cứng cũ. Nếu bạn có laptop cũ chạy Windows ì ạch, cài thử Linux Mint bản Cinnamon miễn phí là cách rẻ nhất để dùng tiếp máy.",
+    "url": "https://x.com/ZDNET/status/2132309633964384330",
+    "published": "2026-12-14T10:00:07+07:00",
+    "tags": [
+      "opensource",
+      "linux",
+      "app"
+    ]
+  },
+  {
     "id": "vnexpress-5154790",
     "source": "vnexpress",
     "title": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chạy chỉ tiêu bán chéo sản phẩm",
@@ -10,6 +61,19 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/wm1-wm1-huy-1796916448-7153-1797175193.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=83C11YIAy3VfExgJZcvFzw"
+  },
+  {
+    "id": "x-2132294538735628588",
+    "source": "x",
+    "title": "Theta: mạng xã hội mã nguồn mở thay Facebook Groups",
+    "summary": "ZDNET kể về Theta, mạng xã hội mã nguồn mở phi lợi nhuận của Đan Mạch, đạt 98.000 tài khoản chỉ trong ba ngày sau khi mở bản beta, trong khi mục tiêu ban đầu là 50.000 người vào cuối năm 2028. Theta không định làm một Facebook tốt hơn mà nhắm thay thế Pages và Groups cho câu lạc bộ, cộng đồng địa phương, nhóm học tập. Để chống tài khoản ảo, người dùng phải xác minh bằng MitID (định danh số Đan Mạch) hoặc gọi video ngắn trình hộ chiếu, bằng lái. Hiện Theta chủ yếu phục vụ người Đan Mạch, nhưng đây là ví dụ đáng theo dõi về một nơi sinh hoạt nhóm không quảng cáo, ít người ảo.",
+    "url": "https://x.com/ZDNET/status/2132294538735628588",
+    "published": "2026-12-14T09:00:08+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "privacy"
+    ]
   },
   {
     "id": "x-2132294536311230819",
@@ -6433,71 +6497,5 @@
       "cong-nghe"
     ],
     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/smartphone-1796644047-8392-1796644159.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=VqFW8xS3rQLJLhkp9tW8jw"
-  },
-  {
-    "id": "vnexpress-5153447",
-    "source": "vnexpress",
-    "title": "Thương vụ sáp nhập Tesla - SpaceX đổ bể",
-    "summary": "Ngày 7/12, Tesla thông báo chấm dứt đàm phán sáp nhập với SpaceX, hai công ty cùng do Elon Musk lãnh đạo, trong tài liệu nộp lên SEC. Lý do là hội đồng đặc biệt của hai bên không thống nhất được nhiều điều khoản, trong đó có định giá. Tin này khiến cổ phiếu Tesla giảm hơn 9% trong phiên ngoài giờ, còn cổ phiếu SpaceX tăng hơn 2%. Khả năng sáp nhập được đồn đoán từ lâu, nhất là sau đợt IPO kỷ lục của SpaceX hồi tháng 6; tháng 10 Musk xác nhận đã lập hội đồng xem xét, và vài ngày trước WSJ còn đưa tin hai bên đã tiến gần một thương vụ hoán đổi cổ phiếu.",
-    "url": "https://vnexpress.net/thuong-vu-sap-nhap-tesla-spacex-do-be-5153447.html",
-    "published": "2026-12-07T19:10:45+07:00",
-    "tags": [
-      "kinh-doanh",
-      "the-gioi"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/spacextesla-1796645319-4973-1796645335.png?w=240&h=144&q=100&dpr=2&fit=crop&s=ZMe0F49cks53dOzt5jdC3A"
-  },
-  {
-    "id": "x-2129911332585476525",
-    "source": "x",
-    "title": "FluentCleaner: dọn rác, tinh chỉnh và gỡ bloat Windows miễn phí",
-    "summary": "Builtbybel, tác giả nhiều công cụ Windows, giới thiệu FluentCleaner, app dọn dẹp Windows 11 miễn phí, mã nguồn mở, giao diện WinUI 3 với chế độ tối và hiệu ứng acrylic. App tích hợp hơn 4.100 quy tắc dọn rác từ cơ sở dữ liệu Winapp2, dùng chính bộ Disk Cleanup của Windows để xóa Windows.old, file cập nhật thừa, thumbnail. Ngoài ra có mục tinh chỉnh quyền riêng tư, Explorer, taskbar (đa số khôi phục được một cú bấm) và trình gỡ app cài sẵn do bạn tự chọn. Không quảng cáo, không thu thập dữ liệu, không bản Pro; cài bằng winget install --id Builtbybel.FluentCleaner --exact hoặc dùng bản portable từ trang builtbybel.github.io/FluentCleaner.",
-    "url": "https://x.com/builtbybel/status/2129911332585476525",
-    "published": "2026-12-07T19:10:08+07:00",
-    "tags": [
-      "app",
-      "windows",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY721N9XwAASLEI?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129908887763472754",
-    "source": "x",
-    "title": "RAWmakase: trình sửa ảnh RAW miễn phí, nhanh, thay Lightroom",
-    "summary": "XDA giới thiệu RAWmakase, trình chỉnh ảnh RAW miễn phí, mã nguồn mở cho Windows, macOS và Linux, không có tính năng nào bị khóa sau tường phí. App viết bằng Rust, xử lý màu và tông trên GPU (DirectX 12 trên Windows) và chỉ dựng ảnh theo kích thước cửa sổ, nên kéo thanh trượt thường phản hồi dưới 25 ms. Cài trên Windows không cần quyền admin; bạn chỉ cần trỏ vào thư mục ảnh, app không sao chép hay sửa file gốc mà lưu chỉnh sửa vào catalog riêng. Người dùng Lightroom Classic còn nhập được catalog cũ kèm đánh giá, cờ, nhãn màu, nên đây là lựa chọn đáng thử khi Lightroom gói 1 TB đã lên 15 USD/tháng.",
-    "url": "https://x.com/xdadevelopers/status/2129908887763472754",
-    "published": "2026-12-07T19:00:25+07:00",
-    "tags": [
-      "app",
-      "windows",
-      "opensource"
-    ],
-    "image": "https://pbs.twimg.com/media/HY702K_XMAAxmeU?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129906519760335186",
-    "source": "x",
-    "title": "Peanuts Native: chơi hơn 150 game Switch trên điện thoại Android",
-    "summary": "Android Central đưa tin Peanuts Native, ứng dụng không chính thức vừa cập nhật lớn, cho chạy 153 game Nintendo Switch trên điện thoại và máy chơi game cầm tay Android. Khác giả lập, nó biên dịch lại mã ARM64 của game để chip điện thoại chạy trực tiếp và chuyển đồ họa sang Vulkan; mỗi game mất khoảng 5–40 phút để chuẩn bị. App không kèm game, firmware hay khóa: bạn phải tự dùng file game mua hợp pháp, và đây vẫn là vùng xám pháp lý. Danh sách có Mario Kart 8 Deluxe, Smash Bros. Ultimate, Hades; yêu cầu Android 13 trở lên, chip Snapdragon hỗ trợ Vulkan 1.3 và tối thiểu 12 GB RAM.",
-    "url": "https://x.com/androidcentral/status/2129906519760335186",
-    "published": "2026-12-07T18:51:00+07:00",
-    "tags": [
-      "app",
-      "android",
-      "gaming"
-    ]
-  },
-  {
-    "id": "vnexpress-5153419",
-    "source": "vnexpress",
-    "title": "Đề xuất miễn phí xe buýt toàn TP Hà Nội",
-    "summary": "Tại kỳ họp thứ 8 HĐND TP Hà Nội chiều 7/12, ông Đàm Văn Huân, nguyên Trưởng ban Đô thị, đề xuất miễn phí xe buýt trên toàn thành phố thay vì chỉ trong vành đai 1. Ông dẫn số liệu tỷ lệ vận tải hành khách công cộng của Hà Nội mới đạt 19,5%, thấp hơn chỉ tiêu 22% năm 2026 và gần như đứng yên nhiều năm. TP HCM thí điểm miễn phí xe buýt từ 1/7 đến 31/12/2026, sau bốn tháng đạt 43,3 triệu lượt khách, tăng 46% cùng kỳ. Hà Nội đang miễn phí trong vành đai 1 đến 30/6/2027, và ông Huân đề nghị đánh giá sớm, xây đề án mở rộng để giảm ùn tắc, ô nhiễm.",
-    "url": "https://vnexpress.net/de-xuat-mien-phi-xe-buyt-toan-tp-ha-noi-5153419.html",
-    "published": "2026-12-07T18:10:26+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/xebuytHN-1796638903-3693-1796639246.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ttpzjmFHfkXB7rlYaC9lBQ"
   }
 ]
