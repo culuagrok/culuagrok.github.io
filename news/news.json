@@ -1,5 +1,56 @@
 [
   {
+    "id": "x-2132424055479210479",
+    "source": "x",
+    "title": "LineageOS hỗ trợ chính thức Odin3 Portal và Retroid Pocket Duo",
+    "summary": "LineageOS, bản ROM Android mã nguồn mở miễn phí, vừa thêm hỗ trợ chính thức cho hai máy chơi game cầm tay AYN Odin3 Portal và Retroid Pocket Duo dạng gập hai màn hình, theo 9to5Google. Máy cầm tay Android thường có phần cứng tốt nhưng hãng chậm cập nhật, nhiều máy vẫn kẹt ở Android cũ và thiếu bản vá bảo mật. Cài LineageOS giúp máy có Android mới hơn, bản vá đều đặn và giao diện gọn hơn, kéo dài tuổi thọ thiết bị. Danh sách hỗ trợ cũng có Odin 2, Odin2 Mini, Thor, Retroid Pocket 6 và Pocket Nova. Ai muốn thử nên đọc kỹ hướng dẫn riêng cho từng máy trên wiki LineageOS trước khi flash.",
+    "url": "https://x.com/9to5Google/status/2132424055479210479",
+    "published": "2026-12-14T17:34:48+07:00",
+    "tags": [
+      "android",
+      "opensource",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2132415327988339094",
+    "source": "x",
+    "title": "Cloudflare Tunnel: chia sẻ ứng dụng tự host cho người ngoài",
+    "summary": "Một tác giả XDA chia sẻ cách dùng song song hai công cụ cho máy chủ tại nhà: Tailscale để chính mình truy cập riêng tư từ xa, còn Cloudflare Tunnel để chia sẻ một ứng dụng cụ thể cho người ngoài mà không lộ cả mạng. Muốn thử nhanh có thể dùng Quick Tunnel tạm thời; muốn địa chỉ cố định thì cần một tên miền (tác giả mua chỉ khoảng 2 USD năm đầu) và chuyển nameserver sang Cloudflare. Điểm hơn Tailscale Funnel là Cloudflare Access miễn phí tới 50 người, cho phép giới hạn theo email hoặc gửi mã đăng nhập. Hạn chế là gói miễn phí không hợp với truyền tải nặng như stream Jellyfin, nhưng rất ổn cho BentoPDF, Mealie hay Memos.",
+    "url": "https://x.com/xdadevelopers/status/2132415327988339094",
+    "published": "2026-12-14T17:00:07+07:00",
+    "tags": [
+      "selfhosted",
+      "privacy",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfccL5XEAA9mty?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5156057",
+    "source": "vnexpress",
+    "title": "Tập đoàn Trump muốn thúc đẩy dự án Tháp Trump tại Hà Nội",
+    "summary": "Trong buổi tiếp của Tổng Bí thư, Chủ tịch nước Tô Lâm tại Mỹ, ông Eric Trump, Phó chủ tịch điều hành Tập đoàn Trump, cho biết sẽ cùng đối tác Việt Nam đẩy nhanh dự án Trump International Hưng Yên và Tháp Trump ở Hà Nội. Tòa tháp được thiết kế 86 tầng nổi, 6 tầng hầm, cao 360 m, có thể thành một trong những công trình cao nhất Thủ đô, tiến độ dự kiến từ quý III/2027 đến quý III/2033. Tập đoàn này cũng muốn mở rộng hợp tác về du lịch, nghỉ dưỡng. Cùng dịp, DAMAC (UAE) bày tỏ ý định khảo sát địa điểm đặt trung tâm dữ liệu, còn quỹ EMG quan tâm tới năng lượng và khoáng sản tại Việt Nam.",
+    "url": "https://vnexpress.net/tap-doan-trump-muon-thuc-day-du-an-thap-trump-tai-ha-noi-5156057.html",
+    "published": "2026-12-14T16:40:22+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/wm30-wm30-vnapotaltongbithuchutichn-9231-3273-1797239666.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=V3MtHjx6BU8fZPwi8p21sA"
+  },
+  {
+    "id": "vnexpress-5155968",
+    "source": "vnexpress",
+    "title": "EVN đàm phán nhập thêm 3.600 MW điện từ Trung Quốc",
+    "summary": "Theo đề án điều chỉnh Quy hoạch điện VIII, EVN đang thương lượng với Tập đoàn Lưới điện Phương Nam Trung Quốc để mua thêm 3.600 MW điện đến năm 2030. Khoảng 3.000 MW dự kiến đi qua trạm chuyển đổi ở Lào Cai, phần 600 MW còn lại qua đường dây 220 kV Quảng Tây – Móng Cái. Tuy vậy, hướng Lào Cai đang vướng chuyện phân định ranh giới đầu tư nên hơn 83% công suất có thể phải lùi sau 2030, còn hướng Móng Cái có thể bổ sung từ 2028. Riêng năm 2027, EVN dự kiến nhập khoảng 840 MW, tương đương 3,87 tỷ kWh. Điện nhập khẩu đặc biệt quan trọng với miền Bắc, nơi phụ tải Đồng bằng sông Hồng được dự báo gần gấp đôi, lên 34.600 MW vào 2030.",
+    "url": "https://vnexpress.net/evn-dam-phan-nhap-them-3-600-mw-dien-tu-trung-quoc-5155968.html",
+    "published": "2026-12-14T16:25:07+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/suachuadienholine2026110309454-2894-1270-1797234157.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=gz2NhV-Xf-cUufIHvbZxIg"
+  },
+  {
     "id": "vnexpress-5155965",
     "source": "vnexpress",
     "title": "Thủ tướng: Chính phủ sẽ giúp người trẻ yên tâm kết hôn, sinh con",
@@ -890,6 +941,20 @@
       "privacy"
     ],
     "image": "https://pbs.twimg.com/media/HZaFHZsXwAEGlav?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132031771747426745",
+    "source": "x",
+    "title": "DroidPod: để trợ lý AI điều khiển điện thoại Android cũ",
+    "summary": "DroidPod là ứng dụng mã nguồn mở, miễn phí (giấy phép MIT) biến một chiếc Android dự phòng thành máy chủ MCP để trợ lý AI như Claude điều khiển từ xa, không cần máy tính, cáp hay root. Agent có thể đọc thông báo và tóm tắt tin nhắn bị lỡ, mở ứng dụng, đọc màn hình, bấm nút, gõ chữ và trả lời nhanh ngay trong thông báo. Cách dùng: cài APK từ GitHub (HyunSeob/droidpod) trên máy arm64 chạy Android 9 trở lên, cấp quyền Trợ năng và truy cập thông báo, đăng nhập Tailscale rồi thêm URL MCP vào ứng dụng AI. Dự án mới ra vài ngày, mới thử trên một máy POCO X3 Pro, nên chỉ nên dùng điện thoại phụ và có nút Pause để ngắt quyền.",
+    "url": "https://x.com/hchuao/status/2132031771747426745",
+    "published": "2026-12-13T15:36:00+07:00",
+    "tags": [
+      "android",
+      "ai",
+      "opensource",
+      "app"
+    ]
   },
   {
     "id": "vnexpress-5155612",
@@ -6431,68 +6496,5 @@
       "windows",
       "tips"
     ]
-  },
-  {
-    "id": "x-2130090253700747564",
-    "source": "x",
-    "title": "AllTrails thu phí tải GPX, người dùng Garmin cần cách khác",
-    "summary": "App leo núi AllTrails đã ngừng cho tải miễn phí file GPX, FIT hay TCX của các cung đường đã kiểm duyệt; giờ phải có gói Plus (35,99 USD/năm) hoặc Peak (79,99 USD/năm), trên cả web lẫn app. Đây vốn là mẹo phổ biến để người dùng đồng hồ Garmin tự nạp lộ trình vào Garmin Connect mà không trả phí. Tài khoản miễn phí vẫn xuất được hoạt động tự ghi và lộ trình tự vẽ. AllTrails nói cần tiền cho khâu kiểm duyệt cung đường. Nếu muốn miễn phí, bạn có thể dùng trình tạo course của Garmin Connect hoặc công cụ vẽ GPX bên thứ ba.",
-    "url": "https://x.com/androidcentral/status/2130090253700747564",
-    "published": "2026-12-08T07:01:06+07:00",
-    "tags": [
-      "app",
-      "android"
-    ]
-  },
-  {
-    "id": "x-2130090102474883398",
-    "source": "x",
-    "title": "WinSAT: công cụ đo hiệu năng ẩn sẵn trong Windows",
-    "summary": "MakeUseOf nhắc lại WinSAT, công cụ chấm điểm phần cứng có sẵn trong Windows 11 dù giao diện Windows Experience Index đã bị bỏ từ Windows 8.1. Không cần cài gì: mở Terminal quyền admin, gõ 'winsat formal' rồi chờ vài phút để máy chạy thử CPU, RAM, ổ đĩa, đồ họa 2D và 3D. Sau đó gõ 'Get-CimInstance Win32_WinSAT' để xem điểm từng phần như CPUScore, MemoryScore, D3DScore, DiskScore. Thành phần điểm thấp nhất chính là nút thắt, nên nâng cấp trước. Lưu ý laptop phải cắm sạc thì bài kiểm tra mới chạy.",
-    "url": "https://x.com/MUO_official/status/2130090102474883398",
-    "published": "2026-12-08T07:00:30+07:00",
-    "tags": [
-      "windows",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-ZqRYWgAEx7XZ?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130090024561418742",
-    "source": "x",
-    "title": "SNES Maker: tự làm game Super Nintendo không cần code",
-    "summary": "SNES Maker của Cutaway Software là công cụ tạo game Super Nintendo hoàn toàn bằng kịch bản trực quan, không phải viết code, theo kiểu GameMaker. Game làm xong có thể xuất ra ROM, chép vào thẻ flash để chơi trên máy SNES thật hoặc trình giả lập. Phần mềm giá 25 USD, hiện giảm còn 12,5 USD, và người làm giữ toàn quyền với sản phẩm, kể cả bán thương mại. XDA nhận xét nó khó làm ra game đủ tầm bán, nhưng là điểm khởi đầu vui cho người mới muốn thử làm game 2D kiểu retro; hãng cũng có NESkit Studio cho máy NES.",
-    "url": "https://x.com/xdadevelopers/status/2130090024561418742",
-    "published": "2026-12-08T07:00:11+07:00",
-    "tags": [
-      "app",
-      "game"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-Zlt0XwAA1pJS?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130089988079697946",
-    "source": "x",
-    "title": "Mẹo Chrome Android: mở lại tab lỡ tay đóng",
-    "summary": "Android Authority chia sẻ mẹo nhỏ cho ai hay lỡ tay đóng tab Chrome trên điện thoại Android mà không nhớ mình đang đọc gì. Chỉ cần bấm menu ba chấm ở góc trên, chọn Recent tabs (Thẻ gần đây) để thấy danh sách tab vừa đóng và mở lại ngay. Màn hình này còn hiện các tab đang mở trên những thiết bị khác đã đồng bộ cùng tài khoản Google, ví dụ máy tính ở nhà hay máy tính bảng. Tính năng miễn phí, có sẵn trong Chrome, rất hữu ích cho người hay mở hàng chục tab cùng lúc.",
-    "url": "https://x.com/AndroidAuth/status/2130089988079697946",
-    "published": "2026-12-08T07:00:02+07:00",
-    "tags": [
-      "android",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY9kZzja4AA4swO?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153453",
-    "source": "vnexpress",
-    "title": "Luật Sở hữu trí tuệ sửa đổi góp phần rút ngắn thời gian xử lý hồ sơ",
-    "summary": "Luật Sở hữu trí tuệ sửa đổi, được Quốc hội thông qua ngày 21/11, bãi bỏ 18 thủ tục hành chính và cắt 5 điều kiện kinh doanh, theo Cục Sở hữu trí tuệ. Dịch vụ giám định sở hữu trí tuệ được đưa khỏi danh mục ngành nghề kinh doanh có điều kiện, đơn vị chỉ cần thông báo với cơ quan quản lý. Thủ tục đăng ký hợp đồng chuyển nhượng quyền sở hữu công nghiệp và quyền đối với giống cây trồng bị bỏ, thay bằng sửa đổi văn bằng bảo hộ. Quản lý giống cây trồng chuyển từ Bộ Nông nghiệp và Môi trường sang Bộ Khoa học và Công nghệ. Doanh nghiệp, nhà sáng chế sẽ tốn ít thời gian và chi phí hơn.",
-    "url": "https://vnexpress.net/luat-so-huu-tri-tue-sua-doi-gop-phan-rut-ngan-thoi-gian-xu-ly-ho-so-5153453.html",
-    "published": "2026-12-08T07:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/20261015-1796649235-4954-1796649256.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=DpHKXu8698vPkhSWenEvcg"
   }
 ]
