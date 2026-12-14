@@ -1,5 +1,30 @@
 [
   {
+    "id": "x-2132354937891754267",
+    "source": "x",
+    "title": "Tap to Share: chạm hai điện thoại Android để gửi file",
+    "summary": "How-To Geek giới thiệu Tap to Share, tính năng mới trong Quick Share gợi lại Android Beam năm 2011: chỉ cần áp hai điện thoại vào nhau là gửi được file hoặc danh bạ. Máy dùng NFC để bắt tay nhanh rồi truyền dữ liệu qua Wi-Fi hoặc mạng di động; hai máy cần chạy Android 17 và bật NFC, Bluetooth, Wi-Fi. Cách dùng: mở file, bấm Chia sẻ rồi áp hai máy; muốn gửi danh bạ thì áp hai máy ngay ở màn hình chính, mặt màn hình hướng lên. Tính năng có trên Pixel 6 trở lên, và bản cập nhật tháng 12 mở rộng sang Motorola Signature 27, Xiaomi 17/18 Pro và Oppo Find X10; Galaxy S26 đang có trong bản beta One UI 9.5.",
+    "url": "https://x.com/howtogeek/status/2132354937891754267",
+    "published": "2026-12-14T13:00:09+07:00",
+    "tags": [
+      "android",
+      "tips"
+    ],
+    "image": "https://pbs.twimg.com/media/HZelhDcXsAAMeyb?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155797",
+    "source": "vnexpress",
+    "title": "Doanh nghiệp Việt ký thỏa thuận tỷ USD mua, thuê máy bay Mỹ",
+    "summary": "Chiều 13/12 giờ Mỹ tại Miami, nhiều doanh nghiệp Việt ký các thỏa thuận hàng tỷ USD với đối tác Mỹ trong chuyến công tác dự G20 của Tổng Bí thư, Chủ tịch nước Tô Lâm. Vietnam Airlines thuê thêm 19 chiếc Boeing 737 MAX trị giá gần 3,3 tỷ USD qua SMBC Aviation Capital, Avolon và Phoenix Aviation Capital, bàn giao từ 2028, nâng đội 737 MAX lên 69 chiếc; hãng còn ký hợp đồng động cơ với CFM hơn 2,8 tỷ USD. Sun PhuQuoc Airways thỏa thuận mua tối đa 20 Boeing 777X để hướng tới bay thẳng Phú Quốc - Mỹ. Ngoài hàng không, Hà Nội cũng trao quyết định chủ trương đầu tư dự án Trump Tower Hanoi.",
+    "url": "https://vnexpress.net/doanh-nghiep-viet-ky-thoa-thuan-ty-usd-mua-thue-may-bay-my-5155797.html",
+    "published": "2026-12-14T12:52:02+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/2024-03-19T230332Z-1447834591-3249-1711-1797227522.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=G9V6Bg15av5YN93afSkbeg"
+  },
+  {
     "id": "vnexpress-5155902",
     "source": "vnexpress",
     "title": "Việt Nam - Mỹ trao văn kiện hợp tác về an toàn bức xạ hạt nhân",
@@ -22,6 +47,18 @@
       "so-hoa"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/dsc03959-jpg-1797224660-4033-1797224732.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ql9CUSLTcNAZR-ACPg7bZw"
+  },
+  {
+    "id": "vnexpress-5155872",
+    "source": "vnexpress",
+    "title": "Thần đồng Terence Tao: 'Trí tuệ con người không còn là trung tâm'",
+    "summary": "Trong cuộc trò chuyện với nhà vật lý Brian Greene, GS Terence Tao của UCLA cho rằng thời AI đang mở ra một cuộc cách mạng nhận thức kiểu Copernicus. Theo ông, suốt hàng nghìn năm con người coi trí tuệ của mình là trung tâm, nhưng nay đã có 'hành tinh AI' và những dạng hoạt động thông minh khác, khiến cả những thứ như ý thức có thể bớt đặc biệt. Ông cũng không chắc tranh luận AI có nhận thức hay không thực sự có ý nghĩa. Terence Tao, người nhận Huy chương Fields năm 2006 lúc 31 tuổi, từng kêu gọi chuyển sang 'toán học 2.0' khi AI đã giải được nhiều bài toán.",
+    "url": "https://vnexpress.net/than-dong-terence-tao-tri-tue-con-nguoi-khong-con-la-trung-tam-5155872.html",
+    "published": "2026-12-14T11:21:03+07:00",
+    "tags": [
+      "khoa-hoc"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/250827terencetao10179575375402-9686-5334-1797221531.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vj5AVlmKCvzsNoKqZqBGvA"
   },
   {
     "id": "vnexpress-5155809",
@@ -6458,45 +6495,5 @@
       "ai",
       "productivity"
     ]
-  },
-  {
-    "id": "x-2130023602065993946",
-    "source": "x",
-    "title": "Google Voice sắp có RCS: báo đang gõ, đã đọc, thả cảm xúc",
-    "summary": "Google Voice, dịch vụ số điện thoại ảo miễn phí của Google, đến nay vẫn chỉ nhắn được SMS dù Android lẫn iPhone đều đã dùng RCS. Theo 9to5Google, các bản cập nhật Android gần đây (2026.11.08 và 2026.11.22) chứa mã cho chỉ báo đang gõ, xác nhận đã đọc, trả lời trích dẫn, thả cảm xúc, đặt tên và đổi ảnh nhóm, thêm hoặc xóa người khỏi nhóm. Đây là dấu hiệu RCS đang tới gần sau đợt làm mới giao diện, dù Google chưa công bố ngày ra mắt. Nếu bạn dùng Google Voice, hãy giữ app cập nhật để nhận tính năng nhắn tin hiện đại này khi nó được bật.",
-    "url": "https://x.com/9to5Google/status/2130023602065993946",
-    "published": "2026-12-08T02:36:15+07:00",
-    "tags": [
-      "app",
-      "android"
-    ]
-  },
-  {
-    "id": "x-2130014589945262200",
-    "source": "x",
-    "title": "Process Explorer: thay Task Manager, soi tiến trình Windows",
-    "summary": "How-To Geek thử dùng Process Explorer thay Task Manager trong một tuần và thấy người dùng thường cũng nên có nó. Đây là công cụ miễn phí của Microsoft Sysinternals, chỉ cần tải file zip, chạy procexp.exe, không cần cài, và có thể đặt làm trình mặc định khi bấm Ctrl+Shift+Esc. Nó hiện cây tiến trình cha–con, tô màu tiến trình mới, vừa tắt, dịch vụ hay bị treo, cho xem dòng lệnh khởi chạy và các dịch vụ bên trong svchost. Tính năng đáng thử: kiểm tra file chạy qua VirusTotal, tìm app nào đang giữ file không xóa được (Ctrl+F), và kéo biểu tượng ngắm vào cửa sổ lạ để biết nó thuộc tiến trình nào. Lưu ý trên máy công ty, driver của nó có thể bị chặn.",
-    "url": "https://x.com/howtogeek/status/2130014589945262200",
-    "published": "2026-12-08T02:00:26+07:00",
-    "tags": [
-      "app",
-      "windows",
-      "privacy"
-    ],
-    "image": "https://pbs.twimg.com/media/HY9U-zkWwAArdfi?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129985371857715292",
-    "source": "x",
-    "title": "Brave ra 3 trang tìm kiếm: tắt AI, cho trường học, lọc an toàn",
-    "summary": "Brave vừa mở ba trang tìm kiếm miễn phí dùng chung chỉ mục độc lập, chú trọng riêng tư của Brave Search. noai.search.brave.com tắt câu trả lời AI mặc định cho ai chỉ muốn kết quả web thuần; school.search.brave.com khóa cố định AI tắt và SafeSearch mức nghiêm ngặt, hợp cho trẻ em và trường học; safe.search.brave.com giữ AI nhưng bật SafeSearch nghiêm ngặt. Dùng ngay trên mọi trình duyệt, không cần cài gì; có thể thêm các địa chỉ này làm công cụ tìm kiếm tùy chỉnh, Brave cho biết sẽ đưa chúng thành lựa chọn mặc định trong bản trình duyệt sau. Đây là lựa chọn dễ thử cho ai muốn né AI bắt buộc trên Google Search.",
-    "url": "https://x.com/brave/status/2129985371857715292",
-    "published": "2026-12-08T00:04:20+07:00",
-    "tags": [
-      "app",
-      "privacy",
-      "browser"
-    ],
-    "image": "https://pbs.twimg.com/media/HY86RU8WYAAOHX2?format=jpg&name=small"
   }
 ]
