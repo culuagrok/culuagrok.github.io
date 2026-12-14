@@ -1,5 +1,31 @@
 [
   {
+    "id": "x-2132370040150262007",
+    "source": "x",
+    "title": "Lampan: phát nhạc từ Android sang loa AirPlay miễn phí",
+    "summary": "How-To Geek giới thiệu Lampan, app Android miễn phí, mã nguồn mở trên F-Droid, giúp phát âm thanh từ điện thoại sang loa và TV hỗ trợ AirPlay mà không cần iPhone, ADB hay mẹo phức tạp. Bạn bấm 'Find speakers', cấp quyền tìm thiết bị gần đó, chọn loa rồi chọn app nguồn hoặc phản chiếu toàn bộ âm thanh; app hỗ trợ cả AirPlay 1 và AirPlay 2 có mã hóa. Điểm hay là phát cùng lúc lên nhiều loa bằng nút 'Add Speaker', như một dàn Sonos giá rẻ. Hạn chế là không phát được nội dung có DRM hoặc app chặn ghi âm, và kết nối đôi khi chưa thật mượt. App không quảng cáo, không theo dõi.",
+    "url": "https://x.com/howtogeek/status/2132370040150262007",
+    "published": "2026-12-14T14:00:09+07:00",
+    "tags": [
+      "app",
+      "android",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZezQIZXwAAUzB0?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155850",
+    "source": "vnexpress",
+    "title": "Nhà máy quốc phòng bị san phẳng sau vụ nổ 'như bom nguyên tử'",
+    "summary": "Rạng sáng 12/12, một loạt vụ nổ đã xảy ra tại nhà máy thuốc nổ Prva Iskra ở thị trấn Baric, Serbia, khiến ít nhất 14 người chết và hơn 1.700 người bị thương. Nhân chứng kể có bốn tiếng nổ kèm chớp sáng 'như bom nguyên tử', cửa sổ bị thổi bay khỏi khung, nhiều mái nhà biến mất. Ảnh vệ tinh trước và sau cho thấy nhiều công trình trong khu nhà máy bị san phẳng; vụ nổ còn gây chấn động tương đương trận động đất gần 3 độ. Khoảng 6.000 cư dân trong thị trấn đã phải sơ tán, cho thấy mức độ nghiêm trọng của thảm họa công nghiệp này.",
+    "url": "https://vnexpress.net/nha-may-quoc-phong-bi-san-phang-sau-vu-no-nhu-bom-nguyen-tu-5155850.html",
+    "published": "2026-12-14T13:30:13+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/Anh-1-1797218548.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=PNZRDHlCyJe8NgmZg9wvPA"
+  },
+  {
     "id": "x-2132354937891754267",
     "source": "x",
     "title": "Tap to Share: chạm hai điện thoại Android để gửi file",
@@ -47,6 +73,18 @@
       "so-hoa"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/dsc03959-jpg-1797224660-4033-1797224732.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ql9CUSLTcNAZR-ACPg7bZw"
+  },
+  {
+    "id": "vnexpress-5155816",
+    "source": "vnexpress",
+    "title": "Đề nghị FedEx phát triển đầu mối hàng hóa tại Long Thành, Gia Bình",
+    "summary": "Ngày 13/12 tại Miami, Tổng Bí thư, Chủ tịch nước Tô Lâm đề nghị FedEx xây dựng các cửa ngõ vận tải hàng hóa hàng không hiện đại tại sân bay Long Thành và Gia Bình. Ông cũng đề nghị hãng mở rộng mạng bay thẳng từ Việt Nam ra thế giới, hỗ trợ số hóa thủ tục thông quan, logistics và đào tạo nhân lực. Phía FedEx, ông Richard W. Smith cam kết hoạt động lâu dài, ưu tiên hạ tầng logistics tự động và chuỗi cung ứng số, sau hơn 30 năm có mặt tại Việt Nam. Cùng ngày, Atlas Air cũng được đề nghị tăng tần suất bay, khi hãng muốn hợp tác với doanh nghiệp Việt, kể cả mảng động cơ máy bay.",
+    "url": "https://vnexpress.net/de-nghi-fedex-phat-trien-dau-moi-hang-hoa-tai-long-thanh-gia-binh-5155816.html",
+    "published": "2026-12-14T11:50:01+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/wm30-wm30-vnapotaltongbithuchutichn-1211-7150-1797219735.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IU4ixXfVYu_mt_eKAlXsWw"
   },
   {
     "id": "vnexpress-5155872",
@@ -6457,43 +6495,5 @@
       "privacy"
     ],
     "image": "https://pbs.twimg.com/media/HY9-MWKXgAAb6zB?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130059903385387421",
-    "source": "x",
-    "title": "Sonos có widget iPhone: bật nhạc một chạm không cần mở app",
-    "summary": "Sonos vừa thêm widget màn hình chính cho iPhone, giúp điều khiển loa mà không phải mở app. Có ba loại: Presets bật một playlist trên đúng loa với âm lượng định sẵn (widget nhỏ chứa 2, vừa 4, lớn 8 preset), Quick Play hiện 1, 4 hoặc 6 mục Sonos Favorites, và Recently Played hiện các bài, đài, playlist vừa nghe. Nhấn giữ widget để chọn phòng phát và có gộp nhóm loa hay không. ZDNET thấy Preset dạng widget tiện nhất vì tự chỉnh âm lượng, tránh lỡ mở quá to. Tính năng miễn phí, hiện mới có trên iOS.",
-    "url": "https://x.com/ZDNET/status/2130059903385387421",
-    "published": "2026-12-08T05:00:00+07:00",
-    "tags": [
-      "app",
-      "productivity"
-    ]
-  },
-  {
-    "id": "x-2130048953836331203",
-    "source": "x",
-    "title": "Danh sách máy Android gửi file Quick Share sang iPhone",
-    "summary": "Mishaal Rahman tổng hợp danh sách điện thoại, máy tính bảng Android hiện đã dùng được Quick Share để chuyển file qua lại với iPhone, theo trang hỗ trợ của Google. Danh sách khá rộng: Samsung Galaxy S24 đến S26, Z Fold6 trở lên, Z Flip6 trở lên, Galaxy A56 và Tab S10/S11; Google Pixel 8a, Pixel 9, 10, 11; cùng nhiều máy OnePlus 15, OPPO Find X8/X9/X10, Vivo X300, HONOR Magic 8 Pro, Sony Xperia 1 VIII, Xiaomi 18 Pro. Nếu máy bạn có tên, có thể gửi ảnh, video cho bạn bè dùng iPhone trực tiếp, không cần app bên thứ ba hay qua mạng xã hội làm giảm chất lượng. Đây là tính năng miễn phí, đến qua bản cập nhật hệ thống.",
-    "url": "https://x.com/MishaalRahman/status/2130048953836331203",
-    "published": "2026-12-08T04:16:59+07:00",
-    "tags": [
-      "android",
-      "app",
-      "tips"
-    ]
-  },
-  {
-    "id": "x-2130045089191764059",
-    "source": "x",
-    "title": "Raycast 2.14: AI tự thao tác trình duyệt thay bạn",
-    "summary": "Raycast, launcher năng suất phổ biến trên Mac, vừa ra bản 2.14 với tính năng Browser Use: tiện ích trình duyệt của nó có thể tự điều khiển tab để điền form, bấm qua các bước, tìm kiếm hay đăng bài theo câu lệnh của bạn. AI lấy thêm ngữ cảnh từ Snippets, Quicklinks, Notes và lịch sử clipboard của bạn trong Raycast. Với việc nhạy cảm như gửi bài hay mua hàng, nó sẽ hỏi lại hoặc trả quyền cho bạn đăng nhập, nhập mã hai lớp. Tính năng chạy trên Safari, Firefox và trình duyệt nhân Chromium, cần tiện ích Raycast bản 2.0 trở lên.",
-    "url": "https://x.com/9to5mac/status/2130045089191764059",
-    "published": "2026-12-08T04:01:00+07:00",
-    "tags": [
-      "app",
-      "ai",
-      "productivity"
-    ]
   }
 ]
