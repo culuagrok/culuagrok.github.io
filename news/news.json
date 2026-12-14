@@ -1,5 +1,42 @@
 [
   {
+    "id": "vnexpress-5155809",
+    "source": "vnexpress",
+    "title": "Triều Tiên dọa tấn công căn cứ tên lửa tầm xa Nhật Bản",
+    "summary": "Ngày 11/12, Lực lượng Phòng vệ Mặt đất Nhật Bản bắt đầu triển khai tên lửa Type-25 mang đầu đạn lướt siêu vượt âm, tầm bắn 300–500 km, tại căn cứ Kamifurano ở Hokkaido với vai trò \"phản công\". Quan chức tên lửa cấp cao Triều Tiên Kim Jong Sik nói trên KCNA rằng động thái này \"gần chạm lằn ranh đỏ\" và các địa điểm này sẽ được đưa vào tọa độ mục tiêu của vũ khí chiến lược. Nga và Trung Quốc cũng lên tiếng phản đối, cho rằng Nhật đã vượt xa chính sách chỉ phòng thủ. Tokyo khẳng định năng lực quốc phòng chỉ ở mức tối thiểu cần thiết, nhưng căng thẳng khu vực Đông Bắc Á có nguy cơ leo thang.",
+    "url": "https://vnexpress.net/trieu-tien-doa-tan-cong-can-cu-ten-lua-tam-xa-nhat-ban-5155809.html",
+    "published": "2026-12-14T11:20:34+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/20261126t000000z1566931810mt1k-4686-3800-1797218061.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aULi6KSJamN01X4ew1dKpA"
+  },
+  {
+    "id": "vnexpress-5155867",
+    "source": "vnexpress",
+    "title": "Việt Nam ký hơn 1 tỷ USD hợp đồng tại triển lãm quốc phòng",
+    "summary": "Tại Triển lãm Quốc phòng quốc tế 2026, các đơn vị Việt Nam ký 23 hợp đồng thương mại trị giá hơn 1,04 tỷ USD cùng 449 tỷ đồng và 18 thỏa thuận hợp tác, gấp hơn 3,6 lần giá trị so với kỳ 2024 (16 hợp đồng, 286,3 triệu USD). Sự kiện đón 80 đoàn quốc tế từ 44 quốc gia và gần 700.000 lượt khách, gấp đôi lần trước. Nhiều sản phẩm Việt Nam lần đầu ra mắt như xe tăng hạng nhẹ, xe thiết giáp, tổ hợp tên lửa TĐH-10B, phương tiện không người lái và tàu quân sự. Theo Tổng cục Công nghiệp quốc phòng, mức tự chủ với các vũ khí giới thiệu đạt khoảng 95%, cho thấy ngành công nghiệp quốc phòng trong nước tiến bộ rõ.",
+    "url": "https://vnexpress.net/viet-nam-ky-hon-1-ty-usd-hop-dong-tai-trien-lam-quoc-phong-5155867.html",
+    "published": "2026-12-14T11:12:52+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/huy-copy-1797220022-5719-1797220031.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=m0mEijtxdbxvUmn9tfj1Ng"
+  },
+  {
+    "id": "x-2132324731000963231",
+    "source": "x",
+    "title": "Chi 2.490 USD cho AI năm 2026: giữ gì, bỏ gì?",
+    "summary": "Cây bút David Gewirtz của ZDNET tổng kết đã chi khoảng 2.490 USD trong năm 2026 cho ChatGPT, Claude Code, Notion AI, Midjourney, Photoshop, Google AI Pro, Ollama Cloud và một số API; năm 2027 ông bỏ Midjourney và Photoshop. Đáng chú ý cho người dùng gia đình là gói Google AI Pro 20 USD/tháng, mà ông gọi là món hời nhất: chia sẻ được cho tối đa năm thành viên, kèm thêm dung lượng lưu trữ và YouTube Premium Lite, giúp gia đình ông tiết kiệm 144 USD/năm. ChatGPT Plus 20 USD/tháng nay có cả Codex, còn Claude Max 100 USD/tháng mạnh nhất cho lập trình kiểu agent. Bài là gợi ý thực tế để bạn rà lại các gói AI đang trả tiền.",
+    "url": "https://x.com/ZDNET/status/2132324731000963231",
+    "published": "2026-12-14T11:00:07+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ]
+  },
+  {
     "id": "vnexpress-5155840",
     "source": "vnexpress",
     "title": "Động đất rung chuyển Cam Túc, 39 người chết",
@@ -6458,44 +6495,5 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/amplify_video_thumb/2129930671548182528/img/7rrZBEObzKMpIL2R?format=jpg&name=small"
-  },
-  {
-    "id": "x-2129924006669148613",
-    "source": "x",
-    "title": "Nhờ Claude dò 2 giờ video camera an ninh trong 3 phút",
-    "summary": "Biên tập viên ZDNET David Gewirtz kể việc dùng Claude để tìm nhanh cảnh quan trọng trong video camera an ninh tại nhà. Sau khi cảnh sát nhờ trích xuất 48 đoạn clip (khoảng hai giờ từ bốn camera), anh chỉ gõ yêu cầu tìm 'hai người đàn ông cầm đèn pin đi qua đường', và Claude chỉ ra đúng đoạn clip sau ba phút. Lần khác, Claude quét 119 clip từ ba camera, tách 1.367 khung hình và chia việc cho bốn agent để chọn ra cảnh hươu đẹp nhất trong vườn, còn tình cờ phát hiện một con chồn hôi. Tác giả lưu ý AI chỉ giúp thu hẹp phạm vi, có thể bỏ sót do lấy mẫu khoảng hai giây một khung, nên vẫn phải tự xem lại.",
-    "url": "https://x.com/ZDNET/status/2129924006669148613",
-    "published": "2026-12-07T20:00:29+07:00",
-    "tags": [
-      "ai",
-      "tips",
-      "productivity"
-    ]
-  },
-  {
-    "id": "vnexpress-5153446",
-    "source": "vnexpress",
-    "title": "Bộ Chính trị đồng ý lập khu kinh tế đặc biệt Long Thành",
-    "summary": "Ngày 5/12, Bộ Chính trị đồng ý chủ trương thành lập khu kinh tế đặc biệt Long Thành thuộc thành phố Đồng Nai, theo đề xuất của Thành ủy Đồng Nai. Khu này được áp dụng cơ chế đặc thù, vượt trội với mức ưu đãi cao nhất theo Luật Phát triển đô thị. Định hướng là thành trung tâm khoa học công nghệ, đổi mới sáng tạo, công nghiệp hàng không vũ trụ, bán dẫn, AI và tài chính hàng không, cùng đô thị thông minh, bền vững. Sân bay quốc tế Long Thành được xem là hạt nhân, gắn với kinh tế hàng không và logistics, nhằm tạo hình mẫu cho các khu kinh tế đặc biệt và động lực tăng trưởng mới.",
-    "url": "https://vnexpress.net/bo-chinh-tri-dong-y-lap-khu-kinh-te-dac-biet-long-thanh-5153446.html",
-    "published": "2026-12-07T19:33:28+07:00",
-    "tags": [
-      "thoi-su",
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/dji-d-1796645874-5938-1796646118.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=IsugubCPgIFe8ogHS_0LoQ"
-  },
-  {
-    "id": "vnexpress-5153445",
-    "source": "vnexpress",
-    "title": "Nhập khẩu điện thoại, máy tính cũ bị phạt đến 170 triệu đồng",
-    "summary": "Nghị định 401/2026 về xử phạt vi phạm hành chính trong lĩnh vực công nghiệp công nghệ số có hiệu lực từ 22/12. Theo đó, doanh nghiệp nhập khẩu trái phép sản phẩm công nghệ số đã qua sử dụng thuộc danh mục cấm, như điện thoại thông minh, máy tính hay camera, mà không được cơ quan có thẩm quyền cho phép, có thể bị phạt 140–170 triệu đồng. Thông tin được Cục Công nghệ số và Trí tuệ nhân tạo nêu tại họp báo Bộ Khoa học và Công nghệ chiều 7/12. Nghị định bám sát Luật Công nghiệp công nghệ số, nhằm hoàn thiện hành lang pháp lý và xử lý vi phạm, đáng chú ý với người kinh doanh hàng công nghệ cũ nhập khẩu.",
-    "url": "https://vnexpress.net/nhap-khau-dien-thoai-may-tinh-cu-bi-phat-den-170-trieu-dong-5153445.html",
-    "published": "2026-12-07T19:10:47+07:00",
-    "tags": [
-      "kinh-doanh",
-      "cong-nghe"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/smartphone-1796644047-8392-1796644159.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=VqFW8xS3rQLJLhkp9tW8jw"
   }
 ]
