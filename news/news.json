@@ -1,5 +1,42 @@
 [
   {
+    "id": "x-2132603556083429638",
+    "source": "x",
+    "title": "App Xbox cho PC viết lại bằng Rust: mở trong 1,7 giây, bớt 70% RAM",
+    "summary": "Microsoft cho thử bản app Xbox trên PC được viết lại hoàn toàn bằng Rust bởi nhóm Xbox Labs. Theo hãng, bản mới vào màn hình chính chỉ trong 1,7 giây so với 10,7 giây của bản hiện tại, khởi động nhanh hơn khoảng 60% và dùng ít hơn 70% bộ nhớ. Đây vẫn là bản thử nghiệm, miễn phí cho thành viên Xbox Insider: mở app Xbox Insider Hub, vào Previews > PC Gaming > Manage, chọn Xbox Labs rồi lưu, sau đó cập nhật app Xbox trong Microsoft Store. Đáng thử nếu bạn chơi game trên PC và thấy app Xbox cũ nặng, mở chậm.",
+    "url": "https://x.com/NeowinFeed/status/2132603556083429638",
+    "published": "2026-12-15T05:28:04+07:00",
+    "tags": [
+      "app",
+      "windows"
+    ]
+  },
+  {
+    "id": "vnexpress-5156160",
+    "source": "vnexpress",
+    "title": "Tổng Bí thư, Chủ tịch nước đề xuất ba định hướng chiến lược với G20 và các đối tác",
+    "summary": "Phát biểu tại phiên thảo luận toàn thể Hội nghị Thượng đỉnh G20 ngày 14/12 với chủ đề tăng trưởng và giảm quy định, Tổng Bí thư, Chủ tịch nước Tô Lâm nêu ba thách thức lớn: môi trường quốc tế bất ổn, rủi ro từ công nghệ mới thiếu kiểm soát và điểm nghẽn thể chế. Việt Nam đề xuất ba định hướng, gồm tạo môi trường quốc tế thuận lợi cho phát triển, đổi mới mô hình tăng trưởng dựa trên năng suất, khoa học công nghệ và đổi mới sáng tạo. Ông kêu gọi thúc đẩy kinh tế số, kinh tế bạc, kinh tế vũ trụ, nâng sức chống chịu của chuỗi cung ứng và hướng dòng vốn vào lĩnh vực năng suất cao. Đây là thông điệp Việt Nam muốn các nước đang phát triển tham gia sâu hơn vào chuỗi công nghệ toàn cầu.",
+    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-de-xuat-ba-dinh-huong-chien-luoc-voi-g20-va-cac-doi-tac-5156160.html",
+    "published": "2026-12-15T05:18:59+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/15/afp20261214e2gr4nev1highres776-8711-9673-1797286025.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=LyMAxF7WJlsmhfpzCqNSYw"
+  },
+  {
+    "id": "x-2132587456419467506",
+    "source": "x",
+    "title": "Claude tạo widget màn hình chính cho Android và iPhone chỉ bằng một câu lệnh",
+    "summary": "Anthropic thêm tính năng beta cho app Claude: bạn mô tả widget mong muốn, Claude sẽ tạo widget tùy biến cho màn hình chính Android, iPhone hoặc iPad, ví dụ bảng đếm ngược, bảng điểm hay lịch họp kế tiếp có nút tham gia. Cần app Claude mới nhất trên Android 12 trở lên (WebView 140+) hoặc iOS/iPadOS 26.4. Trên Android, bấm Allow trên thẻ widget, chọn kích thước rồi Add to home screen; mỗi widget Android chỉ gọi Claude tối đa 30 lần mỗi ngày và mỗi lần tạo hay sửa đều tính vào hạn mức gói. Widget không được truy cập vị trí, phần lớn app tài chính, sức khỏe. Đây là cách dễ để có widget riêng mà không cần lập trình.",
+    "url": "https://x.com/NeowinFeed/status/2132587456419467506",
+    "published": "2026-12-15T04:24:05+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "android"
+    ]
+  },
+  {
     "id": "x-2132581483139224038",
     "source": "x",
     "title": "Amical: app đọc chính tả AI mã nguồn mở, chạy offline trên Windows",
@@ -41,6 +78,18 @@
     ]
   },
   {
+    "id": "vnexpress-5156155",
+    "source": "vnexpress",
+    "title": "HoSE công bố 131 cổ phiếu trong danh sách Bảng chính",
+    "summary": "Trước khi hợp nhất với HNX, Sở Giao dịch Chứng khoán TP HCM (HoSE) công bố danh sách dự kiến chia cổ phiếu thành Bảng chính (Prime Board) và Bảng tiêu chuẩn. Có 131 mã, khoảng 31,8% số cổ phiếu niêm yết, vào Bảng chính, đông nhất là 20 ngân hàng như VCB, BID, CTG, TCB và 16 công ty chứng khoán, cùng VIC, HPG, FPT. Để lọt danh sách, doanh nghiệp phải đáp ứng cùng lúc bốn tiêu chí về vốn điều lệ từ 1.000 tỷ đồng, tỷ lệ sở hữu nước ngoài, tỷ lệ cổ phiếu tự do chuyển nhượng và không bị cảnh báo hay hạn chế giao dịch. Vì vậy nhiều mã vốn hóa lớn như GVR, HVN, BCM, DGC vắng mặt, điều nhà đầu tư cần lưu ý.",
+    "url": "https://vnexpress.net/hose-cong-bo-131-co-phieu-trong-danh-sach-bang-chinh-5156155.html",
+    "published": "2026-12-15T02:49:06+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/15/233A7314-3276-1797271068.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=EskkPvhM7qgp6FccEPdMGg"
+  },
+  {
     "id": "x-2132557293476823050",
     "source": "x",
     "title": "ChatGPT Skydive: ra lệnh bằng giọng nói để AI tự điều khiển máy tính",
@@ -65,6 +114,21 @@
       "cong-nghe"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/15/a1-1797271697-9917-1797271727.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=E53ph3Fzm-fhBduafHVeiw"
+  },
+  {
+    "id": "x-2132533591213240830",
+    "source": "x",
+    "title": "MDM 0.6: trình tải file miễn phí thay IDM, nay có app Android",
+    "summary": "MDM (Mister Download Manager), trình quản lý tải xuống miễn phí, mã nguồn mở viết bằng Rust, vừa lên bản 0.6 với gần 1.000 thay đổi. Điểm mới gồm app Android, hỗ trợ cả Windows 7 SP1 và macOS bản địa, mã hóa kết nối torrent, web seed, chọn ưu tiên file, xem trước video HLS khi đang tải và tự ghép tiếng với hình. Tác giả cho biết trong một số thử nghiệm cục bộ MDM nhanh tới 5 lần so với IDM. Đáng thử nếu bạn đang dùng IDM trả phí và muốn một lựa chọn miễn phí, chạy được trên nhiều nền tảng.",
+    "url": "https://x.com/rammcodes/status/2132533591213240830",
+    "published": "2026-12-15T00:50:03+07:00",
+    "tags": [
+      "app",
+      "opensource",
+      "android",
+      "windows"
+    ],
+    "image": "https://pbs.twimg.com/media/HZhH_pRbgAAofBb?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5156118",
@@ -6436,70 +6500,5 @@
       "tips"
     ],
     "image": "https://pbs.twimg.com/media/HY_r_pVWsAAG1Cy?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130176060117471365",
-    "source": "x",
-    "title": "Kiểm tra email có lộ trong vụ DoorDash bằng Have I Been Pwned",
-    "summary": "Dịch vụ cảnh báo rò rỉ Have I Been Pwned (HIBP) vừa nạp bộ dữ liệu bị cho là lấy từ vụ tấn công DoorDash, gồm khoảng 274 triệu địa chỉ email riêng biệt, trong đó chừng 120 triệu lần đầu bị lộ. Dữ liệu rò gồm tên, email, số điện thoại và địa chỉ giao hàng; DoorDash nói mật khẩu và thẻ thanh toán không bị ảnh hưởng. Người dùng thường có thể vào haveibeenpwned.com, nhập email miễn phí để xem mình có trong vụ này hay các vụ khác, và đăng ký nhận báo khi email xuất hiện trong rò rỉ mới. Nếu bị lộ, nên cảnh giác email, tin nhắn lừa đảo giả danh dịch vụ giao đồ ăn và bật xác thực hai lớp.",
-    "url": "https://x.com/NeowinFeed/status/2130176060117471365",
-    "published": "2026-12-08T12:42:04+07:00",
-    "tags": [
-      "privacy",
-      "security"
-    ]
-  },
-  {
-    "id": "x-2130168074347184379",
-    "source": "x",
-    "title": "10 cách tận dụng điện thoại cũ thay vì bỏ xó",
-    "summary": "PCMag gợi ý 10 cách biến chiếc điện thoại cũ trong ngăn kéo thành thiết bị hữu ích, chỉ cần còn kết nối Wi-Fi. Dễ làm nhất là biến nó thành camera an ninh: cài app như AlfredCamera trên cả máy cũ và máy mới, cắm sạc cho máy cũ rồi xem hình từ xa. Máy cũ còn làm được máy chơi game riêng (kể cả chơi stream qua Xbox Cloud Gaming hay Steam Link), webcam không dây, đồng hồ báo thức, remote TV dự phòng, máy đọc sách, máy nghe nhạc, máy gọi video, hoặc đưa cho trẻ dùng qua Wi-Fi. Cách này vừa tiết kiệm tiền mua thiết bị mới vừa giảm rác điện tử.",
-    "url": "https://x.com/PCMag/status/2130168074347184379",
-    "published": "2026-12-08T12:10:20+07:00",
-    "tags": [
-      "android",
-      "tips",
-      "app"
-    ]
-  },
-  {
-    "id": "vnexpress-5153689",
-    "source": "vnexpress",
-    "title": "Đà Nẵng thúc đẩy mở rộng sân bay, bến cảng trong năm 2027",
-    "summary": "Tại kỳ họp HĐND sáng 8/12, Bí thư Đà Nẵng Lê Ngọc Quang xác định 2027 là năm \"tăng tốc\" với mục tiêu tăng trưởng GRDP 11-11,5%. Thành phố sẽ đẩy nhanh khởi công mở rộng nhà ga quốc nội T1 (hơn 11.000 tỷ đồng, nâng công suất lên khoảng 14 triệu khách/năm, dự kiến khởi công tháng 8/2027) cùng nâng cấp đường băng, đường lăn, sân đỗ. Sân đỗ giai đoạn 1 hơn 170 tỷ đồng, thêm 6 vị trí đỗ, triển khai từ tháng 12/2026. Đà Nẵng cũng thúc tiến độ cảng Liên Chiểu 1,8 tỷ USD và cảng Chu Lai, nhằm trở thành một cực tăng trưởng cùng Hà Nội và TP HCM.",
-    "url": "https://vnexpress.net/da-nang-thuc-day-mo-rong-san-bay-ben-cang-trong-nam-2027-5153689.html",
-    "published": "2026-12-08T12:06:20+07:00",
-    "tags": [
-      "thoi-su",
-      "ha-tang"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/t3-1796705235-1122-1796705258.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=EyjD-5LR3pilGQU59eChBQ"
-  },
-  {
-    "id": "x-2130166953343906095",
-    "source": "x",
-    "title": "WhatsApp ra mắt Scam Alert cảnh báo tin nhắn lừa đảo",
-    "summary": "Meta bắt đầu triển khai Scam Alert trên WhatsApp, tính năng tùy chọn cảnh báo khi tin nhắn từ người lạ có dấu hiệu lừa đảo, như hứa kiếm tiền dễ hay báo bưu kiện bị giữ cần đóng phí. Khi phát hiện, app tạm dừng cuộc trò chuyện, cho biết người gửi nhắn từ đâu, có chung nhóm nào với bạn, rồi để bạn chọn chặn và báo cáo hoặc tiếp tục. Mô hình học máy chạy hoàn toàn trên điện thoại nên nội dung tin nhắn không gửi về Meta trừ khi bạn tự báo cáo. Bật trong Cài đặt > Tài khoản > Scam Alert; miễn phí và rất nên bật cho bố mẹ, người lớn tuổi.",
-    "url": "https://x.com/engadget/status/2130166953343906095",
-    "published": "2026-12-08T12:05:52+07:00",
-    "tags": [
-      "app",
-      "privacy",
-      "android"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_fiXyWEAAaPey?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130165643777650784",
-    "source": "x",
-    "title": "YouTube trên Android Auto: xem video, Shorts khi đỗ xe",
-    "summary": "Android Authority đã bật thử ứng dụng YouTube trên bản beta Android Auto 18.3 trước khi Google phát hành rộng rãi. Đây không phải bản rút gọn: có đủ trang chủ, Shorts, kênh đăng ký, playlist, bình luận, nút Ask và chọn chất lượng tới 4K, dù hình vẫn thu về theo màn hình xe. Khi đang đỗ có thể lướt Shorts, chạy hình trong hình và hiện thẻ điều khiển YouTube cạnh Google Maps. Google cho biết khi xe chạy, các ứng dụng video sẽ chuyển sang chỉ phát âm thanh; chưa rõ có cần YouTube Premium để phát nền. Người dùng phổ thông sẽ nhận khi Google mở rộng triển khai.",
-    "url": "https://x.com/AndroidAuth/status/2130165643777650784",
-    "published": "2026-12-08T12:00:40+07:00",
-    "tags": [
-      "android",
-      "app"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_cx7ybgAAQjGf?format=jpg&name=small"
   }
 ]
