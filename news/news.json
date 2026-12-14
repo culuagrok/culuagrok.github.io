@@ -1,5 +1,56 @@
 [
   {
+    "id": "vnexpress-5156015",
+    "source": "vnexpress",
+    "title": "Aeon dự kiến rót thêm 2 tỷ USD vào Việt Nam",
+    "summary": "Tập đoàn bán lẻ Nhật Bản Aeon công bố ngày 14/12 sẽ đầu tư thêm khoảng 2 tỷ USD vào Việt Nam đến năm 2030, nâng vốn lũy kế lên khoảng 4 tỷ USD. Việt Nam được dành khoảng 60% tổng vốn Aeon đầu tư vào ASEAN trong kế hoạch 5 năm. Năm nay hãng đã mở 4 trung tâm mua sắm ở Đà Nẵng, Hải Dương, Thanh Hóa và Hạ Long, tốc độ nhanh nhất từ trước tới nay; năm tới sẽ có thêm Aeon Phủ Lý, Mỹ Tho và một trung tâm ở Tây Hồ Tây (Hà Nội). Aeon hiện có khoảng 13.000 nhân viên tại Việt Nam, và mỗi trung tâm mới có thể tạo thêm 3.000-4.000 việc làm.",
+    "url": "https://vnexpress.net/aeon-du-kien-rot-them-2-ty-usd-vao-viet-nam-5156015.html",
+    "published": "2026-12-14T15:31:19+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/screen-shot-at-pm-1797236395-3055-1797236529.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=94ZaZ5epDiOm3dZrdNZoGA"
+  },
+  {
+    "id": "vnexpress-5155995",
+    "source": "vnexpress",
+    "title": "Hơn 500 hài cốt liệt sĩ tìm thấy đợt hai ở công viên Lê Thị Riêng sắp an táng",
+    "summary": "Sau khoảng hai tháng rưỡi tìm kiếm đợt hai, lực lượng chức năng đã quy tập 507 hài cốt liệt sĩ tại công viên Lê Thị Riêng (phường Hòa Hưng, TP HCM); lễ truy điệu và an táng sẽ diễn ra từ 25 đến 29/12 do Bộ Tư lệnh TP HCM chủ trì. Đợt một (6/7-14/10) đã tìm thấy 731 hài cốt, nâng tổng số lên hơn 1.200 sau gần 6 tháng. Các hài cốt được lấy mẫu, số hóa và gửi Viện Hàn lâm Khoa học và Công nghệ Việt Nam để đối chiếu ADN với thân nhân. Công viên rộng khoảng 8 ha, vốn là nghĩa trang Đô Thành, nơi chôn tập thể nhiều chiến sĩ hy sinh dịp Tết Mậu Thân 1968.",
+    "url": "https://vnexpress.net/hon-500-hai-cot-liet-si-tim-thay-dot-hai-o-cong-vien-le-thi-rieng-sap-an-tang-5155995.html",
+    "published": "2026-12-14T15:03:43+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/1796290867635-g205523944656710-1835-6132-1797235155.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=Hnn987Ya8wASP_nLE83Yag"
+  },
+  {
+    "id": "x-2132385129511133355",
+    "source": "x",
+    "title": "Đừng vứt ổ cứng cũ: kiểm tra rồi đưa vào NAS",
+    "summary": "How-To Geek gợi ý tận dụng ổ cứng cũ thay vì bỏ vào ngăn kéo hoặc vứt đi. Trước hết hãy kiểm tra sức khỏe ổ bằng phần mềm miễn phí CrystalDiskInfo trên Windows, xem chỉ số S.M.A.R.T. như số giờ chạy, lỗi đọc và đặc biệt là số sector bị cấp phát lại; nếu chỉ số này rất thấp thì ổ vẫn dùng được. Tác giả gom các ổ 4-12TB vào một máy NAS chạy Unraid, vốn cho phép trộn ổ khác dung lượng và chịu được một ổ hỏng nhờ ổ parity. Kho này chứa phim Plex, sao lưu ảnh và tài liệu, giúp cắt bớt dịch vụ lưu trữ trả phí, dù dư phòng không thay thế được bản sao lưu thật.",
+    "url": "https://x.com/howtogeek/status/2132385129511133355",
+    "published": "2026-12-14T15:00:07+07:00",
+    "tags": [
+      "tips",
+      "windows",
+      "selfhosted"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfA-bQWkAA5TL2?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132374044527743257",
+    "source": "x",
+    "title": "WhatsApp thử tính năng sàng lọc cuộc gọi",
+    "summary": "WhatsApp bắt đầu cho người dùng bản beta trên Android dùng thử tính năng sàng lọc cuộc gọi (call screening), sau nhiều tuần thử nghiệm từ tháng 10. Khi bật trong phần cài đặt Cuộc gọi, WhatsApp sẽ tự hỏi người gọi lý do liên hệ rồi hiện câu trả lời để bạn quyết định có bắt máy hay không. Hiện tính năng chỉ hỗ trợ tiếng Anh, Tây Ban Nha, Pháp và Bồ Đào Nha, và chỉ áp dụng cho cuộc gọi thoại, không cho gọi nhóm hay video. Chưa có ngày phát hành chính thức, nhưng đây là công cụ hữu ích để tránh cuộc gọi rác và lừa đảo.",
+    "url": "https://x.com/NeowinFeed/status/2132374044527743257",
+    "published": "2026-12-14T14:16:04+07:00",
+    "tags": [
+      "app",
+      "android",
+      "privacy"
+    ]
+  },
+  {
     "id": "x-2132370040150262007",
     "source": "x",
     "title": "Lampan: phát nhạc từ Android sang loa AirPlay miễn phí",
@@ -6442,58 +6493,5 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/media/HY-L4dUXwAIraaT?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130074986102599960",
-    "source": "x",
-    "title": "Thay 6 lối tắt màn hình chính bằng một widget Gemini",
-    "summary": "Một cây bút của Android Police dọn màn hình chính điện thoại Android bằng cách bỏ nửa tá lối tắt app và chỉ đặt một widget Gemini phía trên thanh tìm kiếm Google. Thay vì mở Lịch, Đồng hồ hay Reminders, anh gõ hoặc nói để Gemini thêm sự kiện, đặt báo thức, nhắc việc. Với Google Keep, Gemini tạo ghi chú mới và thêm món vào danh sách có sẵn như danh sách đi chợ. Nói 'drive me home' là Gemini mở dẫn đường Google Maps, còn tìm được quán cà phê hay thêm điểm dừng. Đây là mẹo miễn phí dễ thử: nhấn giữ màn hình chính, thêm widget Gemini và dùng thử vài ngày.",
-    "url": "https://x.com/AndroidPolice/status/2130074986102599960",
-    "published": "2026-12-08T06:00:00+07:00",
-    "tags": [
-      "android",
-      "ai",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-L6X2WQAAfEls?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153492",
-    "source": "vnexpress",
-    "title": "Loạt ngân hàng hạ chỉ tiêu lợi nhuận vì giảm lãi suất",
-    "summary": "Sau gần hai tháng giảm lãi suất theo yêu cầu của Ngân hàng Nhà nước, ba ngân hàng tư nhân cỡ vừa và nhỏ đã hạ kế hoạch lợi nhuận năm nay. VietABank giảm từ 1.945 xuống 1.745 tỷ đồng, Vietbank từ 2.100 xuống 1.700 tỷ, còn SeABank cắt hơn 1.000 tỷ, từ 7.068 xuống 6.008 tỷ đồng. Trước đó nhà điều hành yêu cầu giảm ít nhất 0,5 điểm % lãi tiết kiệm từ 6 tháng và 1,5–2 điểm % lãi vay cho sản xuất, kinh doanh. Các ngân hàng gọi đây là chia sẻ với nền kinh tế, đồng thời giúp họ dễ hoàn thành kế hoạch hơn. Người đi vay có lợi, nhưng lãi tiết kiệm có thể tiếp tục giảm.",
-    "url": "https://vnexpress.net/loat-ngan-hang-ha-chi-tieu-loi-nhuan-vi-giam-lai-suat-5153492.html",
-    "published": "2026-12-08T05:59:30+07:00",
-    "tags": [
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/wm1-wm1-huy-1796665089-4128-1796665133.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=ckNqkqKN4qFnYICR5-0W6A"
-  },
-  {
-    "id": "vnexpress-5153366",
-    "source": "vnexpress",
-    "title": "Người dân bớt để tiền trong tài khoản thanh toán",
-    "summary": "Theo Ngân hàng Nhà nước, tiền gửi thanh toán của cá nhân đến cuối quý III còn khoảng 1,176 triệu tỷ đồng, giảm 44.000 tỷ so với quý trước và tiếp tục xu hướng giảm từ đầu năm 2025. Trong khi đó số tài khoản vẫn lập kỷ lục, hơn 267,4 triệu, nên số dư bình quân chỉ khoảng 4,4 triệu đồng mỗi tài khoản. Lý do là tiền không kỳ hạn chỉ được trả lãi tối đa 0,5%/năm, còn nhiều ngân hàng đang trả quanh 9% cho tiền gửi có kỳ hạn. Tổng tiền gửi dân cư vì vậy vẫn tăng hơn 12,3% từ đầu năm, lên trên 11,61 triệu tỷ đồng, cho thấy người dân đang chuyển tiền nhàn rỗi sang gửi tiết kiệm.",
-    "url": "https://vnexpress.net/nguoi-dan-bot-de-tien-trong-tai-khoan-thanh-toan-5153366.html",
-    "published": "2026-12-08T05:51:05+07:00",
-    "tags": [
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-huy-1796656154-9761-1796656194.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=Br8__LXGsD6uKsMhk9fHYQ"
-  },
-  {
-    "id": "x-2130059902433243244",
-    "source": "x",
-    "title": "Chrome tự điền mã đơn hàng, vé máy bay lấy từ Gmail",
-    "summary": "Chrome có kiểu tự điền mới: khi gặp ô hỏi mã đơn hàng, mã đặt chỗ chuyến bay hay số theo dõi bưu kiện, trình duyệt nhờ Gemini tìm trong Gmail rồi gợi ý đúng chuỗi cần điền. Gợi ý hiện ra kèm biểu tượng Gemini để bạn xem trước, không tự điền thẳng. How-To Geek thử trên trang check-in hãng bay, tra đơn bán lẻ và theo dõi gói hàng, thấy chạy tốt. Hiện tính năng chỉ cho người dùng Mỹ từ 18 tuổi trên desktop, Android và iOS, cần bật Gemini in Chrome, Personal Intelligence và enhanced autofill. Đổi lại, Google được đọc hộp thư của bạn, nên hãy cân nhắc quyền riêng tư.",
-    "url": "https://x.com/howtogeek/status/2130059902433243244",
-    "published": "2026-12-08T05:00:00+07:00",
-    "tags": [
-      "app",
-      "ai",
-      "productivity",
-      "privacy"
-    ],
-    "image": "https://pbs.twimg.com/media/HY9-MWKXgAAb6zB?format=jpg&name=small"
   }
 ]
