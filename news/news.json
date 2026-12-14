@@ -1,5 +1,18 @@
 [
   {
+    "id": "vnexpress-5156163",
+    "source": "vnexpress",
+    "title": "Tổng thống Trump: Thỏa thuận thương mại với Việt Nam đạt 'tiêu chuẩn vàng'",
+    "summary": "Ngày 14/12 tại Doral (Florida), Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Donald Trump ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng Việt – Mỹ (ART); hai bên sẽ tiếp tục các bước để ký chính thức. Ông Trump gọi đây là thỏa thuận “tiêu chuẩn vàng”, nhấn mạnh việc mở cửa thị trường, gỡ rào cản thương mại và bảo hộ sở hữu trí tuệ. Doanh nghiệp Việt đã có hợp đồng với đối tác Mỹ trị giá gần 140 tỷ USD, riêng mua và thuê máy bay Boeing gần 100 tỷ USD. Sự kiện diễn ra đúng 25 năm sau khi Hiệp định BTA có hiệu lực, mở thêm dư địa cho xuất khẩu và đầu tư giữa hai nước.",
+    "url": "https://vnexpress.net/tong-thong-trump-thoa-thuan-thuong-mai-voi-viet-nam-dat-tieu-chuan-vang-5156163.html",
+    "published": "2026-12-15T06:18:53+07:00",
+    "tags": [
+      "the-gioi",
+      "kinh-te"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/15/wm30-wm30-9571563601101490129569878-5756-1156-1797290061.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=PebDXfrixcXSWR16QTuugg"
+  },
+  {
     "id": "x-2132603556083429638",
     "source": "x",
     "title": "App Xbox cho PC viết lại bằng Rust: mở trong 1,7 giây, bớt 70% RAM",
@@ -22,6 +35,20 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/15/afp20261214e2gr4nev1highres776-8711-9673-1797286025.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=LyMAxF7WJlsmhfpzCqNSYw"
+  },
+  {
+    "id": "x-2132596494201176523",
+    "source": "x",
+    "title": "Mẹo: dùng Google Maps khi không có sóng",
+    "summary": "Android Authority nhắc một tính năng có sẵn nhưng ít người dùng: bản đồ ngoại tuyến của Google Maps. Cách làm: mở Google Maps, chạm ảnh đại diện, chọn Bản đồ ngoại tuyến (Offline maps), rồi chọn “Chọn bản đồ của riêng bạn” và tải khu vực sắp đến. Khi mất sóng, bạn vẫn được chỉ đường lái xe trong vùng đã tải, chỉ thiếu thông tin giao thông trực tiếp. Tính năng miễn phí trên Android và iPhone, rất hữu ích trước chuyến đi xa, lên vùng núi hoặc khi muốn tiết kiệm dữ liệu di động.",
+    "url": "https://x.com/AndroidAuth/status/2132596494201176523",
+    "published": "2026-12-15T05:00:00+07:00",
+    "tags": [
+      "tips",
+      "android",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZf-_RybUAEACs4?format=jpg&name=small"
   },
   {
     "id": "x-2132587456419467506",
@@ -78,6 +105,33 @@
     ]
   },
   {
+    "id": "x-2132573891725799823",
+    "source": "x",
+    "title": "Thẻ định vị ví trông như thẻ tín dụng, hỗ trợ Find Hub",
+    "summary": "9to5Google dùng thử Statik SmartCard Incognito, một thẻ định vị mỏng để trong ví, giá 29,99 USD, được thiết kế giống hệt thẻ tín dụng kể cả con chip để kẻ trộm khó nhận ra. Thẻ hỗ trợ cả Android Find Hub lẫn Apple Find My, pin khoảng 11 tháng và sạc lại không dây chuẩn Qi. Trên Pixel, ghép đôi rất nhanh, có cảnh báo khi bỏ quên và chỉnh được âm báo từ trang tìm thiết bị, chỉ không có UWB. Đây là lựa chọn hiếm cho người dùng Android muốn tìm lại ví bị mất hoặc bị trộm mà không lộ thiết bị theo dõi.",
+    "url": "https://x.com/9to5Google/status/2132573891725799823",
+    "published": "2026-12-15T03:30:11+07:00",
+    "tags": [
+      "android",
+      "privacy",
+      "gadget"
+    ],
+    "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/statik-smartcard-incog-4.jpg?quality=82&strip=all&w=600"
+  },
+  {
+    "id": "vnexpress-5156091",
+    "source": "vnexpress",
+    "title": "'Nợ xấu ngân hàng có thể đạt đỉnh vào giữa năm sau'",
+    "summary": "Nhiều công ty chứng khoán dự báo nợ xấu ngân hàng còn tăng trong nửa đầu 2027 và đạt đỉnh khoảng quý II–III. Theo SHS, nợ xấu đã tăng 26,8% từ đầu năm, gấp hơn hai lần tốc độ tăng tín dụng, và tỷ lệ nợ xấu cuối tháng 9 vượt 2,1%. TCBS cho biết nợ nhóm 2 chiếm 1,58% dư nợ, tăng ba quý liên tiếp và có thể chuyển thành nợ xấu trong 3–6 tháng. Nguyên nhân gồm lãi suất cao đè nặng khách cá nhân vay mua nhà, Công văn 9608 buộc phân loại nợ đúng bản chất, và tài sản bảo đảm là bất động sản khó bán. Ngắn hạn, tỷ lệ nợ xấu quý IV có thể giảm về 1,9–2% nhờ ngân hàng đẩy mạnh xử lý nợ.",
+    "url": "https://vnexpress.net/no-xau-ngan-hang-co-the-dat-dinh-vao-giua-nam-sau-5156091.html",
+    "published": "2026-12-15T03:24:02+07:00",
+    "tags": [
+      "kinh-doanh",
+      "ngan-hang"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/huy-1797249675-8933-1797250043.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=vLMnZFpy1s66IQpm8bHDRg"
+  },
+  {
     "id": "vnexpress-5156155",
     "source": "vnexpress",
     "title": "HoSE công bố 131 cổ phiếu trong danh sách Bảng chính",
@@ -102,6 +156,19 @@
       "productivity"
     ],
     "image": "https://pbs.twimg.com/amplify_video_thumb/2132548944655994880/img/61J4cAP6Bx3GVPUa?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132551201908838880",
+    "source": "x",
+    "title": "Gemini Agent miễn phí: làm việc nền, gọi điện, đặt lịch",
+    "summary": "Google ra mắt trải nghiệm Gemini Agent trong app Gemini, dùng miễn phí (có giới hạn lượt) trên điện thoại, web, macOS và Windows. Mọi thứ nằm trong một cuộc trò chuyện liên tục; Gemini có thể chạy nhiều việc song song như duyệt web, xử lý Gmail, Lịch, Drive, Docs, gọi điện cho cửa hàng để hỏi giá hay đặt lịch hẹn, và vẫn làm tiếp khi bạn khóa máy. Bạn xem được tiến trình, có thể giành lại màn hình và phải duyệt các thao tác quan trọng; đăng nhập web qua Google Password Manager. Tính năng đang triển khai dần trong vài ngày tới, trước ở Mỹ, Canada, Úc, Hàn Quốc, các nước khác dự kiến đầu 2027. Đáng thử nếu bạn muốn giao việc vặt cho AI mà không cần trả phí.",
+    "url": "https://x.com/StatsWire/status/2132551201908838880",
+    "published": "2026-12-15T02:00:02+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "android"
+    ]
   },
   {
     "id": "vnexpress-5156154",
@@ -6435,70 +6502,5 @@
       "suc-khoe"
     ],
     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ai-vin-1796713031-2318-1796713117.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=TLo5XCdOpxbG6eKrG30wjw"
-  },
-  {
-    "id": "x-2130195739426930727",
-    "source": "x",
-    "title": "4 tính năng S Pen ẩn trên Galaxy Ultra ít người dùng",
-    "summary": "How-To Geek gợi ý bốn tính năng S Pen trên dòng Galaxy Ultra mà nhiều người bỏ quên. Screen-Off Memo cho rút bút ra viết ngay khi màn hình tắt, rồi ghim ghi chú lên màn hình Always On, tiện ghi số cổng bay hay danh sách đi chợ. Từ Air Command có Translate để rê bút dịch chữ trên menu, bao bì và Magnify để phóng to chữ nhỏ. Máy có thể báo khi bạn bỏ đi mà quên cắm bút lại. Với S Pen có Bluetooth, bật Air Actions trong Cài đặt > Tính năng nâng cao > S Pen để bấm nút chụp ảnh từ xa tới 10 m, bấm đúp để đổi camera trước/sau. Tất cả đều có sẵn, miễn phí.",
-    "url": "https://x.com/howtogeek/status/2130195739426930727",
-    "published": "2026-12-08T14:00:16+07:00",
-    "tags": [
-      "android",
-      "tips"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_5vKdWIAAfTrK?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153512",
-    "source": "vnexpress",
-    "title": "Nhà máy tê liệt, doanh nghiệp hoãn IPO vì tấn công mạng",
-    "summary": "Theo Reuters, chỉ trong khoảng hai tuần, hàng loạt doanh nghiệp châu Á bị tấn công mạng, nhiều vụ được AI tiếp sức. LG Energy Solution, nhà cung cấp pin xe điện lớn của Hàn Quốc, bị hack và đến 7/12 mới chạy lại 7 trên 15 cơ sở sản xuất; LG CNS cũng phát hiện xâm nhập hệ thống đám mây. Tại Nhật, WHI Holdings rút kế hoạch IPO sau khi hacker tải 2.222 tệp dữ liệu của công ty con CYDAS, còn Rakuten hủy đợt phát hành trái phiếu 200 tỷ yen, chuỗi rạp 109 Cinemas phải đóng một số điểm. Loạt sự cố cho thấy tấn công mạng giờ đánh thẳng vào sản xuất và kế hoạch huy động vốn, không chỉ là chuyện lộ dữ liệu.",
-    "url": "https://vnexpress.net/nha-may-te-liet-doanh-nghiep-hoan-ipo-vi-tan-cong-mang-5153512.html",
-    "published": "2026-12-08T14:00:00+07:00",
-    "tags": [
-      "khoa-hoc-cong-nghe"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/TintactrongemCanhbaonhamay-179-1958-9971-1796693148.png?w=300&h=180&q=100&dpr=2&fit=crop&s=bnapac6pD9iST630hUDwQw"
-  },
-  {
-    "id": "vnexpress-5153650",
-    "source": "vnexpress",
-    "title": "Dự án khí Cá Voi Xanh trên 10 tỷ USD có thể tái khởi động từ 2027",
-    "summary": "Bí thư Thành ủy Đà Nẵng Lê Ngọc Quang cho biết việc đàm phán dự án khí Cá Voi Xanh đang thuận lợi và nếu suôn sẻ, dự án sẽ khởi động lại từ năm 2027. Mỏ được phát hiện năm 2011 tại Lô 118, cách bờ khoảng 80 km, trữ lượng thu hồi ước khoảng 150 tỷ m3, lớn nhất Việt Nam. Chuỗi khí - điện có vốn hơn 10 tỷ USD, vai trò điều hành đã chuyển từ ExxonMobil sang Petronas, dự kiến cấp 23-25 tỷ kWh điện mỗi năm. Dự án chậm nhiều năm vì vướng nhà đầu tư, kỹ thuật và thủ tục, kéo theo hai nhà máy điện miền Trung I, II cũng trễ. Nếu chạy lại, đây là nguồn điện lớn giúp tự chủ năng lượng cho công nghiệp hóa.",
-    "url": "https://vnexpress.net/du-an-khi-ca-voi-xanh-tren-10-ty-usd-co-the-tai-khoi-dong-tu-2027-5153650.html",
-    "published": "2026-12-08T13:36:52+07:00",
-    "tags": [
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/08/kh-1796703171-8852-1796703595.jpg?w=220&h=132&q=100&dpr=2&fit=crop&s=vmHJewIhA2iynVnbM1IISA"
-  },
-  {
-    "id": "x-2130180633871671602",
-    "source": "x",
-    "title": "Những mẹo tăng tốc Windows vô ích và cách thật sự hiệu quả",
-    "summary": "MakeUseOf thử lại các mẹo 'tăng tốc Windows' phổ biến và kết luận đa số là phí công. Dọn registry bằng công cụ như CCleaner gần như không nhanh hơn mà còn có thể xóa nhầm khóa, làm hỏng ứng dụng; xóa thư mục Prefetch khiến app mở chậm hơn; chỉnh số nhân CPU trong MSConfig không mở khóa thêm hiệu năng; tắt pagefile dễ gây lỗi thiếu bộ nhớ và crash. Cách có ích thật là gỡ app và xóa file không dùng để ổ đĩa không đầy, tắt bớt ứng dụng khởi động cùng máy, chọn chế độ nguồn Best Performance, và nâng cấp lên SSD hoặc thêm RAM. Đọc trước khi tải mấy phần mềm 'tối ưu' về máy.",
-    "url": "https://x.com/MUO_official/status/2130180633871671602",
-    "published": "2026-12-08T13:00:14+07:00",
-    "tags": [
-      "windows",
-      "tips",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_r_55WcAAUGn3?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130180629471900103",
-    "source": "x",
-    "title": "Bật Private DNS để dùng Wi-Fi công cộng an toàn hơn",
-    "summary": "How-To Geek chỉ một cài đặt sẵn có trên Android giúp dùng Wi-Fi quán cà phê, sân bay an toàn hơn: Private DNS. Tính năng này mã hóa các truy vấn tên miền bằng DNS-over-TLS, để người lạ trong cùng mạng khó xem hoặc giả mạo trang bạn đang mở. Cách bật trên Samsung: Cài đặt > Kết nối > Cài đặt kết nối khác > DNS riêng, chọn tên máy chủ và nhập dns.google (hoặc nhà cung cấp khác, như Cloudflare), chỉ cần làm một lần, miễn phí. Tác giả khuyên thêm: tắt thông báo mạng Wi-Fi mở, tắt tự kết nối lại và bật “Luôn dùng kết nối an toàn” trong Chrome. Lưu ý nó không thay được VPN, nhưng là lớp bảo vệ dễ làm ngay.",
-    "url": "https://x.com/howtogeek/status/2130180629471900103",
-    "published": "2026-12-08T13:00:13+07:00",
-    "tags": [
-      "android",
-      "privacy",
-      "tips"
-    ],
-    "image": "https://pbs.twimg.com/media/HY_r_pVWsAAG1Cy?format=jpg&name=small"
   }
 ]
