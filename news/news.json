@@ -1,5 +1,31 @@
 [
   {
+    "id": "vnexpress-5154790",
+    "source": "vnexpress",
+    "title": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chạy chỉ tiêu bán chéo sản phẩm",
+    "summary": "Lãi suất vay mua nhà cuối năm 2026 vẫn cao, với mức ưu đãi giai đoạn đầu khoảng 8,5–12% một năm, khiến nhiều người như một nhân viên bán lẻ ở Hà Nội chưa dám vay. Vietcombank, từng nổi tiếng cho vay rẻ, nay áp dụng gần 10–12% trong 6–24 tháng đầu, BIDV 9–10%, còn TPBank lên 11,5–11,9%; vay mua ôtô quanh 10–10,5%. Khi khó tìm khách vay và có lúc hết hạn mức tín dụng, nhân viên tín dụng cá nhân phải chạy KPI bằng bán chéo thẻ tín dụng, mã QR cho hộ kinh doanh, tài khoản và bảo hiểm. Điều này cho thấy sức cầu tín dụng tiêu dùng đang yếu và người đi vay nên đọc kỹ các sản phẩm bán kèm.",
+    "url": "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chay-chi-tieu-ban-cheo-san-pham-5154790.html",
+    "published": "2026-12-14T09:03:38+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/13/wm1-wm1-huy-1796916448-7153-1797175193.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=83C11YIAy3VfExgJZcvFzw"
+  },
+  {
+    "id": "x-2132294536311230819",
+    "source": "x",
+    "title": "Claude Duet: trợ lý AI chủ động, nay mở cho mọi người",
+    "summary": "XDA dùng thử Claude Duet, trợ lý AI \"luôn bật\" của Anthropic, có máy tính riêng trên đám mây nên vẫn làm việc khi bạn không mở app. Từ ngày 10/12, Duet bỏ danh sách chờ và mở cho thuê bao Pro, Max, Ultra và Team ở hơn 150 quốc gia, dưới dạng app riêng trên iOS, Android, macOS và web, mặc định chạy Claude Opus 5.5. App mang theo trí nhớ, kỹ năng và các ứng dụng đã kết nối sẵn của Claude, nên gần như không cần giới thiệu lại bản thân. Người viết ấn tượng nhất khi Duet tự đối chiếu tin nhắn Slack với bài tập trên Asana để nhắc việc, kể cả những việc chưa được nhờ.",
+    "url": "https://x.com/xdadevelopers/status/2132294536311230819",
+    "published": "2026-12-14T09:00:08+07:00",
+    "tags": [
+      "ai",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZdulODXUAEAb-G?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155732",
     "source": "vnexpress",
     "title": "Phiên tòa của ông Netanyahu bị trì hoãn hai tuần liên tiếp",
@@ -142,6 +168,20 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/1797186029045-d50f07f1df71102d-9516-1776-1797186207.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=IOedYnh3wo8cbTvZvtzmyw"
+  },
+  {
+    "id": "x-2132203978821611726",
+    "source": "x",
+    "title": "Nâng cấp ổ cứng lớn hơn mà không cài lại Windows",
+    "summary": "How-To Geek hướng dẫn chuyển Windows sang ổ cứng hoặc SSD lớn hơn bằng cách nhân bản (clone) toàn bộ ổ, khỏi phải cài lại hệ điều hành và ứng dụng. Bạn cần cách nối cả hai ổ vào máy: máy bàn lắp thẳng, laptop dùng cáp SATA-USB cho ổ 2,5 inch hoặc hộp NVMe cho SSD M.2, và nên kiểm tra slot M.2 là SATA hay NVMe trước khi mua. Bài dùng EaseUS Disk Copy: chọn Clone, chọn ổ cũ có ổ C:, chọn ổ mới, rồi bấm Edit để chỉnh phân vùng cho tận dụng hết dung lượng dư. Trước khi làm nên kiểm tra ổ mới bằng SeaTools, WD Dashboard hoặc CrystalDiskInfo, sao lưu dữ liệu và tạo sẵn USB recovery Windows.",
+    "url": "https://x.com/howtogeek/status/2132203978821611726",
+    "published": "2026-12-14T03:00:17+07:00",
+    "tags": [
+      "windows",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZccOEVW4AAUTzT?format=jpg&name=small"
   },
   {
     "id": "x-2132203975441088523",
@@ -298,6 +338,18 @@
       "opensource"
     ],
     "image": "https://pbs.twimg.com/media/HZblSMqXwAAFBDa?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5155693",
+    "source": "vnexpress",
+    "title": "Giáo hoàng Leo XIV sắp lần đầu bổ nhiệm hồng y",
+    "summary": "Giáo hoàng Leo XIV thông báo sẽ tấn phong 7 hồng y mới vào ngày 22/2/2027, lần đầu kể từ khi ông lãnh đạo Vatican gần hai năm trước. Danh sách gồm các tổng giám mục từ Vatican, Paris, Anh, Angola, Croatia, Mỹ và Ethiopia, trong đó có Tổng giám mục New York Ronald Hicks, 59 tuổi, người nói được tiếng Tây Ban Nha và từng truyền giáo ở Mỹ Latin. Cả 7 người đều dưới 80 tuổi, nên số hồng y đủ quyền bầu giáo hoàng sẽ tăng từ 116 lên 122, vượt mức 120 thường duy trì. Đây là dấu hiệu đầu tiên cho thấy hướng định hình Hồng y đoàn của tân Giáo hoàng.",
+    "url": "https://vnexpress.net/giao-hoang-leo-xiv-sap-lan-dau-bo-nhiem-hong-y-5155693.html",
+    "published": "2026-12-13T21:38:16+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/vatican-1797171885-9000-1797171989.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=guGqfjadfZAXhhBHKG_vMw"
   },
   {
     "id": "x-2132098250240852182",
@@ -6447,56 +6499,5 @@
       "thoi-su"
     ],
     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/xebuytHN-1796638903-3693-1796639246.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=ttpzjmFHfkXB7rlYaC9lBQ"
-  },
-  {
-    "id": "x-2129893757566763028",
-    "source": "x",
-    "title": "WidgetVerse: hơn 4.000 widget miễn phí, không quảng cáo cho Android",
-    "summary": "Android Police giới thiệu WidgetVerse, ứng dụng widget miễn phí, không quảng cáo, tải trên Google Play. Ứng dụng có hơn 4.000 widget gồm công cụ, ghi chú, trò chơi, pin và thống kê, lịch…, với 11 phong cách như Glass, Material You, Neon, Dot Matrix hay màn LCD cổ, nhiều kích cỡ và 9 ngôn ngữ. Điểm hay là không phải đổi launcher: widget chạy trên mọi launcher, đặt cạnh icon app để dùng công cụ ngay ngoài màn hình chính. Tác giả thích các widget ghi chú kiểu 'Last time I' và 'Days without' để theo dõi thói quen như bỏ thuốc hay nhắc gọi điện cho người thân.",
-    "url": "https://x.com/AndroidPolice/status/2129893757566763028",
-    "published": "2026-12-07T18:00:17+07:00",
-    "tags": [
-      "app",
-      "android",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY7nFgqXoAAVCiB?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153229",
-    "source": "vnexpress",
-    "title": "Lĩnh án tù vì dùng AI ghép ảnh cá sấu",
-    "summary": "Một công nhân người Myanmar 30 tuổi làm cho nhà thầu của Cơ quan Nước quốc gia Singapore (PUB) bị phạt 5 tuần tù hôm 2/12 vì dùng Gemini ghép hình cá sấu vào ảnh chụp hồ chứa. Ảnh trông như thật, được chuyển lên nhóm chat của cán bộ PUB; các công cụ phát hiện ảnh AI không cho kết luận rõ, nên PUB và NParks phải đóng cửa hồ và mời chuyên gia đi tìm. Không thấy cá sấu, PUB báo cảnh sát và anh ta sau đó thừa nhận làm giả cho vui. Theo luật Singapore, gửi hình ảnh biết là giả có thể bị phạt tới 3 năm tù hoặc 10.000 SGD, lời nhắc rằng trò đùa bằng ảnh AI có thể gây hậu quả thật.",
-    "url": "https://vnexpress.net/linh-an-tu-vi-dung-ai-ghep-anh-ca-sau-5153229.html",
-    "published": "2026-12-07T18:00:04+07:00",
-    "tags": [
-      "the-gioi",
-      "ai"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wal1981-1796631455-4267-1796631737.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=85QwWPDBDZsYkcvLYjxelQ"
-  },
-  {
-    "id": "vnexpress-5153409",
-    "source": "vnexpress",
-    "title": "Thủ tướng Thái Lan đối mặt bỏ phiếu bất tín nhiệm",
-    "summary": "Quốc hội Thái Lan ngày 7/12 mở phiên tranh luận bất tín nhiệm nhắm vào Thủ tướng Anutin Charnvirakul cùng 17 nghị sĩ khác, trong đó có thành viên nội các. Cuộc tranh luận kéo dài bốn ngày, dự kiến bỏ phiếu với từng người vào 11/12. Lãnh đạo đảng Nhân dân Natthaphong Ruengpanyawut cáo buộc ông Anutin điều hành yếu kém, làm hại kinh tế và bổ nhiệm thiếu căn cứ; đảng Dân chủ của cựu thủ tướng Abhisit cũng tham gia chỉ trích. Đây là lần đầu ông Anutin, nhậm chức từ tháng 9/2025, đối mặt bỏ phiếu bất tín nhiệm, nhưng ông được dự đoán vượt qua nhờ liên minh cầm quyền nắm đa số ở Hạ viện.",
-    "url": "https://vnexpress.net/thu-tuong-thai-lan-doi-mat-bo-phieu-bat-tin-nhiem-5153409.html",
-    "published": "2026-12-07T17:47:53+07:00",
-    "tags": [
-      "the-gioi"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/afp-decian-notitle260902-npgda-3913-2940-1796638415.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=pqmwDAF_JqbWeXpBngHhGg"
-  },
-  {
-    "id": "vnexpress-5153403",
-    "source": "vnexpress",
-    "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm sắp dự hội nghị G20 ở Mỹ",
-    "summary": "Bộ Ngoại giao thông báo ngày 7/12 rằng Tổng Bí thư, Chủ tịch nước Tô Lâm sẽ sang Mỹ công tác từ 12 đến 15/12 theo lời mời của Tổng thống Donald Trump. Ông sẽ dự Hội nghị Thượng đỉnh G20 năm 2026, tổ chức tại khu nghỉ dưỡng Trump National Doral Miami, bang Florida, vào hai ngày 14-15/12. Đây là lần đầu ông tham dự thượng đỉnh G20; Mỹ giữ ghế chủ tịch G20 năm nay và mời thêm 16 nước ngoài nhóm, trong đó có Việt Nam. Việt Nam đã bảy lần được mời dự thượng đỉnh G20, và dịp này ông Tô Lâm dự kiến có thêm nhiều cuộc gặp song phương với lãnh đạo các nước.",
-    "url": "https://vnexpress.net/tong-bi-thu-chu-tich-nuoc-to-lam-sap-du-hoi-nghi-g20-o-my-5153403.html",
-    "published": "2026-12-07T17:01:53+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/1-1796637133-9978-1796637207.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=jNzkht6zhf95FR3ytYhLbQ"
   }
 ]
