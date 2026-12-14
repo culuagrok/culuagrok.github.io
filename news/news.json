@@ -1,5 +1,31 @@
 [
   {
+    "id": "vnexpress-5155965",
+    "source": "vnexpress",
+    "title": "Thủ tướng: Chính phủ sẽ giúp người trẻ yên tâm kết hôn, sinh con",
+    "summary": "Tại hội nghị tổng kết ngành y tế sáng 14/12, Thủ tướng Lê Minh Hưng cho biết Chính phủ đang triển khai đồng bộ các giải pháp về việc làm, thu nhập và nhà ở để người trẻ yên tâm kết hôn, sinh con. Mức sinh của Việt Nam đã xuống dưới ngưỡng thay thế 2,1 con, còn 1,91 năm 2024 và 1,93 năm 2025, trong khi tuổi kết hôn lần đầu tăng lên 27,3. Luật Dân số có hiệu lực từ 1/7/2026 kéo dài nghỉ thai sản khi sinh con thứ hai và ưu tiên nhà ở xã hội; từ 1/1/2027, phụ nữ sinh đủ hai con trước 35 tuổi được hỗ trợ tối thiểu 2 triệu đồng. Ngành y tế cũng được giao chuẩn bị chính sách ứng phó già hóa dân số.",
+    "url": "https://vnexpress.net/thu-tuong-chinh-phu-se-giup-nguoi-tre-yen-tam-ket-hon-sinh-con-5155965.html",
+    "published": "2026-12-14T16:00:33+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/wm31-wm31-base64-1797238578-5081-1797238798.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=73d5yP4pIQyu9-slSxuzUQ"
+  },
+  {
+    "id": "x-2132400236316250280",
+    "source": "x",
+    "title": "Chrome chấm điểm từng trang web, xem tại chrome://site-engagement",
+    "summary": "MakeUseOf chỉ ra Chrome âm thầm chấm điểm mức tương tác 0-100 cho mỗi trang web: mở trang được 1,5 điểm, mỗi lần bấm hoặc gõ phím 0,6 điểm, cài trang thành web app được thưởng 5 điểm, tối đa 15 điểm mỗi ngày và điểm giảm dần nếu bạn bỏ không vào. Điểm này quyết định tab nào bị Memory Saver đóng trước khi thiếu RAM, dung lượng lưu trữ cho trang, và Chrome có tự thu hồi quyền gửi thông báo của trang ít dùng hay không. Bạn có thể xem bảng điểm bằng cách gõ chrome://site-engagement, còn chrome://media-engagement cho biết trang nào được tự phát video có tiếng. Dữ liệu chỉ lưu trên máy, không đồng bộ và không ảnh hưởng xếp hạng Google.",
+    "url": "https://x.com/MUO_official/status/2132400236316250280",
+    "published": "2026-12-14T16:00:09+07:00",
+    "tags": [
+      "tips",
+      "browser",
+      "privacy"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfOtxeWsAAPI4q?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5156015",
     "source": "vnexpress",
     "title": "Aeon dự kiến rót thêm 2 tỷ USD vào Việt Nam",
@@ -10,6 +36,18 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/screen-shot-at-pm-1797236395-3055-1797236529.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=94ZaZ5epDiOm3dZrdNZoGA"
+  },
+  {
+    "id": "vnexpress-5155907",
+    "source": "vnexpress",
+    "title": "Thượng sĩ gốc Á kể lại khoảnh khắc đánh trả kẻ gây hấn tại ga tàu",
+    "summary": "Chris Pak Villalta, thượng sĩ người Mỹ gốc Hàn thuộc Vệ binh Quốc gia Massachusetts, đã kể với Boston Globe về vụ ẩu đả tại ga tàu điện ngầm Ruggles ở Boston tối 7/12, khi video anh đánh trả lan truyền rộng. Theo anh, một người đàn ông cố ý ép anh vào lan can cầu thang, rồi quát tháo những câu miệt thị như 'cút khỏi nước Mỹ' khi anh đi cùng vị hôn thê và một đồng nghiệp. Villalta, vốn là kiến trúc sư công trình tiết kiệm năng lượng, nói anh thấy có trách nhiệm lên tiếng về tình trạng thiếu an ninh trên hệ thống MBTA. Vụ việc gây chú ý vì liên quan nạn thù ghét và phân biệt chủng tộc nhắm vào người gốc Á.",
+    "url": "https://vnexpress.net/thuong-si-goc-a-ke-lai-khoanh-khac-danh-tra-ke-gay-han-tai-ga-tau-5155907.html",
+    "published": "2026-12-14T15:19:52+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/c35e7f51a5827a70e7e9a73c6e9e60-3420-4549-1797224547.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=U5urbXAASLCPMIci0YIzcQ"
   },
   {
     "id": "vnexpress-5155995",
@@ -36,6 +74,20 @@
       "selfhosted"
     ],
     "image": "https://pbs.twimg.com/media/HZfA-bQWkAA5TL2?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132385121474953474",
+    "source": "x",
+    "title": "Kiểm tra iPhone sau vụ mã độc qua BBC, CNN, Zoom",
+    "summary": "Lifehacker cảnh báo ngày 16/11, kẻ tấn công lợi dụng lỗ hổng của công cụ thử nghiệm web Optimizely để chèn mã độc vào 188 script trên 178 trang lớn như BBC, CNN, Zoom, IKEA hay HSBC. Mã này dò phiên bản iOS rồi tung bộ khai thác không cần bấm Coruna hoặc DarkSword, có thể chụp màn hình, lấy mật khẩu, ảnh, thẻ tín dụng và cookie đăng nhập. iPhone chạy iOS 13-14, 17.0-17.2.1 hoặc 18.4-18.7.2 chưa vá bị coi là có nguy cơ; các bản iOS 15.8.7, 16.7.15, 18.7.3 trở lên, 26.3 trở lên và iOS 27 đã an toàn. Việc cần làm ngay: vào Cài đặt > Cài đặt chung > Giới thiệu để xem phiên bản và cập nhật iOS.",
+    "url": "https://x.com/lifehacker/status/2132385121474953474",
+    "published": "2026-12-14T15:00:05+07:00",
+    "tags": [
+      "privacy",
+      "security",
+      "ios"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfA94vWIAAxPko?format=jpg&name=small"
   },
   {
     "id": "x-2132374044527743257",
@@ -6442,56 +6494,5 @@
       "thoi-su"
     ],
     "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/20261015-1796649235-4954-1796649256.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=DpHKXu8698vPkhSWenEvcg"
-  },
-  {
-    "id": "vnexpress-5153499",
-    "source": "vnexpress",
-    "title": "Iran nói 4 tàu dầu bốc cháy ở eo biển Hormuz",
-    "summary": "Ngày 7/12, Iran cho biết bốn tàu chở dầu đã trúng thủy lôi và bốc cháy khi đi qua các tuyến \"không được cấp phép\" ở eo biển Hormuz. Vệ binh Cách mạng nói ba tàu phát nổ ở phía đông eo biển và phía tây đảo Ghanem, còn quân đội Iran thông báo riêng về một tàu tắt hệ thống định vị, đi vào vùng hạn chế. Phía Mỹ khẳng định đã rà sạch thủy lôi trên các tuyến chính và đang phong tỏa cảng Iran; Bộ trưởng Tài chính Scott Bessent dự báo Iran sẽ mất toàn bộ doanh thu dầu mỏ vào cuối tháng. Eo Hormuz từng chở khoảng 20% nguồn cung dầu khí thế giới, nên căng thẳng tại đây ảnh hưởng trực tiếp tới giá năng lượng.",
-    "url": "https://vnexpress.net/iran-noi-4-tau-dau-boc-chay-o-eo-bien-hormuz-5153499.html",
-    "published": "2026-12-08T06:57:17+07:00",
-    "tags": [
-      "the-gioi"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/ap26341187105638-1796687201-1918-1796687343.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=dN98QP_L-px-lZi2ypCtLQ"
-  },
-  {
-    "id": "vnexpress-5153456",
-    "source": "vnexpress",
-    "title": "Vì sao mùa đông miền Bắc lại nóng như mùa hè?",
-    "summary": "Đầu tháng 12, miền Bắc nắng nóng bất thường: riêng ngày 7/12 có thêm 22 trạm ở Bắc Bộ vượt kỷ lục nhiệt độ tháng 12, Hà Đông lên 34,3 độ, Láng 34 độ C. Bình thường nhiệt độ cao nhất tháng này chỉ 21-24 độ, nay cao hơn 8-13 độ, ban đêm cũng 23-25 độ. Theo TS Trương Bá Kiên, nguyên nhân là vùng áp thấp phía tây đẩy khí ấm về, không khí lạnh phương Bắc chưa đủ mạnh, trời ít mây và gió tây khô nóng. El Nino rất mạnh tạo thêm nền ấm bất thường, nên người dân cần chú ý sức khỏe khi thời tiết thất thường.",
-    "url": "https://vnexpress.net/vi-sao-mua-dong-mien-bac-lai-nong-nhu-mua-he-5153456.html",
-    "published": "2026-12-08T06:00:00+07:00",
-    "tags": [
-      "thoi-tiet"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/wm1-wm1-f9a86a50090a-1796691232-7932-1796691237.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=iupn6HTcmcRuPLkp5Kn1Dw"
-  },
-  {
-    "id": "vnexpress-5153488",
-    "source": "vnexpress",
-    "title": "Chính phủ yêu cầu hoàn thiện chế độ lương, phụ cấp công chức",
-    "summary": "Trong nghị quyết phiên họp tháng 11, Chính phủ giao Bộ Nội vụ hoàn thiện đề án tiền lương, giải quyết tổng thể chế độ lương và phụ cấp cho cán bộ, công chức, viên chức và lực lượng vũ trang. Trọng tâm là khắc phục bất cập về chính sách cho đội ngũ ở xã, phường, đặc khu trong mô hình chính quyền hai cấp, đồng thời rà soát tiêu chí xã, thôn đặc biệt khó khăn. Hệ thống vị trí việc làm và phương án biên chế 2027–2031 phải xong trong quý IV/2026, làm căn cứ cải cách tiền lương. Các bộ phải nộp dự thảo gỡ vướng trước 10/12 và trình Chính phủ trước 25/12.",
-    "url": "https://vnexpress.net/chinh-phu-yeu-cau-hoan-thien-che-do-luong-phu-cap-cong-chuc-5153488.html",
-    "published": "2026-12-08T06:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-2aoborfje0yr0ygozuh7jeabou-3596-3806-1796659927.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=3TPwN234uoD6BrGzFAGlLA"
-  },
-  {
-    "id": "x-2130074953785463098",
-    "source": "x",
-    "title": "UniGetUI: cập nhật mọi phần mềm trên PC bằng một cú bấm",
-    "summary": "Cập nhật từng phần mềm trên Windows rất mất công vì mỗi app một kiểu: app tự cập nhật, app qua Microsoft Store, app phải lên web tải bản mới. How-To Geek giới thiệu UniGetUI, app miễn phí, mã nguồn mở gom nhiều trình quản lý gói vào một giao diện đồ họa. Mục Updates liệt kê các app có bản mới kèm phiên bản hiện tại, và nút Update All cập nhật tất cả cùng lúc; bạn vẫn có thể bỏ chọn app muốn giữ nguyên bản cũ. Ngoài ra còn tìm, cài và gỡ phần mềm mà không cần gõ lệnh. Lưu ý app cài riêng lẻ không qua trình quản lý gói có thể không hiện ra.",
-    "url": "https://x.com/howtogeek/status/2130074953785463098",
-    "published": "2026-12-08T06:00:00+07:00",
-    "tags": [
-      "app",
-      "windows",
-      "opensource",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-L4dUXwAIraaT?format=jpg&name=small"
   }
 ]
