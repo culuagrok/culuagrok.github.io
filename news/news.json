@@ -1,5 +1,57 @@
 [
   {
+    "id": "x-2132445569289199622",
+    "source": "x",
+    "title": "NVIDIA G-SYNC Tweaks sửa chớp sáng VRR trên màn OLED",
+    "summary": "MakeUseOf giới thiệu NVIDIA G-SYNC Tweaks, công cụ miễn phí trên Windows của Orbmu2k (tác giả NVIDIA Profile Inspector), giúp xử lý lỗi màn OLED chớp sáng khi bật G-SYNC/VRR. Nguyên nhân là driver NVIDIA tự bật Low Framerate Compensation khi game tụt dưới 60 FPS, khiến màn hình liên tục nhảy giữa 60 Hz và 120 Hz. Công cụ chỉnh một thiết lập ẩn của driver để màn hình chạy sát ngưỡng VRR tối thiểu, có tùy chọn riêng cho màn 165 Hz trở lên và cài đặt theo từng game. Nó còn tự sao lưu giá trị registry gốc nên muốn hoàn tác rất dễ; tác giả cho biết khung hình cũng mượt hơn khi bật Frame Generation.",
+    "url": "https://x.com/MUO_official/status/2132445569289199622",
+    "published": "2026-12-14T19:00:17+07:00",
+    "tags": [
+      "windows",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZf38eUWoAAt-0N?format=jpg&name=small"
+  },
+  {
+    "id": "x-2132445552713281723",
+    "source": "x",
+    "title": "Keebi: bàn phím iPhone có hàng số riêng và AI gợi ý từ",
+    "summary": "How-To Geek giới thiệu Keebi, bàn phím bên thứ ba cho iPhone trên App Store, giải quyết những điểm khó chịu của bàn phím Apple như autocorrect phiền phức và thiếu hàng số. Keebi luôn hiện hàng số phía trên chữ, có bố cục riêng cho ô tìm kiếm và địa chỉ web, hỗ trợ gõ vuốt, chế độ một tay, tìm emoji và các kiểu phím AZERTY, Dvorak, Colemak. Mô hình AI nhỏ chạy ngay trên máy gợi ý từ tiếp theo ở hơn 100 ngôn ngữ mà không cần mạng, kèm tính năng viết lại dùng Apple Intelligence. Bản miễn phí đã có gợi ý từ, 8 giao diện và hai ngôn ngữ; bản Pro giá 2,99 USD/tháng, 19,99 USD/năm hoặc 39,99 USD trọn đời.",
+    "url": "https://x.com/howtogeek/status/2132445552713281723",
+    "published": "2026-12-14T19:00:13+07:00",
+    "tags": [
+      "app",
+      "ai",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZf37gqXYAA08IN?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5156016",
+    "source": "vnexpress",
+    "title": "Huawei tham vọng xuất xưởng chip AI tăng gấp 10 lần",
+    "summary": "Chủ tịch luân phiên Huawei Eric Xu cho biết hãng đặt mục tiêu tăng sản lượng chip AI Ascend lên gấp 10 lần trong 5 năm tới. Riêng năm 2026, Huawei đã xuất xưởng khoảng một triệu chip Ascend, vượt xa dự báo ban đầu, và sức mạnh tính toán tăng gấp đôi qua mỗi thế hệ. Doanh thu năm nay dự kiến vượt 1.000 tỷ nhân dân tệ (khoảng 150 tỷ USD), phá kỷ lục 891 tỷ nhân dân tệ năm 2020. Theo SCMP, các mục tiêu này cho thấy Huawei đẩy mạnh tự chủ công nghệ khi Mỹ tiếp tục hạn chế Trung Quốc tiếp cận chip AI và thiết bị bán dẫn tiên tiến.",
+    "url": "https://vnexpress.net/huawei-tham-vong-xuat-xuong-chip-ai-tang-gap-10-lan-5156016.html",
+    "published": "2026-12-14T19:00:00+07:00",
+    "tags": [
+      "khoa-hoc-cong-nghe"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/dsc06158-jpg-1797238161-2650-1797238169.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=wLfteehMsqVBmZVLR5tzsw"
+  },
+  {
+    "id": "x-2132445083895009371",
+    "source": "x",
+    "title": "Norton VPN tự đổi quốc gia cho từng trang web",
+    "summary": "Norton VPN vừa ra tính năng Content Anywhere: khi bạn mở một trang chỉ cho truy cập từ một nước nhất định, ứng dụng tự tạo đường hầm riêng qua nước đó cho trang ấy, còn các trang khác vẫn đi qua máy chủ bạn đã chọn. Cách này giống split tunneling nhưng hoàn toàn tự động, tiện khi ở nước ngoài mà cần vào ngân hàng hay dịch vụ trong nước. Norton nói việc chọn đường được quyết định trên thiết bị, lưu lượng vẫn mã hóa và áp dụng chính sách không lưu log, nhưng không công bố danh sách trang hỗ trợ. Tính năng đang triển khai miễn phí cho mọi gói Norton VPN trên Windows, Mac, iOS, Android; trên máy tính phải tự bật trong cài đặt.",
+    "url": "https://x.com/Gizmodo/status/2132445083895009371",
+    "published": "2026-12-14T18:58:21+07:00",
+    "tags": [
+      "privacy",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZf3gNKWMAALQ0G?format=jpg&name=small"
+  },
+  {
     "id": "x-2132437881314590844",
     "source": "x",
     "title": "Windows 11 có bộ hình nền mới Dreamscape và Horizons",
@@ -61,6 +113,18 @@
       "kinh-doanh"
     ],
     "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/Screenshot20261214153909-17972-2402-5842-1797237577.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=WYzrmX_aYZ94q267zEXX8A"
+  },
+  {
+    "id": "vnexpress-5156092",
+    "source": "vnexpress",
+    "title": "Diễn viên xiếc bị cá sấu ngoạm tay",
+    "summary": "Tối 13/12, trong buổi diễn của một đoàn xiếc lưu động ở sân bóng thôn Yên Lại, xã Phú Long (Ninh Bình), một nam diễn viên đưa tay phải vào miệng con cá sấu nặng khoảng 100 kg thì bị nó ngoạm chặt. Anh phải giằng mạnh mới rút được tay ra và rời sân khấu với bàn tay chảy máu; buổi diễn có khoảng 100 khán giả, phần lớn là trẻ em, phải dừng lại. Sau khi được băng bó ở trạm y tế xã, nạn nhân được chuyển tuyến trên vì nguy cơ nhiễm trùng. Nhân chứng phản ánh khâu tổ chức sơ sài, đoàn còn mang trăn xuống cho trẻ sờ; địa phương chưa cho biết đoàn có được cấp phép hay không.",
+    "url": "https://vnexpress.net/dien-vien-xiec-bi-ca-sau-ngoam-tay-5156092.html",
+    "published": "2026-12-14T17:28:57+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/ca-sau-1797242750-3068-1797242766.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=lPBQHNmBXY5397BjZkxIRg"
   },
   {
     "id": "x-2132415353619632135",
@@ -6432,70 +6496,6 @@
       "ai",
       "productivity",
       "app"
-    ]
-  },
-  {
-    "id": "x-2130134789348790587",
-    "source": "x",
-    "title": "Cảnh giác app ChatGPT, OpenVPN giả trên GitHub chứa mã độc",
-    "summary": "Kẻ xấu đã tạo 214 tài khoản GitHub trong chưa đầy 40 phút và 215 kho mạo danh phần mềm phổ biến như ChatGPT, OpenVPN, Zoom, Docker Desktop, Adobe Premiere Pro, thậm chí cả Avast, Kaspersky, với số sao bị thổi phồng. README dẫn tới trang tải giả, nơi không có file cài đặt mà bảo bạn mở hộp Run hoặc PowerShell và dán một lệnh (kiểu tấn công ClickFix). Lệnh này tắt SmartScreen, né Windows Defender, chụp màn hình gửi đi rồi cài mã độc đánh cắp thông tin. GitHub đã gỡ 213 kho, nhưng bài học vẫn là chỉ tải phần mềm từ trang chính thức và không bao giờ dán lệnh lạ vào máy theo hướng dẫn của trang web.",
-    "url": "https://x.com/NeowinFeed/status/2130134789348790587",
-    "published": "2026-12-08T09:58:04+07:00",
-    "tags": [
-      "privacy",
-      "security",
-      "windows"
-    ]
-  },
-  {
-    "id": "vnexpress-5153585",
-    "source": "vnexpress",
-    "title": "TP HCM đề xuất ngưỡng 30% dự họp cải tạo chung cư cũ",
-    "summary": "UBND TP HCM trình HĐND (kỳ họp 8-9/12) cơ chế mới để gỡ vướng cải tạo chung cư cũ: hội nghị chọn nhà đầu tư tối đa ba lần, ngưỡng dự họp giảm từ 50% xuống 40% rồi 30%. Doanh nghiệp được chọn cần trên 50% phiếu hợp lệ và ít nhất 20% tổng số chủ sở hữu đồng ý; nếu lần ba vẫn không chọn được, UBND cấp xã có thể chọn đơn vị có nhiều phiếu nhất hoặc đề xuất hệ số bồi thường cao nhất. Quy định hiện hành đòi 70% dự họp và 75% đồng ý, khiến nhiều dự án như chung cư 6Bis Nguyễn Tất Thành họp 5 năm chưa xong. Nếu được thông qua, việc cải tạo các chung cư xuống cấp có thể nhanh hơn đáng kể.",
-    "url": "https://vnexpress.net/tp-hcm-de-xuat-nguong-30-du-hop-cai-tao-chung-cu-cu-5153585.html",
-    "published": "2026-12-08T09:57:31+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/233a1589-1796701911-6955-1796701915.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=y89dX-tIHwyQWxk7fpxtdQ"
-  },
-  {
-    "id": "x-2130120254537781356",
-    "source": "x",
-    "title": "Mẹo Google Calendar: chặn lịch spam, chừa giờ nghỉ giữa các cuộc họp",
-    "summary": "Lifehacker tổng hợp các mẹo Google Calendar miễn phí mà nhiều người bỏ qua. Bạn có thể tạo Task ngay trên lưới lịch ngày hoặc tuần rồi kéo dài để chia thời gian làm việc cho một đầu việc, thay vì chỉ đặt hạn chót. Trong Cài đặt của từng lịch, chọn bắt đầu muộn hoặc kết thúc sớm 5 phút để tự có khoảng nghỉ giữa các cuộc họp. Để chặn lời mời spam chứa link lừa đảo, vào Cài đặt > Chung > Cài đặt sự kiện, chọn chỉ thêm lời mời từ người gửi đã biết hoặc chỉ khi bạn phản hồi email. Lịch còn hiển thị được tới ba múi giờ và dùng Gemini để tạo nhiều sự kiện cùng lúc.",
-    "url": "https://x.com/lifehacker/status/2130120254537781356",
-    "published": "2026-12-08T09:00:19+07:00",
-    "tags": [
-      "productivity",
-      "tips"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-1FXCWUAIhY5S?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130113505294516541",
-    "source": "x",
-    "title": "Tắt tự tải ảnh, video WhatsApp để giải phóng bộ nhớ",
-    "summary": "Engadget nhắc rằng tính năng tự động tải media của WhatsApp có thể âm thầm lưu mọi ảnh, video, âm thanh và tài liệu bạn được gửi, nhất là khi dùng Wi-Fi, khiến bộ nhớ điện thoại đầy dần. Cách khắc phục: vào Cài đặt > Bộ nhớ và dữ liệu > Tự động tải xuống phương tiện, rồi bỏ chọn các loại không cần cho Wi-Fi, dữ liệu di động và chuyển vùng. Tin nhắn thoại vẫn luôn được tải tự động. Sau đó dùng mục Quản lý bộ nhớ trong cùng phần cài đặt để xóa ảnh, video cũ dung lượng lớn. Mẹo miễn phí, làm trong một phút, rất hữu ích nếu bạn ở nhiều nhóm chat hay gửi meme.",
-    "url": "https://x.com/engadget/status/2130113505294516541",
-    "published": "2026-12-08T08:33:29+07:00",
-    "tags": [
-      "app",
-      "tips",
-      "android"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-u7jxWEAAp8rR?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130108287718707309",
-    "source": "x",
-    "title": "CRX Peek: soi mã nguồn tiện ích Chrome trước khi cài",
-    "summary": "CRX Peek (crxpeek.com) là trang web miễn phí cho phép xem và tải mã nguồn của bất kỳ tiện ích nào trên Chrome Web Store hoặc Microsoft Edge Add-ons. Bạn chỉ cần dán link tiện ích, hoặc kéo thả tệp .crx/.zip; tệp tải lên được xử lý ngay trên máy, không gửi đi. Theo người giới thiệu, công cụ này giúp kiểm tra xem tiện ích có lén gọi về máy chủ hay rò rỉ dữ liệu không. Điều này hữu ích vì nhiều tiện ích trình duyệt từng bị phát hiện thu thập và bán dữ liệu duyệt web, nên soi trước khi cài là thói quen bảo mật đáng có.",
-    "url": "https://x.com/mattvaru/status/2130108287718707309",
-    "published": "2026-12-08T08:12:45+07:00",
-    "tags": [
-      "privacy",
-      "browser"
     ]
   }
 ]
