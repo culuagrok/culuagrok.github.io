@@ -1,5 +1,43 @@
 [
   {
+    "id": "x-2132437881314590844",
+    "source": "x",
+    "title": "Windows 11 có bộ hình nền mới Dreamscape và Horizons",
+    "summary": "Microsoft vừa công bố loạt hình nền mặc định mới cho Windows 11, phát triển tiếp từ hình Bloom quen thuộc ra mắt năm 2021 bằng cách phóng to các nếp gấp, đường cong thành phong cảnh và khối kiến trúc. Bộ Dreamscape dành cho Windows 11 Home và Pro gồm năm hình, mỗi hình nhắm một kiểu người dùng như làm việc hằng ngày, sáng tạo nội dung hay chơi game. Bộ Horizons dành cho bản doanh nghiệp, có thêm hình sáng và tối cho Windows 365; Surface cũng nhận hình nền mới. Theo Windows Central, các hình đã có sẵn và sẽ dần thành mặc định trên máy mới năm 2027, nhưng Microsoft nhấn mạnh đây không phải dấu hiệu của Windows 12.",
+    "url": "https://x.com/WindowsCentral/status/2132437881314590844",
+    "published": "2026-12-14T18:29:00+07:00",
+    "tags": [
+      "windows",
+      "app"
+    ]
+  },
+  {
+    "id": "x-2132430457056702723",
+    "source": "x",
+    "title": "OpenCode: trợ lý lập trình AI mã nguồn mở thay Claude Code",
+    "summary": "How-To Geek giới thiệu OpenCode, trợ lý lập trình AI chạy trong terminal, mã nguồn mở giấy phép MIT và cài miễn phí, làm được phần lớn việc của Claude Code như đọc hiểu dự án, sửa file và chạy lệnh. Điểm khác là bạn không bị khóa vào một hãng: OpenCode dùng được mô hình của OpenAI, Anthropic, Google, DeepSeek hoặc qua OpenRouter. Chỉ cần gõ /connect để thêm nhà cung cấp và /models để đổi mô hình ngay trong lúc làm. Nhờ vậy có thể dùng mô hình rẻ cho việc vặt như sửa CSS và chỉ gọi mô hình đắt khi gặp vấn đề khó, tiết kiệm chi phí; bạn vẫn phải trả tiền API cho mô hình mình chọn.",
+    "url": "https://x.com/howtogeek/status/2132430457056702723",
+    "published": "2026-12-14T18:00:08+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "app"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfqM1jWAAA--NH?format=jpg&name=small"
+  },
+  {
+    "id": "vnexpress-5156096",
+    "source": "vnexpress",
+    "title": "Khỉ đuôi lợn tấn công bé trai 4 tuổi",
+    "summary": "Khoảng 17h ngày 13/12, một con khỉ lông xám nặng 8–10 kg xuất hiện ở khu phố Ninh Khánh 4, phường Hoa Lư (Ninh Bình), phá đồ đạc của nhiều nhà rồi lao vào cắn một bé trai 4 tuổi đang đạp xe. Dù người bà xông vào xua đuổi, bé vẫn bị thương ở đầu với vết rách khoảng 7 cm, được khâu và tiêm vaccine phòng dại, hiện sức khỏe ổn định. Người dân đã vây bắt con vật, giao cho phường cùng kiểm lâm và công an tạm giữ. Đây là khỉ đuôi lợn, loài thuộc nhóm IIB động vật rừng nguy cấp, quý hiếm; phường đang thông báo tìm chủ sở hữu hợp pháp.",
+    "url": "https://vnexpress.net/khi-duoi-lon-tan-cong-be-trai-4-tuoi-5156096.html",
+    "published": "2026-12-14T17:46:06+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/khi-duoi-lon-1797243702-3753-1797243752.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=A9yY530eiqzDp3Ak-4ES0Q"
+  },
+  {
     "id": "x-2132424055479210479",
     "source": "x",
     "title": "LineageOS hỗ trợ chính thức Odin3 Portal và Retroid Pocket Duo",
@@ -11,6 +49,32 @@
       "opensource",
       "app"
     ]
+  },
+  {
+    "id": "vnexpress-5156037",
+    "source": "vnexpress",
+    "title": "Giá dầu thế giới bật tăng từ đáy 4 tháng",
+    "summary": "Chiều 14/12, giá dầu thế giới quay đầu tăng sau khi chạm mức thấp nhất kể từ tháng 8 vào tuần trước, có lúc tăng hơn 1%. Dầu Brent giao dịch quanh 85,5 USD/thùng, còn WTI khoảng 77,8 USD. Theo chuyên gia Toshitaka Tazawa của Fujitomi, thị trường đã phản ánh gần hết kỳ vọng chiến sự với Iran hạ nhiệt sau các diễn biến chính trị ở Mỹ và Israel, nên một số nhà đầu tư mua vào lại để điều chỉnh vị thế. Dù vậy, nguy cơ chính sách tiền tệ thắt chặt làm giảm nhu cầu và các vụ tấn công của Houthi nhắm vào Arab Saudi vẫn khiến giá khó đoán trong ngắn hạn.",
+    "url": "https://vnexpress.net/gia-dau-the-gioi-bat-tang-tu-day-4-thang-5156037.html",
+    "published": "2026-12-14T17:30:00+07:00",
+    "tags": [
+      "kinh-doanh"
+    ],
+    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/14/Screenshot20261214153909-17972-2402-5842-1797237577.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=WYzrmX_aYZ94q267zEXX8A"
+  },
+  {
+    "id": "x-2132415353619632135",
+    "source": "x",
+    "title": "Biến router du lịch thành exit node Tailscale tại nhà",
+    "summary": "Một tác giả How-To Geek chia sẻ mẹo tận dụng router du lịch giá rẻ Cudy TR3000 đã cài OpenWrt làm exit node Tailscale cố định ở nhà. Khi ra ngoài, điện thoại hay laptop có thể đi Internet qua đường mạng nhà như một VPN riêng, an toàn hơn khi dùng Wi-Fi công cộng, mà không cần để máy tính bật suốt. Router nhỏ, có Wi-Fi 6, cổng WAN 2,5 Gbps và cấp nguồn USB-C, chỉ cần cắm vào một cổng LAN của router chính nên không ảnh hưởng mạng gia đình. Tailscale có gói miễn phí cho cá nhân, nên đây là cách rẻ để có VPN về nhà nếu bạn đang có sẵn một router cũ hỗ trợ OpenWrt.",
+    "url": "https://x.com/howtogeek/status/2132415353619632135",
+    "published": "2026-12-14T17:00:13+07:00",
+    "tags": [
+      "privacy",
+      "selfhosted",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfcduAWUAA3xa7?format=jpg&name=small"
   },
   {
     "id": "x-2132415327988339094",
@@ -6432,69 +6496,6 @@
     "tags": [
       "privacy",
       "browser"
-    ]
-  },
-  {
-    "id": "vnexpress-5153516",
-    "source": "vnexpress",
-    "title": "Malaysia nối lại chiến dịch tìm kiếm MH370",
-    "summary": "Bộ Giao thông Malaysia ngày 7/12 xác nhận việc tìm kiếm chuyến bay MH370 đã được nối lại, với giai đoạn ba do công ty Ocean Infinity thực hiện bằng tàu thăm dò biển sâu Armada 8605. Khu vực khảo sát nằm ở phía nam Ấn Độ Dương, nơi được đánh giá có khả năng tìm thấy máy bay cao nhất; chiến dịch kéo dài ngắt quãng tổng cộng 60 ngày. Hai giai đoạn trước, năm 2025 và đầu 2026, đã rà khoảng 7.570 km2 đáy biển nhưng không thấy xác máy bay. Chiếc Boeing 777 chở 239 người mất tích ngày 8/3/2014 trên đường từ Kuala Lumpur đi Bắc Kinh, và các gia đình nạn nhân vẫn chờ câu trả lời sau 12 năm.",
-    "url": "https://vnexpress.net/malaysia-noi-lai-chien-dich-tim-kiem-mh370-5153516.html",
-    "published": "2026-12-08T08:11:00+07:00",
-    "tags": [
-      "the-gioi"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/08/infinity-jpeg-1796690324-7159-1796690615.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=98o8aG41Y7Ij4xb0T2oCYQ"
-  },
-  {
-    "id": "x-2130105182440607800",
-    "source": "x",
-    "title": "Chạy Windows 11 trong Docker trên máy Linux, truy cập qua RDP",
-    "summary": "XDA thử dự án mã nguồn mở dockur/windows, cho phép chạy cả máy Windows 11 trong một container Docker trên máy chủ Linux tại nhà. Thực chất bên trong là máy ảo QEMU tăng tốc KVM, nên cần bật ảo hóa trong BIOS; cài đặt chỉ cần dán file compose.yml từ GitHub và chạy docker compose up -d. Trên máy Ryzen 5 1600, 16GB RAM chạy Debian, quá trình tải và cài mất khoảng 35 phút; mặc định chỉ có 4GB RAM nên chậm, tác giả nâng lên 8GB qua tham số RAM_SIZE thì dùng ổn. Có thể vào qua trình duyệt hoặc Remote Desktop từ bất cứ đâu, tiện để thử phần mềm Windows mà không cần thêm PC.",
-    "url": "https://x.com/xdadevelopers/status/2130105182440607800",
-    "published": "2026-12-08T08:00:25+07:00",
-    "tags": [
-      "opensource",
-      "windows",
-      "selfhosted"
-    ],
-    "image": "https://pbs.twimg.com/media/HY-nYCOW8AAVlkx?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153345",
-    "source": "vnexpress",
-    "title": "Nhà khoa học Việt tạo sợi vải thông minh, có khả năng cảm nhận",
-    "summary": "PGS Trương Vĩ Khánh (Đại học Flinders, Australia) và cộng sự đã phát triển sợi vải phủ kim loại lỏng nền gallium, biến quần áo thành cảm biến sức khỏe. Gallium hóa lỏng ở nhiệt độ thấp nhưng không độc như thủy ngân; các hạt nhỏ phủ trên sợi vải tạo lớp dẫn điện liên tục khi chịu lực, nên vẫn hoạt động khi vải bị uốn, kéo giãn. Tại Tuần lễ khoa học VinFuture 2026 ngày 7/12, ông trình diễn thiết bị đeo kết nối app điện thoại để hiển thị nhịp tim và nhận biết chuyển động. Công nghệ hướng tới theo dõi bệnh nhân, phát hiện té ngã, hỗ trợ phụ nữ mang thai, trẻ em và người cao tuổi mà không cần đeo thêm thiết bị riêng.",
-    "url": "https://vnexpress.net/nha-khoa-hoc-viet-tao-soi-vai-thong-minh-co-kha-nang-cam-nhan-5153345.html",
-    "published": "2026-12-08T08:00:00+07:00",
-    "tags": [
-      "khoa-hoc"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/vf-vai-1796645520-3437-1796645543.jpg?w=300&h=180&q=100&dpr=2&fit=crop&s=-vT_8YYuaato5rbNIECzEw"
-  },
-  {
-    "id": "x-2130099791543828571",
-    "source": "x",
-    "title": "Grisaille: app Android miễn phí giúp vẽ theo ảnh mẫu",
-    "summary": "Grisaille là ứng dụng Android miễn phí của Wild Fox Enterprises dành cho người vẽ, tô màu theo ảnh mẫu. Bạn chĩa camera điện thoại vào tranh đang vẽ, app phủ ảnh mẫu lên trên với độ mờ chỉnh được để nhanh chóng thấy sai tỷ lệ, vị trí hay sáng tối. App còn chuyển ảnh mẫu thành bản nghiên cứu sắc độ (xám, notan 2 tông, 3 hoặc 5 tông), thêm lưới 3×3 đến 5×5 và chế độ chỉ giữ đường viền. Ứng dụng chạy hoàn toàn offline, không cần tài khoản, đang ở giai đoạn early access trên Google Play và các tính năng hiện có sẽ miễn phí mãi mãi. Rất đáng thử nếu bạn học vẽ chân dung, phong cảnh.",
-    "url": "https://x.com/mcwilsonky/status/2130099791543828571",
-    "published": "2026-12-08T07:39:00+07:00",
-    "tags": [
-      "app",
-      "android"
-    ],
-    "image": "https://pbs.twimg.com/media/HY50h6EWkAAwO2w?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130096036907471280",
-    "source": "x",
-    "title": "Windows 11 sẽ chỉ ra app đang giữ thư mục không xóa được",
-    "summary": "Microsoft đang cải thiện File Explorer trên Windows 11 để xử lý lỗi quen thuộc: không xóa hay di chuyển được thư mục vì \"đang được chương trình khác sử dụng\". Từ bản Experimental build 26340, hộp thoại sẽ cố gắng nêu tên ứng dụng đang giữ thư mục, giống cách Windows vốn đã làm với từng tệp. Tính năng đang triển khai dần nên chưa phải máy nào cũng có, và khi gặp tiến trình lạ bạn vẫn phải mở Task Manager để tắt. Trong lúc chờ, công cụ miễn phí File Locksmith trong PowerToys cho phép liệt kê và kết thúc ngay các tiến trình đang khóa tệp hoặc thư mục, đáng cài nếu bạn hay gặp lỗi này.",
-    "url": "https://x.com/NeowinFeed/status/2130096036907471280",
-    "published": "2026-12-08T07:24:05+07:00",
-    "tags": [
-      "windows",
-      "tips"
     ]
   }
 ]
