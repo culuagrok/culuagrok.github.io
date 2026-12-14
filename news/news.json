@@ -1,5 +1,29 @@
 [
   {
+    "id": "vnexpress-5155902",
+    "source": "vnexpress",
+    "title": "Việt Nam - Mỹ trao văn kiện hợp tác về an toàn bức xạ hạt nhân",
+    "summary": "Cục An toàn bức xạ và hạt nhân (Bộ Khoa học và Công nghệ) vừa trao ba văn kiện hợp tác với Ủy ban Pháp quy hạt nhân Mỹ (NRC), Tập đoàn Excel và Công ty Giải pháp Năng lượng hạt nhân D&Y. Lễ trao diễn ra tại Miami, bang Florida, chiều 13/12 giờ Mỹ, nhân chuyến thăm Mỹ và dự Hội nghị Thượng đỉnh G20 của Tổng Bí thư, Chủ tịch nước Tô Lâm. Theo phía Việt Nam, hợp tác giúp cơ quan quản lý tiếp cận kiến thức và kinh nghiệm quốc tế, nâng năng lực thẩm định, cấp phép, thanh tra và giám sát an toàn hạt nhân. Đây là bước chuẩn bị quan trọng khi Việt Nam tính chuyện phát triển điện hạt nhân.",
+    "url": "https://vnexpress.net/viet-nam-my-trao-van-kien-hop-tac-ve-an-toan-buc-xa-hat-nhan-5155902.html",
+    "published": "2026-12-14T12:28:08+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/179721765665819402930893501927-6710-4426-1797221970.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=AUM84Yius8cWaGCxlGnCNw"
+  },
+  {
+    "id": "vnexpress-5155916",
+    "source": "vnexpress",
+    "title": "Facebook, Instagram, Messenger đồng loạt gặp lỗi",
+    "summary": "Trưa 14/12, nhiều người dùng phản ánh Facebook, Instagram, Messenger và WhatsApp truy cập chập chờn trên cả ứng dụng di động lẫn bản web. Có người gửi ảnh qua Messenger nhưng tin nhắn kẹt ở trạng thái 'đang gửi', còn Instagram chỉ hiện bảng tin cũ và đăng ảnh rất chậm. Trang Downdetector ghi nhận hơn 30.000 báo cáo về Instagram, hơn 6.600 về Facebook và hơn 3.000 về WhatsApp riêng tại Mỹ tính đến 11h45 giờ Hà Nội; châu Âu và một số nước châu Á cũng bị ảnh hưởng. Meta chưa lên tiếng, trong khi đây đã là lần gián đoạn thứ mấy trong năm sau các sự cố hồi tháng 6, 7 và 9.",
+    "url": "https://vnexpress.net/facebook-instagram-messenger-dong-loat-gap-loi-5155916.html",
+    "published": "2026-12-14T12:11:34+07:00",
+    "tags": [
+      "so-hoa"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/dsc03959-jpg-1797224660-4033-1797224732.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=ql9CUSLTcNAZR-ACPg7bZw"
+  },
+  {
     "id": "vnexpress-5155809",
     "source": "vnexpress",
     "title": "Triều Tiên dọa tấn công căn cứ tên lửa tầm xa Nhật Bản",
@@ -10,6 +34,22 @@
       "the-gioi"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/20261126t000000z1566931810mt1k-4686-3800-1797218061.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=aULi6KSJamN01X4ew1dKpA"
+  },
+  {
+    "id": "x-2132328282138038628",
+    "source": "x",
+    "title": "GPT Voice Windows: gõ bằng giọng nói miễn phí",
+    "summary": "GPT Voice Windows là app mã nguồn mở, miễn phí, giúp đọc chính tả vào bất kỳ ứng dụng nào trên Windows, như một bản thay thế Wispr Flow trả phí. Bạn giữ tổ hợp Ctrl+Alt+Space, nói, thả phím là chữ hiện ngay tại con trỏ trong trình soạn thảo, terminal hay khung chat; phím tắt đổi được. App đăng nhập bằng tài khoản ChatGPT (kể cả gói miễn phí), không cần API key hay thuê bao, cài một chạm, không cần quyền admin, chạy trên Windows 10 22H2 và 11. Âm thanh gửi lên ChatGPT để chuyển thành chữ, lịch sử lưu trên máy; bộ cài chưa ký nên SmartScreen có thể cảnh báo. Tải tại gitgoap.github.io/gpt-voice-windows.",
+    "url": "https://x.com/amanprakashai/status/2132328282138038628",
+    "published": "2026-12-14T11:14:13+07:00",
+    "tags": [
+      "app",
+      "windows",
+      "ai",
+      "opensource",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZcJFy2bwAANU7A?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155867",
@@ -192,6 +232,19 @@
     "image": "https://pbs.twimg.com/media/HZdFZfAWAAAiXKF?format=jpg&name=small"
   },
   {
+    "id": "x-2132249246933881161",
+    "source": "x",
+    "title": "World Radios: nghe radio khắp thế giới trên Android Auto",
+    "summary": "Android Police giới thiệu World Radios, app Android gom hàng nghìn đài radio trực tuyến từ nhiều nước và chạy được trên Android Auto trong ô tô. Bạn lọc đài theo quốc gia, thể loại (rock, jazz, cổ điển, tin tức, thể thao, talk show…) hoặc ngôn ngữ, xem đài đang thịnh hay nghe ngẫu nhiên, và bấm tim để lưu đài yêu thích. Phần nghe đài cơ bản dùng được ngay, còn bản Premium thêm ghi âm chương trình, hẹn giờ ghi và kho podcast có tải offline. Đây là lựa chọn hay khi chán playlist cũ, muốn nghe tin quốc tế hoặc luyện nghe ngoại ngữ trên đường.",
+    "url": "https://x.com/AndroidPolice/status/2132249246933881161",
+    "published": "2026-12-14T06:00:10+07:00",
+    "tags": [
+      "app",
+      "android"
+    ],
+    "image": "https://pbs.twimg.com/media/HZdFY9BW0AAACkH?format=jpg&name=small"
+  },
+  {
     "id": "vnexpress-5155543",
     "source": "vnexpress",
     "title": "Bờ kè tại điểm nóng sạt lở sông Tiền trước ngày hoàn thành",
@@ -202,6 +255,20 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/13/collage-maker-1797130422.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=a75aaaT75kFtki0SiLhXKA"
+  },
+  {
+    "id": "x-2132234156092399827",
+    "source": "x",
+    "title": "Ổ cắm thông minh giá rẻ: flash firmware hoặc bỏ đi",
+    "summary": "How-To Geek cảnh báo nhiều ổ cắm thông minh Wi-Fi giá rẻ có lỗ hổng bảo mật, có thể thành cửa ngõ để kẻ xấu vào mạng nhà bạn, nhất là khi hãng ngừng hỗ trợ như Belkin tắt dịch vụ đám mây Wemo từ 31/1/2026. Cách khắc phục là flash firmware mã nguồn mở: Tasmota cho chip ESP8266/ESP32, ESPHome cho ESP và một số chip Beken/Realtek, OpenBeken cho chip Beken; tác giả dùng Tuya-Convert để flash không dây ổ Gosund và điều khiển cục bộ qua Home Assistant. Nếu ổ cắm không flash được và không còn cập nhật, nên chặn Internet của nó hoặc bỏ hẳn. Đáng làm nếu nhà bạn đang dùng thiết bị Tuya rẻ.",
+    "url": "https://x.com/howtogeek/status/2132234156092399827",
+    "published": "2026-12-14T05:00:12+07:00",
+    "tags": [
+      "privacy",
+      "smarthome",
+      "opensource"
+    ],
+    "image": "https://pbs.twimg.com/media/HZc3qmrWkAASC4l?format=jpg&name=small"
   },
   {
     "id": "vnexpress-5155673",
@@ -6431,69 +6498,5 @@
       "browser"
     ],
     "image": "https://pbs.twimg.com/media/HY86RU8WYAAOHX2?format=jpg&name=small"
-  },
-  {
-    "id": "vnexpress-5153378",
-    "source": "vnexpress",
-    "title": "Xe tăng T-1 do Việt Nam tự chủ nghiên cứu, sản xuất",
-    "summary": "T-1 là xe tăng hạng nhẹ do công nghiệp quốc phòng Việt Nam tự nghiên cứu và chế tạo. Xe nặng 18,3 tấn khi chiến đấu, dùng động cơ diesel 470 mã lực, chạy tối đa 70 km/h trên bộ với tầm hoạt động 500 km, và có thể bơi vượt sông, biển ở tốc độ 11,5 km/h. Hỏa lực chính là pháo rãnh xoắn 76,2 mm tự bắt bám mục tiêu, kèm súng máy phòng không 12,7 mm điều khiển từ trong khoang và đại liên 7,62 mm PKT. Xe đạt chuẩn STANAG-4569 với chống đạn cấp 4, kháng mìn cấp 2, có cụm cảm biến ảnh nhiệt và đo xa laser. Đây là bước tiến đáng chú ý về năng lực tự chủ vũ khí trong nước.",
-    "url": "https://vnexpress.net/xe-tang-t-1-do-viet-nam-tu-chu-nghien-cuu-san-xuat-5153378.html",
-    "published": "2026-12-08T00:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-huy-4848-copy-1796635050-1796635159.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=a07GyJe6RjxQ4H_2grprsw"
-  },
-  {
-    "id": "vnexpress-5153422",
-    "source": "vnexpress",
-    "title": "Thương mại điện tử Việt Nam dự kiến vượt 37 tỷ USD năm nay",
-    "summary": "Bộ Công Thương ước tính thị trường thương mại điện tử Việt Nam năm nay tăng khoảng 21%, lên hơn 37 tỷ USD, sau mức khoảng 31 tỷ USD của năm 2025. Thông tin được đưa ra tại Hội nghị Thương mại điện tử Việt Nam ngày 7/12. Luật Thương mại điện tử có hiệu lực từ 1/7 buộc sàn, người bán, người livestream và người làm tiếp thị liên kết chịu trách nhiệm rõ hơn; người bán cá nhân sẽ được xác thực qua VNeID, doanh nghiệp định danh bằng mã số thuế. Từ 2026, hộ kinh doanh bỏ thuế khoán, sàn khấu trừ thuế thay. Người bán online cần chuẩn bị đối chiếu doanh thu từng kênh để tránh bị phạt.",
-    "url": "https://vnexpress.net/thuong-mai-dien-tu-viet-nam-du-kien-vuot-37-ty-usd-nam-nay-5153422.html",
-    "published": "2026-12-07T22:22:59+07:00",
-    "tags": [
-      "kinh-doanh"
-    ],
-    "image": "https://vcdn1-kinhdoanh.vnecdn.net/2026/12/07/wm1-wm1-hinhjpeg179577953219811795-7303-3107-1796645610.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=iyO4mRqQPUQsxqqd5b9omA"
-  },
-  {
-    "id": "vnexpress-5153460",
-    "source": "vnexpress",
-    "title": "Lộ trình tránh ùn tắc dịp Triển lãm Quốc phòng quốc tế 2026",
-    "summary": "Từ ngày 8 đến 13/12, Triển lãm Quốc phòng quốc tế Việt Nam 2026 diễn ra tại sân bay Gia Lâm, Hà Nội, và cảnh sát giao thông khuyên người dân hạn chế đi qua các đường Cổ Linh, Nguyễn Văn Cừ, Đàm Quang Trung, Hồng Tiến. Lực lượng chức năng sẽ phân luồng từ xa tại 7 điểm trọng yếu. Để vào trung tâm, người đi đường có thể chọn cầu Đông Trù, đi Gia Thụy rồi đê Long Biên - Xuân Quan qua cầu Chương Dương, hoặc theo quốc lộ 5 - quốc lộ 1B qua cầu Thanh Trì. Ai thường đi qua khu Long Biên, Bồ Đề những ngày này nên tính trước lộ trình để tránh kẹt xe.",
-    "url": "https://vnexpress.net/lo-trinh-tranh-un-tac-dip-trien-lam-quoc-phong-quoc-te-2026-5153460.html",
-    "published": "2026-12-07T22:00:00+07:00",
-    "tags": [
-      "thoi-su"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/wm1-wm1-tlquocphong-vnexpress13-jp-3618-9541-1796657133.webp?w=240&h=144&q=100&dpr=2&fit=crop&s=liyRuVinZX-7aqFBwZYjRQ"
-  },
-  {
-    "id": "x-2129935460684403140",
-    "source": "x",
-    "title": "App ChatGPT trên điện thoại đổi giao diện: 5 mẹo dùng ngay",
-    "summary": "OpenAI vừa thiết kế lại ứng dụng ChatGPT trên iPhone và Android, hiện dành cho gói Plus, Pro và Business; nếu thấy biểu tượng Home và More ở thanh dưới là đã có, chưa thì cập nhật app và bật 'New ChatGPT design' trong Settings. Điểm đáng dùng nhất là thanh điều hướng tùy biến: vào More, nhấn giữ tính năng hay dùng rồi chọn Pin to tab bar. TechRadar gợi ý ghim Projects để gom các cuộc trò chuyện cùng chủ đề, chọn chế độ Work cạnh nút dấu cộng cho việc lớn như nghiên cứu và lập bảng so sánh. Lịch sử chat vẫn ở menu góc trái và tìm kiếm được cả chat đã lưu trữ, tiện khi cần tra lại lúc đang ở ngoài.",
-    "url": "https://x.com/techradar/status/2129935460684403140",
-    "published": "2026-12-07T20:46:00+07:00",
-    "tags": [
-      "ai",
-      "app",
-      "android"
-    ]
-  },
-  {
-    "id": "x-2129930849508372608",
-    "source": "x",
-    "title": "Amical: gõ bằng giọng nói miễn phí, mã nguồn mở",
-    "summary": "Amical là app đọc chính tả bằng AI, miễn phí và mã nguồn mở, được giới thiệu như lựa chọn thay thế cho Wispr Flow trả phí. Bạn nói trong bất kỳ app nào, Amical biến lời nói thành văn bản gọn gàng, bỏ các từ đệm như ừm, à, và tự chỉnh giọng văn theo ngữ cảnh: tin nhắn chat ngắn, email có lời chào, ghi chú thành danh sách việc. App hỗ trợ hơn 100 ngôn ngữ, câu ngắn xử lý dưới 300 ms, có từ điển riêng cho tên và thuật ngữ, cùng lối tắt chèn sẵn đoạn văn. Có bản cho Mac, Windows, iPhone (dạng bàn phím) và Android (bong bóng nổi), tải tại amical.ai; bản desktop còn chạy được offline với Whisper.",
-    "url": "https://x.com/launch_llama/status/2129930849508372608",
-    "published": "2026-12-07T20:27:41+07:00",
-    "tags": [
-      "app",
-      "ai",
-      "opensource",
-      "productivity"
-    ],
-    "image": "https://pbs.twimg.com/amplify_video_thumb/2129930671548182528/img/7rrZBEObzKMpIL2R?format=jpg&name=small"
   }
 ]
