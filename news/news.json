@@ -1,5 +1,43 @@
 [
   {
+    "id": "vnexpress-5156118",
+    "source": "vnexpress",
+    "title": "Xác minh vụ ôtô vượt chắn đường sắt ở Đà Nẵng",
+    "summary": "Công an TP Đà Nẵng đã xác minh video ôtô biển vàng băng qua đường sắt khi cần chắn đã hạ, đèn đỏ nháy và chuông kêu tại km 893 tuyến Bắc – Nam, xã Núi Thành, chiều 12/12. Qua camera và nhân chứng, cảnh sát xác định hệ thống cảnh báo bị kích hoạt nhầm, cần chắn hạ suốt 8 phút mà không có tàu nào chạy qua. Tài xế sống gần đó, thuộc lịch tàu nên nghĩ thiết bị hỏng và tự lái qua. Video lan truyền trên mạng đã bị chỉnh sửa, lồng tiếng sai sự thật; phòng an ninh mạng đang truy tài khoản phát tán, còn tài xế dự kiến không bị xử phạt.",
+    "url": "https://vnexpress.net/xac-minh-vu-oto-vuot-chan-duong-sat-o-da-nang-5156118.html",
+    "published": "2026-12-14T20:01:57+07:00",
+    "tags": [
+      "thoi-su"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/d-1797247572-8972-1797247582.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=WJYwF9X7ieGvlx5T8yCXiw"
+  },
+  {
+    "id": "vnexpress-5156121",
+    "source": "vnexpress",
+    "title": "Thủ tướng Pháp bị bỏ phiếu bất tín nhiệm 4 lần trong một ngày",
+    "summary": "Ngày 14/12, Thủ tướng Pháp Sebastien Lecornu phải đối mặt 4 cuộc bỏ phiếu bất tín nhiệm tại quốc hội khi tìm cách thông qua ngân sách 2027. Ông dùng Điều 49.3 hiến pháp để thông qua từng phần dự luật mà không cần quốc hội biểu quyết, nhưng cơ chế này cho phe đối lập nộp kiến nghị bất tín nhiệm với mỗi phần; nếu một kiến nghị đạt quá bán, dự luật bị bác và thủ tướng phải từ chức. Buổi sáng, ông vượt qua hai cuộc bỏ phiếu, giúp phần thu ngân sách an sinh xã hội được thông qua. Liên minh của ông không có đa số, trước đó phải nhượng bộ đảng Tập hợp Quốc gia (RN) để trụ vững trước kỳ nghỉ Giáng sinh.",
+    "url": "https://vnexpress.net/thu-tuong-phap-bi-bo-phieu-bat-tin-nhiem-4-lan-trong-mot-ngay-5156121.html",
+    "published": "2026-12-14T19:53:17+07:00",
+    "tags": [
+      "the-gioi"
+    ],
+    "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/afp-aa-v1-highres-frenchparlia-6047-6713-1797251429.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=DS3rekBEpKA1umu7Z3hVtw"
+  },
+  {
+    "id": "x-2132456822304862399",
+    "source": "x",
+    "title": "LangBot: đưa trợ lý AI vào Discord, Telegram, Slack",
+    "summary": "LangBot là ứng dụng mã nguồn mở giúp bạn đặt trợ lý AI vào các ứng dụng chat như Discord, Telegram, Slack, LINE, WeChat, QQ và quản lý mọi bot từ một bảng điều khiển. Bạn chọn mô hình Claude, GPT, DeepSeek hay Gemini, thêm kho kiến thức (tài liệu, FAQ) để bot trả lời câu hỏi trong nhóm, tóm tắt thảo luận hoặc chạy nhắc việc theo lịch. Có ba cách dùng: LangBot Cloud không cần code, gói miễn phí có sẵn mô hình nên không cần API key; ứng dụng desktop cho Windows và macOS (đang beta, không cần cài Python hay Docker); hoặc tự host bằng một lệnh. Rất hợp cho ai quản lý cộng đồng Discord/Telegram muốn có bot hỗ trợ mà không phải lập trình.",
+    "url": "https://x.com/RoundtableSpace/status/2132456822304862399",
+    "published": "2026-12-14T19:45:00+07:00",
+    "tags": [
+      "ai",
+      "opensource",
+      "app",
+      "productivity"
+    ]
+  },
+  {
     "id": "x-2132445569289199622",
     "source": "x",
     "title": "NVIDIA G-SYNC Tweaks sửa chớp sáng VRR trên màn OLED",
@@ -125,6 +163,20 @@
       "thoi-su"
     ],
     "image": "https://i2-vnexpress.vnecdn.net/2026/12/14/ca-sau-1797242750-3068-1797242766.webp?w=1200&h=675&q=100&dpr=1&fit=crop&s=lPBQHNmBXY5397BjZkxIRg"
+  },
+  {
+    "id": "x-2132416580352901443",
+    "source": "x",
+    "title": "14 dự án mã nguồn mở đáng lưu lại",
+    "summary": "Tài khoản @noahelhadedy tổng hợp 14 dự án mã nguồn mở miễn phí, kèm link GitHub ngay trong bài. Với người dùng thường, đáng chú ý có công cụ giữ Mac không ngủ kể cả khi gập máy, một danh sách tài nguyên thiết kế miễn phí (font, icon, minh họa, mockup, ảnh) và bộ sưu tập hơn 150 bộ icon, logo thương hiệu, icon động và 3D. Danh sách còn có ứng dụng ghi chú gọn nhẹ lưu mọi thứ bằng Markdown thuần, công cụ tự host tìm meme theo nội dung ảnh, trang tra DNS, SSL, email và hosting của bất kỳ tên miền nào, cùng forms.md thay Typeform để làm khảo sát. Phần còn lại thiên về lập trình viên, như bộ component React Native và terminal chạy GPU.",
+    "url": "https://x.com/noahelhadedy/status/2132416580352901443",
+    "published": "2026-12-14T17:05:05+07:00",
+    "tags": [
+      "opensource",
+      "app",
+      "productivity"
+    ],
+    "image": "https://pbs.twimg.com/media/HZfc7_AWEAACpLn?format=png&name=small"
   },
   {
     "id": "x-2132415353619632135",
@@ -6447,55 +6499,5 @@
       "app"
     ],
     "image": "https://pbs.twimg.com/media/HY_QjXUWQAAuJBU?format=jpg&name=small"
-  },
-  {
-    "id": "x-2130150399520711157",
-    "source": "x",
-    "title": "Pixel 6 và Pixel 6 Pro chính thức hết cập nhật",
-    "summary": "Google đã chính thức ngừng cập nhật phần mềm cho Pixel 6 và Pixel 6 Pro sau hơn 5 năm, đưa hai máy vào danh sách thiết bị không còn nhận bản Android mới lẫn bản vá bảo mật. Máy dừng ở Android 17 QPR1, không nhận bản QPR2 vừa phát hành đầu tháng; Google còn tặng thêm bản vá tháng 10 và 12 sau mốc kỷ niệm 5 năm. Pixel 6a vẫn được hỗ trợ, dự kiến tới giữa 2027, nhưng có vẻ không lên Android 18. Nếu bạn còn dùng Pixel 6/6 Pro, hãy cân nhắc hạn chế dùng cho ngân hàng, thanh toán, hoặc tính chuyện nâng cấp vì lỗ hổng mới sẽ không được vá.",
-    "url": "https://x.com/9to5Google/status/2130150399520711157",
-    "published": "2026-12-08T11:00:06+07:00",
-    "tags": [
-      "android",
-      "privacy"
-    ]
-  },
-  {
-    "id": "vnexpress-5153242",
-    "source": "vnexpress",
-    "title": "Bị can tự nguyện nhận tội sẽ được biết mức hình phạt VKS dự kiến đề nghị",
-    "summary": "Bộ luật Tố tụng hình sự 2026, có hiệu lực từ 1/3/2027, lần đầu dành hẳn chương XXXI (điều 453-460) cho thủ tục bị can, bị cáo tự nguyện nhận tội và chấp nhận hình phạt được đề nghị. Ngay lần hỏi cung đầu, điều tra viên phải giải thích chính sách khoan hồng; nếu bị can đồng ý, biên bản được lập có kiểm sát viên và luật sư hoặc người chứng kiến, đồng thời ghi âm, ghi hình. Đến giai đoạn truy tố, kiểm sát viên kiểm tra lại và thông báo mức án dự kiến đề nghị, áp dụng thủ tục rút gọn, bị can cam kết không kháng cáo. Đổi lại, tòa có thể tuyên mức án dưới khung, khiến thành khẩn khai báo trở thành một cơ chế rõ ràng thay vì chỉ là tình tiết giảm nhẹ.",
-    "url": "https://vnexpress.net/bi-can-tu-nguyen-nhan-toi-se-duoc-biet-muc-hinh-phat-vks-du-kien-de-nghi-5153242.html",
-    "published": "2026-12-08T10:53:31+07:00",
-    "tags": [
-      "thoi-su",
-      "phap-luat"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/12-jpeg-1796628350-5999-1796628384.jpg?w=240&h=144&q=100&dpr=2&fit=crop&s=uNx0WlKNpNiI8yHMLdKLgA"
-  },
-  {
-    "id": "vnexpress-5153477",
-    "source": "vnexpress",
-    "title": "Elon Musk: Vệ tinh Starlink V4 có thể vượt cáp quang biển",
-    "summary": "Ngày 6/12, Elon Musk viết trên X rằng thế hệ vệ tinh Starlink V4 sẽ có năng lực truyền tải vượt các tuyến cáp quang dưới biển, đính chính lời CEO JPMorgan Jamie Dimon nói rằng V3 đã đạt mức đó. Trước đó tại một diễn đàn quốc phòng, ông Dimon lo ngại các vụ nghi phá hoại cáp ngầm ở biển Baltic có thể làm tê liệt thương mại xuyên lục địa, và cho biết JPMorgan sẵn sàng thử Starlink. SpaceX chưa công bố hay phóng vệ tinh V4 nào; dòng V3 đang triển khai cho băng thông tải xuống 1.000 Gbps, nhanh gấp 10 lần V2. Cáp biển hiện gánh phần lớn dữ liệu Internet toàn cầu nên mọi phương án dự phòng đều được giới tài chính chú ý.",
-    "url": "https://vnexpress.net/elon-musk-ve-tinh-starlink-v4-co-the-vuot-cap-quang-bien-5153477.html",
-    "published": "2026-12-08T10:15:53+07:00",
-    "tags": [
-      "cong-nghe"
-    ],
-    "image": "https://vcdn1-vnexpress.vnecdn.net/2026/12/07/ap25090108526988-1796654162-9308-1796654218.jpg?w=180&h=108&q=100&dpr=2&fit=crop&s=pA0DcC28spUJKh42FFXZXw"
-  },
-  {
-    "id": "x-2130135389289447678",
-    "source": "x",
-    "title": "Thử công cụ AI dọn dẹp Google Drive bằng Gemini",
-    "summary": "Google Drive có tính năng Organize My Files dùng Gemini để gợi ý chuyển tệp vào thư mục sẵn có hoặc tạo thư mục mới, giúp dọn kho lưu trữ bừa bộn. Tính năng chỉ dành cho một số gói trả phí đủ điều kiện như Google AI Pro; gói AI Plus 400GB giá 5 USD/tháng hiện không nằm trong danh sách. Phóng viên ZDNET thử trên 340GB dữ liệu tích lũy 14 năm và Gemini chỉ đề xuất 19 lần di chuyển, chủ yếu với tệp gần đây. Kết luận: hữu ích để sắp xếp nhanh tệp mới, nhưng chưa phải công cụ dọn sạch toàn bộ Drive, nên đừng nâng gói chỉ vì tính năng này.",
-    "url": "https://x.com/ZDNET/status/2130135389289447678",
-    "published": "2026-12-08T10:00:27+07:00",
-    "tags": [
-      "ai",
-      "productivity",
-      "app"
-    ]
   }
 ]
