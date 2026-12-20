@@ -1,0 +1,117 @@
+/* "Công chúa bong bóng" skin for blog article pages: pink, bubbles, sparkles, mid-2000s personal-blog layout.
+   Loaded after tailwind.css (and any theme-extra file), forces its own light pink palette. Layout pieces
+   (banner, sidebar) are injected by princess.js. */
+:root:has(body.pg-blog){--color-bg:#fff0f7;--color-surface:#fff;--color-fg:#5c1641;--color-fg2:#4a2a40;--color-muted:#a2668e;--color-link:#d6336c;--color-visited:#9c36b5;--color-accent:#e64980;--color-accent-fg:#fff;--color-accent-soft:#e6498020;--color-bd:#f7c2da;--color-bd2:#f9d0e3;--color-line:#fbdcea;--color-panel:#fff;--color-panel2:#fff5fa;--color-btn:#e64980;--color-btn-fg:#fff;--color-input-bd:#f3a6c8;color-scheme:light}
+body.pg-blog{background:linear-gradient(180deg,#ffc9e3 0,#ffe4f1 260px,#fff3f9 700px) fixed,#fff3f9;color:var(--color-fg2)}
+body.pg-blog::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.75;
+  background:
+   radial-gradient(circle at 30% 30%,#fff 0 2px,transparent 3px) 0 0/34px 34px,
+   radial-gradient(circle at 70% 60%,rgba(255,255,255,.7) 0 1.4px,transparent 2px) 12px 9px/52px 52px}
+
+/* floating bubbles layer (spans injected by princess.js) */
+.pz-bubbles{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.pz-bubbles i{position:absolute;bottom:-90px;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.95) 0 8%,rgba(255,255,255,.25) 18%,rgba(255,170,210,.18) 55%,rgba(255,255,255,.55) 70%,rgba(255,140,190,.35) 74%,transparent 76%);
+  animation:pzrise linear infinite}
+@keyframes pzrise{0%{transform:translate(0,0)}50%{transform:translate(22px,-55vh)}100%{transform:translate(-12px,-115vh)}}
+@media (prefers-reduced-motion:reduce){.pz-bubbles i{animation:none;bottom:auto}}
+
+/* top nav as a glossy pink strip */
+.pz .site-nav{background:linear-gradient(#fff,#ffe1ef)!important;border-bottom:2px dotted #f59ac2!important;-webkit-backdrop-filter:none;backdrop-filter:none;position:relative}
+.pz .site-nav-in{height:44px;max-width:1040px}
+.pz .site-brand{color:#c2255c!important;font-family:"Comic Sans MS","Trebuchet MS",cursive,sans-serif}
+.pz .site-brand-mark{background:radial-gradient(circle at 35% 30%,#fff 0 2px,#ff8fc0 3px,#e64980)!important;border-radius:50%!important}
+.pz .site-links a{border-radius:999px;color:#a61e4d!important;font-family:Verdana,Tahoma,sans-serif;font-size:12.5px}
+.pz .site-links a.on,.pz .site-links a[aria-current]{background:linear-gradient(#ffa8cf,#f06595)!important;color:#fff!important}
+.pz [data-theme-quick],.pz [data-theme-open]{display:none!important}
+
+/* banner */
+.pz-banner{position:relative;z-index:1;max-width:1012px;margin:14px auto 0;padding:16px 18px 16px 142px;min-height:132px;border-radius:22px;border:3px solid #fff;
+  background:linear-gradient(120deg,#ff9cc8,#f783ac 40%,#da77f2);color:#fff;box-shadow:0 0 0 2px #f7a1c6,0 10px 24px rgba(214,51,108,.25);overflow:hidden}
+.pz-banner::after{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(circle at 88% 20%,rgba(255,255,255,.55) 0 22px,transparent 23px),
+  radial-gradient(circle at 80% 70%,rgba(255,255,255,.35) 0 12px,transparent 13px),
+  radial-gradient(circle at 94% 82%,rgba(255,255,255,.4) 0 7px,transparent 8px),
+  radial-gradient(circle at 70% 12%,rgba(255,255,255,.4) 0 5px,transparent 6px)}
+.pz-ava{position:absolute;left:18px;top:16px;width:104px;height:104px;border-radius:50%;border:4px solid #fff;background:#ffe3f1;box-shadow:0 0 0 3px #ff8fc0,0 4px 10px rgba(0,0,0,.15);overflow:hidden}
+.pz-ava svg{display:block;width:100%;height:100%}
+.pz-name{position:relative;z-index:1;margin:2px 0 0;font:bold 26px/1.2 "Comic Sans MS","Trebuchet MS",cursive,sans-serif;text-shadow:2px 2px 0 #d6336c,0 0 12px rgba(255,255,255,.6)}
+.pz-name a{color:#fff!important;text-decoration:none!important}
+.pz-name small{font-size:13px;font-weight:normal;text-shadow:1px 1px 0 #c2255c}
+.pz-sub{position:relative;z-index:1;margin:3px 0 9px;font:12px/1.5 Verdana,Tahoma,sans-serif;opacity:.97}
+.pz-sub b{font-weight:bold}
+.pz-blast{position:relative;z-index:1;display:flex;align-items:center;gap:8px;max-width:640px;background:#fff;color:#a61e4d;border-radius:18px;padding:5px 12px 5px 8px;font:12px/1.4 Verdana,Tahoma,sans-serif;box-shadow:0 2px 0 #f7a1c6}
+.pz-blast::before{content:"";position:absolute;left:-7px;top:9px;border:7px solid transparent;border-right-color:#fff;border-left:0}
+.pz-blast b{color:#e64980;font-family:"Comic Sans MS","Trebuchet MS",cursive;white-space:nowrap}
+.pz-blast .mq{overflow:hidden;white-space:nowrap;min-width:0;flex:1}
+.pz-blast .mq span{display:inline-block;padding-left:100%;animation:pzmq 24s linear infinite}
+@keyframes pzmq{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.pz-blast .mq span{animation:none;padding-left:0;white-space:normal}}
+
+/* two columns */
+.pz .site-main{position:relative;z-index:1;max-width:1040px!important;display:grid;grid-template-columns:240px minmax(0,1fr);gap:16px;align-items:start;padding:16px 14px 48px!important}
+.pz:has(.docker-layout) .site-main{max-width:1280px!important}
+.pz-side{display:flex;flex-direction:column;gap:14px;font:12px/1.5 Verdana,Tahoma,sans-serif}
+.pz-mod{background:#fff;border:2px solid #f9c0d9;border-radius:16px;overflow:hidden;box-shadow:0 3px 0 #fbd5e6}
+.pz-mod h2{margin:0;padding:6px 12px;background:linear-gradient(#ffc2dc,#ff8fbf);color:#fff;font:bold 13px/1.4 "Comic Sans MS","Trebuchet MS",cursive,sans-serif;text-shadow:0 1px 0 #d6336c;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.pz-mod h2 small{font:11px Verdana,sans-serif;opacity:.95}
+.pz-mod .b{padding:9px 11px}
+.pz-mod ul{list-style:none;margin:0;padding:0}
+.pz-mod li{position:relative;padding:2px 0 2px 15px}
+.pz-mod li::before{content:"\2665";position:absolute;left:0;top:2px;color:#ff6fa8;font-size:10px}
+.pz-mod a{color:#c2255c;text-decoration:none}
+.pz-mod a:hover{color:#9c36b5;text-decoration:underline}
+.pz-prof{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;margin:0;font-size:11px}
+.pz-prof dt{color:#b06a92}.pz-prof dd{margin:0;color:#5c1641}
+.pz-gift{text-align:center;font-size:12px;color:#a61e4d}
+.pz-gift b{display:block;font:bold 26px/1.2 "Comic Sans MS","Trebuchet MS",cursive;color:#e64980}
+
+/* lunar calendar in pink */
+.pz .lich-am{font-family:Tahoma,Verdana,sans-serif}
+.pz .lich-am .thang{width:100%!important;font-size:11px!important;table-layout:fixed;border-color:#f9c0d9}
+.pz .lich-am .thang td{padding:1px 2px;cursor:pointer;vertical-align:top}
+.pz .lich-am .tenthang,.pz .lich-am .navi-l,.pz .lich-am .navi-r{background:#ffe0ee!important;color:#a61e4d!important}
+.pz .lich-am .navi-l a,.pz .lich-am .navi-r a{color:#e64980;font-weight:bold;text-decoration:none;padding:0 2px}
+.pz .lich-am .ngaytuan{font-size:100%!important;padding:2px 0!important;background:#fff0f7!important;color:#a61e4d!important;cursor:help}
+.pz .lich-am .ngaythang{background:#fffafd!important}
+.pz .lich-am .t2t6,.pz .lich-am .t7,.pz .lich-am .cn{font-size:115%!important}
+.pz .lich-am .homnay{background:#ffd6e8!important;outline:2px solid #f06595}
+.pz .lich-am td:hover{filter:brightness(.95)}
+.pz .lich-info{margin-top:7px;padding:6px 8px;border:1px dashed #f7a1c6;border-radius:10px;background:#fff5fa;font-size:11px;line-height:1.45;color:#5c1641}
+.pz .lich-info strong{color:#c2255c}
+.pz .lich-cr{margin:6px 0 0;font-size:10px;color:#b06a92;text-align:center}
+.pz .lich-cr a{color:inherit;text-decoration:underline}
+
+/* article card */
+.pz .blog-wrap{max-width:none;margin:0;background:#fff;border:2px solid #f9c0d9;border-radius:20px;padding:0 28px 28px;box-shadow:0 4px 0 #fbd5e6,0 10px 30px rgba(214,51,108,.10);min-width:0}
+.pz .blog-wrap::before{content:"\273F  Bài viết  \273F";display:block;margin:0 -28px 16px;padding:7px 16px;background:linear-gradient(#ffc2dc,#ff8fbf);color:#fff;font:bold 13px/1.4 "Comic Sans MS","Trebuchet MS",cursive,sans-serif;text-shadow:0 1px 0 #d6336c;border-radius:17px 17px 0 0}
+.pz .blog-back{background:#ffe3f0;padding:3px 12px;border-radius:999px;color:#c2255c!important;font-size:12.5px}
+.pz .blog-back:hover{background:#ffd0e5}
+.pz .blog-prose h1{color:#c2255c;text-shadow:2px 2px 0 #ffe0ee;font-family:"Trebuchet MS",Verdana,sans-serif;letter-spacing:-.01em}
+.pz .blog-prose h2{color:#a61e4d;border-bottom:2px dashed #f7b6d2;font-family:"Trebuchet MS",Verdana,sans-serif;letter-spacing:0}
+.pz .blog-prose h2::before{content:"\2665  ";color:#ff6fa8}
+.pz .blog-prose h3{color:#9c36b5;font-family:"Trebuchet MS",Verdana,sans-serif}
+.pz .blog-prose h3::before{content:"\273F  ";color:#f783ac}
+.pz .blog-prose a{color:#d6336c;text-decoration-color:#f7a1c6}
+.pz .blog-prose blockquote{border-left:4px solid #ff8fc0;background:#fff3f9;border-radius:0 14px 14px 0;padding:.6em 1em;margin-left:0}
+.pz .blog-prose pre{border-radius:14px;border:1px solid #f7c2da}
+.pz .blog-prose img{border-radius:14px}
+.pz .blog-prose hr{border:0;height:14px;background:radial-gradient(circle,#ff8fc0 0 3px,transparent 4px) 0 50%/22px 14px repeat-x}
+.pz .blog-prose ::selection{background:#ffc2dc}
+.pz .site-foot{position:relative;z-index:1;background:transparent;border-top:2px dotted #f59ac2}
+
+/* sparkle cursor trail */
+.pz-spark{position:fixed;pointer-events:none;z-index:60;font-size:12px;line-height:1;animation:pzsp .8s ease-out forwards}
+@keyframes pzsp{to{opacity:0;transform:translate(var(--dx),18px) scale(.4) rotate(90deg)}}
+
+@media (max-width:860px){
+  .pz .site-main{grid-template-columns:minmax(0,1fr)}
+  .pz-side{order:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .pz .blog-wrap{padding:0 16px 20px}
+  .pz .blog-wrap::before{margin:0 -16px 14px}
+  .pz-banner{margin:10px 10px 0;padding:12px 12px 12px 102px;min-height:100px}
+  .pz-ava{width:74px;height:74px;left:14px;top:14px}
+  .pz-name{font-size:19px}
+  .pz-sub{font-size:11px}
+}
+@media print{.pz-side,.pz-banner,.pz-bubbles{display:none!important}.pz .site-main{display:block}}
