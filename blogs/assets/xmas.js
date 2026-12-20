@@ -45,12 +45,16 @@
     btn.innerHTML = on ? '&#10052; Tắt tuyết' : '&#10052; Bật tuyết &amp; ông già Noel';
     btn.setAttribute('aria-pressed', String(on));
   }
-  btn.addEventListener('click', function () {
-    on = !on; label();
+  function setXmasOn(next) {
+    on = !!next;
+    label();
     try { localStorage.setItem(KEY, on ? 'on' : 'off'); } catch (e) {}
     on ? start() : end();
-  });
+    try { window.dispatchEvent(new CustomEvent('y360-xmas-change', { detail: { on: on } })); } catch (e) {}
+  }
+  btn.addEventListener('click', function () { setXmasOn(!on); });
   label();
+  window.y360Xmas = { isOn: function () { return on; }, setOn: setXmasOn };
 
   // ---------- snow ----------
   var cv, c2, flakes = [], W = 0, H = 0, dpr = 1, raf = 0, last = 0;

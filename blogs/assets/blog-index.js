@@ -8,6 +8,22 @@
   if (!input || !list) return;
 
   var items = Array.prototype.slice.call(list.querySelectorAll('li'));
+  // Sync post count pills & append "Đọc tiếp »" link under each entry
+  Array.prototype.forEach.call(document.querySelectorAll('.blog-count-pill'), function (el) {
+    el.textContent = items.length + ' bài viết';
+  });
+  items.forEach(function (li) {
+    var a = li.querySelector('h2 a');
+    if (!a || li.querySelector('.more')) return;
+    var more = document.createElement('p');
+    more.className = 'more';
+    var link = document.createElement('a');
+    link.href = a.getAttribute('href');
+    link.textContent = 'Đọc tiếp »';
+    link.setAttribute('aria-label', 'Đọc tiếp: ' + a.textContent);
+    more.appendChild(link);
+    li.appendChild(more);
+  });
   var CATS = {
     ai: /\b(llm|ai|agent|claude|gemini|grok|opus|chatgpt|codex|deepseek|ocr|vlm|clef|jev|openrouter|grpo|rl)\b/i,
     sys: /\b(linux|assembly|nasm|rust|zig|go|json|\.net|c#|docker|microvm|ipc|cache|git|forge|license|gpl|mit|api|zed)\b/i,
